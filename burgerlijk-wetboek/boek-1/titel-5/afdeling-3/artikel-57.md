@@ -1,3 +1,3 @@
 # Artikel 57
 
-Een ambtenaar van de burgerlijke stand aan wie het bestaan van een der in de artikelen 31–34 en 41 van dit Boek omschreven huwelijksbeletselen bekend is, mag niet tot een huwelijksaangifte of een huwelijksvoltrekking meewerken, ook al zou geen stuiting hebben plaatsgehad.
+Een ambtenaar van de burgerlijke stand aan wie het bestaan van een der in de artikelen 31 tot en met 33 en 41 van dit Boek omschreven huwelijksbeletselen bekend is, mag niet tot een huwelijksaangifte of een huwelijksvoltrekking meewerken, ook al zou geen stuiting hebben plaatsgehad.

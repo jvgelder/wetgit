@@ -1,6 +1,6 @@
 # Artikel 53
 
-**1.** Het openbaar ministerie is verplicht een voorgenomen huwelijk te stuiten, indien het met een der in de artikelen 31–34 en 41 van dit Boek omschreven huwelijksbeletselen bekend is.
+**1.** Het openbaar ministerie is verplicht een voorgenomen huwelijk te stuiten, indien het met een der in de artikelen 31 tot en met 33 en 41 van dit Boek omschreven huwelijksbeletselen bekend is.
 
 **2.** Het openbaar ministerie is bevoegd het huwelijk te stuiten van een minderjarige, die onder toezicht is gesteld of onder voorlopige voogdij is geplaatst, indien het belang van die minderjarige zich tegen het aangaan van het huwelijk verzet; daarbij kan het belang dat de wederpartij bij het huwelijk heeft, mede in aanmerking worden genomen.
 
