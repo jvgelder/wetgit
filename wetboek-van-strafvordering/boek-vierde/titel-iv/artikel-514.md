@@ -1,0 +1,3 @@
+# Artikel 514
+
+Een rechter wiens wraking is verzocht, kan in de wraking berusten.
