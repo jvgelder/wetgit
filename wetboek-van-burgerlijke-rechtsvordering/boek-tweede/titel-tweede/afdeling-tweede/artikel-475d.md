@@ -6,7 +6,7 @@
 - b. een alleenstaande en een alleenstaande ouder als bedoeld in artikel 4, onderdeel *a* en *b*, van de Algemene bijstandswet die 21 jaar of ouder, doch jonger dan 65 jaar zijn:
   - 1°. indien het periodieke inkomen bij de beslaglegger bekend is: 90 procent van dat inkomen inclusief de vakantie-aanspraak, doch ten minste 90 procent van de bijstandsnorm genoemd in artikel 30, eerste lid, onderdeel *a* en *b*, van de Algemene bijstandswet en ten hoogste 90 procent van die bijstandsnorm nadat deze eerst is verhoogd met het bedrag genoemd in artikel 33, tweede lid, van die wet;
   - 2°. indien het periodieke inkomen niet bij de beslaglegger bekend is: 90 procent van de bijstandsnorm genoemd in artikel 30, eerste lid, onderdeel a en b, van de Algemene bijstandswet;
-- c. een alleenstaande en een alleenstaande ouder van 65 jaar of ouder: negentig procent van de bijstandsnorm genoemd in artikel 30, tweede lid, onderdeel a en b, van die wet.
+- c. een alleenstaande van 65 jaar of ouder en een alleenstaande ouder van 65 jaar of ouder: negentig procent van de bijstandsnorm genoemd in artikel 30, tweede lid, onderdeel a en b, van die wet.
 
 **2.** De beslagvrije voet bedraagt voor schuldenaren die kunnen worden aangemerkt als:
 
