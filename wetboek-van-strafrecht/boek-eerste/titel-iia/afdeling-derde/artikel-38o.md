@@ -1,6 +1,6 @@
 # Artikel 38o
 
-**1.** De plaatsing geschiedt in een door onze Minister van Justitie aangewezen inrichting voor de opvang van verslaafden.
+**1.** De plaatsing geschiedt in een door onze Minister van Justitie aangewezen inrichting voor stelselmatige daders.
 
 **2.** Bij of krachtens de wet worden regels gesteld ten aanzien van de tenuitvoerlegging van de maatregel in en buiten de inrichting en de rechtspositie van degene aan wie de maatregel is opgelegd.
 

@@ -109,7 +109,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Tweede afdeling Toepassing van de artikelen 38b, 38c, 38i of 38k van het Wetboek van Strafrecht](boek-vierde/titel-iib/afdeling-tweede/)
   - [Derde afdeling Verlenging van de terbeschikkingstelling](boek-vierde/titel-iib/afdeling-derde/)
   - [Vierde afdeling Beroep](boek-vierde/titel-iib/afdeling-vierde/)
-- [TITEL IIC Rechtsplegingen in verband met de maatregel van plaatsing in een inrichting voor de opvang van verslaafden](boek-vierde/titel-iic/)
+- [TITEL IIC Rechtsplegingen in verband met de plaatsing in een inrichting voor stelselmatige daders](boek-vierde/titel-iic/)
 - [Titel III Vervolging en berechting van rechterlijke ambtenaren](boek-vierde/titel-iii/)
 - [Titel IIIA Strafvordering ter zake van strafbare feiten waarvan de burgerlijke rechter kennis neemt](boek-vierde/titel-iiia/)
 - [Titel IIIb Strafvordering ter zake van ontneming van wederrechtelijk verkregen voordeel](boek-vierde/titel-iiib/)
