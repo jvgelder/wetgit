@@ -1,0 +1,3 @@
+# Artikel 39
+
+Niet strafbaar is hij die een feit begaat, dat hem wegens de gebrekkige ontwikkeling of ziekelijke stoornis van zijn geestvermogens niet kan worden toegerekend.
