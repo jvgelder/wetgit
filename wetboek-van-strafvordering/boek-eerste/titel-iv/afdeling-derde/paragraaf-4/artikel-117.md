@@ -14,4 +14,4 @@ Ten aanzien van inbeslaggenomen voorwerpen die van zodanige aard zijn dat het on
 
 **4.** Indien inbeslaggenomen voorwerpen op grond van de machtiging van het openbaar ministerie tegen baat worden vervreemd, blijft het beslag, onverminderd het bepaalde in artikel 116, rusten op de verkregen opbrengst.
 
-**5.** Indien het openbaar ministerie op het schriftelijk verzoek van de bewaarder hem de machtiging te verlenen als bedoeld in het tweede lid, niet binnen zes weken een beslissing heeft genomen, is de bewaarder bevoegd te handelen overeenkomstig het tweede lid.
+**5.** Indien het openbaar ministerie op het schriftelijk verzoek van de bewaarder hem de machtiging te verlenen als bedoeld in het eerste lid, niet binnen zes weken een beslissing heeft genomen, is de bewaarder bevoegd te handelen overeenkomstig het eerste lid.

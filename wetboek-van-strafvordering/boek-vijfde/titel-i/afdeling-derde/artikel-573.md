@@ -1,6 +1,6 @@
 # Artikel 573
 
-**1.** Bij gebreke van volledige betaling binnen de ingevolge artikel 561 bepaalde termijn wordt het verschuldigde bedrag, vermeerderd met de verhogingen voorzien in artikel 24*b* van het Wetboek van Strafrecht, na voorgaande schriftelijke waarschuwing, op de goederen van de veroordeelde verhaald. In verband met het verhaal kan woonplaats worden gekozen ten parkette van het openbaar ministerie dat met de tenuitvoerlegging is belast.
+**1.** Bij gebreke van volledige betaling binnen de ingevolge artikel 561 bepaalde termijn wordt het verschuldigde bedrag, vermeerderd met de verhogingen voorzien in artikel 24*b* van het Wetboek van Strafrecht, na voorgaande schriftelijke waarschuwing, op de voorwerpen van de veroordeelde verhaald. In verband met het verhaal kan woonplaats worden gekozen ten parkette van het openbaar ministerie dat met de tenuitvoerlegging is belast.
 
 **2.** Het met de tenuitvoerlegging belaste openbaar ministerie kan van het nemen van verhaal afzien.
 
