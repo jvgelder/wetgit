@@ -1,0 +1,3 @@
+# Artikel 15
+
+De in dezen titel genoemde vennootschappen worden geregeerd door de overeenkomsten van partijen, door dit Wetboek en door het Burgerlijk Regt.

@@ -1,0 +1,3 @@
+# Artikel 1
+
+Het Burgerlijk Wetboek is, voor zoo verre daarvan bij dit Wetboek niet bijzonderlijk is afgeweken, ook op de in dit Wetboek behandelde onderwerpen toepasselijk.
