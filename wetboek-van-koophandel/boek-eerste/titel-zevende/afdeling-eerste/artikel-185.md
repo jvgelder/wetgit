@@ -1,0 +1,3 @@
+# Artikel 185
+
+De chèque kan betaalbaar zijn aan de woonplaats van eenen derde, hetzij in de plaats, waar de betrokkene zijn domicilie heeft, hetzij in een andere plaats.

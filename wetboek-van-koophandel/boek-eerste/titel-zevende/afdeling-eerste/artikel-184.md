@@ -1,0 +1,3 @@
+# Artikel 184
+
+Eene in de chèque opgenomen renteclausule wordt voor niet geschreven gehouden.

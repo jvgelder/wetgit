@@ -1,0 +1,3 @@
+# Artikel 210
+
+Noch de dood van den trekker, noch zijn na de uitgifte opkomende onbekwaamheid zijn van invloed op de gevolgen van de chèque.

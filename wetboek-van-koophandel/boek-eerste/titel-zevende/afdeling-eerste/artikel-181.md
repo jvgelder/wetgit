@@ -1,0 +1,3 @@
+# Artikel 181
+
+De chèque kan niet worden geaccepteerd. Eene vermelding van acceptatie, op de chèque gesteld, wordt voor niet geschreven gehouden.
