@@ -1,0 +1,3 @@
+# Artikel 1825
+
+De wet staat geene regtsvordering toe, ter zake van eene schuld uit spel of uit weddingschap voortgesproten.

@@ -1,0 +1,3 @@
+# Artikel 1778
+
+De uitleener blijft eigenaar van de geleende zaak.
