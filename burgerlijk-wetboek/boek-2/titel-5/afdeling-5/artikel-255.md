@@ -1,3 +1,3 @@
 # Artikel 255
 
-Tenzij de statuten anders bepalen, kan de algemene vergadering van aandeelhouders aan de commissarissen als zodanig een bezoldiging toekennen.
+De algemene vergadering kan aan de commissarissen een bezoldiging toekennen.

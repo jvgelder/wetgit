@@ -10,6 +10,6 @@
 
 **5.** De accountant geeft de uitslag van zijn onderzoek weer in een verklaring omtrent de getrouwheid van de jaarrekening; voor het onderzoek volgens de tweede zin van lid 3 mag hij volstaan met de vermelding van hem gebleken tekortkomingen.
 
-**6.** De jaarrekening kan niet worden vastgesteld of goedgekeurd, indien het daartoe bevoegde orgaan geen kennis heeft kunnen nemen van de verklaring van de accountant, die aan de jaarrekening moest zijn toegevoegd, tenzij onder de overige gegevens een wettige grond wordt medegedeeld waarom de verklaring ontbreekt.
+**6.** De jaarrekening kan niet worden vastgesteld, indien het daartoe bevoegde orgaan geen kennis heeft kunnen nemen van de verklaring van de accountant, die aan de jaarrekening moest zijn toegevoegd, tenzij onder de overige gegevens een wettige grond wordt medegedeeld waarom de verklaring ontbreekt.
 
 **7.** Iedere belanghebbende kan van de rechtspersoon nakoming van de in lid 1 omschreven verplichting vorderen.

@@ -10,9 +10,9 @@
 
 **5.** Het vierde lid vindt geen toepassing, voor zover de statuten een blokkeringsregeling bevatten, volgens welke de aandeelhouder die een of meer aandelen wil vervreemden, deze eerst moet aanbieden aan zijn mede-aandeelhouders. Deze regeling kan voorts inhouden dat, zo de mede-aandeelhouders het aanbod niet aanvaarden, het aanbod moet geschieden aan andere gegadigden, aangewezen door een bij de statuten daarmede belast orgaan der vennootschap. De aanbieder blijft bevoegd zijn aanbod in te trekken, mits dit geschiedt binnen een maand nadat hem bekend is aan welke gegadigden hij al de aandelen waarop het aanbod betrekking heeft kan verkopen en tegen welke prijs. Indien vaststaat dat niet al de aandelen waarop het aanbod betrekking heeft tegen contante betaling worden gekocht, zal de aanbieder de aandelen binnen drie maanden na die vaststelling vrijelijk mogen overdragen.
 
-**6.** De blokkeringsregeling dient zodanig te zijn dat de aandeelhouder, indien hij dit verlangt, van degenen die als gegadigden in de zin van het derde lid worden opgegeven of aan wie ingevolge de blokkeringsregeling als bedoeld in het vierde lid moet worden aangeboden een prijs ontvangt, gelijk aan de waarde van zijn aandeel of aandelen, vastgesteld door een of meer onafhankelijke deskundigen.
+**6.** De blokkeringsregeling dient zodanig te zijn dat de aandeelhouder, indien hij dit verlangt, van degenen die als gegadigden in de zin van het vierde lid worden opgegeven of aan wie ingevolge de blokkeringsregeling als bedoeld in het vijfde lid moet worden aangeboden een prijs ontvangt, gelijk aan de waarde van zijn aandeel of aandelen, vastgesteld door een of meer onafhankelijke deskundigen.
 
-**7.** De vennootschap zelf kan slechts met de instemming van de aandeelhouder ingevolge het derde of het vierde lid gegadigde zijn.
+**7.** De vennootschap zelf kan slechts met de instemming van de aandeelhouder ingevolge het vierde of het vijfde lid gegadigde zijn.
 
 **8.** Beperking van de overdraagbaarheid van de aandelen kan niet zodanig geschieden, dat die overdracht onmogelijk of uiterst bezwaarlijk wordt gemaakt. Hetzelfde geldt voor toedeling van aandelen uit een gemeenschap.
 

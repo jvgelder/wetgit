@@ -4,7 +4,7 @@
 
 **2.** De vennootschap kan aan de aandeelhouders en andere gerechtigden tot de voor uitkering vatbare winst slechts uitkeringen doen voor zover het eigen vermogen groter is dan het gestorte en opgevraagde deel van het kapitaal vermeerderd met de reserves die krachtens de wet of de statuten moeten worden aangehouden.
 
-**3.** Uitkering van winst geschiedt na de vaststelling of goedkeuring van de jaarrekening waaruit blijkt dat zij geoorloofd is.
+**3.** Uitkering van winst geschiedt na de vaststelling van de jaarrekening waaruit blijkt dat zij geoorloofd is.
 
 **4.** De vennootschap mag tussentijds slechts uitkeringen doen, indien de statuten dit toelaten en aan het vereiste van het tweede lid is voldaan.
 

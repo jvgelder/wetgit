@@ -4,7 +4,7 @@
 
 **2.** De naamloze vennootschap kan aan de aandeelhouders en andere gerechtigden tot de voor uitkering vatbare winst slechts uitkeringen doen voor zover haar eigen vermogen groter is dan het bedrag van het gestorte en opgevraagde deel van het kapitaal vermeerderd met de reserves die krachtens de wet of de statuten moeten worden aangehouden.
 
-**3.** Uitkering van winst geschiedt na de vaststelling of goedkeuring van de jaarrekening waaruit blijkt dat zij geoorloofd is.
+**3.** Uitkering van winst geschiedt na de vaststelling van de jaarrekening waaruit blijkt dat zij geoorloofd is.
 
 **4.** De vennootschap mag tussentijds slechts uitkeringen doen, indien de statuten dit toelaten en aan het vereiste van het tweede lid is voldaan blijkens een tussentijdse vermogensopstelling. Deze heeft betrekking op de stand van het vermogen op ten vroegste de eerste dag van de derde maand voor de maand waarin het besluit tot uitkering bekend wordt gemaakt. Zij wordt opgemaakt met inachtneming van in het maatschappelijke verkeer als aanvaardbaar beschouwde waarderingsmethoden. In de vermogensopstelling worden de krachtens de wet of de statuten te reserveren bedragen opgenomen. Zij wordt ondertekend door de bestuurders; ontbreekt de handtekening van een of meer hunner, dan wordt daarvan onder opgave van reden melding gemaakt. De vennootschap legt de vermogensopstelling ten kantore van het handelsregister neer binnen acht dagen na de dag waarop het besluit tot uitkering wordt bekend gemaakt.
 

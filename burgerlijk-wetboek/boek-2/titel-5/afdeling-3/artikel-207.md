@@ -9,7 +9,7 @@
 - c. de statuten de verkrijging toestaan, en
 - d. machtiging tot de verkrijging is verleend door de algemene vergadering van aandeelhouders of door een ander vennootschapsorgaan dat daartoe bij de statuten of door de algemene vergadering van aandeelhouders is aangewezen.
 
-**3.** Voor de geldigheid van de verkrijging is bepalend de grootte van het eigen vermogen volgens de laatst vastgestelde balans, verminderd met de verkrijgingsprijs voor aandelen in het kapitaal van de vennootschap en uitkeringen uit winst of reserves aan anderen, die zij en haar dochtermaatschappijen na de balansdatum verschuldigd werden. Is een boekjaar meer dan zes maanden verstreken zonder dat de jaarrekening is vastgesteld en zo nodig goedgekeurd, dan is verkrijging overeenkomstig lid 2 niet toegestaan.
+**3.** Voor de geldigheid van de verkrijging is bepalend de grootte van het eigen vermogen volgens de laatst vastgestelde balans, verminderd met de verkrijgingsprijs voor aandelen in het kapitaal van de vennootschap en uitkeringen uit winst of reserves aan anderen, die zij en haar dochtermaatschappijen na de balansdatum verschuldigd werden. Is een boekjaar meer dan zes maanden verstreken zonder dat de jaarrekening is vastgesteld, dan is verkrijging overeenkomstig lid 2 niet toegestaan.
 
 **4.** De vorige leden gelden niet voor aandelen die de vennootschap onder algemene titel verkrijgt.
 
