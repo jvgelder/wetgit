@@ -1,0 +1,3 @@
+# Artikel 16
+
+De vennootschap onder eene firma is de maatschap, tot de uitoefening van een bedrijf onder eenen gemeenschappelijken naam aangegaan.
