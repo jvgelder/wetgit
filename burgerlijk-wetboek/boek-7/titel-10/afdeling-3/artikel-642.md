@@ -1,0 +1,3 @@
+# Artikel 642
+
+Een rechtsvordering tot toekenning van vakantie verjaart door verloop van vijf jaren na de laatste dag van het kalenderjaar waarin de aanspraak is ontstaan.
