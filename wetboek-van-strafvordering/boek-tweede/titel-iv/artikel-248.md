@@ -1,0 +1,3 @@
+# Artikel 248
+
+Bij eene kennisgeving van verdere vervolging wordt de verdachte opmerkzaam gemaakt op de voorschriften van de artikelen 250, eerste lid, en 250*a*, eerste lid.
