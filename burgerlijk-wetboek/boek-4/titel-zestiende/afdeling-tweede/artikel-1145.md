@@ -1,0 +1,3 @@
+# Artikel 1145
+
+Al hetgeen door toeval en zonder schuld van den begiftigde is verloren gegaan, behoeft niet te worden ingebragt.

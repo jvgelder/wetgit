@@ -1,0 +1,3 @@
+# Artikel 1057
+
+Zij moeten eene boedelbeschrijving doen opmaken van de goederen der nalatenschap, in tegenwoordigheid, of na bij behoorlijk exploit gedane oproeping der erfgenamen welke zich binnen het koningrijk bevinden.

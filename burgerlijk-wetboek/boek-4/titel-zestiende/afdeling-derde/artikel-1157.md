@@ -1,0 +1,3 @@
+# Artikel 1157
+
+De schuldeischers van den erfgenaam hebben geene bevoegdheid om die afscheiding des boedels tegen de schuldeischers der nalatenschap te vorderen.

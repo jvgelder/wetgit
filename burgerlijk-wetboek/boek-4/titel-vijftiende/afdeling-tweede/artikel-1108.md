@@ -1,0 +1,3 @@
+# Artikel 1108
+
+De bevoegdheid om eene erfenis te verwerpen kan door geene verjaring verloren gaan.

@@ -1,0 +1,3 @@
+# Artikel 1156
+
+Hetzelve regt verjaart door het tijdsverloop van drie jaren.

@@ -1,0 +1,3 @@
+# Artikel 894
+
+Niemand kan voor eenen levenden persoon bij plaatsvervulling optreden.

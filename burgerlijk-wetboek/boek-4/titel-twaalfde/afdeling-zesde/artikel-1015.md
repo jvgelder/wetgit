@@ -1,0 +1,3 @@
+# Artikel 1015
+
+Legaten van onbepaalde zaken, doch van een zeker geslacht, zijn bestaanbaar, het zij de erflater zoodanige zaken hebbe nagelaten of niet.

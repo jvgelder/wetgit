@@ -1,0 +1,3 @@
+# Artikel 1091
+
+Niemand is gehouden eene hem opgekomene erfenis te aanvaarden.
