@@ -6,6 +6,6 @@
 
 **3.** De voorgaande leden zijn van overeenkomstige toepassing voor ouders van een minderjarige verdachte, die zijn opgeroepen ingevolge artikel 496a, eerste lid, of artikel 500a.
 
-**4.** De artikelen 90 en 591, tweede tot en met vijfde lid zijn van overeenkomstige toepassing.
+**4.** De artikelen 90, 91 en 591, tweede tot en met vijfde lid zijn van overeenkomstige toepassing.
 
 **5.** Indien de gewezen verdachte na het indienen van zijn verzoek overleden is, geschiedt de toekenning ten behoeve van zijn erfgenamen.
