@@ -1,0 +1,5 @@
+# Artikel 133
+
+**1.** De verplichting tot verrekening van inkomsten of van vermogen is wederkerig.
+
+**2.** De verplichting tot verrekening heeft uitsluitend betrekking op inkomsten die of op vermogen dat de echtgenoten tijdens het bestaan van deze verplichting hebben verkregen. De verplichting tot verrekening heeft geen betrekking op vermogen dat krachtens erfopvolging, making of gift wordt verkregen en ook niet op de vruchten daaruit of de voor dat vermogen of voor die vruchten in de plaats getreden goederen.

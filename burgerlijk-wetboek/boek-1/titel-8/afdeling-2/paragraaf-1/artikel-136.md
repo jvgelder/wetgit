@@ -1,0 +1,5 @@
+# Artikel 136
+
+**1.** Indien een goed onder aanwending van te verrekenen vermogen is verkregen, wordt het verkregen goed tot het te verrekenen vermogen gerekend voor het aandeel dat overeenkomt met het bij de verkrijging uit het te verrekenen vermogen aangewende gedeelte van de tegenprestatie gedeeld door de totale tegenprestatie. Indien een echtgenoot in verband met de verwerving van een goed een schuld is aangegaan, wordt het goed op de voet van de eerste volzin tot het te verrekenen vermogen gerekend voor zover de schuld daartoe wordt gerekend of daaruit is afgelost of betaald.
+
+**2.** Bestaat tussen de echtgenoten een geschil omtrent de vraag of een goed tot het te verrekenen vermogen wordt gerekend en kan geen van beiden bewijzen dat het goed tot het niet te verrekenen vermogen wordt gerekend, dan wordt dat goed aangemerkt als te rekenen tot het te verrekenen vermogen. Het vermoeden werkt niet ten nadele van de schuldeisers der echtgenoten.
