@@ -1,0 +1,3 @@
+# Artikel 41
+
+De Koning richt, met inachtneming van het openbaar belang, zijn Huis in.

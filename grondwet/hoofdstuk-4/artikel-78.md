@@ -1,0 +1,5 @@
+# Artikel 78
+
+**1.** De wet regelt de inrichting, samenstelling en bevoegdheid van de Algemene Rekenkamer.
+
+**2.** Bij de wet kunnen aan de Algemene Rekenkamer ook andere taken worden opgedragen.
