@@ -1,0 +1,3 @@
+# Artikel 131
+
+De commissaris van de Koning en de burgemeester worden bij koninklijk besluit benoemd.
