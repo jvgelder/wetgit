@@ -1,0 +1,3 @@
+# Artikel 51
+
+In muren, staande binnen de in het vorige artikel aangegeven afstand, mogen steeds lichtopeningen worden gemaakt, mits zij van vaststaande en ondoorzichtige vensters worden voorzien.

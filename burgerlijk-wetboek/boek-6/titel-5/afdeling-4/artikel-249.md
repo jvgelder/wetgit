@@ -1,0 +1,3 @@
+# Artikel 249
+
+De rechtsgevolgen van een overeenkomst gelden mede voor de rechtverkrijgenden onder algemene titel, tenzij uit de overeenkomst iets anders voortvloeit.

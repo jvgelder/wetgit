@@ -1,0 +1,3 @@
+# Artikel 56
+
+Een bevoegdheid tot opschorting blijft ook na verjaring van de vordering op de wederpartij in stand.

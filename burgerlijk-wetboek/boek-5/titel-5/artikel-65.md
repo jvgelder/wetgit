@@ -1,0 +1,3 @@
+# Artikel 65
+
+Mandelige zaken moeten op kosten van alle mede-eigenaars worden onderhouden, gereinigd en, indien nodig, vernieuwd.

@@ -1,0 +1,3 @@
+# Artikel 15
+
+Worden roerende zaken die aan verschillende eigenaars toebehoren door vermenging tot één zaak verenigd, dan is het vorige artikel van overeenkomstige toepassing.

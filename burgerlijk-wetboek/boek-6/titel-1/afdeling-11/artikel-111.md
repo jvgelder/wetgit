@@ -1,0 +1,3 @@
+# Artikel 111
+
+Een verbintenis tot betaling van een geldsom moet naar haar nominale bedrag worden voldaan, tenzij uit wet, gewoonte of rechtshandeling anders voortvloeit.

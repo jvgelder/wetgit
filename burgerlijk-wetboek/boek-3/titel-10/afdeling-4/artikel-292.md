@@ -1,0 +1,3 @@
+# Artikel 292
+
+De schuldeiser kan zijn vordering op de zaak verhalen met voorrang boven allen tegen wie het retentierecht kan worden ingeroepen.

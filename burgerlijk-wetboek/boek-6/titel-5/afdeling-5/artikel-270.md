@@ -1,0 +1,3 @@
+# Artikel 270
+
+Een gedeeltelijke ontbinding houdt een evenredige vermindering in van de wederzijdse prestaties in hoeveelheid of hoedanigheid.

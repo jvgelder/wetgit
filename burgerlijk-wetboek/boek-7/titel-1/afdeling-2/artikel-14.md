@@ -1,0 +1,3 @@
+# Artikel 14
+
+Van de dag van aflevering af komen de vruchten toe aan de koper, met dien verstande dat burgerlijke vruchten van dag tot dag berekend worden.

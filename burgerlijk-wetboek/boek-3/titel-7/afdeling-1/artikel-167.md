@@ -1,0 +1,3 @@
+# Artikel 167
+
+Goederen die geacht moeten worden in de plaats van een gemeenschappelijk goed te treden behoren tot de gemeenschap.

@@ -1,0 +1,3 @@
+# Artikel 102
+
+De bevoegdheden van de opstaller tot het gebruiken, aanbrengen en wegnemen van de gebouwen, werken en beplantingen kunnen in de akte van vestiging worden beperkt.

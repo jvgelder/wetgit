@@ -1,0 +1,3 @@
+# Artikel 201
+
+Een zaakwaarnemer is bevoegd rechtshandelingen te verrichten in naam van de belanghebbende, voor zover diens belang daardoor naar behoren wordt behartigd.

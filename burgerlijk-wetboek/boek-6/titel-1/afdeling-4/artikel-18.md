@@ -1,0 +1,3 @@
+# Artikel 18
+
+Een alternatieve verbintenis wordt enkelvoudig door het uitbrengen van de keuze door de daartoe bevoegde.

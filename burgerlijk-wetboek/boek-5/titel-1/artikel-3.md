@@ -1,0 +1,3 @@
+# Artikel 3
+
+Voor zover de wet niet anders bepaalt, is de eigenaar van een zaak eigenaar van al haar bestanddelen.

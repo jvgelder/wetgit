@@ -1,0 +1,3 @@
+# Artikel 112
+
+Bezit wordt verkregen door inbezitneming, door overdracht of door opvolging onder algemene titel.

@@ -1,0 +1,3 @@
+# Artikel 275
+
+Een volmacht tot het afleggen van een verklaring als bedoeld in het vorige artikel moet schriftelijk zijn verleend.

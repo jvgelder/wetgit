@@ -1,0 +1,3 @@
+# Artikel 305
+
+De in de voorgaande artikelen van deze titel aan de rechter toegekende bevoegdheden komen mede aan scheidsmannen toe, tenzij partijen anders zijn overeengekomen.

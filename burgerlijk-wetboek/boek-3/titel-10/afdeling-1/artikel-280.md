@@ -1,0 +1,3 @@
+# Artikel 280
+
+Voorrechten op bepaalde goederen hebben voorrang boven die welke op alle tot een vermogen behorende goederen rusten, tenzij de wet anders bepaalt.

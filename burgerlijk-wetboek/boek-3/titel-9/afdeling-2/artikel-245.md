@@ -1,0 +1,3 @@
+# Artikel 245
+
+Tot het instellen van rechtsvorderingen tegen derden ter bescherming van het verpande goed is zowel de pandhouder als de pandgever bevoegd, mits hij zorg draagt dat de ander tijdig in het geding wordt geroepen.

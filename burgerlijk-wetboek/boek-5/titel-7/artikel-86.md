@@ -1,0 +1,3 @@
+# Artikel 86
+
+Partijen kunnen in de akte van vestiging de duur van de erfpacht regelen.

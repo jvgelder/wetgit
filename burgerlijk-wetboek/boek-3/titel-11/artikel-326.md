@@ -1,0 +1,3 @@
+# Artikel 326
+
+Buiten het vermogensrecht vinden de voorafgaande artikelen overeenkomstige toepassing, voor zover de aard van de betrokken rechtsverhouding zich daartegen niet verzet.

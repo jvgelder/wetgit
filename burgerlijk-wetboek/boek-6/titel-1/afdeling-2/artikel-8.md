@@ -1,0 +1,3 @@
+# Artikel 8
+
+Op de rechtsbetrekkingen tussen de hoofdelijke schuldenaren onderling is artikel 2 van overeenkomstige toepassing.

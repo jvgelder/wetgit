@@ -1,0 +1,3 @@
+# Artikel 148
+
+De artikelen 146 en 147 zijn van overeenkomstige toepassing in geval van vestiging van een beperkt recht op een vordering aan toonder of aan order.

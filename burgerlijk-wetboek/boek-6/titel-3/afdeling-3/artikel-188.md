@@ -1,0 +1,3 @@
+# Artikel 188
+
+De benadeelde moet de schade, het gebrek en het oorzakelijk verband tussen het gebrek en de schade bewijzen.

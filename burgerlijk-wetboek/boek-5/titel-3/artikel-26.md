@@ -1,0 +1,3 @@
+# Artikel 26
+
+De stranden der zee tot aan de duinvoet worden vermoed eigendom van de Staat te zijn.

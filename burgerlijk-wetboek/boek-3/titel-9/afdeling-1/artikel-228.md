@@ -1,0 +1,3 @@
+# Artikel 228
+
+Op alle goederen die voor overdracht vatbaar zijn, kan een recht van pand hetzij van hypotheek worden gevestigd.
