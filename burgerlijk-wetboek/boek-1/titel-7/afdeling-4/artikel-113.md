@@ -1,0 +1,3 @@
+# Artikel 113
+
+Is de gemeenschap door opheffing ontbonden, dan kunnen de echtgenoten daarna, echter alleen bij huwelijkse voorwaarden, wederom een gemeenschap overeenkomen.
