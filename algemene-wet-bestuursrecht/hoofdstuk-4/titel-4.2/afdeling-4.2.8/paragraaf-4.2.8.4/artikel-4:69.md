@@ -2,4 +2,4 @@
 
 **1.** De subsidie-ontvanger voert een zodanig ingerichte administratie, dat daaruit te allen tijde de voor de vaststelling van de subsidie van belang zijnde rechten en verplichtingen alsmede de betalingen en de ontvangsten kunnen worden nagegaan.
 
-**2.** De administratie en de daartoe behorende bescheiden worden gedurende tien jaren bewaard.
+**2.** De administratie en de daartoe behorende bescheiden worden gedurende zeven jaren bewaard.
