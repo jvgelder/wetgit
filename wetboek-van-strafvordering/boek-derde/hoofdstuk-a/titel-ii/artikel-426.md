@@ -8,7 +8,7 @@
 - b. indien een bewezen verklaring is uitgesproken, het strafbare feit dat het bewezen verklaarde oplevert;
 - c. de opgelegde straf of maatregel, alsmede de wettelijke voorschriften waarop deze is gegrond.
 
-**3.** Zodra de aantekening is gewaarmerkt, kunnen de verdachte en zijn raadsman daarvan kennisnemen.
+**3.** Zodra de aantekening is gewaarmerkt, kunnen de verdachte en zijn raadsman daarvan kennisnemen. De enkelvoudige kamer verstrekt desgevraagd een afschrift van de aantekening aan de verdachte en zijn raadsman.
 
 **4.** Wordt alsnog aan artikel 425, vierde lid, onder b of c toepassing gegeven, dan komt de in het eerste lid bedoelde aantekening te vervallen. De griffier haalt alsdan de aantekening door.
 
