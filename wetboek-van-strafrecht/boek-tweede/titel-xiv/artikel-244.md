@@ -1,0 +1,3 @@
+# Artikel 244
+
+Hij die met iemand beneden de leeftijd van twaalf jaren handelingen pleegt die bestaan uit of mede bestaan uit het seksueel binnendringen van het lichaam, wordt gestraft met gevangenisstraf van ten hoogste twaalf jaren of geldboete van de vijfde categorie.
