@@ -6,4 +6,4 @@
 - 2°. aan een feit hetwelk door de Nederlandse strafwet als misdrijf wordt beschouwd en waarop door de wet van het land waar het begaan is, straf is gesteld.
 - 3°. aan een der misdrijven omschreven in de artikelen 240b en 242 tot en met 250a, voor zover het feit is gepleegd ten aanzien van een minderjarige.
 
-**2.** De vervolging kan ook plaatshebben, indien de verdachte eerst na het begaan van het feit Nederlander wordt.
+**2.** In de gevallen, bedoeld in het eerste lid, onder 2°, kan de vervolging ook plaatshebben, indien de verdachte eerst na het begaan van het feit Nederlander wordt.
