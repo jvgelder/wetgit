@@ -1,6 +1,6 @@
 # Artikel 8:63
 
-**1.** Op het horen van getuigen en deskundigen is artikel 205, tweede en derde lid, eerste volzin, van het Wetboek van Burgerlijke Rechtsvordering van overeenkomstige toepassing. Op het horen van getuigen is artikel 205, eerste lid, van het Wetboek van Burgerlijke Rechtsvordering van overeenkomstige toepassing.
+**1.** Op het horen van getuigen en deskundigen is artikel 179, tweede en derde lid, eerste volzin, van het Wetboek van Burgerlijke Rechtsvordering van overeenkomstige toepassing. Op het horen van getuigen is artikel 179, eerste lid, van het Wetboek van Burgerlijke Rechtsvordering van overeenkomstige toepassing.
 
 **2.** De rechtbank kan afzien van het horen van door een partij meegebrachte of opgeroepen getuigen en deskundigen indien zij van oordeel is dat dit redelijkerwijs niet kan bijdragen aan de beoordeling van de zaak.
 

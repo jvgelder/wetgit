@@ -2,7 +2,7 @@
 
 **1.** De rechtbank kan getuigen oproepen en deskundigen en tolken benoemen.
 
-**2.** De opgeroepen getuige en de deskundige of de tolk die zijn benoeming heeft aanvaard en door de rechtbank wordt opgeroepen, zijn verplicht aan de oproeping gevolg te geven. De artikelen 198 en 204 van het Wetboek van Burgerlijke Rechtsvordering zijn van overeenkomstige toepassing. In de oproeping van de deskundige worden vermeld de opdracht die moet worden vervuld, de plaats en het tijdstip waarop de opdracht moet worden vervuld en de gevolgen die zijn verbonden aan het niet verschijnen.
+**2.** De opgeroepen getuige en de deskundige of de tolk die zijn benoeming heeft aanvaard en door de rechtbank wordt opgeroepen, zijn verplicht aan de oproeping gevolg te geven. De artikelen 172 en 178 van het Wetboek van Burgerlijke Rechtsvordering zijn van overeenkomstige toepassing. In de oproeping van de deskundige worden vermeld de opdracht die moet worden vervuld, de plaats en het tijdstip waarop de opdracht moet worden vervuld en de gevolgen die zijn verbonden aan het niet verschijnen.
 
 **3.** Namen en woonplaatsen van de opgeroepen getuigen en deskundigen en de feiten waarop het horen betrekking zal hebben onderscheidenlijk de opdracht die moet worden vervuld, worden bij de uitnodiging, bedoeld in artikel 8:56, aan partijen zoveel mogelijk medegedeeld.
 
