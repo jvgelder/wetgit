@@ -1,0 +1,3 @@
+# Artikel 3
+
+De Nederlandse strafwet is toepasselijk op ieder die zich buiten Nederland aan boord van een Nederlands vaartuig of luchtvaartuig aan enig strafbaar feit schuldig maakt.

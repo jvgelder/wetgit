@@ -1,0 +1,3 @@
+# Artikel 2
+
+De Nederlandse strafwet is toepasselijk op ieder die zich in Nederland aan enig strafbaar feit schuldig maakt.
