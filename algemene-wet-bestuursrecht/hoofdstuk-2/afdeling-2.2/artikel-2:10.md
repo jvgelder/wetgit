@@ -2,7 +2,7 @@
 
 **1.** Een schriftelijk stuk in de Friese taal wordt tevens in de Nederlandse taal opgesteld, indien het:
 
-- a. bestemd of mede bestemd is voor buiten de provincie Friesland gevestigde bestuursorganen of bestuursorganen van de centrale overheid,
+- a. bestemd of mede bestemd is voor buiten de provincie Fryslân gevestigde bestuursorganen of bestuursorganen van de centrale overheid,
 - b. algemeen verbindende voorschriften of beleidsregels inhoudt, of
 - c. is opgesteld ter directe voorbereiding van de onder *b* genoemde voorschriften of regels.
 
