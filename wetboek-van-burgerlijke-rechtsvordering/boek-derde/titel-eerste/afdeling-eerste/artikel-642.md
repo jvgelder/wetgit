@@ -1,0 +1,3 @@
+# Artikel 642
+
+Tegen een beslissing van de voorzieningenrechter van de rechtbank, gegeven in de gevallen van de artikelen 621 tot en met 641*d* staat geen andere voorziening open dan cassatie in het belang van de wet.

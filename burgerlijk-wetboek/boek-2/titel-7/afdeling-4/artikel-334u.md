@@ -22,4 +22,4 @@
 
 **7.** De gesplitste rechtspersoon is naast de betrokken verkrijgende rechtspersoon hoofdelijk verbonden tot nakoming van verbintenissen die ten laste van de verkrijgende rechtspersonen zijn ontstaan na de splitsing en voordat de vernietiging in de registers is ingeschreven.
 
-**8.** De onherroepelijke uitspraak tot vernietiging van een splitsing is voor een ieder bindend. Verzet van derden en rekwest civiel zijn niet toegestaan.
+**8.** De onherroepelijke uitspraak tot vernietiging van een splitsing is voor een ieder bindend. Verzet door derden en herroeping zijn niet toegestaan.

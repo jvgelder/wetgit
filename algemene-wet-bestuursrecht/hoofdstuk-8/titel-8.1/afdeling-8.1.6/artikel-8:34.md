@@ -2,4 +2,4 @@
 
 **1.** De deskundige die zijn benoeming heeft aanvaard, is verplicht zijn opdracht onpartijdig en naar beste weten te vervullen.
 
-**2.** Artikel 191, tweede lid, onderdeel b, en vierde lid, van het Wetboek van Burgerlijke Rechtsvordering is van overeenkomstige toepassing.
+**2.** Artikel 165, tweede lid, onderdeel b, en derde lid, van het Wetboek van Burgerlijke Rechtsvordering is van overeenkomstige toepassing.

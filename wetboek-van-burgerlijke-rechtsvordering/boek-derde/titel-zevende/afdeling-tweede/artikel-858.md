@@ -6,4 +6,4 @@
 
 **3.** Tegen een toewijzende beschikking krachtens dit artikel is geen hogere voorziening toegelaten.
 
-**4.** Van dit artikel kan niet bij de overeenkomst van bewaargeving worden afgeweken, tenzij de rechter krachtens artikel 797a anders bepaalt.
+**4.** Van dit artikel kan niet bij de overeenkomst van bewaargeving worden afgeweken, tenzij de rechter krachtens artikel 856 anders bepaalt.
