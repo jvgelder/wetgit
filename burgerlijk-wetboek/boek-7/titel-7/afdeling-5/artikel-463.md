@@ -1,0 +1,3 @@
+# Artikel 463
+
+De aansprakelijkheid van een hulpverlener of, in het geval bedoeld in artikel 462, van het ziekenhuis, kan niet worden beperkt of uitgesloten.
