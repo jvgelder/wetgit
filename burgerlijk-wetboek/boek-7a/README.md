@@ -18,7 +18,6 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Vierde afdeeling Van de verplichtingen des arbeiders](titel-a_2/afdeling-vierde/)
   - [Vijfde afdeeling Van de verschillende wijzen waarop de dienstbetrekking, door arbeidsovereenkomst ontstaan, eindigt](titel-a_2/afdeling-vijfde/)
   - [Vijfde afdeling A](titel-a_2/afdeling-a/)
-  - [Zesde afdeeling Van aanneming van werk](titel-a_2/afdeling-zesde/)
 - [Negende titel Van maatschap](titel-negende/)
   - [Eerste afdeeling Algemeene bepalingen](titel-negende/afdeling-eerste/)
   - [Tweede afdeeling Van de verbindtenissen der vennooten onderling](titel-negende/afdeling-tweede/)
