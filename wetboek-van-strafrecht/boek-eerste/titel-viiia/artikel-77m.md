@@ -16,4 +16,4 @@
 
 **8.** Het openbaar ministerie kan de termijn, genoemd in het derde en vijfde lid, ambtshalve of op verzoek van de veroordeelde, eenmaal met een zelfde periode verlengen. Het openbaar ministerie zendt hiervan zo spoedig mogelijk een kennisgeving aan de veroordeelde.
 
-**9.** De termijnen, genoemd in het derde en vijfde lid, worden verlengd met de tijd dat de veroordeelde uit anderen hoofde rechtens zijn vrijheid is ontnomen alsmede met de tijd dat hij zich aan zodanige vrijheidsontneming heeft onttrokken.
+**9.** De termijnen, genoemd in het derde en vijfde lid, worden verlengd met de tijd dat de veroordeelde uit anderen hoofde rechtens zijn vrijheid is ontnomen alsmede met de tijd dat hij ongeoorloofd afwezig is.

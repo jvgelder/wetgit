@@ -13,6 +13,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Tweede afdeling Plaatsing in een psychiatrisch ziekenhuis en terbeschikkingstelling](boek-eerste/titel-iia/afdeling-tweede/)
   - [Derde afdeling Plaatsing in een inrichting voor stelselmatige daders](boek-eerste/titel-iia/afdeling-derde/)
 - [Titel III Uitsluiting en verhoging van strafbaarheid](boek-eerste/titel-iii/)
+- [Titel IIIa Gronden voor vermindering van straf](boek-eerste/titel-iiia/)
 - [Titel IV Poging en voorbereiding](boek-eerste/titel-iv/)
 - [Titel V Deelneming aan strafbare feiten](boek-eerste/titel-v/)
 - [Titel VI Samenloop van strafbare feiten](boek-eerste/titel-vi/)

@@ -12,3 +12,5 @@
 **4.** De verdachte en de waarborg worden in de gelegenheid gesteld op het verzoek als bedoeld in het eerste lid, te worden gehoord. Van het horen kan worden afgezien, indien het verzoek niet met redenen is omkleed. Van het horen kan voorts worden afgezien indien de verdachte reeds eerder op een verzoek tot schorsing is gehoord.
 
 **5.** De rechter bepaalt in zijne beslissing het bedrag waarvoor en de wijze waarop zekerheid zal zijn te stellen.
+
+**6.** In de gevallen waarin verlof kan worden verleend op grond van het bepaalde bij of krachtens de Penitentiaire beginselenwet, blijft deze paragraaf buiten toepassing.
