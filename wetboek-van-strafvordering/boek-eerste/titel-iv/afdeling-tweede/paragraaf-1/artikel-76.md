@@ -1,0 +1,3 @@
+# Artikel 76
+
+In geval van voorlopige hechtenis zijn de artikelen 62 en 62a van overeenkomstige toepassing.
