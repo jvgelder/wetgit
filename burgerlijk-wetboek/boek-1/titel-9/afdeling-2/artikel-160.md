@@ -1,3 +1,3 @@
 # Artikel 160
 
-Een verplichting van een gewezen echtgenoot om uit hoofde van echtscheiding levensonderhoud te verschaffen aan de wederpartij, eindigt wanneer deze opnieuw in het huwelijk treedt dan wel is gaan samenleven met een ander als waren zij gehuwd.
+Een verplichting van een gewezen echtgenoot om uit hoofde van echtscheiding levensonderhoud te verschaffen aan de wederpartij, eindigt wanneer deze opnieuw in het huwelijk treedt, een geregistreerd partnerschap aangaat dan wel is gaan samenleven met een ander als waren zij gehuwd of als hadden zij hun partnerschap laten registreren.

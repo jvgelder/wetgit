@@ -2,4 +2,4 @@
 
 **1.** Voor de toepassing van deze afdeling wordt onder belanghebbende verstaan degene op wiens rechten of verplichtingen de zaak rechtstreeks betrekking heeft.
 
-**2.** In zaken van curatele, onderbewindstelling of mentorschap worden onder belanghebbenden bovendien verstaan de echtgenoot of andere levensgezel en de kinderen of, bij gebreke van dezen, de ouders, broers en zusters van degene wiens curatele, goederen of mentorschap het betreft.
+**2.** In zaken van curatele, onderbewindstelling of mentorschap worden onder belanghebbenden bovendien verstaan de echtgenoot, de geregistreerde partner of andere levensgezel en de kinderen of, bij gebreke van dezen, de ouders, broers en zusters van degene wiens curatele, goederen of mentorschap het betreft.
