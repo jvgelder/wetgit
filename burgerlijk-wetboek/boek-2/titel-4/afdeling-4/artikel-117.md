@@ -7,3 +7,5 @@
 **3.** De statuten kunnen bepalen dat een aandeelhouder niet gerechtigd is tot deelname aan de algemene vergadering zolang hij in gebreke is te voldoen aan een wettelijke of statutaire verplichting. Wanneer bij de statuten is bepaald dat de houders van aandelen de bewijsstukken van hun recht vóór de algemene vergadering in bewaring moeten geven, worden bij de oproeping voor die vergadering vermeld de plaats waar en de dag waarop zulks uiterlijk moet geschieden. Die dag kan niet vroeger worden gesteld dan op de zevende dag voor die der vergadering. Indien de statuten voorschriften overeenkomstig de voorgaande bepalingen van dit lid bevatten, gelden deze mede voor de houders van de certificaten van aandelen die met medewerking van de vennootschap zijn uitgegeven.
 
 **4.** De bestuurders en de commissarissen hebben als zodanig in de algemene vergaderingen een raadgevende stem.
+
+**5.** Aan de eis van schriftelijkheid van de volmacht wordt voldaan indien de volmacht elektronisch is vastgelegd.
