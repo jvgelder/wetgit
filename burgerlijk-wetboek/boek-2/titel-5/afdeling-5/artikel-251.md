@@ -1,0 +1,3 @@
+# Artikel 251
+
+Het bestuur verschaft de raad van commissarissen tijdig de voor de uitoefening van diens taak noodzakelijke gegevens.

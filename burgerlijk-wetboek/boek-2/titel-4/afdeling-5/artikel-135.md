@@ -1,0 +1,3 @@
+# Artikel 135
+
+Voor zover bij de statuten niet anders is bepaald, wordt de bezoldiging van bestuurders door de algemene vergadering vastgesteld.

@@ -1,0 +1,3 @@
+# Artikel 190
+
+Aandelen zijn de gedeelten, waarin het maatschappelijk kapitaal bij de statuten is verdeeld.
