@@ -1,0 +1,3 @@
+# Artikel 434
+
+De provisie wordt uiterlijk opeisbaar op het tijdstip waarop de schriftelijke opgave, bedoeld in artikel 433, moet worden verstrekt.
