@@ -1,3 +1,3 @@
 # Artikel 233
 
-Minderjarigen zijn zij, die de ouderdom van achttien jaren niet hebben bereikt en niet gehuwd of gehuwd zijn geweest.
+Minderjarigen zijn zij, die de ouderdom van achttien jaren niet hebben bereikt en niet gehuwd of gehuwd zijn geweest of met toepassing van artikel 253ha meerderjarig zijn verklaard.

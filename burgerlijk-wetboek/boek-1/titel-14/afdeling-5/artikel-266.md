@@ -1,3 +1,3 @@
 # Artikel 266
 
-Mits het belang van de kinderen zich daar niet tegen verzet, kan de rechtbank een ouder van de ouderlijke macht over een of meer van zijn kinderen ontheffen, op grond dat hij ongeschikt of onmachtig is zijn plicht tot verzorging en opvoeding te vervullen.
+Mits het belang van de kinderen zich daar niet tegen verzet, kan de rechtbank een ouder van het gezag over een of meer van zijn kinderen ontheffen, op grond dat hij ongeschikt of onmachtig is zijn plicht tot verzorging en opvoeding te vervullen.
