@@ -8,4 +8,4 @@
 
 **4.** Zijn bemoeiingen laten de godsdienstige of levensbeschouwelijke grondslag van de instellingen van kinderbescherming onverlet.
 
-**5.** Bij algemene maatregel van bestuur worden de zetel, de werkwijze, voor zover het de samenwerking met de advies- en meldpunten kindermishandeling, bedoeld in hoofdstuk IVA van de Wet op de jeugdhulpverlening, betreft en de organisatie van de raad geregeld.
+**5.** Bij algemene maatregel van bestuur worden de zetel, de werkwijze, voor zover het de samenwerking met de stichting, bedoeld in artikel 1, onder f, van de Wet op de jeugdzorg, betreft en de organisatie van de raad geregeld.

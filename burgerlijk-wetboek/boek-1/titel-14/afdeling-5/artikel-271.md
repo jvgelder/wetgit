@@ -6,6 +6,6 @@
 
 **3.** Acht de rechtbank in dit laatste geval de schorsing van de te ontzetten ouder onvoldoende om de kinderen aan diens invloed te onttrekken, dan kan zij ook de andere ouder schorsen.
 
-**4.** Betreft de schorsing beide ouders of een ouder die het gezag alleen uitoefent, dan belast de rechtbank een voogdij-instelling als bedoeld in artikel 60 van de Wet op de jeugdhulpverlening met de voorlopige voogdij over het kind. Zij stelt vast welke bevoegdheden ten aanzien van persoon en vermogen van dit kind worden toegekend.
+**4.** Betreft de schorsing beide ouders of een ouder die het gezag alleen uitoefent, dan belast de rechtbank een stichting als bedoeld in artikel 1, onder f, van de Wet op de jeugdzorg met de voorlopige voogdij over het kind. Zij stelt vast welke bevoegdheden ten aanzien van persoon en vermogen van dit kind worden toegekend.
 
 **5.** De in dit artikel bedoelde beschikkingen blijven van kracht, totdat de uitspraak omtrent de ontzetting of de ontheffing in kracht van gewijsde is gegaan. De rechtbank kan zodanige beschikking evenwel met ingang van een vroeger tijdstip herroepen.

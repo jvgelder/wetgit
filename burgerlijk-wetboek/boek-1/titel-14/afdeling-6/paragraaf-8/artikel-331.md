@@ -6,6 +6,6 @@
 
 **3.** Indien in geval van gezamenlijke uitoefening van de voogdij slechts een van de voogden wordt geschorst, wordt gedurende de schorsing het gezag door de andere voogd alleen uitgeoefend.
 
-**4.** In de in het eerste en tweede lid bedoelde gevallen vertrouwt de rechtbank een voogdij-instelling als bedoeld in artikel 60 van de Wet op de jeugdhulpverlening met de voorlopige voogdij over de minderjarige. Zij stelt vast welke bevoegdheden ten aanzien van persoon en vermogen van deze minderjarige worden toegekend.
+**4.** In de in het eerste en tweede lid bedoelde gevallen vertrouwt de rechtbank een stichting als bedoeld in artikel 1, onder f, van de Wet op de jeugdzorg met de voorlopige voogdij over de minderjarige. Zij stelt vast welke bevoegdheden ten aanzien van persoon en vermogen van deze minderjarige worden toegekend.
 
 **5.** De in dit artikel bedoelde beschikkingen blijven van kracht, totdat de uitspraak omtrent de ontzetting in kracht van gewijsde is gegaan. De rechtbank kan zodanige beschikking evenwel met ingang van een vroeger tijdstip herroepen.
