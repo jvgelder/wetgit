@@ -10,6 +10,6 @@
 
 **5.** Het onderzoek vindt plaats ter openbare terechtzitting. De veroordeelde wordt in de gelegenheid gesteld bij de behandeling van zijn zaak tegenwoordig te zijn en zich door zijn raadsman te doen bijstaan. De advocaat-generaal is bij het onderzoek aanwezig en wordt terzake gehoord.
 
-**6.** De artikelen 268, tweede lid, 269, 270, 271, eerste lid, 272, 273, eerste en tweede lid, 277, 281, 284, eerste lid, 287, tweede en derde lid, 288, eerste, tweede en vierde lid, 289, eerste, tweede en derde lid, 290 tot en met 297, 315, 319, 320, eerste en tweede lid, 321, 322, 324, 326 tot en met 331, 345, eerste en derde lid, en 346 van het Wetboek van Strafvordering vinden overeenkomstige toepassing.
+**6.** De artikelen 268, tweede lid, 269, 270, 271, eerste lid, 272, 273, eerste en tweede lid, 277, 281, 284, eerste lid, 287, tweede en derde lid, 288, eerste, tweede en vierde lid, 289, eerste, tweede en derde lid, 290 tot en met 297, 315, 319, 320, eerste en tweede lid, 322, 324, 326 tot en met 331, 345, eerste en derde lid, en 346 van het Wetboek van Strafvordering vinden overeenkomstige toepassing.
 
 **7.** De in het zesde lid genoemde artikelen vinden geen toepassing voor zover deze betrekking hebben op een getuige wiens identiteit niet of slechts ten dele blijkt.
