@@ -1,0 +1,3 @@
+# Artikel 703
+
+Het beslag mag niet worden gelegd op goederen bestemd voor de openbare dienst.

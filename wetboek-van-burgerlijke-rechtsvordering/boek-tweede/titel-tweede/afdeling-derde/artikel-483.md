@@ -1,0 +1,3 @@
+# Artikel 483
+
+Na verloop der veertien dagen bij het voorgaande artikel bepaald, zal de rechter-commissaris, naar aanleiding van de overgelegde stukken, een staat van verdeling opmaken.

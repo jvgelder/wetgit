@@ -1,0 +1,3 @@
+# Artikel 718
+
+Een schuldeiser kan onder derden conservatoir beslag leggen op de in artikel 475 bedoelde goederen.
