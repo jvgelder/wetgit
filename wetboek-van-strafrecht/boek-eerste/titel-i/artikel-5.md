@@ -1,0 +1,8 @@
+# Artikel 5
+
+**1.** De Nederlandse strafwet is toepasselijk op de Nederlander die zich buiten Nederland schuldig maakt:
+
+- 1°. aan een der misdrijven omschreven in de Titels I en II van het Tweede Boek, en in de artikelen 197*a*, 197*b*, 197*c*, 206, 237, 272, 273, 388 en 389;
+- 2°. aan een feit hetwelk door de Nederlandse strafwet als misdrijf wordt beschouwd en waarop door de wet van het land waar het begaan is, straf is gesteld.
+
+**2.** De vervolging kan ook plaatshebben, indien de verdachte eerst na het begaan van het feit Nederlander wordt.
