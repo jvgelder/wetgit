@@ -33,6 +33,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 2 Aansprakelijkheid voor personen en zaken](titel-3/afdeling-2/)
   - [Afdeling 3 Produktenaansprakelijkheid](titel-3/afdeling-3/)
   - [Afdeling 4 Misleidende en vergelijkende reclame](titel-3/afdeling-4/)
+  - [Afdeling 4A Aansprakelijkheid bij elektronisch rechtsverkeer](titel-3/afdeling-4a/)
   - [Afdeling 5 Tijdelijke regeling verhaalsrechten](titel-3/afdeling-5/)
 - [Titel 4 Verbintenissen uit andere bron dan onrechtmatige daad of overeenkomst](titel-4/)
   - [Afdeling 1 Zaakwaarneming](titel-4/afdeling-1/)

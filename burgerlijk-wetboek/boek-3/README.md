@@ -8,7 +8,8 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 
 - [Titel 1 Algemene bepalingen](titel-1/)
   - [Afdeling 1 Begripsbepalingen](titel-1/afdeling-1/)
-  - [Afdeling 1A Het voeren van een administratie](titel-1/afdeling-1a/)
+  - [Afdeling 1A Elektronisch vermogensrechtelijk rechtsverkeer](titel-1/afdeling-1a/)
+  - [Afdeling 1B Het voeren van een administratie](titel-1/afdeling-1b/)
   - [Afdeling 2 Inschrijvingen betreffende registergoederen](titel-1/afdeling-2/)
 - [Titel 2 Rechtshandelingen](titel-2/)
 - [Titel 3 Volmacht](titel-3/)
