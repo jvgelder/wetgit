@@ -1,0 +1,3 @@
+# Artikel 616
+
+De werkgever is verplicht de werknemer zijn loon op de bepaalde tijd te voldoen.
