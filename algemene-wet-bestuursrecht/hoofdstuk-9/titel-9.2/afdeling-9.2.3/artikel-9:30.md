@@ -1,0 +1,5 @@
+# Artikel 9:30
+
+**1.** De ombudsman stelt het bestuursorgaan, degene op wiens gedraging het verzoek betrekking heeft, en de verzoeker in de gelegenheid hun standpunt toe te lichten.
+
+**2.** De ombudsman beslist of de toelichting schriftelijk of mondeling en al dan niet in elkaars tegenwoordigheid wordt gegeven.
