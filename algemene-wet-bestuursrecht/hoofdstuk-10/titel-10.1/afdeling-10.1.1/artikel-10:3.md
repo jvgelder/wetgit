@@ -9,4 +9,4 @@
 - c. tot het beslissen op een beroepschrift;
 - d. tot het vernietigen van of tot het onthouden van goedkeuring aan een besluit van een ander bestuursorgaan.
 
-**3.** Mandaat tot het beslissen op een bezwaarschrift wordt niet verleend aan degene die het besluit waartegen het bezwaar zich richt, krachtens mandaat heeft genomen.
+**3.** Mandaat tot het beslissen op een bezwaarschrift of op een verzoek als bedoeld in artikel 7:1a, eerste lid, wordt niet verleend aan degene die het besluit waartegen het bezwaar zich richt, krachtens mandaat heeft genomen.
