@@ -1,0 +1,5 @@
+# Artikel 470
+
+**1.** Bij de verwijzing kan de Hoge Raad een bevel tot gevangenhouding tegen de veroordeelde uitvaardigen. Dit bevel is geldig voor onbepaalde termijn, doch kan door het gerechtshof worden geschorst of opgeheven. In geen geval zal deze gevangenhouding langer mogen duren dan de nog niet volbrachte straftijd die bij het gewijsde was opgelegd. De artikelen 62, 67, 67*a*, 69, 73, 77–86, en 411 zijn van overeenkomstige toepassing.
+
+**2.** Indien de veroordeelde, tegen wie een bevel tot gevangenhouding als bedoeld in het eerste lid van dit artikel is uitgevaardigd, geen raadsman heeft, wordt deze hem ambtshalve door het bureau rechtsbijstandvoorziening op last van de voorzitter van het gerechtshof toegevoegd.
