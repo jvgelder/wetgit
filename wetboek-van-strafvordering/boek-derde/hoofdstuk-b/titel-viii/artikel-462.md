@@ -1,6 +1,6 @@
 # Artikel 462
 
-**1.** Indien de aanvrage betreft het geval genoemd in artikel 457, eerste lid, onder 2°, beveelt de Hoge Raad, na, zo nodig, door tussenkomst van de procureur-generaal nadere berichten te hebben ingewonnen, de verdere behandeling op de openbare terechtzitting op een daartoe door de voorzitter te bepalen dag.
+**1.** Indien de aanvrage betreft het geval genoemd in artikel 457, eerste lid, onder 2° of 3°, beveelt de Hoge Raad, na, zo nodig, door tussenkomst van de procureur-generaal nadere berichten te hebben ingewonnen, de verdere behandeling op de openbare terechtzitting op een daartoe door de voorzitter te bepalen dag.
 
 **2.** Indien nadere berichten zijn ingewonnen worden deze bij de stukken gevoegd en wordt aan degene die het verzoekschrift heeft ingediend een afschrift toegezonden.
 
