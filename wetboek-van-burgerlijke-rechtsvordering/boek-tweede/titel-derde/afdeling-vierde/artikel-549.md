@@ -9,4 +9,4 @@
 
 **3.** Indien het onderpand met overlating aan de koper van de bevoegdheid het beding in te roepen wordt verkocht, gaan ook de rechten uit de beschikking waarbij het verlof is verleend, op de koper over.
 
-**4.** Onder de huurder in de zin van dit artikel wordt begrepen degene die ingevolge artikel 1623*g* lid 1 of artikel 1623*h* lid 1 van Boek 7A van het Burgerlijk Wetboek medehuurder is.
+**4.** Onder de huurder in de zin van dit artikel wordt begrepen degene die ingevolge artikel 266 lid 1 of artikel 267 lid 1 van Boek 7 van het Burgerlijk Wetboek medehuurder is.
