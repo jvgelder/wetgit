@@ -3,12 +3,12 @@
 **1.** Wanneer een besloten vennootschap zich krachtens artikel 18 omzet in een naamloze vennootschap, worden aan de akte van omzetting gehecht:
 
 - a. een verklaring van Onze Minister van Justitie, waarop artikel 235 van toepassing is, dat hem van bezwaren tegen de omzetting en statutenwijziging niet is gebleken;
-- b. een verklaring van een deskundige als bedoeld in artikel 393, waaruit blijkt dat het eigen vermogen van de vennootschap op een dag binnen vijf maanden voor de omzetting ten minste overeenkwam met het gestorte en opgevraagde deel van het kapitaal.
+- b. een verklaring van een accountant als bedoeld in artikel 393 lid 1, waaruit blijkt dat het eigen vermogen van de vennootschap op een dag binnen vijf maanden voor de omzetting ten minste overeenkwam met het gestorte en opgevraagde deel van het kapitaal.
 
 **2.** Wanneer een andere rechtspersoon zich krachtens artikel 18 omzet in een naamloze vennootschap, worden aan de akte van omzetting gehecht:
 
 - a. een verklaring van Onze Minister van Justitie, waarop artikel 68 van toepassing is, dat hem van bezwaren tegen de omzetting en statutenwijziging niet is gebleken;
-- b. een verklaring van een deskundige als bedoeld in artikel 393, waaruit blijkt dat het eigen vermogen van de rechtspersoon op een dag binnen vijf maanden voor de omzetting ten minste het bedrag beloopt van het gestorte deel van het geplaatste kapitaal volgens de akte van omzetting; bij het eigen vermogen mag de waarde worden geteld van hetgeen na die dag uiterlijk onverwijld na de omzetting op aandelen zal worden gestort;
+- b. een verklaring van een accountant als bedoeld in artikel 393 lid 1, waaruit blijkt dat het eigen vermogen van de rechtspersoon op een dag binnen vijf maanden voor de omzetting ten minste het bedrag beloopt van het gestorte deel van het geplaatste kapitaal volgens de akte van omzetting; bij het eigen vermogen mag de waarde worden geteld van hetgeen na die dag uiterlijk onverwijld na de omzetting op aandelen zal worden gestort;
 - c. indien de rechtspersoon leden heeft, de schriftelijke toestemming van ieder lid wiens aandelen niet worden volgestort door omzetting van de reserves van de rechtspersoon;
 - d. indien een stichting wordt omgezet, de rechterlijke machtiging daartoe.
 
