@@ -3,5 +3,3 @@
 **1.** Tot het ontvangen der klachte is elke officier van justitie en elke hulpofficier van justitie bevoegd en verplicht.
 
 **2.** Artikel 155 is van toepassing.
-
-**3.** Tot het ontvangen van de klacht, bedoeld in het derde lid van artikel 207*a* van het Wetboek van Strafrecht, is tevens bevoegd en verplicht de Minister van Justitie.

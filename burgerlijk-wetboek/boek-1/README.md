@@ -42,7 +42,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 4 Opheffing van de gemeenschap bij beschikking](titel-7/afdeling-4/)
 - [Titel 8 Huwelijkse voorwaarden](titel-8/)
   - [Afdeling 1 Huwelijkse voorwaarden in het algemeen](titel-8/afdeling-1/)
-  - [Afdeling 2](titel-8/afdeling-2/)
+  - [Afdeling 2 Verrekenbedingen](titel-8/afdeling-2/)
     - [Paragraaf 1 Algemene regels voor verrekenbedingen](titel-8/afdeling-2/paragraaf-1/)
     - [Paragraaf 2 Periodieke verrekenbedingen](titel-8/afdeling-2/paragraaf-2/)
     - [Paragraaf 3 Finale verrekenbedingen](titel-8/afdeling-2/paragraaf-3/)

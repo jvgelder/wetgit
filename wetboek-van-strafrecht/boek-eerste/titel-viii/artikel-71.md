@@ -1,6 +1,6 @@
 # Artikel 71
 
-**1.** De termijn van verjaring vangt aan op de dag na die waarop het feit is gepleegd, behoudens in de volgende gevallen:
+De termijn van verjaring vangt aan op de dag na die waarop het feit is gepleegd, behoudens in de volgende gevallen:
 
 - 1°. bij de misdrijven omschreven in de artikelen 172, eerste lid, 173, eerste lid, 173*a* en 173*b*, vangt de termijn aan op de dag na die waarop het misdrijf ter kennis is gekomen van een ambtenaar belast met de opsporing van strafbare feiten;
 - 2°. bij valsheid of muntschennis op de dag na die waarop gebruik is gemaakt van het voorwerp ten opzichte waarvan de valsheid of muntschennis gepleegd is;
