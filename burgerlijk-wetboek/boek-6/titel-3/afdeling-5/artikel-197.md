@@ -8,6 +8,6 @@
 **2.** Rechten uit de artikelen 165, 166, 169, 171, 173, 174, 175, 176, 177 en 185, alsmede de afdelingen 4 van titel 6, 4 van titel 11, 1 van titel 14 en 4 van titel 19 van Boek 8 zijn niet vatbaar voor subrogatie:
 
 - a. krachtens artikel 284 van het Wetboek van Koophandel, behoudens voor zover de uitkering door de verzekeraar de aansprakelijkheid van de verzekerde betreft en een ander krachtens deze artikelen mede aansprakelijk was;
-- b. krachtens artikel 6, derde lid, van de Wet voorlopige regeling schadefonds geweldsmisdrijven.
+- b. krachtens artikel 6, derde lid, van de Wet schadefonds geweldsmisdrijven.
 
 **3.** Degene wiens verhaal of subrogatie door de vorige leden wordt uitgesloten, kan de in het tweede lid bedoelde rechten evenmin krachtens overeenkomst verkrijgen of te zijnen behoeve door de gerechtigde op diens naam doen uitoefenen.

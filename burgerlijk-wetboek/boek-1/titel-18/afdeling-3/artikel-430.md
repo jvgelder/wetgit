@@ -1,3 +1,3 @@
 # Artikel 430
 
-De akten, opgemaakt volgens artikel 429, gelden als akten van overlijden in de zin van artikel 19, eerste lid, van dit boek.
+De akten, opgemaakt volgens artikel 429, gelden als akten van overlijden in de zin van artikel 19f, eerste lid.

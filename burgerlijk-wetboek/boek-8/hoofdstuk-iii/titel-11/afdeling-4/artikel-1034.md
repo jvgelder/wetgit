@@ -11,7 +11,7 @@
 **5.** Indien een ander dan de eigenaar op grond van het eerste of het tweede lid aansprakelijk is, zijn ten aanzien van die ander titel 12 alsmede de artikelen 642a tot en met 642z van het Wetboek van Burgerlijke Rechtsvordering van overeenkomstige toepassing, met dien verstande dat in geval van hoofdelijke aansprakelijkheid:
 
 - a. de beperking van aansprakelijkheid krachtens titel 12 geldt voor het geheel der naar aanleiding van eenzelfde gebeurtenis ontstane vorderingen gericht tegen beiden;
-- b. een fonds gevormd door één van hen overeenkomstig artikel 320c van het Wetboek van Burgerlijke Rechtsvordering wordt aangemerkt als door beiden te zijn gevormd en zulks ten aanzien van de vorderingen waarvoor het fonds werd gesteld.
+- b. een fonds gevormd door één van hen overeenkomstig artikel 642c van het Wetboek van Burgerlijke Rechtsvordering wordt aangemerkt als door beiden te zijn gevormd en zulks ten aanzien van de vorderingen waarvoor het fonds werd gesteld.
 
 **6.** In de onderlinge verhouding tussen de eigenaar en de in het tweede lid van dit artikel genoemde ander is de eigenaar niet tot vergoeding verplicht dan in geval van schuld van hemzelf of van zijn ondergeschikten, vertegenwoordigers of lasthebbers.
 

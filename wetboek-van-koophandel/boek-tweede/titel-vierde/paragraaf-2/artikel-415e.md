@@ -1,6 +1,6 @@
 # Artikel 415e
 
-**1.** Onverminderd het bepaalde in artikel 674 van Boek 7 van het Burgerlijk Wetboek van het Burgerlijk Wetboek hebben de nagelaten betrekkingen, bedoeld in artikel 415*b*, eerste lid, recht op een uitkering ineens, welke bedraagt:
+**1.** Onverminderd het bepaalde in artikel 674 van Boek 7 van het Burgerlijk Wetboek hebben de nagelaten betrekkingen, bedoeld in artikel 415*b*, eerste lid, recht op een uitkering ineens, welke bedraagt:
 
 - 1°. voor de vrouw, met wie de overledene ten tijde van het ongeval gehuwd was of een geregistreerd partnerschap was aangegaan: driemaal de uitkering over een jaar, berekend naar 30% van het loon van de overledene;
 - 2°. voor de man, met wie de overledene ten tijde van het ongeval gehuwd was of een geregistreerd partnerschap was aangegaan, indien deze zijn kostwinster was: driemaal de uitkering over een jaar, berekend naar 30% van het loon van de overledene;

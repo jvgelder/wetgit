@@ -4,7 +4,7 @@
 
 **2.** Belanghebbende partijen zijn partijen die met hun verklaring enig rechtsgevolg teweeg brengen voor henzelf of voor medepartijen, dan wel voor henzelf en medepartijen.
 
-**3.** De belanghebbende partijen kunnen zich door een daartoe bij authentieke akte gevolgmachtigde doen vertegenwoordigen.
+**3.** De belanghebbende partijen kunnen zich door een daartoe bij authentieke akte gevolmachtigde doen vertegenwoordigen.
 
 **4.** Wanneer een gevolmachtigde een verklaring aflegt, geldt hij zowel als de door hem vertegenwoordigde persoon als partij bij de akte.
 

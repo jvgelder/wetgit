@@ -2,4 +2,4 @@
 
 **1.** In beschikkingen als bedoeld in de artikelen 432 en 433, tweede lid, van dit boek bepaalt de rechter ambtshalve welke goederen onder bewind worden gesteld, onderscheidenlijk uit het bewind worden ontslagen.
 
-**2.** Onderbewindstelling van een goed en het ontslag van een goed uit het bewind treden in werking daags nadat de griffier van de beschikking mededeling aan de rechthebbende heeft gedaan, tenzij de beschikking een later tijdstip van ingang vermeldt. In het geval, bedoeld in artikel 431, tweede lid, treedt de onderbewindstelling in werking op het tijdstip waarop de rechthebbende meerderjarig wordt.
+**2.** Onderbewindstelling van een goed en het ontslag van een goed uit het bewind treden in werking daags nadat de beschikking is verstrekt of verzonden, tenzij de beschikking een later tijdstip van ingang vermeldt. In het geval, bedoeld in artikel 431, tweede lid, treedt de onderbewindstelling in werking op het tijdstip waarop de rechthebbende meerderjarig wordt.

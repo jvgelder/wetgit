@@ -4,4 +4,4 @@
 
 **2.** Een gelijk verzoek komt de echtgenoot toe, die bij de huwelijksvoltrekking gedwaald heeft hetzij in de persoon van de andere echtgenoot, hetzij omtrent de betekenis van de door hem afgelegde verklaring.
 
-**3.** De bevoegdheid van de echtgenoot de nietigverklaring wegens bedreiging of dwaling te verzoeken vervalt, wanneer de echtgenoten zes maanden hebben samengewoond sedert het ophouden van de bedreiging of de ontdekking van de dwaling, zonder dat het verzoek is ingesteld.
+**3.** De bevoegdheid van de echtgenoot de nietigverklaring wegens bedreiging of dwaling te verzoeken vervalt, wanneer de echtgenoten zes maanden hebben samengewoond sedert het ophouden van de bedreiging of de ontdekking van de dwaling, zonder dat het verzoek is gedaan.

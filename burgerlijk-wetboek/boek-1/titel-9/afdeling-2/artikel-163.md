@@ -4,4 +4,4 @@
 
 **2.** De inschrijving geschiedt op verzoek van partijen of van één van hen.
 
-**3.** Indien het verzoek tot inschrijving niet is gedaan uiterlijk zes maanden na de dag waarop de beschikking in kracht van gewijsde is gegaan, verliest de beschikking zijn kracht.
+**3.** Indien het verzoek tot inschrijving niet is gedaan uiterlijk zes maanden na de dag waarop de beschikking in kracht van gewijsde is gegaan, verliest de beschikking haar kracht.

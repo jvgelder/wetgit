@@ -1,6 +1,6 @@
 # Artikel 38j
 
-**1.** In geval van voorwaardelijk beëindiging van de verpleging van overheidswege kan de terbeschikkingstelling telkens met een jaar worden verlengd.
+**1.** In geval van voorwaardelijke beëindiging van de verpleging van overheidswege kan de terbeschikkingstelling telkens met een jaar worden verlengd.
 
 **2.** De totale duur van de voorwaardelijke beëindiging van de verpleging bedraagt ten hoogste drie jaren.
 
