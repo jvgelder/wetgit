@@ -1,0 +1,3 @@
+# Artikel 3:9a
+
+Deze afdeling is van overeenkomstige toepassing op voorstellen van wet.
