@@ -7,8 +7,6 @@
 - a. met toepassing van artikel 9a van het Wetboek van Strafrecht geen straf of maatregel werd opgelegd, of
 - b. geen andere straf of maatregel werd opgelegd dan een geldboete tot een maximum – of, wanneer bij het vonnis twee of meer geldboetes werden opgelegd, geldboetes tot een gezamenlijk maximum – van € 50.
 
-**3.** In het geval dat de kantonrechter van de rechtbank de einduitspraak heeft gegeven, wordt in het tweede lid, onder b, in plaats van «€ 50» gelezen: € 25.
+**3.** Tegen de in het tweede lid, onder a en b, bedoelde vonnissen staat evenmin beroep in cassatie open, tenzij zij een overtreding betreffen van een verordening van een provincie, een gemeente, een waterschap of een met toepassing van de Wet gemeenschappelijke regelingen ingesteld openbaar lichaam.
 
-**4.** Tegen de in het tweede lid, onder a en b, bedoelde vonnissen staat evenmin beroep in cassatie open, tenzij zij een overtreding betreffen van een verordening van een provincie, een gemeente, een waterschap of een met toepassing van de Wet gemeenschappelijke regelingen ingesteld openbaar lichaam.
-
-**5.** Zijn in eerste aanleg strafbare feiten gevoegd aan het oordeel van de rechtbank onderworpen, dan kan de verdachte alleen hoger beroep instellen van die gevoegde zaken waarin hij niet van de gehele telastlegging is vrijgesproken.
+**4.** Zijn in eerste aanleg strafbare feiten gevoegd aan het oordeel van de rechtbank onderworpen, dan kan de verdachte alleen hoger beroep instellen van die gevoegde zaken waarin hij niet van de gehele telastlegging is vrijgesproken.
