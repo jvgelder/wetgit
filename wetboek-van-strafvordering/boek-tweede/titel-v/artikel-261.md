@@ -4,4 +4,4 @@
 
 **2.** Zij behelst tevens de vermelding van de omstandigheden waaronder het feit zou zijn begaan.
 
-**3.** Wanneer de verdachte zich in voorlopige hechtenis bevindt krachtens een bevel tot gevangenneming of gevangenhouding waarvan de geldigheidsduur reeds tweemaal is verlengd, kan voor de opgave van het feit worden volstaan met de omschrijving die in dat bevel is gegeven.
+**3.** Wanneer de verdachte zich in voorlopige hechtenis bevindt krachtens een bevel tot gevangenneming of gevangenhouding waarvan de geldigheidsduur niet meer kan worden verlengd op grond van artikel 66, derde lid, kan voor de opgave van het feit worden volstaan met de omschrijving die in dat bevel is gegeven.

@@ -1,6 +1,6 @@
 # Artikel 64
 
-**1.** Het bevel tot bewaring is van kracht gedurende een door de rechter-commissaris te bepalen termijn van ten hoogste tien dagen, welke ingaat op het ogenblik der tenuitvoerlegging.
+**1.** Het bevel tot bewaring is van kracht gedurende een door de rechter-commissaris te bepalen termijn van ten hoogste veertien dagen, welke ingaat op het ogenblik der tenuitvoerlegging.
 
 **2.** Zodra de rechter-commissaris of de officier van justitie van oordeel is, dat de gronden zijn vervallen waarop het bevel tot bewaring is verleend, gelast hij de invrijheidstelling van de verdachte.
 
