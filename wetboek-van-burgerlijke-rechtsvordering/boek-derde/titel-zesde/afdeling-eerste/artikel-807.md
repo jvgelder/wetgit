@@ -1,0 +1,9 @@
+# Artikel 807
+
+Tegen beschikkingen ingevolge
+
+- a. de artikelen 254, vierde lid, en 255, alsmede de artikelen 259 en 260, met uitzondering van beschikkingen ingevolge artikel 263a, tweede lid, van Boek 1 van het Burgerlijk Wetboek;.
+- b. artikel 278, lid 2 van Boek 1 van het Burgerlijk Wetboek;
+- c. artikel 253*s* of 336*a* van Boek 1 van het Burgerlijk Wetboek;
+- d. artikel 435, tweede lid, van Boek 1 van het Burgerlijk Wetboek;
+- e. artikel 452, tweede lid, van Boek 1 van het Burgerlijk Wetboek staat geen andere voorziening open dan cassatie in het belang der wet.

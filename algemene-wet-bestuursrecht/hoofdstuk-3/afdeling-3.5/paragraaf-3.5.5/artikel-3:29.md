@@ -4,4 +4,4 @@
 
 **2.** Van een besluit tot verlenging wordt, tegelijkertijd met de bekendmaking ervan, mededeling gedaan aan de betrokken andere bestuursorganen.
 
-**3.** Uiterlijk tien weken na ontvangst van de aanvraag doet het bestuursorgaan mededeling van het besluit tot verlenging en van de ingediende aanvraag met overeenkomstige toepassing van de artikelen 3:19, tweede lid, 3:20, eerste lid, onderdelen *a* en *b*, en tweede lid, 3:21 en 3;22.
+**3.** Uiterlijk tien weken na ontvangst van de aanvraag doet het bestuursorgaan mededeling van het besluit tot verlenging en van de ingediende aanvraag met overeenkomstige toepassing van de artikelen 3:19, tweede lid, 3:20, eerste lid, onderdelen *a* en *b*, en tweede lid, 3:21 en 3:22.

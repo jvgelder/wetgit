@@ -1,6 +1,6 @@
 # Artikel 250a
 
-**1.** Tegen de kennisgeving van verdere vervolging, die is gedaan na een bevel krachtens artikel 12k, eerste lid, is een bezwaarschrift niet toegelaten, tenzij nieuwe feiten of omstandigheden bekend zijn geworden.
+**1.** Tegen de kennisgeving van verdere vervolging, die is gedaan na een bevel krachtens artikel 12i, eerste lid, is een bezwaarschrift niet toegelaten, tenzij nieuwe feiten of omstandigheden bekend zijn geworden.
 
 **2.** Indien de rechtbank na kennisneming van het bezwaarschrift als in het voorgaande lid bedoeld de verdachte ten aanzien van de gehele tenlastelegging of ten aanzien van een gedeelte van de tenlastelegging buiten vervolging heeft gesteld, zendt de griffier van de rechtbank de beschikking en de overige op de zaak betrekking hebbende stukken binnen drie dagen aan het gerechtshof, dat het bevel tot vervolging heeft gegeven.
 

@@ -1,6 +1,6 @@
 # Artikel 361
 
-**1.** Indien over de vordering van de benadeelde partij gelijktijdig met de strafzaak uitspraak dient te worden gedaan, beraadslaagt de rechtbank mede over de ontvankelijkheid van de benadeelde partij, over de gegrondheid van haar vordering en over de verwijzing in de kosten voor die partij en de verdachte gemaakt. De beraadslaging over de verwijzing in de kosten vindt ook plaats indien artikel 333 toepassing heeft gevonden.
+**1.** Indien over de vordering van de benadeelde partij gelijktijdig met de strafzaak uitspraak dient te worden gedaan, beraadslaagt de rechtbank mede over de ontvankelijkheid van de benadeelde partij, over de gegrondheid van haar vordering en over de verwijzing in de kosten door die partij en de verdachte gemaakt. De beraadslaging over de verwijzing in de kosten vindt ook plaats indien artikel 333 toepassing heeft gevonden.
 
 **2.** De benadeelde partij zal alleen ontvankelijk zijn in haar vordering indien:
 

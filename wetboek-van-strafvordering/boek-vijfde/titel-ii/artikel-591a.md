@@ -4,7 +4,7 @@
 
 **2.** Indien de zaak eindigt zonder oplegging van straf of maatregel en zonder dat toepassing is gegeven aan artikel 9*a* van het Wetboek van Strafrecht kan aan de gewezen verdachte of zijn erfgenamen uit ’s Rijks kas een vergoeding worden toegekend voor de schade welke hij tengevolge van tijdverzuim door het gerechtelijk vooronderzoek en de behandeling der zaak ter terechtzitting werkelijk heeft geleden, alsmede in de kosten van een raadsman. Een vergoeding voor de kosten van een raadsman gedurende de verzekering en de voorlopige hechtenis is hierin begrepen. Een vergoeding voor deze kosten kan voorts worden toegekend in het geval dat de zaak eindigt met oplegging van straf of maatregel op grond van een feit, waarvoor voorlopige hechtenis niet is toegelaten.
 
-**3.** De voorgaande leden zijn van overeenkomstige toepassing voor ouders van een minderjarige verdachte, die zijn opgeroepen ingevolge artikel 496a, eerste lid, of artikel 500a.
+**3.** De voorgaande leden zijn van overeenkomstige toepassing voor ouders van een minderjarige verdachte, die zijn opgeroepen ingevolge artikel 496, eerste lid.
 
 **4.** De artikelen 90, 91 en 591, tweede tot en met vijfde lid zijn van overeenkomstige toepassing.
 

@@ -2,7 +2,7 @@
 
 **1.** De bij rechterlijke uitspraak of bij overeenkomst vastgestelde bedragen voor levensonderhoud worden jaarlijks van rechtswege gewijzigd met een door Onze Minister van Justitie vast te stellen percentage, dat, behoudens het bepaalde in het derde en vierde lid, overeenkomt met het procentuele verschil tussen het indexcijfer der lonen per 30 september van enig jaar en het overeenkomstige indexcijfer in het voorafgaande jaar.
 
-**2.** De wijziging gaat in op 1 januari volgende op de in het eerste lid genoemde datum. De beschikking waarin het percentage is vastgesteld, wordt bekend gemaakt in de Nederlandse Staatscourant.
+**2.** De wijziging gaat in op 1 januari volgende op de in het eerste lid genoemde datum. De beschikking waarin het percentage is vastgesteld, wordt bekend gemaakt in de Staatscourant.
 
 **3.** Bij algemene maatregel van bestuur wordt bepaald wat onder indexcijfer der lonen wordt verstaan.
 

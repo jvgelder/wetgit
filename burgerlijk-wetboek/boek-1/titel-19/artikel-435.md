@@ -12,4 +12,4 @@
 
 **6.** Rechtspersonen met volledige rechtsbevoegdheid kunnen tot bewindvoerder worden benoemd.
 
-**7.** De benoemde wordt bewindvoerder daags nadat de griffier hem van zijn benoeming mededeling heeft gedaan, tenzij de beschikking een later tijdstip vermeldt.
+**7.** De benoemde wordt bewindvoerder daags nadat de beschikking is verstrekt of verzonden, tenzij de beschikking een later tijdstip vermeldt.

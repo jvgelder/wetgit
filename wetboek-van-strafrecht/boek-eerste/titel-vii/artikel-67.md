@@ -1,0 +1,3 @@
+# Artikel 67
+
+Hij die de klacht indient, blijft gedurende acht dagen na de dag der indiening bevoegd deze in te trekken.

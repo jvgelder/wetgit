@@ -6,6 +6,6 @@
 
 **3.** Ingeval de officier van justitie, met toepassing van het tweede lid, de kennisneming van processtukken of gedeelten daarvan aan de benadeelde partij onthoudt, deelt hij zulks aan de benadeelde partij schriftelijk mee. Binnen veertien dagen na deze mededeling kan laatstgenoemde een bezwaarschrift indienen bij het gerecht waartoe de officier van justitie behoort. Het gerecht beslist zo spoedig mogelijk.
 
-**4.** De wijze waarop de kennisneming van de processtukken mag geschieden, wordt geregeld bij algemene maatregel van bestuur.
+**4.** De wijze waarop de kennisneming van de processtukken mag geschieden, kan worden geregeld bij algemene maatregel van bestuur.
 
 **5.** De benadeelde partij kan van de stukken waarvan haar de kennisneming is toegestaan, ter griffie afschrift krijgen overeenkomstig het bij of krachtens artikel 17 van de Wet tarieven in strafzaken bepaalde.

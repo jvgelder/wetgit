@@ -4,7 +4,7 @@
 
 **2.** Het beslag wordt beëindigd doordat hetzij
 
-- a. het inbeslaggenomen voorwerp wordt teruggeven, dan wel de waarde daarvan wordt uitbetaald;
+- a. het inbeslaggenomen voorwerp wordt teruggegeven, dan wel de waarde daarvan wordt uitbetaald;
 - b. het openbaar ministerie de last geeft als bedoeld in artikel 116, tweede lid, onder c;
 - c. de machtiging als bedoeld in artikel 117 is verleend en het voorwerp niet om baat is vervreemd;
 - d. de bewaring ingevolge artikel 118, derde lid, door tijdsverloop is beëindigd en het voorwerp niet om baat is vervreemd.

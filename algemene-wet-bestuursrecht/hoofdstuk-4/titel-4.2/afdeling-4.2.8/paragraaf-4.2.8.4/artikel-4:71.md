@@ -5,7 +5,7 @@
 - a. het oprichten van dan wel deelnemen in een rechtspersoon;
 - b. het wijzigen van de statuten;
 - c. het in eigendom verwerven, het vervreemden of het bezwaren van registergoederen, indien zij mede zijn verworven door middel van de subsidiegelden, dan wel de lasten daarvoor mede worden bekostigd uit de subsidiegelden;
-- d. het aangaan en beëindigen van overeenkomsten tot verkrijging, vervreemding of bezwaring van registergoederen of tot huur, verhuur of pacht daarvan, indien deze goederen geheel of gedeeltelijk zijn verworven door middel van de subsidie dan wel de uitgaven daarvoor mede zijn bekostigigd uit de subsidie;
+- d. het aangaan en beëindigen van overeenkomsten tot verkrijging, vervreemding of bezwaring van registergoederen of tot huur, verhuur of pacht daarvan, indien deze goederen geheel of gedeeltelijk zijn verworven door middel van de subsidie dan wel de uitgaven daarvoor mede zijn bekostigd uit de subsidie;
 - e. het aangaan van kredietovereenkomsten en van overeenkomsten van geldlening;
 - f. het aangaan van overeenkomsten waarbij de subsidie-ontvanger zich verbindt tot zekerheidsstelling met inbegrip van zekerheidsstelling voor schulden van derden of waarbij hij zich als borg of hoofdelijk medeschuldenaar verbindt of zich voor een derde sterk maakt;
 - g. het vormen van fondsen en reserveringen;

@@ -2,4 +2,4 @@
 
 **1.** Bij het overlijden van den erflater, treden van regtswege in het bezit van de nagelatene goederen, zoo wel de bij uitersten wil benoemde erfgenamen, als degenen aan wie de wet een gedeelte in de nalatenschap toekent.
 
-**2.** De artikelen 881 en 882 zijn op hen toepasselijk.
+**2.** Artikel 881 is op hen toepasselijk.

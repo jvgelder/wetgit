@@ -1,5 +1,5 @@
 # Artikel 500
 
-**1.** Op het rechtsgeding bij het kantongerecht zijn de artikelen 496 tot en met 498 van overeenkomstige toepassing.
+**1.** Op het rechtsgeding bij het kantongerecht zijn de artikelen 495b tot en met 498 van overeenkomstige toepassing.
 
 **2.** Indien de zaak door oproeping aanhangig is gemaakt, wordt in de oproeping van de ouders of de voogd het ten laste gelegde feit opgenomen. In het geval, bedoeld in de aanhef van artikel 390, is dat artikel van overeenkomstige toepassing ten aanzien van de wijze van oproeping van ouders of voogd, en zo nodig van intrekking van deze oproeping.

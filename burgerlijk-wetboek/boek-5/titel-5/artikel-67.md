@@ -2,4 +2,4 @@
 
 **1.** Iedere mede-eigenaar mag tegen de mandelige scheidsmuur aanbouwen en daarin tot op de helft der dikte balken, ribben, ankers en andere werken aanbrengen, mits hij aan de muur en aan de door de muur bevoegdelijk daarmee verbonden werken geen nadeel toebrengt.
 
-**2.** Behalve in noodgevallen kan een mede-eigenaar vorderen dat, vóór de andere mede-eigenaar begint met aanbrengen van het werk, deskundigen zullen vatstellen op welke wijze dit kan geschieden zonder nadeel voor de muur of voor bevoegd aangebrachte werken van de eerst vermelde eigenaar.
+**2.** Behalve in noodgevallen kan een mede-eigenaar vorderen dat, vóór de andere mede-eigenaar begint met aanbrengen van het werk, deskundigen zullen vaststellen op welke wijze dit kan geschieden zonder nadeel voor de muur of voor bevoegd aangebrachte werken van de eerst vermelde eigenaar.

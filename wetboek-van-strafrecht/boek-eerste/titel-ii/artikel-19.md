@@ -1,0 +1,3 @@
+# Artikel 19
+
+Artikel 13 is op de tot hechtenis of vervangende hechtenis veroordeelde van overeenkomstige toepassing.

@@ -6,4 +6,4 @@
 
 **3.** De kantonrechter kan de bewindvoerder - hetzij op diens verzoek, hetzij ambtshalve - vrijstellen van de verplichting om de periodieke rekening en verantwoording te zijnen overstaan af te leggen; hij kan ook bepalen dat deze wijze van aflegging der rekening en verantwoording slechts om een door hem te bepalen aantal jaren zal geschieden.
 
-**4.** Voor het overige vindt het aangaande de voogdijrekening in de afdeling 12 en 23 van titel 15 van dit boek bepaalde overeenkomstige toepassing.
+**4.** Voor het overige vindt het aangaande de voogdijrekening in de paragrafen 10 en 11 van afdeling 6 van titel 14 bepaalde overeenkomstige toepassing.

@@ -2,7 +2,7 @@
 
 **1.** In de gevallen in de artikelen 14f en 14g bedoeld brengt het openbaar ministerie de zaak aan door de indiening van een met redenen omklede vordering. Is door de veroordeelde een verzoek tot toepassing van artikel 14f tot de rechter gericht, dan dient het openbaar ministerie ten spoedigste nadat het verzoekschrift in zijn handen is gesteld een met redenen omklede conclusie in.
 
-**2.** Onmiddellijk na de indiening van de vordering of de conclusie bepaalt de rechter, tenzij de summiere kennisneming van de stukken hem aanleiding geeft om de vordering of het verzoek buiten behandeling te laten, een dag voor het onderzoek van de zaak. In het geval, bedoeld in artikel 14g, tweede lid, tweede volzin, geschiedt de behandeling van de vordering gelijktijdig met de behandeling van het feit waarvoor de veroordeelde wordt vervolgd.
+**2.** Onmiddellijk na de indiening van de vordering of de conclusie bepaalt de rechter, tenzij de summiere kennisneming van de stukken hem aanleiding geeft om de vordering of het verzoek buiten behandeling te laten, een dag voor het onderzoek van de zaak. In het geval, bedoeld in artikel 14g, derde lid, tweede volzin, geschiedt de behandeling van de vordering gelijktijdig met de behandeling van het feit waarvoor de veroordeelde wordt vervolgd.
 
 **3.** Het openbaar ministerie doet de veroordeelde en degene die met het verlenen van hulp en steun was belast tot bijwoning van het onderzoek oproepen, onder betekening van de vordering of de conclusie aan de veroordeelde.
 

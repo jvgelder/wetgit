@@ -1,6 +1,6 @@
 # Artikel 180
 
-**1.** Indien als gevolg van de gevraagde ontbinding van het huwelijk een bestaand vooruitzicht op uitkeringen aan de andere echtgenoot na vooroverlijden van de echtgenoot die het verzoek heeft ingesteld zou teloorgaan of in ernstige mate zou verminderen, en de andere echtgenoot deswege tegen het verzoek verweer voert, kan het verzoek niet worden toegewezen voordat daaromtrent een voorziening is getroffen die, gelet op de omstandigheden van het geval, ten opzichte van beide echtgenoten billijk is te achten.
+**1.** Indien als gevolg van de gevraagde ontbinding van het huwelijk een bestaand vooruitzicht op uitkeringen aan de andere echtgenoot na vooroverlijden van de echtgenoot die het verzoek heeft gedaan zou teloorgaan of in ernstige mate zou verminderen, en de andere echtgenoot deswege tegen het verzoek verweer voert, kan het verzoek niet worden toegewezen voordat daaromtrent een voorziening is getroffen die, gelet op de omstandigheden van het geval, ten opzichte van beide echtgenoten billijk is te achten.
 
 De rechter kan daartoe een termijn stellen.
 

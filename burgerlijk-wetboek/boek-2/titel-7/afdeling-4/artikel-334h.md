@@ -1,6 +1,6 @@
 # Artikel 334h
 
-**1.** Elke partij bij de splitsing legt ten kantore van het handelsregister van zijn woonplaats neer:
+**1.** Elke partij bij de splitsing legt ten kantore van het handelsregister neer:
 
 - a. het voorstel tot splitsing;
 - b. de laatste drie vastgestelde jaarrekeningen of andere financiële verantwoordingen van de partijen bij de splitsing, met de accountantsverklaring daarbij, voor zover deze stukken ter inzage liggen of moeten liggen;

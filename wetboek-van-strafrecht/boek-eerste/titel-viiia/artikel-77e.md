@@ -12,4 +12,4 @@
 
 **4.** De duur van de deelneming is ten hoogste twintig uren.
 
-**5.** Indien de opsporingsambtenaar, bedoeld in het eerste lid, van oordeel is dat de verdachte naar behoren aan een project heeft deelgenomen, stelt hij de officier van justitie en de verdachte hiervan schriftelijk in kennis. Daarmee vervalt het recht tot strafvordering, behalve indien een bevel wordt gegeven als bedoeld in artikel 12k van het Wetboek van Strafvordering. In dat geval houdt de rechter, indien hij een straf oplegt, rekening met de voltooide deelneming.
+**5.** Indien de opsporingsambtenaar, bedoeld in het eerste lid, van oordeel is dat de verdachte naar behoren aan een project heeft deelgenomen, stelt hij de officier van justitie en de verdachte hiervan schriftelijk in kennis. Daarmee vervalt het recht tot strafvordering, behalve indien een bevel wordt gegeven als bedoeld in artikel 12i van het Wetboek van Strafvordering. In dat geval houdt de rechter, indien hij een straf oplegt, rekening met de voltooide deelneming.

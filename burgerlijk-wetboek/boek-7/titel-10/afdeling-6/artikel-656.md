@@ -1,6 +1,6 @@
 # Artikel 656
 
-**1.** De werkgever is verplicht bij het einde van de arbeidsovereenkomst de werknemer op diens een verzoek een getuigschrift uit te reiken.
+**1.** De werkgever is verplicht bij het einde van de arbeidsovereenkomst de werknemer op diens verzoek een getuigschrift uit te reiken.
 
 **2.** Het getuigschrift vermeldt:
 
