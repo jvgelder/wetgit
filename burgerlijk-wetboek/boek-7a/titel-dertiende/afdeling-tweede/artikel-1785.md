@@ -1,0 +1,3 @@
+# Artikel 1785
+
+Indien de gebruiker, om van de geleende zaak gebruik te kunnen maken, eenige onkosten gemaakt heeft, kan hij dezelve niet terug vorderen.

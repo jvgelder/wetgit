@@ -1,0 +1,3 @@
+# Artikel 1682
+
+Indien een der vennooten in naam der maatschap eene overeenkomst heeft aangegaan, kan de maatschap de uitvoering daarvan vorderen.

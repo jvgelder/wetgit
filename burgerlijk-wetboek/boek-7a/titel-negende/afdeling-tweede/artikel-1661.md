@@ -1,0 +1,3 @@
+# Artikel 1661
+
+De maatschap begint van het oogenblik der overeenkomst, indien daarbij geen ander tijdstip bepaald is.

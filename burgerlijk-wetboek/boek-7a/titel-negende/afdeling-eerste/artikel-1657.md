@@ -1,0 +1,3 @@
+# Artikel 1657
+
+Maatschappen zijn of algeheel, of bijzonder.

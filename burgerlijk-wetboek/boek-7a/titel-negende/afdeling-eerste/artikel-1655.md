@@ -1,0 +1,3 @@
+# Artikel 1655
+
+Maatschap is eene overeenkomst, waarbij twee of meerdere personen zich verbinden om iets in gemeenschap te brengen, met het oogmerk om het daaruit ontstaande voordeel met elkander te deelen.
