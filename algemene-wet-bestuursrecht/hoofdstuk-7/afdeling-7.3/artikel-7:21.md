@@ -1,0 +1,3 @@
+# Artikel 7:21
+
+Van het horen wordt een verslag gemaakt.

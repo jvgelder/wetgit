@@ -1,0 +1,3 @@
+# Artikel 3:40
+
+Een besluit treedt niet in werking voordat het is bekendgemaakt.

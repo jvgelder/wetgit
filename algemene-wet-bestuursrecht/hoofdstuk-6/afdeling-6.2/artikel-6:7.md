@@ -1,0 +1,3 @@
+# Artikel 6:7
+
+De termijn voor het indienen van een bezwaar- of beroepschrift bedraagt zes weken.

@@ -1,0 +1,3 @@
+# Artikel 3:8
+
+In of bij het besluit wordt de adviseur vermeld die advies heeft uitgebracht.

@@ -1,0 +1,3 @@
+# Artikel 6:17
+
+Indien iemand zich laat vertegenwoordigen, zendt het orgaan dat bevoegd is op het bezwaar of beroep te beslissen, de op de zaak betrekking hebbende stukken in ieder geval aan de gemachtigde.
