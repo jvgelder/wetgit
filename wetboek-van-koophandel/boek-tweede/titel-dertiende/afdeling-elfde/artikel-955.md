@@ -1,0 +1,5 @@
+# Artikel 955
+
+**1.** Door verloop van vijf jaren verjaart alle rechtsvordering voortspruitende uit eene polis van verzekering.
+
+**2.** Deze verjaring begint te loopen van den dag, waarop de vordering opeischbaar is geworden.
