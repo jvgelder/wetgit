@@ -13,6 +13,6 @@
   - 3°. tot een vrijheidsstraf van twee jaar of langer;
 - g. het in ernstige mate veronachtzamen van de aanwijzingen van de gezinsvoogdij-instelling of belemmering van een uithuisplaatsing krachtens het bepaalde in artikel 261;
 - h. het bestaan van gegronde vrees voor verwaarlozing van de belangen van een onder zijn gezag staande minderjarige, doordat hij de minderjarige terugeist of terugneemt van anderen, die diens verzorging en opvoeding op zich hebben genomen;
-- i. de omstandigheid dat hij niet beschikt over de ingevolge artikel 2 van de Wet opneming buitenlandse pleegkinderen (Stb. 1988, 566) vereiste beginseltoestemming.
+- i. de omstandigheid dat hij niet beschikt over de ingevolge artikel 2 van de Wet opneming buitenlandse kinderen ter adoptie vereiste beginseltoestemming.
 
 **2.** Onder misdrijf worden in dit artikel begrepen medeplichtigheid aan en poging tot misdrijf.
