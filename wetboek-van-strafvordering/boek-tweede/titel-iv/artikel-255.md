@@ -1,6 +1,6 @@
 # Artikel 255
 
-**1.** Behoudens het bepaalde bij artikel 246, tweede lid, kan de verdachte na zijne buitenvervolgingstelling, na de hem beteekende kennisgeving van niet verdere vervolging of na de hem beteekende beschikking, houdende verklaring dat de zaak geëindigd is, ter zake van hetzelfde feit niet weder in rechten worden betrokken, tenzij nieuwe bezwaren zijn bekend geworden.
+**1.** Behoudens het bepaalde bij artikel 12i of artikel 246, tweede lid, kan de verdachte na zijne buitenvervolgingstelling, na de hem beteekende kennisgeving van niet verdere vervolging of na de hem beteekende beschikking, houdende verklaring dat de zaak geëindigd is, ter zake van hetzelfde feit niet weder in rechten worden betrokken, tenzij nieuwe bezwaren zijn bekend geworden.
 
 **2.** Als nieuwe bezwaren kunnen enkel worden aangemerkt verklaringen van getuigen of van den verdachte en stukken, bescheiden en processen-verbaal, welke later zijn bekend geworden of niet zijn onderzocht.
 
