@@ -1,0 +1,3 @@
+# Artikel 16
+
+Voorschriften tot nadere regeling van het verlenen van hulp en steun aan veroordeelden worden vastgesteld bij of krachtens algemene maatregel van bestuur.
