@@ -12,7 +12,7 @@
 - c. onafhankelijke, bij de wet ingestelde organen die met rechtspraak zijn belast, alsmede de Raad voor de rechtspraak en het College van afgevaardigden;
 - d. de Raad van State en zijn afdelingen;
 - e. de Algemene Rekenkamer;
-- f. de Nationale ombudsman en de substituut-ombudsmannen;
+- f. de Nationale ombudsman en de substituut-ombudsmannen als bedoeld in artikel 9, eerste lid, van de Wet Nationale ombudsman, en ombudsmannen en ombudscommissies als bedoeld in artikel 9:17, onderdeel b;
 - g. de voorzitters, leden, griffiers en secretarissen van de in de onderdelen *b* tot en met *f* bedoelde organen, de procureur-generaal, de plaatsvervangend procureur-generaal en de advocaten-generaal bij de Hoge Raad, de besturen van de in onderdeel c bedoelde organen alsmede de voorzitters van die besturen, alsmede de commissies uit het midden van de in de onderdelen *b* tot en met *f* bedoelde organen;
 - h. de commissie van toezicht betreffende de inlichtingen- en veiligheidsdiensten, bedoeld in artikel 64 van de Wet op de inlichtingen- en veiligheidsdiensten 2002.
 

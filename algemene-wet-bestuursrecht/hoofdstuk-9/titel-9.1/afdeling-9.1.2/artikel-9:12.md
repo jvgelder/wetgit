@@ -1,0 +1,5 @@
+# Artikel 9:12
+
+**1.** Het bestuursorgaan stelt de klager schriftelijk en gemotiveerd in kennis van de bevindingen van het onderzoek naar de klacht, zijn oordeel daarover alsmede van de eventuele conclusies die het daaraan verbindt.
+
+**2.** Bij de kennisgeving wordt vermeld bij welke ombudsman en binnen welke termijn de klager vervolgens een verzoekschrift kan indienen.
