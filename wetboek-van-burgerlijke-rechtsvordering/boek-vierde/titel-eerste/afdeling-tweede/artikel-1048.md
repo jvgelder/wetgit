@@ -1,0 +1,3 @@
+# Artikel 1048
+
+De bepaling van het tijdstip, waarop het vonnis zal worden gewezen, is het scheidsgerecht voorbehouden.

@@ -1,0 +1,3 @@
+# Artikel 1049
+
+Het scheidsgerecht kan een geheel of gedeeltelijk eindvonnis dan wel een tussenvonnis wijzen.
