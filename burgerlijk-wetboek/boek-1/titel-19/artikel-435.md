@@ -8,7 +8,7 @@
 
 **4.** Tenzij het vorige lid is toegepast, wordt, indien de rechthebbende is gehuwd, een geregistreerd partnerschap is aangegaan of anderszins een levensgezel heeft, bij voorkeur de echtgenoot, de geregistreerde partner dan wel andere levensgezel tot bewindvoerder benoemd. Is de vorige zin niet van toepassing dan wordt bij voorkeur een van zijn ouders, kinderen, broers of zusters tot bewindvoerder benoemd. Huwt de rechthebbende, gaat hij een geregistreerd partnerschap aan of verkrijgt hij een andere levensgezel, dan kan ieder van hen verzoeken, dat de echtgenoot, de geregistreerde partner dan wel de andere levensgezel van de rechthebbende in de plaats van de tegenwoordige bewindvoerder wordt benoemd.
 
-**5.** Handelingsonbekwamen, zij van wie één of meer goederen onder een bewind als bedoeld in deze titel zijn gesteld en zij die in staat van faillissement verkeren, kunnen niet bewindvoerder worden.
+**5.** Handelingsonbekwamen, zij van wie één of meer goederen onder een bewind als bedoeld in deze titel zijn gesteld, zij die in staat van faillissement verkeren en zij ten aanzien van wie de schuldsaneringsregeling natuurlijke personen van toepassing is, kunnen niet bewindvoerder worden.
 
 **6.** Rechtspersonen met volledige rechtsbevoegdheid kunnen tot bewindvoerder worden benoemd.
 

@@ -9,4 +9,4 @@
 **2.** De subsidieverlening kan voorts in ieder geval worden geweigerd indien de aanvrager:
 
 - a. in het kader van de aanvraag onjuiste of onvolledige gegevens heeft verstrekt en de verstrekking van deze gegevens tot een onjuiste beschikking op de aanvraag zouden hebben geleid, of
-- b. failliet is verklaard of aan hem surséance van betaling is verleend, dan wel een verzoek daartoe bij de rechtbank is ingediend.
+- b. failliet is verklaard of aan hem surséance van betaling is verleend of ten aanzien van hem de schuldsaneringsregeling natuurlijke personen van toepassing is verklaard, dan wel een verzoek daartoe bij de rechtbank is ingediend.
