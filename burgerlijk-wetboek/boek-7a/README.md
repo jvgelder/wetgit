@@ -10,7 +10,6 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 1 Van koop en verkoop op afbetaling in het algemeen](titel-a_1/afdeling-1/)
   - [Afdeling 2 Van huurkoop](titel-a_1/afdeling-2/)
 - [Zevende titel Van huur en verhuur](titel-zevende/)
-  - [Vijfde afdeling Van de regelen welke bijzonder betrekkelijk zijn tot huur en verhuur van bedrijfsruimte](titel-zevende/afdeling-vijfde/)
 - [Zevende titel A](titel-a_2/)
   - [Eerste afdeeling Algemeene bepalingen](titel-a_2/afdeling-eerste/)
   - [Tweede afdeeling Van de arbeidsovereenkomst in het algemeen](titel-a_2/afdeling-tweede/)

@@ -4,4 +4,4 @@
 
 **2.** De huurovereenkomst geldt als titel voor de vestiging. Indien de huurovereenkomst in een notariële akte is neergelegd, die aan de eisen voor een akte van levering voldoet, geldt deze akte als akte van levering.
 
-**3.** Op een huurovereenkomst ter zake van een teboekstaand luchtvaartuig is artikel 1612 van Boek 7A niet van toepassing.
+**3.** Op een huurovereenkomst ter zake van een teboekstaand luchtvaartuig is artikel 226 van Boek 7 niet van toepassing.

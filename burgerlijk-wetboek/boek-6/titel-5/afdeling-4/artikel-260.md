@@ -6,6 +6,6 @@
 
 **3.** Is de overeenkomst die op grond van de artikelen 258 en 259 wordt gewijzigd of geheel of gedeeltelijk ontbonden, ingeschreven in de openbare registers, dan kan ook de uitspraak waarbij de wijziging of ontbinding plaatsvond, daarin worden ingeschreven, mits deze uitspraak in kracht van gewijsde is gegaan of uitvoerbaar bij voorraad is.
 
-**4.** Wordt iemand te dier zake gedagvaard aan zijn overeenkomstig artikel 252 lid 2, eerste zin, gekozen woonplaats, dan zijn daarmee tevens gedagvaard al zijn rechtverkrijgenden die geen nieuwe inschrijving hebben genomen. Artikel 29 lid 2 en lid 3, tweede-vijfde zin, van Boek 3 zijn van overeenkomstige toepassing.
+**4.** Wordt iemand te dier zake gedagvaard aan zijn overeenkomstig artikel 252 lid 2, eerste zin, gekozen woonplaats, dan zijn daarmee tevens gedagvaard al zijn rechtverkrijgenden die geen nieuwe inschrijving hebben genomen. Artikel 29 lid 2 en lid 3, tweede tot en met vierde zin, van Boek 3 zijn van overeenkomstige toepassing.
 
 **5.** Andere rechtsfeiten die een ingeschreven overeenkomst wijzigen of beëindigen, zijn eveneens inschrijfbaar, voor zover het rechterlijke uitspraken betreft mits zij in kracht van gewijsde zijn gegaan of uitvoerbaar bij voorraad zijn.

@@ -1,6 +1,6 @@
 # Artikel 147
 
-**1.** De executeur is, behoudens het in de artikelen 4.4.2.3 en 4.4.2.3a bepaalde, bevoegd door hem beheerde goederen te gelde te maken, voor zover dit nodig is voor de tot zijn taak behorende voldoening van schulden der nalatenschap.
+**1.** De executeur is bevoegd door hem beheerde goederen te gelde te maken, voor zover dit nodig is voor de tot zijn taak behorende voldoening van schulden der nalatenschap en de nakoming der hem opgelegde lasten.
 
 **2.** Tenzij de erflater anders heeft beschikt, treedt de executeur omtrent de keuze van de te gelde te maken goederen en de wijze van tegeldemaking zoveel mogelijk in overleg met de erfgenamen en stelt hij, zo bij een erfgenaam bezwaar bestaat tegen een voorgenomen tegeldemaking, die erfgenaam in de gelegenheid de beslissing van de kantonrechter in te roepen.
 
