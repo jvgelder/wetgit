@@ -4,6 +4,6 @@
 
 **2.** Binnen acht weken na het begin van zijn voogdij doet de voogd ter griffie van de rechtbank van het arrondissement waarin de woonplaats van de minderjarige is gelegen schriftelijk opgave van de bij dat begin aanwezige gerede gelden, effecten aan toonder en spaarbankboekjes.
 
-**3.** Binnen acht maanden na het begin van zijn voogdij levert de voogd een ter bevestiging van haar deugdelijkheid door hem ondertekende boedelbeschrijving in ter griffie van het kantongerecht van de woonplaats van de minderjarige.
+**3.** Binnen acht maanden na het begin van zijn voogdij levert de voogd een ter bevestiging van haar deugdelijkheid door hem ondertekende boedelbeschrijving in ter griffie van de rechtbank van het arrondissement waarin de woonplaats van de minderjarige is gelegen.
 
 **4.** In de boedelbeschrijving is begrepen een opgave van de wijzigingen in de samenstelling van het vermogen tot het ogenblik dat zij wordt opgemaakt.

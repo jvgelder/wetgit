@@ -11,7 +11,7 @@
 **3.** Vernietiging geschiedt door een uitspraak van de rechtbank van de woonplaats van de rechtspersoon:
 
 - a. op een vordering tegen de rechtspersoon van iemand die een redelijk belang heeft bij de naleving van de verplichting die niet is nagekomen, of
-- b. op vordering van de rechtspersoon zelf, ingesteld krachtens bestuursbesluit tegen degene die door de president der rechtbank is aangewezen op een daartoe gedaan verzoek van de rechtspersoon; in dat geval worden de kosten van het geding door de rechtspersoon gedragen.
+- b. op vordering van de rechtspersoon zelf, ingesteld krachtens bestuursbesluit tegen degene die door de voorzieningenrechter van de rechtbank is aangewezen op een daartoe gedaan verzoek van de rechtspersoon; in dat geval worden de kosten van het geding door de rechtspersoon gedragen.
 
 **4.** Indien een bestuurder in eigen naam de vordering instelt, verzoekt de rechtspersoon de voorzieningenrechter van de rechtbank iemand aan te wijzen, die terzake van het geding in de plaats van het bestuur treedt.
 

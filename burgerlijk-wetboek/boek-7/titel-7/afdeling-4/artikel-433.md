@@ -4,6 +4,6 @@
 
 **2.** De handelsagent is bevoegd van de principaal inzage te verlangen van de nodige bewijsstukken, echter zonder afgifte te kunnen verlangen. Hij kan zich op zijn kosten doen bijstaan door een deskundige, aanvaard door de principaal of, bij afwijzing, benoemd door de voorzieningenrechter van de bevoegde rechtbank op verzoek van de handelsagent.
 
-**3.** Echter kunnen partijen schriftelijk overeenkomen dat de inzage van de bewijsstukken zal geschieden aan een derde; indien deze zijn taak niet vervult, zal de president van de rechtbank een plaatsvervanger aanwijzen.
+**3.** Echter kunnen partijen schriftelijk overeenkomen dat de inzage van de bewijsstukken zal geschieden aan een derde; indien deze zijn taak niet vervult, zal de voorzieningenrechter van de rechtbank een plaatsvervanger aanwijzen.
 
 **4.** De overlegging van de bewijsstukken door de principaal geschiedt onder verplichting tot geheimhouding door de handelsagent en in de vorige leden vermelde personen. Deze laatsten zijn echter niet verplicht tot geheimhouding tegenover de handelsagent voor zover het betreft een in het eerste lid bedoeld gegeven.

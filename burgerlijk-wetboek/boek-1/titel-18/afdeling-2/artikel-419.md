@@ -1,3 +1,3 @@
 # Artikel 419
 
-De akte waarbij zekerheid is gesteld, de boedelbeschrijving en de akte van verdeling moeten in origineel of in authentiek afschrift worden neergelegd ter griffie van het kantongerecht,.
+De akte waarbij zekerheid is gesteld, de boedelbeschrijving en de akte van verdeling moeten in origineel of in authentiek afschrift worden neergelegd ter griffie van de rechtbank.
