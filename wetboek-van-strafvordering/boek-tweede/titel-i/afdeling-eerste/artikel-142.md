@@ -2,7 +2,7 @@
 
 **1.** Met de opsporing van strafbare feiten zijn als buitengewoon opsporingsambtenaar belast:
 
-- a. de personen aan wie door Onze Minister van Justitie, onderscheidenlijk de procureur-generaal een akte van opsporingsbevoegdheid is verleend;
+- a. de personen aan wie door Onze Minister van Justitie, onderscheidenlijk het College van procureurs-generaal een akte van opsporingsbevoegdheid is verleend;
 - b. de meerderjarige personen, behorend tot door Onze Minister van Justitie aangewezen categorieën of eenheden;
 - c. de personen die bij bijzondere wetten met de opsporing van de daarin bedoelde strafbare feiten worden belast, of die bij verordeningen zijn belast met het toezicht op de naleving daarvan, een en ander voor zover het die feiten betreft en de personen zijn beëdigd.
 
