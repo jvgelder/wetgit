@@ -1,0 +1,3 @@
+# Artikel 26
+
+De rechter mag niet weigeren te beslissen.

@@ -1,0 +1,3 @@
+# Artikel 72
+
+Indien een zaak niet behoort tot de absolute bevoegdheid van de rechter, verklaart deze zich, zo nodig ambtshalve, onbevoegd.

@@ -1,0 +1,3 @@
+# Artikel 240
+
+Kosten terzake van ambtshandelingen, verricht door gerechtsdeurwaarders, worden berekend overeenkomstig bij of krachtens algemene maatregel van bestuur vastgestelde tarieven.

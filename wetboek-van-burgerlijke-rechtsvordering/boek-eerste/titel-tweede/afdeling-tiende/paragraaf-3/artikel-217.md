@@ -1,0 +1,3 @@
+# Artikel 217
+
+Ieder die een belang heeft bij een tussen andere partijen aanhangig geding, kan vorderen zich daarin te mogen voegen of daarin te mogen tussenkomen.

@@ -1,0 +1,3 @@
+# Artikel 33
+
+Stukken die door middel van faxapparatuur vóór 24.00 uur van de laatste dag van een lopende termijn ter griffie zijn ontvangen, gelden als binnen de termijn ingediend.

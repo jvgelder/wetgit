@@ -1,0 +1,3 @@
+# Artikel 92
+
+Indien de griffier aan partijen stukken toezendt, geschiedt dit, tenzij de rechter anders bepaalt, bij gewone brief.

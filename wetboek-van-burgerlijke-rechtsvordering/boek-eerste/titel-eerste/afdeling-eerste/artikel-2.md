@@ -1,0 +1,3 @@
+# Artikel 2
+
+In zaken die bij dagvaarding moeten worden ingeleid, heeft de Nederlandse rechter rechtsmacht indien de gedaagde in Nederland zijn woonplaats of gewone verblijfplaats heeft.

@@ -1,0 +1,3 @@
+# Artikel 73
+
+Verklaart de rechter zich onbevoegd en is een andere gewone rechter wel bevoegd, dan verwijst hij de zaak naar deze rechter.

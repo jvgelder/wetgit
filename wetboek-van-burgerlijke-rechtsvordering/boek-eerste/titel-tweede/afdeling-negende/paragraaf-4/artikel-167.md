@@ -1,0 +1,3 @@
+# Artikel 167
+
+De rechter kan bepalen dat partijen bij de getuigenverhoren in persoon aanwezig moeten zijn.

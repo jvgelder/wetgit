@@ -1,0 +1,3 @@
+# Artikel 288
+
+De rechter kan de eindbeschikking uitvoerbaar bij voorraad verklaren, met of zonder zekerheidstelling.

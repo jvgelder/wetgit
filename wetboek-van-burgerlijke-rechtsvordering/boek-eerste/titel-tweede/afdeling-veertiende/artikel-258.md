@@ -1,0 +1,3 @@
+# Artikel 258
+
+De voorzieningenrechter kan zijn vonnis ook ambtshalve uitvoerbaar bij voorraad verklaren.

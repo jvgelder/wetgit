@@ -1,0 +1,3 @@
+# Artikel 259
+
+Het verzet moet worden gedaan bij de voorzieningenrechter. Artikel 79 is van toepassing.

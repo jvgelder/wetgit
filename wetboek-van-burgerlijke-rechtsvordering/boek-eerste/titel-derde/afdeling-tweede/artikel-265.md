@@ -1,0 +1,3 @@
+# Artikel 265
+
+In zaken betreffende minderjarigen is bevoegd de rechter van de woonplaats of, bij gebreke van een woonplaats in Nederland, van het werkelijk verblijf van de minderjarige.
