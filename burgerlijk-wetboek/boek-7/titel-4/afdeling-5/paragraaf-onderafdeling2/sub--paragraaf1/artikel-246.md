@@ -1,0 +1,3 @@
+# Artikel 246
+
+Ter zake van huur gelden de huurprijzen die partijen zijn overeengekomen, voorzover uit deze onderafdeling niet anders voortvloeit.

@@ -1,0 +1,3 @@
+# Artikel 265
+
+Van de bepalingen van deze onderafdeling kan niet worden afgeweken, tenzij uit die bepalingen anders voortvloeit.

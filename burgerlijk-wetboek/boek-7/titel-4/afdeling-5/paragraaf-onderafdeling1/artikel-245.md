@@ -1,0 +1,3 @@
+# Artikel 245
+
+In de Uitvoeringswet huurprijzen woonruimte worden nadere regels gegeven aangaande huurprijzen en andere vergoedingen.

@@ -1,0 +1,3 @@
+# Artikel 282
+
+Van de artikelen 272 tot en met 281 kan niet ten nadele van de huurder dan wel onderhuurder worden afgeweken.

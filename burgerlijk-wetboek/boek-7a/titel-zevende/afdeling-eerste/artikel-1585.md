@@ -1,3 +1,0 @@
-# Artikel 1585
-
-De bepalingen van deze en de volgende afdeling zijn mede van toepassing op de huur van vermogensrechten, voor zover de strekking van die bepalingen of de aard van het recht zich daartegen niet verzet.
