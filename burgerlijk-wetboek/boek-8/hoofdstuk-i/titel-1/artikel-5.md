@@ -1,0 +1,3 @@
+# Artikel 5
+
+In dit wetboek worden onder opvarenden verstaan alle zich aan boord van een schip bevindende personen.

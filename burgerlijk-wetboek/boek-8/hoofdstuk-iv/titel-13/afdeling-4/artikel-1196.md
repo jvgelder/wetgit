@@ -1,0 +1,3 @@
+# Artikel 1196
+
+De verhuizer heeft geen retentierecht op verhuisgoederen en documenten, die hij in verband met de verhuisovereenkomst onder zich heeft.

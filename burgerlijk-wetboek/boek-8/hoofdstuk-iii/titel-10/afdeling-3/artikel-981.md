@@ -1,0 +1,3 @@
+# Artikel 981
+
+Op de overeenkomst van personenvervoer zijn de artikelen 511 tot en met 516 van overeenkomstige toepassing.

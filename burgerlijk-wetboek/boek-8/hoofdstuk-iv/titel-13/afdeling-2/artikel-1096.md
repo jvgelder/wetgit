@@ -1,0 +1,3 @@
+# Artikel 1096
+
+Onverminderd artikel 1095 is de vervoerder verplicht ten vervoer ontvangen zaken zonder vertraging te vervoeren.

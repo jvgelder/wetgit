@@ -1,0 +1,5 @@
+# Artikel 861
+
+**1.** Beperkingen van de wettelijke bevoegdheid van de schipper gelden tegen derden slechts wanneer die hun bekend zijn gemaakt.
+
+**2.** De schipper verbindt zichzelf slechts dan, wanneer hij de grenzen zijner bevoegdheid overschrijdt.

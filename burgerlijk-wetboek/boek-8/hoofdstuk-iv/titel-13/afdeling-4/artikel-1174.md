@@ -1,0 +1,3 @@
+# Artikel 1174
+
+Onverminderd artikel 1173 is de verhuizer verplicht een aangevangen verhuizing zonder vertraging te voltooien.

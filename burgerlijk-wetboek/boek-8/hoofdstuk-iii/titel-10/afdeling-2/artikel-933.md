@@ -1,0 +1,3 @@
+# Artikel 933
+
+De artikelen 930, 931 en 932 vinden overeenkomstige toepassing op lossen.

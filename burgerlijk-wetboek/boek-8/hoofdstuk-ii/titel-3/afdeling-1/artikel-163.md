@@ -1,0 +1,3 @@
+# Artikel 163
+
+In iedere rederij kan een boekhouder worden aangesteld. Een vennootschap is tot boekhouder benoembaar.

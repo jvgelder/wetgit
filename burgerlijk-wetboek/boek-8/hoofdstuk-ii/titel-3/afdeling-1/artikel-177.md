@@ -1,0 +1,3 @@
+# Artikel 177
+
+De leden der rederij delen in de winst en het verlies naar evenredigheid van hun aandeel in het schip.

@@ -1,0 +1,3 @@
+# Artikel 804
+
+Nietig is ieder beding volgens hetwelk gedurende de contractsperiode een hogere koopsom kan worden vastgesteld.

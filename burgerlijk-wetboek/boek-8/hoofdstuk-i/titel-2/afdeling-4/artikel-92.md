@@ -1,0 +1,3 @@
+# Artikel 92
+
+Deze afdeling geldt slechts ten aanzien van niet elders in dit boek geregelde overeenkomsten van personenvervoer.

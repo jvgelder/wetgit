@@ -1,0 +1,3 @@
+# Artikel 379
+
+Onverminderd artikel 378 is de vervoerder verplicht ten vervoer ontvangen zaken zonder vertraging te vervoeren.

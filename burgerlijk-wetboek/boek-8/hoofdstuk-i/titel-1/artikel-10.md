@@ -1,0 +1,3 @@
+# Artikel 10
+
+In dit wetboek wordt onder reder verstaan de eigenaar van een zeeschip.

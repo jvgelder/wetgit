@@ -1,0 +1,3 @@
+# Artikel 81
+
+De vervoerder is aansprakelijk voor schade veroorzaakt door dood of letsel in verband met het vervoer aan de reiziger overkomen.

@@ -1,0 +1,3 @@
+# Artikel 613
+
+De vergoedingen in avarij-grosse en de dragende waarden der in de avarij-grosse bijdragende belangen worden bovendien bepaald met inachtneming van de York-Antwerp Rules, nader omschreven bij algemene maatregel van bestuur.

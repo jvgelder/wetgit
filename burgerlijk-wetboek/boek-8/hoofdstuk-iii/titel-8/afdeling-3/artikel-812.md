@@ -1,0 +1,3 @@
+# Artikel 812
+
+Nietig is ieder beding, krachtens hetwelk de overeenkomst van rechtswege eindigt.

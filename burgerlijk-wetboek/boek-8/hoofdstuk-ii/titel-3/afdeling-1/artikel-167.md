@@ -1,0 +1,3 @@
+# Artikel 167
+
+Ieder lid der rederij is verplicht de rekening en verantwoording van de boekhouder binnen drie maanden op te nemen en te sluiten.

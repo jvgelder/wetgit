@@ -1,0 +1,3 @@
+# Artikel 21
+
+De vervoerder is verplicht ten vervoer ontvangen zaken ter bestemming af te leveren en wel in de staat waarin hij hen heeft ontvangen.

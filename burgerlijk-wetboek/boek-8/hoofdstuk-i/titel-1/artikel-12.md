@@ -1,0 +1,3 @@
+# Artikel 12
+
+In dit boek leidt strijd met een dwingende wetsbepaling tot ambtshalve toe te passen nietigheid van de rechtshandeling.
