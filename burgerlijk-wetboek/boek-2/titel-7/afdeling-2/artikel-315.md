@@ -1,0 +1,5 @@
+# Artikel 315
+
+**1.** Het bestuur van elke te fuseren rechtspersoon is verplicht de algemene vergadering in te lichten over na het voorstel tot fusie gebleken belangrijke wijzigingen in de omstandigheden die de mededelingen in het voorstel tot fusie of in de toelichting hebben beïnvloed.
+
+**2.** Voor een stichting geldt deze verplichting jegens degenen die blijkens de statuten de fusie moeten goedkeuren.
