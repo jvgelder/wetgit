@@ -1,0 +1,3 @@
+# Artikel 4:3a
+
+Het bestuursorgaan bevestigt de ontvangst van een elektronisch ingediende aanvraag.
