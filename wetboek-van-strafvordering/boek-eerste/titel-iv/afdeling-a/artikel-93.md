@@ -1,0 +1,5 @@
+# Artikel 93
+
+**1.** Voor het bedrag der schadevergoeding wordt door den voorzitter van het college een bevelschrift van tenuitvoerlegging afgegeven.
+
+**2.** Uitbetaling geschiedt door de griffier.
