@@ -5,7 +5,7 @@
 **2.** Een zaak kan in hoger beroep door een enkelvoudige kamer worden behandeld, indien:
 
 - a. de zaak naar het aanvankelijk oordeel van het openbaar ministerie van eenvoudige aard is en de verdachte ter zake van hetgeen in eerste aanleg te zijnen laste is bewezen verklaard, een straf of maatregel is opgelegd, en tevens
-- b. de zaak in eerste aanleg door de kantonrechter is behandeld, dan wel in eerste aanleg door de politierechter is behandeld en zij betreft een overtreding als bedoeld in artikel 8 of 163, tweede, zesde, achtste of negende lid, van de Wegenverkeerswet 1994.
+- b. de zaak in eerste aanleg door de kantonrechter of de politierechter is behandeld, en daarbij niet een gevangenisstraf van meer dan zes maanden is opgelegd.
 
 **3.** Indien de zaak naar het oordeel van de enkelvoudige kamer ongeschikt is voor behandeling en beslissing door de enkelvoudige kamer, verwijst zij deze naar de meervoudige kamer.
 

@@ -12,7 +12,7 @@
 - a. de arrondissementsrechtbank, indien deze bevoegd is tot kennisneming in eerste aanleg van het feit,
 - b. de kantonrechter, indien deze bevoegd is tot kennisneming van dat feit en van feiten, terzake waarvan de veroordeling, waarop de vordering betrekking heeft, is uitgesproken.
 
-De vordering wordt in dat geval ingediend door het openbaar ministerie belast met de vervolging van het feit en kan slechts bij gelegenheid van een veroordeling terzake worden toegewezen. Strekt de vordering tot de tenuitvoerlegging van gevangenisstraf van meer dan zes maanden, dan wordt zij niet door een enkelvoudige kamer van de rechtbank behandeld.
+De vordering wordt in dat geval ingediend door het openbaar ministerie belast met de vervolging van het feit en kan slechts bij gelegenheid van een veroordeling terzake worden toegewezen. Strekt de vordering tot de tenuitvoerlegging van gevangenisstraf van meer dan een jaar, dan wordt zij niet door een enkelvoudige kamer van de rechtbank behandeld.
 
 **4.** Wanneer overeenkomstig artikel 14*c*, tweede lid, onder 3°, een waarborgsom is gestort kan de rechter voorts een beslissing nemen, krachtens welke die som geheel of ten dele aan de Staat vervalt.
 
