@@ -1,0 +1,3 @@
+# Artikel 1008
+
+De belastingen welke, onder welke benaming ook, op legaten ten behoeve van den staat gelegd zijn, komen ten laste van den legataris, ten zij de erflater het tegendeel hebbe bevolen.

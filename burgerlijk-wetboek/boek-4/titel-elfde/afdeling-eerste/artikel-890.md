@@ -1,0 +1,3 @@
+# Artikel 890
+
+Er bestaat geene plaatsvervulling ten opzigte van naastbestaanden in de opgaande linie. De naaste in ieder der beide linien sluit ten allen tijde dengenen uit, die in eenen verderen graad is.

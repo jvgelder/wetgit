@@ -1,0 +1,3 @@
+# Artikel 985
+
+Een uiterste wil bij openbare akte moet ten overstaan van eenen notaris, en in tegenwoordigheid van twee getuigen, worden verleden.

@@ -1,0 +1,3 @@
+# Artikel 1069
+
+De uitvoerders van uiterste wilsbeschikkingen, mitsgaders de bewindvoerders, bij artikel 1066 vermeld, kunnen om dezelfde redenen als de voogden worden afgezet.

@@ -1,0 +1,3 @@
+# Artikel 1098
+
+Hij, die voor zijn erfdeel eene erfenis heeft aanvaard, vermag het aandeel niet te verwerpen, hetwelk hem door regt van aanwas is opgekomen, behalve in het geval bij artikel 1100 voorzien.

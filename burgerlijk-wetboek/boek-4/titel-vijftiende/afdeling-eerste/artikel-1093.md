@@ -1,0 +1,3 @@
+# Artikel 1093
+
+Het aanvaarden eener erfenis heeft eene terugwerkende kracht tot op den dag waarop dezelve is opengevallen.

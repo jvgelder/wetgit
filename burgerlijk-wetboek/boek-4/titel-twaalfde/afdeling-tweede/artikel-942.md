@@ -1,0 +1,3 @@
+# Artikel 942
+
+Tot het maken of herroepen van eenen uitersten wil moet men zijne verstandelijke vermogens bezitten.

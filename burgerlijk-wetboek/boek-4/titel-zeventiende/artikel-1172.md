@@ -1,0 +1,3 @@
+# Artikel 1172
+
+Wanneer, bij het openvallen eener nalatenschap, zich niemand opdoet die daarop aanspraak maakt, of wanneer de bekende erfgenamen dezelve verwerpen, wordt de nalatenschap als onbeheerd beschouwd.

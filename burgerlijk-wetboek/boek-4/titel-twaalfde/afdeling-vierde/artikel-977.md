@@ -1,0 +1,3 @@
+# Artikel 977
+
+Geen uiterste wil kan bij dezelfde akte door twee of meer personen gemaakt worden, het zij ten voordeele van eenen derde, het zij onder den titel van eene wederkeerige of onderlinge beschikking.

@@ -1,0 +1,3 @@
+# Artikel 1084
+
+Indien er eenig verzet plaats heeft, kunnen de schuldeischers niet worden voldaan, dan ten gevolge eener rangschikking, door den regter te regelen.

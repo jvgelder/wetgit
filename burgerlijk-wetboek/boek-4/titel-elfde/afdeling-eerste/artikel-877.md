@@ -1,0 +1,3 @@
+# Artikel 877
+
+Erfopvolging heeft alleen door den dood plaats.
