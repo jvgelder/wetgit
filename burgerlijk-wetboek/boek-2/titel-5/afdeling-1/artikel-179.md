@@ -4,4 +4,4 @@
 
 **2.** De verklaring mag alleen worden geweigerd op grond dat er, gelet op de voornemens of de antecedenten van de personen die het beleid van de vennootschap zullen bepalen of mede bepalen, gevaar bestaat dat de vennootschap zal worden gebruikt voor ongeoorloofde doeleinden of dat haar werkzaamheid zal leiden tot benadeling van haar schuldeisers.
 
-**3.** Ten behoeve van de uitoefening van het toezicht, bedoeld in lid 2, verstrekt het Uitvoeringsinstituut werknemersverzekeringen desgevraagd aan Onze Minister van Justitie de inlichtingen die deze behoeft. Het Uitvoeringsinstituut werknemersverzekeringen verstrekt hem desgevraagd inzage of uittreksel van de gegevens waarover het beschikt.
+**3.** Ten behoeve van de uitoefening van het toezicht, bedoeld in lid 2, verstrekken het Uitvoeringsinstituut werknemersverzekeringen en de rijksbelastingdienst op zijn verzoek aan Onze Minister de inlichtingen die deze behoeft. Het instituut en de rijksbelastingdienst verlenen Onze Minister op verzoek kosteloos inzage van gegevens waarover zij beschikken of verstrekken kosteloos uittreksels daaruit.
