@@ -1,6 +1,6 @@
 # Artikel 84
 
-**1.** Onder ambtenaren worden begrepen alle personen verkozen bij krachtens wettelijk voorschrift uitgeschreven verkiezingen.
+**1.** Onder ambtenaren worden begrepen leden van algemeen vertegenwoordigende organen.
 
 **2.** Onder ambtenaren en onder rechters worden begrepen scheidsrechters; onder rechters zij die administratieve rechtsmacht oefenen.
 
