@@ -1,0 +1,3 @@
+# Artikel 88
+
+De wet regelt de bekendmaking en de inwerkingtreding van de wetten. Zij treden niet in werking voordat zij zijn bekendgemaakt.

@@ -1,0 +1,3 @@
+# Artikel 47
+
+Alle wetten en koninklijke besluiten worden door de Koning en door een of meer ministers of staatssecretarissen ondertekend.

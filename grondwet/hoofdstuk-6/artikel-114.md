@@ -1,0 +1,3 @@
+# Artikel 114
+
+De doodstraf kan niet worden opgelegd.

@@ -1,0 +1,3 @@
+# Artikel 76
+
+De Algemene Rekenkamer is belast met het onderzoek van de ontvangsten en uitgaven van het Rijk.

@@ -1,0 +1,3 @@
+# Artikel 5
+
+Ieder heeft het recht verzoeken schriftelijk bij het bevoegd gezag in te dienen.

@@ -1,0 +1,3 @@
+# Artikel 33
+
+De Koning oefent het koninklijk gezag eerst uit, nadat hij de leeftijd van achttien jaar heeft bereikt.

@@ -1,0 +1,3 @@
+# Artikel 11
+
+Ieder heeft, behoudens bij of krachtens de wet te stellen beperkingen, recht op onaantastbaarheid van zijn lichaam.

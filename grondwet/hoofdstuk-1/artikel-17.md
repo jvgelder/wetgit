@@ -1,0 +1,3 @@
+# Artikel 17
+
+Niemand kan tegen zijn wil worden afgehouden van de rechter die de wet hem toekent.

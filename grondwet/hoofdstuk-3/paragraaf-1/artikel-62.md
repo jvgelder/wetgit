@@ -1,0 +1,3 @@
+# Artikel 62
+
+De voorzitter van de Eerste Kamer heeft de leiding van de verenigde vergadering.

@@ -1,0 +1,3 @@
+# Artikel 72
+
+De kamers stellen elk afzonderlijk en in verenigde vergadering een reglement van orde vast.

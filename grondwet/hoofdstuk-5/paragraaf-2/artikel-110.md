@@ -1,0 +1,3 @@
+# Artikel 110
+
+De overheid betracht bij de uitvoering van haar taak openbaarheid volgens regels bij de wet te stellen.

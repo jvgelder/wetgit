@@ -1,0 +1,3 @@
+# Artikel 39
+
+De wet regelt, wie lid is van het koninklijk huis.

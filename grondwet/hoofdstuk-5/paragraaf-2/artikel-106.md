@@ -1,0 +1,3 @@
+# Artikel 106
+
+De wet regelt het geldstelsel.
