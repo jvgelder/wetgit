@@ -7,6 +7,6 @@
 
 **2.** In andere gevallen dan de in het eerste lid genoemde kan de verdachte verzet doen uiterlijk veertien dagen nadat zich een omstandigheid heeft voorgedaan, waaruit voortvloeit dat het vonnis de verdachte bekend is.
 
-**3.** Verzet kan niet worden gedaan tegen een vonnis waartegen de verdachte hoger beroep kan instellen. Hoger beroep ingesteld door het openbaar ministerie schorst de rechtsgevolgen van verzet; indien op het beroep een beslissing wordt gegeven over een of meer van de vragen bedoeld in de artikelen 351 of 352, vervalt het gedane verzet en de bevoegdheid om het rechtsmiddel aan te wenden.
+**3.** Verzet kan niet worden gedaan tegen een vonnis waartegen de verdachte hoger beroep kan instellen.
 
 **4.** Indien het onderzoek op de terechtzitting voor onbepaalde tijd is geschorst en de oproeping voor de nadere terechtzitting niet in persoon is betekend, dan is de termijn bedoeld in het tweede lid van toepassing, tenzij zich een omstandigheid heeft voorgedaan waaruit voortvloeit dat de dag van de nadere terechtzitting de verdachte tevoren bekend was; in dit laatste geval geldt de termijn bedoeld in de aanhef van het eerste lid.

@@ -4,8 +4,8 @@
 
 **2.** De enkelvoudige kamer verwijst een zaak naar de meervoudige kamer:
 
-- a. wanneer de raadsman van de verdachte te kennen heeft gegeven het beroep in cassatie mondeling te willen toelichten dan wel het door het openbaar ministerie ingestelde beroep in cassatie mondeling te willen tegenspreken, en niet wordt volstaan met het overleggen van een schriftelijke toelichting;
-- b. wanneer de advocaat van de benadeelde partij te kennen heeft gegeven de hoogte en grondslag van de vordering van de benadeelde partij mondeling te willen toelichten, en niet wordt volstaan met het overleggen van een schriftelijke toelichting te dier aanzien;
+- a. wanneer de raadsman van de verdachte te kennen heeft gegeven de middelen van cassatie mondeling te willen toelichten dan wel het door het openbaar ministerie ingestelde beroep in cassatie mondeling te willen tegenspreken, en niet wordt volstaan met het overleggen van een schriftelijke toelichting;
+- b. wanneer de advocaat van de benadeelde partij te kennen heeft gegeven de middelen van de benadeelde partij mondeling te willen toelichten, en niet wordt volstaan met het overleggen van een schriftelijke toelichting;
 - c. wanneer zij de dag voor de uitspraak bepaalt;
 - d. wanneer zij verwijzing wenselijk acht.
 

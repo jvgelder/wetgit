@@ -6,8 +6,7 @@
 
 De Hoge Raad kan na vernietiging van de bestreden uitspraak de zaak – teneinde met inachtneming van de uitspraak van de Hoge Raad opnieuw, dan wel verder te worden berecht en afgedaan – terugwijzen naar de rechter die haar heeft gewezen, dan wel verwijzen:
 
-- a. wanneer de vernietigde uitspraak was gedaan door een kantongerecht, naar de rechtbank tot welker arrondissement het behoort;
-- b. wanneer de vernietigde uitspraak was gedaan door een rechtbank, naar het gerechtshof van het ressort;
-- c. wanneer de vernietigde uitspraak was gedaan door een gerechtshof, naar een ander gerechtshof.
+- a. wanneer de vernietigde uitspraak was gedaan door een rechtbank, naar het gerechtshof van het ressort;
+- b. wanneer de vernietigde uitspraak was gedaan door een gerechtshof, naar een ander gerechtshof.
 
-**3.** In geval van verwijzing dan wel terugwijzing vindt in het nieuwe rechtsgeding artikel 322, tweede lid, zo ten aanzien van getuigen als van deskundigen, tijdens het vorige rechtsgeding in dezelfde zaak gehoord, overeenkomstige toepassing.
+**3.** In geval van verwijzing dan wel terugwijzing vindt in het nieuwe rechtsgeding artikel 322, zo ten aanzien van getuigen als van deskundigen, tijdens het vorige rechtsgeding in dezelfde zaak gehoord, overeenkomstige toepassing.
