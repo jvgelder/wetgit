@@ -1,6 +1,6 @@
 # Artikel 436
 
-**1.** De bewindvoerder is verplicht zo spoedig mogelijk een beschrijving van de aan het bewind onderworpen goederen op te maken en een afschrift daarvan in te leveren ter griffie van het ingevolge artikel 266 van het Wetboek van Burgerlijke Rechtsvordering bevoegde kantongerecht.
+**1.** De bewindvoerder is verplicht zo spoedig mogelijk een beschrijving van de aan het bewind onderworpen goederen op te maken en een afschrift daarvan in te leveren ter griffie van de ingevolge artikel 266 van het Wetboek van Burgerlijke Rechtsvordering bevoegde rechtbank.
 
 **2.** De artikelen 363 en 364 van dit boek zijn van overeenkomstige toepassing.
 

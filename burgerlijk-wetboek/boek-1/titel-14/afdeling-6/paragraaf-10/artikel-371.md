@@ -1,0 +1,3 @@
+# Artikel 371
+
+De voogd is verplicht ter griffie van de rechtbank kennis te geven van elke verandering in zijn woonplaats.

@@ -8,4 +8,4 @@
 
 **4.** Van de inhoud en van het uitreiken van de oproeping dan wel van het aanbieden en weigeren van de oproeping en de reden van weigering maakt de opsporingsambtenaar in zijn proces-verbaal melding.
 
-**5.** In geval van aanhouding van de verdachte overeenkomstig artikel 53, kan hem onverwijld een oproeping worden uitgereikt teneinde nog op diezelfde dag ter terechtzitting van het kantongerecht te verschijnen. De verdachte wordt eerst voor het bevoegde openbaar ministerie en vervolgens voor het kantongerecht geleid. Artikelen 386, tweede en derde lid, en 398, onder 2°, blijven in dit geval buiten toepassing.
+**5.** In geval van aanhouding van de verdachte overeenkomstig artikel 53, kan hem onverwijld een oproeping worden uitgereikt teneinde nog op diezelfde dag ter terechtzitting van de kantonrechter te verschijnen. De verdachte wordt eerst voor het bevoegde openbaar ministerie en vervolgens voor de kantonrechter geleid. Artikelen 386, tweede en derde lid, en 398, onder 2°, blijven in dit geval buiten toepassing.

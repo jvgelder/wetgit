@@ -1,6 +1,6 @@
 # Artikel 410
 
-**1.** Voor zover de rechtbank niet anders bepaalt, vinden op het bewind van de bewindvoerder de artikelen 338, 340, 342-357, 358 lid 1 en 359-363 van dit boek overeenkomstige toepassing, met dien verstande dat de bewindvoerder verplicht is jaarlijks ter griffie van het kantongerecht ter plaatse waar de rechtbank is gevestigd, een rekening in te dienen van zijn bewind.
+**1.** Voor zover de rechtbank niet anders bepaalt, vinden op het bewind van de bewindvoerder de artikelen 338, 340, 342-357, 358 lid 1 en 359-363 van dit boek overeenkomstige toepassing, met dien verstande dat de bewindvoerder verplicht is jaarlijks bij de griffie van de rechtbank, een rekening in te dienen van zijn bewind.
 
 **2.** De bewindvoerder komt als beloning toe vijf ten honderd van de netto-opbrengst der door hem beheerde goederen, tenzij de kantonrechter daarvoor om bijzondere redenen een ander bedrag vaststelt.
 

@@ -1,6 +1,6 @@
 # Artikel 9
 
-**1.** De officier van justitie bij het arrondissementsparket is belast met de vervolging van strafbare feiten waarvan de rechtbank in het arrondissement of de kantongerechten binnen het arrondissement kennisnemen.
+**1.** De officier van justitie bij het arrondissementsparket is belast met de vervolging van strafbare feiten waarvan de rechtbank in het arrondissement kennisneemt.
 
 **2.** De officier van justitie bij het landelijk parket is belast met de vervolging van de strafbare feiten ten aanzien waarvan dat bij algemene maatregel van bestuur is bepaald.
 

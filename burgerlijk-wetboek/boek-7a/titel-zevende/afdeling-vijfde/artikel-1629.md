@@ -6,4 +6,4 @@
 
 **3.** De overeenkomst tot beëindiging van een huurovereenkomst, aangegaan nadat de huur is ingegaan, behoeft geen goedkeuring van de rechter.
 
-**4.** Een verzoek als bedoeld in het tweede lid moet worden ingediend ter griffie van het kanton waarin de bedrijfsruimte is gelegen.
+**4.** Een verzoek als bedoeld in het tweede lid moet worden ingediend ter griffie van de rechtbank van het arrondissement waarin de bedrijfsruimte is gelegen.

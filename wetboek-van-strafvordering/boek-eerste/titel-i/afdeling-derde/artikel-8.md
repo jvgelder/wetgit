@@ -1,3 +1,3 @@
 # Artikel 8
 
-Het College van procureurs-generaal waakt voor de richtige vervolging van de strafbare feiten waarvan de kantongerechten, de rechtbanken en de gerechtshoven kennisnemen. Het geeft daartoe de nodige bevelen aan de hoofden van de parketten.
+Het College van procureurs-generaal waakt voor de richtige vervolging van de strafbare feiten waarvan, de rechtbanken en de gerechtshoven kennisnemen. Het geeft daartoe de nodige bevelen aan de hoofden van de parketten.
