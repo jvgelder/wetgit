@@ -46,7 +46,6 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
     - [Paragraaf 1 Algemene regels voor verrekenbedingen](titel-8/afdeling-2/paragraaf-1/)
     - [Paragraaf 2 Periodieke verrekenbedingen](titel-8/afdeling-2/paragraaf-2/)
     - [Paragraaf 3 Finale verrekenbedingen](titel-8/afdeling-2/paragraaf-3/)
-  - [Afdeling 3 Giften bij huwelijkse voorwaarden](titel-8/afdeling-3/)
 - [Titel 9 Ontbinding van het huwelijk](titel-9/)
   - [Afdeling 1 Ontbinding van het huwelijk in het algemeen](titel-9/afdeling-1/)
   - [Afdeling 2 Echtscheiding](titel-9/afdeling-2/)

@@ -1,6 +1,6 @@
 # Artikel 94
 
-**1.** De gemeenschap omvat, wat haar baten betreft, alle tegenwoordige en toekomstige goederen der echtgenoten, met uitzondering van goederen ten aanzien waarvan bij uiterste wilsbeschikking van de erflater of bij de gift is bepaald dat zij buiten de gemeenschap vallen.
+**1.** De gemeenschap omvat, wat haar baten betreft, alle tegenwoordige en toekomstige goederen der echtgenoten, met uitzondering van goederen ten aanzien waarvan bij uiterste wilsbeschikking van de erflater of bij de gift is bepaald dat zij buiten de gemeenschap vallen, en met uitzondering van het vruchtgebruik, bedoeld in afdeling 2 van titel 3 van Boek 4.
 
 **2.** Zij omvat, wat haar lasten betreft, alle schulden van ieder der echtgenoten.
 

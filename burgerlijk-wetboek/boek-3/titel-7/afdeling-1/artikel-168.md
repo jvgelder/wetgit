@@ -8,4 +8,4 @@
 
 **4.** Een regeling is ook bindend voor de rechtverkrijgenden van een deelgenoot.
 
-**5.** Op een overeenkomstig lid 2 ingesteld bewind zijn, voor zover de kantonrechter niet anders heeft bepaald, de artikelen 433 lid 1, 435, 436 leden 1-3, 437, 438 lid 1, 439, 441 lid 1, eerste zin, en 442-448 van Boek 1 van toepassing. Het kan door een gezamenlijk besluit van de deelgenoten of op verzoek van een hunner door de kantonrechter worden opgeheven.
+**5.** Op een overeenkomstig lid 2 ingesteld bewind zijn, voor zover de kantonrechter niet anders heeft bepaald, de artikelen 154, 157 tot en met 166, 168, 172, 173 en 174 van Boek 4, van overeenkomstige toepassing, met dien verstande dat de kantonrechter de in artikel 159 van Boek 4 bedoelde beloning ook op grond van bijzondere omstandigheden anders kan regelen, alsmede dat hij de in artikel 160 van Boek 4 bedoelde zekerheidstelling te allen tijde kan bevelen. Het kan door een gezamenlijk besluit van de deelgenoten of op verzoek van een hunner door de kantonrechter worden opgeheven.

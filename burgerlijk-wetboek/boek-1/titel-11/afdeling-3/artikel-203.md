@@ -3,6 +3,6 @@
 **1.** Erkenning kan geschieden:
 
 - a. bij een akte van erkenning, opgemaakt door een ambtenaar van de burgerlijke stand;
-- b. bij elke notariële akte.
+- b. bij notariële akte.
 
 **2.** De erkenning heeft gevolg vanaf het tijdstip waarop zij is gedaan.
