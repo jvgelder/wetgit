@@ -4,8 +4,10 @@
 
 **2.** Bij erfpacht rust de aansprakelijkheid op de bezitter van het erfpachtsrecht. Bij openbare wegen rust zij op het overheidslichaam dat moet zorgen dat de weg in goede staat verkeert, bij leidingen op de leidingbeheerder, behalve voor zover de leiding zich bevindt in een gebouw of werk en strekt tot toevoer of afvoer ten behoeve van dat gebouw of werk.
 
-**3.** Onder opstal in dit artikel worden verstaan gebouwen en werken, die duurzaam met de grond zijn verenigd, hetzij rechtstreeks, hetzij door vereniging met andere gebouwen of werken.
+**3.** Bij ondergrondse werken rust de aansprakelijkheid op degene die op het moment van het bekend worden van de schade het werk in de uitoefening van zijn bedrijf gebruikt. Indien na het bekend worden van de schade een ander gebruiker wordt, blijft de aansprakelijkheid rusten op degene die ten tijde van dit bekend worden gebruiker was. Indien de schade is bekend geworden na beëindiging van het gebruik van het ondergrondse werk, rust de aansprakelijkheid op degene die de laatste gebruiker was.
 
-**4.** Degene die in de openbare registers als eigenaar van de opstal of van de grond staat ingeschreven, wordt vermoed de bezitter van de opstal te zijn.
+**4.** Onder opstal in dit artikel worden verstaan gebouwen en werken, die duurzaam met de grond zijn verenigd, hetzij rechtstreeks, hetzij door vereniging met andere gebouwen of werken.
 
-**5.** Voor de toepassing van dit artikel wordt onder openbare weg mede begrepen het weglichaam, alsmede de weguitrusting.
+**5.** Degene die in de openbare registers als eigenaar van de opstal of van de grond staat ingeschreven, wordt vermoed de bezitter van de opstal te zijn.
+
+**6.** Voor de toepassing van dit artikel wordt onder openbare weg mede begrepen het weglichaam, alsmede de weguitrusting.
