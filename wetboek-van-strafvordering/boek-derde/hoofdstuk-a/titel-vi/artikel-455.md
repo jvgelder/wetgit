@@ -1,0 +1,5 @@
+# Artikel 455
+
+**1.** Van de intrekking, door het openbaar ministerie gedaan, geschiedt onverwijld schriftelijke mededeling aan de verdachte.
+
+**2.** Indien aan de benadeelde partij overeenkomstig artikel 401, 413 of 435 kennisgeving is gedaan, wordt haar van elke intrekking van het verzet of beroep kennis gegeven vanwege het openbaar ministerie bij het gerecht dat het vonnis of arrest heeft gewezen.

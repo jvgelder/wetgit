@@ -6,4 +6,4 @@
 
 **3.** Indien de bewaarder, buiten de gevallen in het tweede lid bedoeld, niet in staat is aan de last tot teruggave te voldoen, houdt de bewaarder het voorwerp ter beschikking van de rechthebbende totdat hem in gevolge artikel 118, derde lid, de bevoegdheid toekomt de bewaring te beëindigen. In het geval als bedoeld in artikel 353, tweede lid, onder b of c houdt de bewaarder, indien hem evenbedoelde bevoegdheid zou toekomen, het voorwerp niettemin ter beschikking van de rechthebbende gedurende tenminste drie maanden nadat de einduitspraak onherroepelijk is geworden.
 
-**4.** De bewaarder geeft het voorwerp niet terug zolang er een beslag op rust, door een derde gelegd ingevolge Boek III, titel 4, vierde afdeling, van het Wetboek van Burgerlijke Rechtsvordering, tenzij degene door wie de last tot teruggave is gegeven uitdrukkelijk anders bepaalt.
+**4.** De bewaarder geeft het voorwerp niet terug zolang er een beslag op rust, door een derde gelegd ingevolge Boek II, titels 2, 3 en 4, en Boek III, titel 4, van het Wetboek van Burgerlijke Rechtsvordering, tenzij degene door wie de last tot teruggave is gegeven uitdrukkelijk anders bepaalt.

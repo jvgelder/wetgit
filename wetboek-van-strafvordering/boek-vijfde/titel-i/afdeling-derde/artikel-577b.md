@@ -1,6 +1,6 @@
 # Artikel 577b
 
-**1.** Indien de maatregel bedoeld in artikel 36*e* van het Wetboek van Strafrecht is opgelegd, vinden de artikelen 561, tweede en derde lid, 572, 573 tot en met 576 overeenkomstige toepassing.
+**1.** Indien de maatregel bedoeld in artikel 36*e* van het Wetboek van Strafrecht is opgelegd, vinden de artikelen 561, tweede en derde lid, en 572 tot en met 576 overeenkomstige toepassing.
 
 **2.** Op vordering van het openbaar ministerie dat met de tenuitvoerlegging is belast, of op schriftelijk verzoek van de veroordeelde of van een benadeelde derde, kan de rechter die de in het vorige lid genoemde maatregel heeft opgelegd, het daarin vastgestelde bedrag en de bevolen vervangende hechtenis verminderen of kwijtschelden. Is het bedrag reeds betaald of verhaald, dan kan de rechter bevelen dat het geheel of gedeeltelijk zal worden teruggegeven of aan een door hem aangewezen derde uitgekeerd. Het bevel laat ieders recht op het teruggegeven of uitgekeerde bedrag onverlet.
 

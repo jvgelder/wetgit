@@ -1,0 +1,3 @@
+# Artikel 184
+
+Indien de rechter-commissaris oordeelt, dat tot het gerechtelijk vooronderzoek geen grond bestaat, verklaart hij dit bij een met redenen omklede beschikking.

@@ -5,4 +5,4 @@
 - a. wanneer zijn bewaring of gevangenneming is bevolen, dan wel, indien de verdachte niet in verzekering was gesteld, wanneer zijn bewaring of gevangenneming is gevorderd, op ambtshalve last van de voorzitter van de rechtbank;
 - b. wanneer hoger beroep is ingesteld tegen het eindvonnis in eerste aanleg en het een zaak betreft waarin zijn voorlopige hechtenis is bevolen, op ambtshalve last van de voorzitter van het gerechtshof.
 
-**2.** Het openbaar ministerie geeft aan de voorzitter van de rechtbank, dan wel van het gerechtshof, onverwijld schriftelijk kennis van de lastgeving ingevolge het eerste lid.
+**2.** Het openbaar ministerie geeft aan de voorzitter van de rechtbank, dan wel van het gerechtshof, onverwijld schriftelijk kennis dat een last op grond van het eerste lid noodzakelijk is.

@@ -2,9 +2,9 @@
 
 **1.** Voor zover een voor inwilliging vatbaar en op een verdrag gegrond verzoek van een buitenlandse autoriteit daartoe strekt, kunnen de in de artikelen 126l, 126m, 126s en 126t omschreven bevoegdheden worden uitgeoefend.
 
-**2.** Andere bevoegdheden, omschreven in de titels IVa, V, Va en Vc van het Eerste Boek, kunnen worden uitgeoefend indien een voor inwilliging vatbaar rechtshulpverzoek daartoe strekt.
+**2.** Andere bevoegdheden, omschreven in de titels IVa, V, Va en Vc van het Eerste Boek, kunnen worden uitgeoefend, en aan artikel 126ff kan toepassing worden gegeven, indien een voor inwilliging vatbaar rechtshulpverzoek daartoe strekt.
 
-**3.** Tenzij het toepasselijke verdrag anders bepaalt kan, ter voldoening aan een verzoek om rechtshulp, geen gebruik van de in de titels IVa, V, Va en Vc omschreven bevoegdheden worden gemaakt anders dan overeenkomstig de voorgaande leden.
+**3.** Tenzij het toepasselijke verdrag anders bepaalt kan, ter voldoening aan een verzoek om rechtshulp, geen gebruik van de in de titels IVa, V, Va en Vc omschreven bevoegdheden worden gemaakt, en aan artikel 126ff geen toepassing kan worden gegeven, anders dan overeenkomstig de voorgaande leden.
 
 **4.** Processen-verbaal en andere voorwerpen, verkregen door toepassing van een in de artikelen 126l, 126m, 126s en 126t omschreven bevoegdheid, kunnen door de officier van justitie worden afgegeven aan de buitenlandse autoriteiten voor zover de rechtbank, met inachtneming van het toepasselijke verdrag, daartoe verlof verleent.
 
