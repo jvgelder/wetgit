@@ -1,0 +1,3 @@
+# Artikel 335
+
+Hij die van de voogdij over een bepaalde minderjarige is ontzet, kan niet wederom tot voogd over die minderjarige worden benoemd.

@@ -4,4 +4,4 @@
 
 **2.** Zij kunnen niet bepalen dat een hunner tot een groter aandeel in de schulden zal zijn gehouden, dan zijn aandeel in de goederen der gemeenschap beloopt.
 
-**3.** Zij kunnen niet afwijken van de rechten die uit de ouderlijke macht voortspruiten, noch van de rechten die de wet aan een langstlevende echtgenoot toekent.
+**3.** Zij kunnen niet afwijken van de rechten die uit het ouderlijk gezag voortspruiten, noch van de rechten die de wet aan een langstlevende echtgenoot toekent.

@@ -1,0 +1,3 @@
+# Artikel 244
+
+Bij de kantongerechten berusten openbare registers, waarin aantekening gehouden wordt van rechtsfeiten die op het over minderjarigen uitgeoefende gezag betrekking hebben. Bij algemene maatregel van bestuur wordt bepaald welke rechtsfeiten aangetekend worden, en op welke wijze deze aantekening geschiedt.
