@@ -1,0 +1,3 @@
+# Artikel 324
+
+Deze afdeling is van toepassing, indien een naamloze of besloten vennootschap fuseert.
