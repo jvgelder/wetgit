@@ -4,4 +4,4 @@
 
 **2.** Bevoegd tot het geven van een last tot toevoeging overeenkomstig het voorgaande lid is de voorzitter van de rechtbank, dan wel van het gerechtshof, waarvoor de zaak moet dienen.
 
-**3.** Voor zover de wet niet op andere wijze in de toevoeging voorziet, kan het bureau rechtsbijstandvoorziening, overeenkomstig het bepaalde in artikel 44 van de Wet op de rechtsbijstand, aan de verdachte op diens verzoek een raadsman toevoegen.
+**3.** Voor zover de wet niet op andere wijze in de toevoeging voorziet, kan de raad voor rechtsbijstand, overeenkomstig het bepaalde in artikel 44 van de Wet op de rechtsbijstand, aan de verdachte op diens verzoek een raadsman toevoegen.
