@@ -1,0 +1,3 @@
+# Artikel 71
+
+De waarde van al hetgeen een legitimaris krachtens erfrecht verkrijgt, komt in mindering van zijn legitieme portie.

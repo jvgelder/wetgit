@@ -1,0 +1,3 @@
+# Artikel 129
+
+Bij uiterste wilsbeschikking kan een voorwaarde als bedoeld in artikel 82 worden verbonden aan een handeling als bedoeld in artikel 126.

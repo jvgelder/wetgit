@@ -1,3 +1,0 @@
-# Artikel 1151
-
-Een legataris is niet voor de schulden en lasten der nalatenschap verbonden.

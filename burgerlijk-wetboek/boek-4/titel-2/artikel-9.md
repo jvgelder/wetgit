@@ -1,0 +1,3 @@
+# Artikel 9
+
+Ten einde als erfgenaam bij versterf te kunnen optreden, moet men bestaan op het ogenblik dat de nalatenschap openvalt.

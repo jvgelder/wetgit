@@ -1,0 +1,3 @@
+# Artikel 116
+
+Bij uiterste wilsbeschikking ingestelde erfgenamen hebben gelijke rechten en verplichtingen als erfgenamen bij versterf.
