@@ -1,0 +1,3 @@
+# Artikel 10:2
+
+Een door de gemandateerde binnen de grenzen van zijn bevoegdheid genomen besluit geldt als een besluit van de mandaatgever.

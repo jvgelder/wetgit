@@ -1,0 +1,3 @@
+# Artikel 10:25
+
+In deze wet wordt verstaan onder goedkeuring: de voor de inwerkingtreding van een besluit van een bestuursorgaan vereiste toestemming van een ander bestuursorgaan.

@@ -1,0 +1,3 @@
+# Artikel 10:18
+
+Het bestuursorgaan kan het delegatiebesluit te allen tijde intrekken.

@@ -1,0 +1,3 @@
+# Artikel 10:36
+
+Een besluit kan alleen dan gedeeltelijk worden vernietigd, indien gedeeltelijke instandhouding strookt met aard en inhoud van het besluit.

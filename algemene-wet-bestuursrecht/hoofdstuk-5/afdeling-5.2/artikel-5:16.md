@@ -1,0 +1,3 @@
+# Artikel 5:16
+
+Een toezichthouder is bevoegd inlichtingen te vorderen.

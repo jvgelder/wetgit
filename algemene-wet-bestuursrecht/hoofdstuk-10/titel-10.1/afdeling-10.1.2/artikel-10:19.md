@@ -1,0 +1,3 @@
+# Artikel 10:19
+
+Een besluit dat op grond van een gedelegeerde bevoegdheid wordt genomen, vermeldt het delegatiebesluit en de vindplaats daarvan.

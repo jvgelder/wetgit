@@ -1,0 +1,5 @@
+# Artikel 4:27
+
+**1.** Het subsidieplafond wordt bekendgemaakt voor de aanvang van het tijdvak waarvoor het is vastgesteld.
+
+**2.** Indien het subsidieplafond of een verlaging daarvan later wordt bekendgemaakt, heeft deze bekendmaking geen gevolgen voor voordien ingediende aanvragen.

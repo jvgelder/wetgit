@@ -1,0 +1,3 @@
+# Artikel 5:23
+
+Deze afdeling is niet van toepassing indien wordt opgetreden ter onmiddellijke handhaving van de openbare orde.
