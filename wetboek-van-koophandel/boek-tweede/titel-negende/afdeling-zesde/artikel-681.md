@@ -1,6 +1,6 @@
 # Artikel 681
 
-De makelaars in zee-assurantie zijn verpligt:
+De tussenpersoon in zee-assurantiën zijn verpligt:
 
 - 1°. Aan den verzekeraar, of indien meerdere dezelfde verzekering hebben gesloten, aan den eersten hunner, uitdrukkelijk binnen 24 uren na het sluiten derzelve, indien alsdan de polis nog niet is opgemaakt en afgegeven, uit te reiken eene onderteekende nota, houdende vermelding van het verzekerd voorwerp, de som waarvoor is verzekerd, de premie en de voorwaarden;
 - 2°. De voorwaarden, verklaringen en opgaven duidelijk in de polis te vermelden, met inlassching van al hetgeen, bij de wet, als noodzakelijke vereischten eener polis is voorgeschreven;

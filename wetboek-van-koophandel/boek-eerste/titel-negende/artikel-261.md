@@ -1,3 +1,3 @@
 # Artikel 261
 
-Bij nalatigheid, in de gevallen bij de beide voorgaande artikelen bepaald, is de verzekeraar, of de makelaar ten behoeve van den verzekerde, gehouden tot vergoeding van de schade, welke uit dat verzuim zoude kunnen ontstaan.
+Bij nalatigheid, in de gevallen bij de beide voorgaande artikelen bepaald, is de verzekeraar, of de tussenpersoon ten behoeve van den verzekerde, gehouden tot vergoeding van de schade, welke uit dat verzuim zoude kunnen ontstaan.
