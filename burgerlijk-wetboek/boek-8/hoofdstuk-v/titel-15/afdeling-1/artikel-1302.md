@@ -1,0 +1,3 @@
+# Artikel 1302
+
+Er wordt een afzonderlijk openbaar register gehouden voor de teboekstelling van luchtvaartuigen, dat deel uitmaakt van de openbare registers.

@@ -1,0 +1,3 @@
+# Artikel 830
+
+Deze afdeling geldt onder voorbehoud van titel 15.
