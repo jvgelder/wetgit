@@ -1,0 +1,3 @@
+# Artikel 1341
+
+In deze titel wordt, voor zover het betreft vervoer van personen en bagage, onder een luchtvaartuig tevens een luchtkussenvoertuig verstaan.

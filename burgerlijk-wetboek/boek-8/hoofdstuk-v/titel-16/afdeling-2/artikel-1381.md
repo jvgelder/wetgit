@@ -1,0 +1,3 @@
+# Artikel 1381
+
+De kosten van sortering van de zaken, voor zover nodig voor de juiste aflevering, zijn voor rekening van de vervoerder.
