@@ -1,0 +1,3 @@
+# Artikel 1094
+
+De wetsbepalingen omtrent huur, bewaarneming en bruikleen zijn op terbeschikkingstelling van een voertuig met bestuurder, ten einde door middel daarvan zaken te vervoeren, niet van toepassing.
