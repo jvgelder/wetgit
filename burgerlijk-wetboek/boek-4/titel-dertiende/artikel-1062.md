@@ -1,3 +1,0 @@
-# Artikel 1062
-
-De magt van den uitvoerder eens uitersten wil gaat niet tot zijne erfgenamen over.

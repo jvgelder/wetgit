@@ -1,3 +1,0 @@
-# Artikel 1716
-
-Ten einde bekwaam te zijn om bij wege van schenking voordeel te genieten, moet de begiftigde, op het tijdstip waarop de schenking heeft plaats gehad, bestaan.

@@ -1,0 +1,3 @@
+# Artikel 115
+
+Een erfstelling is een uiterste wilsbeschikking, krachtens welke de erflater aan een of meer daarbij aangewezen personen zijn gehele nalatenschap of een aandeel daarin nalaat.

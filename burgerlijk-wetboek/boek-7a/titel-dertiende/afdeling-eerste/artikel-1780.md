@@ -1,5 +1,5 @@
 # Artikel 1780
 
-**1.** De verbindtenissen, welke uit de bruikleening voortspruiten, gaan over tot de erfgenamen van dengenen die ter leen geeft, en van hem die ter leen ontvangt.
+**1.** De verbintenissen, welke uit de bruiklening voortspruiten, gaan over op de erfgenamen van degene die ter leen geeft, onderscheidenlijk zijn echtgenoot of geregistreerde partner in het geval zijn nalatenschap overeenkomstig artikel 13 van Boek 4 wordt verdeeld, en van hem die ter leen ontvangt.
 
 **2.** Maar indien men de uitleening gedaan heeft alleen uit aanmerking van dengenen die ter leen ontvangt, en aan deszelfs persoon in het bijzonder, kunnen deszelfs erfgenamen het verder genot van de geleende zaak niet blijven behouden.

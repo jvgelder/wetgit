@@ -1,5 +1,0 @@
-# Artikel 1721
-
-**1.** Een schenker kan door geen akte van bevestiging de gebreken verhelpen ener schenking die nietig in de vorm is; die schenking moet om geldig te zijn, opnieuw in de wettige vorm worden gebracht.
-
-**2.** De bevestiging, bekrachtiging of vrijwillige nakoming ener schenking, door de erfgenamen of rechtverkrijgenden van de schenker, na diens overlijden gedaan, versteekt dezen van de bevoegdheid om zich op enig gebrek in de vorm te beroepen.

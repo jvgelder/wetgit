@@ -14,8 +14,8 @@
 
 **5.** Komt vast te staan, dat een persoon ten onrechte een beroep op voortzetting van de huurovereenkomst krachtens dit artikel heeft gedaan, dan blijft hij over de tijd gedurende welke hij het genot van de woonruimte heeft gehad jegens de verhuurder aansprakelijk voor de nakoming van de huurovereenkomst die voor hem zou hebben bestaan als hij huurder was geweest. Heeft meer dan één persoon ten onrechte een beroep op voortzetting van de huurovereenkomst gedaan, dan is ieder van hen jegens de verhuurder hoofdelijk aansprakelijk.
 
-**6.** Zijn er geen personen die krachtens dit artikel de huurovereenkomst voortzetten, dan eindigt deze aan het eind van de tweede maand na het overlijden van de huurder. De erfgenamen zijn bevoegd de huurovereenkomst tegen het eind van de eerste maand na het overlijden van de huurder te doen eindigen.
+**6.** Zijn er geen personen die krachtens dit artikel de huurovereenkomst voortzetten, dan eindigt deze aan het eind van de tweede maand na het overlijden van de huurder. De erfgenamen zijn bevoegd de huurovereenkomst tegen het eind van de eerste maand na het overlijden van de huurder te doen eindigen. Wanneer de nalatenschap van de huurder ingevolge artikel 13 van Boek 4 wordt verdeeld, komt de bevoegdheid van de erfgenamen, bedoeld in de vorige zin, toe aan zijn echtgenoot of geregistreerde partner.
 
-**7.** Van dit artikel kan niet ten nadele van de personen aan wie dit artikel recht op voortzetting van de huurovereenkomst toekent en van de erfgenamen bedoeld in het vorige lid worden afgeweken.
+**7.** Van dit artikel kan niet ten nadele van de personen aan wie dit artikel recht op voortzetting van de huurovereenkomst toekent en van de erfgenamen, onderscheidenlijk de echtgenoot of geregistreerde partner, bedoeld in het zesde lid, worden afgeweken.
 
 **8.** Van artikel 1611 kan niet bij overeenkomst worden afgeweken.

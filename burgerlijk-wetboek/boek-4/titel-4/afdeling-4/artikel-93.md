@@ -1,0 +1,3 @@
+# Artikel 93
+
+Een uiterste wil die bij dezelfde akte door twee of meer personen is gemaakt, is nietig.
