@@ -1,0 +1,3 @@
+# Artikel 294
+
+Een opzegging door de verhuurder is nietig indien zij niet de gronden vermeldt die tot de opzegging hebben geleid.
