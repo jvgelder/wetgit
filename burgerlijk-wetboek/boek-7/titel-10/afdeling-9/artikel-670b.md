@@ -2,7 +2,7 @@
 
 **1.** De artikelen 670 en 670a zijn niet van toepassing bij een opzegging gedurende de proeftijd of wegens een dringende reden.
 
-**2.** De leden 1 tot en met 8 van artikel 670 en artikel 670a zijn niet van toepassing indien de werknemer schriftelijk met de opzegging instemt of indien de opzegging geschiedt wegens de beëindiging van de werkzaamheden van de onderneming of van het onderdeel van de onderneming, waarin de werknemer uitsluitend of in hoofdzaak werkzaam is. De opzegging wegens beëindiging van de werkzaamheden kan evenwel niet betreffen de werkneemster die zwangerschaps- of bevallingsverlof geniet als bedoeld in artikel 3:1 van de Wet arbeid en zorg.
+**2.** De leden 1 tot en met 7 en lid 9 van artikel 670 en artikel 670a zijn niet van toepassing indien de werknemer schriftelijk met de opzegging instemt of indien de opzegging geschiedt wegens de beëindiging van de werkzaamheden van de onderneming of van het onderdeel van de onderneming, waarin de werknemer uitsluitend of in hoofdzaak werkzaam is. De opzegging wegens beëindiging van de werkzaamheden kan evenwel niet betreffen de werkneemster die zwangerschaps- of bevallingsverlof geniet als bedoeld in artikel 3:1 van de Wet arbeid en zorg.
 
 **3.** Artikel 670, lid 1, aanhef en onder a, is niet van toepassing, indien de werknemer die in verband met ongeschiktheid ten gevolge van ziekte verhinderd is de bedongen arbeid te verrichten, zonder deugdelijke grond weigert:
 
