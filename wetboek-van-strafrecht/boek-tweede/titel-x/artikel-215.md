@@ -1,3 +1,3 @@
 # Artikel 215
 
-Bij veroordeling wegens een der in de artikelen 208–211 omschreven misdrijven, kan ontzetting van de in artikel 28, eerste lid, onder 1°, 2° en 4°, vermelde rechten worden uitgesproken.
+Bij veroordeling wegens een der in de artikelen 208 tot en met 210 omschreven misdrijven, kan ontzetting van de in artikel 28, eerste lid, onder 1°, 2° en 4°, vermelde rechten worden uitgesproken.
