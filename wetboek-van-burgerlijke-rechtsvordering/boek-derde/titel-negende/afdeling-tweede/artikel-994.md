@@ -1,0 +1,3 @@
+# Artikel 994
+
+De bepalingen van deze titel zijn niet van toepassing op uitspraken van internationale organen.
