@@ -1,0 +1,3 @@
+# Artikel 1:9
+
+Deze titel is van overeenkomstige toepassing op voorstellen van wet.

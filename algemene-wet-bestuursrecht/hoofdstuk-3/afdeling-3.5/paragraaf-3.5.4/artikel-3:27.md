@@ -1,0 +1,3 @@
+# Artikel 3:27
+
+Het bestuursorgaan vermeldt bij de bekendmaking van het besluit zijn overwegingen omtrent de ingebrachte bedenkingen.
