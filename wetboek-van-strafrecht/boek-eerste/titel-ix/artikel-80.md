@@ -1,0 +1,3 @@
+# Artikel 80
+
+Samenspanning bestaat zodra twee of meer personen overeengekomen zijn om het misdrijf te plegen.

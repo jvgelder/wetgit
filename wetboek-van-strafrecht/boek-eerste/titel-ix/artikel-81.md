@@ -1,0 +1,3 @@
+# Artikel 81
+
+Met het plegen van geweld wordt gelijkgesteld het brengen in een staat van bewusteloosheid of onmacht.

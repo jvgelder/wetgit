@@ -1,0 +1,3 @@
+# Artikel 89
+
+Onder inklimming wordt begrepen ondergraving, alsmede het overschrijden van sloten of grachten tot afsluiting dienende.

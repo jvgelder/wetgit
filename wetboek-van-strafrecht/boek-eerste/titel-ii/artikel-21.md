@@ -1,0 +1,3 @@
+# Artikel 21
+
+De duur van de tijdelijke gevangenisstraf en de hechtenis wordt in de rechterlijke uitspraak aangewezen in dagen, weken, maanden en jaren, niet in gedeelten daarvan.
