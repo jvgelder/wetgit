@@ -1,0 +1,3 @@
+# Artikel 170
+
+In elke arrondissementsrechtbank zijn rechters-commissarissen, belast met de behandeling van strafzaken.
