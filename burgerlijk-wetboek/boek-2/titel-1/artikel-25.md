@@ -1,0 +1,3 @@
+# Artikel 25
+
+Van de bepalingen van dit boek kan slechts worden afgeweken, voor zover dat uit de wet blijkt.

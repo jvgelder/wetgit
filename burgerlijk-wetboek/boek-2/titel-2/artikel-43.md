@@ -1,0 +1,13 @@
+# Artikel 43
+
+**1.** Tenzij de statuten anders bepalen, behoeft een besluit tot statutenwijziging ten minste twee derden van de uitgebrachte stemmen.
+
+**2.** Voor zover de bevoegdheid tot wijziging bij de statuten mocht zijn uitgesloten, is wijziging niettemin mogelijk met algemene stemmen in een vergadering, waarin alle leden of afgevaardigden aanwezig of vertegenwoordigd zijn.
+
+**3.** Een bepaling in de statuten, welke de bevoegdheid tot wijziging van een of meer andere bepalingen beperkt, kan slechts worden gewijzigd met inachtneming van gelijke beperking.
+
+**4.** Een bepaling in de statuten, welke de bevoegdheid tot wijziging van een of meer andere bepalingen uitsluit, kan slechts worden gewijzigd met algemene stemmen in een vergadering, waarin alle leden of afgevaardigden aanwezig of vertegenwoordigd zijn.
+
+**5.** Heeft de vereniging volledige rechtsbevoegdheid, dan treedt de wijziging niet in werking dan nadat hiervan een notariële akte is opgemaakt. De bestuurders zijn verplicht een authentiek afschrift van de wijziging en de gewijzigde statuten neder te leggen ten kantore van het in artikel 29 van dit Boek bedoelde register.
+
+**6.** De bestuurders van een vereniging met beperkte rechtsbevoegdheid, waarvan de statuten overeenkomstig artikel 30 lid 3 van dit Boek in afschrift ten kantore van het in artikel 29 van dit Boek bedoelde register zijn nedergelegd, zijn verplicht aldaar tevens een afschrift van de wijziging en van de gewijzigde statuten neder te leggen.

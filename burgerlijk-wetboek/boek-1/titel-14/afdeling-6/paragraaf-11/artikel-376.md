@@ -1,0 +1,3 @@
+# Artikel 376
+
+Wat de minderjarige aan de voogd schuldig blijft, draagt geen rente, zolang hij niet - na het sluiten der rekening - met de voldoening van het verschuldigde in verzuim is.

@@ -1,0 +1,5 @@
+# Artikel 132
+
+**1.** Het deelgenootschap verplicht de echtgenoten de vermeerdering van beider vermogen, die gedurende het deelgenootschap heeft plaatsgevonden, te delen.
+
+**2.** Het deelgenootschap schept geen gemeenschappelijke recht op goederen en geen gemeenschappelijke aansprakelijkheid voor schulden.
