@@ -1,0 +1,3 @@
+# Artikel 73
+
+De schorsing van de strafvervolging ter zake van een prejudicieel geschil schorst de verjaring.

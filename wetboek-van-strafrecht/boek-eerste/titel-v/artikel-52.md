@@ -1,0 +1,3 @@
+# Artikel 52
+
+Medeplichtigheid aan overtreding is niet strafbaar.

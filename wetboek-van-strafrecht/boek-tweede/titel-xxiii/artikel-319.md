@@ -1,0 +1,3 @@
+# Artikel 319
+
+De bepaling van artikel 316 is op de in deze titel omschreven misdrijven van toepassing.

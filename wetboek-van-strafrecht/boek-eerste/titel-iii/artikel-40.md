@@ -1,0 +1,3 @@
+# Artikel 40
+
+Niet strafbaar is hij die een feit begaat waartoe hij door overmacht is gedrongen.

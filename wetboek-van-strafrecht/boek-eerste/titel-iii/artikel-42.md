@@ -1,0 +1,3 @@
+# Artikel 42
+
+Niet strafbaar is hij die een feit begaat ter uitvoering van een wettelijk voorschrift.

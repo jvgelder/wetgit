@@ -1,0 +1,3 @@
+# Artikel 69
+
+Het recht tot strafvordering vervalt door de dood van de verdachte.
