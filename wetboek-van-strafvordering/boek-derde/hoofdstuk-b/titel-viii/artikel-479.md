@@ -1,6 +1,6 @@
 # Artikel 479
 
-**1.** De aanvrage tot herziening kan na het overlijden van den veroordeelde gedaan worden door den overlevenden echtgenoot, elken bloedverwant in de rechte lijn of in den tweeden graad der zijlijn en door den procureur-generaal bij den Hoogen Raad.
+**1.** De aanvrage tot herziening kan na het overlijden van den veroordeelde gedaan worden door den overlevenden echtgenoot of geregistreerde partner, elken bloedverwant in de rechte lijn of in den tweeden graad der zijlijn en door den procureur-generaal bij den Hoogen Raad.
 
 **2.** De voorgaande artikelen van dezen Titel zijn dan van overeenkomstige toepassing.
 
