@@ -1,6 +1,6 @@
 # Artikel 113
 
-**1.** De aandelen die door de splitsing in appartementsrechten ontstaan, zijn gelijk, tenzij bij de akte van splitsing een andere verhouding is bepaald.
+**1.** De aandelen die door de splitsing in appartementsrechten ontstaan, zijn gelijk, tenzij bij de akte van splitsing een andere verhouding is bepaald. In het laatste geval blijkt uit de akte op welke grondslag die verhouding berust.
 
 **2.** In de schulden en kosten die ingevolge de wet of het reglement voor rekening van de gezamenlijke appartementseigenaars komen, moeten zij onderling en jegens de vereniging van eigenaars voor elk appartementsrecht een gelijk deel bijdragen, tenzij daarvoor bij het reglement een andere verhouding is bepaald.
 
