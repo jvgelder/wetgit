@@ -1,0 +1,3 @@
+# Artikel 205
+
+De uit deze afdeling voortvloeiende rechten van de huurder komen aan deze toe, onverminderd alle andere rechten en vorderingen.

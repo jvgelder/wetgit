@@ -1,0 +1,3 @@
+# Artikel 213
+
+De huurder is verplicht zich ten aanzien van het gebruik van de gehuurde zaak als een goed huurder te gedragen.
