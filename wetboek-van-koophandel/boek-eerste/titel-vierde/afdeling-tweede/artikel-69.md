@@ -1,3 +1,3 @@
 # Artikel 69
 
-De makelaar die een door hem verhandelde wisselbrief of ander handelspapier aan de koper ter hand stelt, staat in voor de echtheid van de zich daarop bevindende handtekening van de verkoper.
+De tussenpersoon die een door hem verhandelde wisselbrief of ander handelspapier aan de koper ter hand stelt, staat in voor de echtheid van de zich daarop bevindende handtekening van de verkoper.
