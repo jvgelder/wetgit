@@ -1,0 +1,3 @@
+# Artikel 596
+
+De gegijzelde schuldenaar wordt overgebracht naar een huis van bewaring.

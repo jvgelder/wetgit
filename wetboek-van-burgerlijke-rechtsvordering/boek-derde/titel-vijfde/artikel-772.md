@@ -1,0 +1,3 @@
+# Artikel 772
+
+De rekenplichtige deponeert de rekening met de daarbij behorende bescheiden ter griffie, waar deze ter inzage van de belanghebbenden ligt. De rekenplichtige vermeldt dit depot in het exploot van dagvaarding.

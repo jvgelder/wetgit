@@ -1,6 +1,6 @@
 # Artikel 996
 
-Hoger beroep moet worden ingesteld binnen twee maanden na de dagtekening van de eindbeschikking in zaken.
+Hoger beroep moet worden ingesteld binnen drie maanden, te rekenen van de dag van de uitspraak van de eindbeschikking in zaken.
 
 - a. tot ontbinding van een rechtspersoon of tot verkrijging van een verklaring dat en op welk tijdstip een rechtspersoon ingevolge haar statuten is ontbonden;
 - b. tot verkrijging van een machtiging tot omzetting van een rechtspersoon;
