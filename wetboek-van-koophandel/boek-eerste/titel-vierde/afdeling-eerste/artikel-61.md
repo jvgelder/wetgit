@@ -1,0 +1,3 @@
+# Artikel 61
+
+Het uur van het aangaan en afloopen der beurs, en alles wat de goede orde aldaar betreft, wordt door plaatselijke reglementen bepaald.

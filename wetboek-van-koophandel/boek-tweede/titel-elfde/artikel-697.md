@@ -1,0 +1,3 @@
+# Artikel 697
+
+Indien tusschen partijen niet anders is bedongen, worden de avarijen geregeld overeenkomstig de navolgende bepalingen.

@@ -1,0 +1,3 @@
+# Artikel 273
+
+Indien de waarde der verzekerde voorwerpen niet door partijen in de polis is uitgedrukt, kan dezelve door alle bewijsmiddelen worden gestaafd.

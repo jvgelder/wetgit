@@ -1,0 +1,3 @@
+# Artikel 271
+
+De verzekeraar kan altijd hetgeen hij verzekerd heeft wederom laten verzekeren.

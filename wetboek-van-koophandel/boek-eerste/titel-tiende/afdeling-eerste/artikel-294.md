@@ -1,0 +1,3 @@
+# Artikel 294
+
+De verzekeraar is ontslagen van de verpligting tot voldoening der schade, indien hij bewijst dat de brand door merkelijke schuld of nalatigheid van den verzekerde zelven veroorzaakt is.
