@@ -1,0 +1,3 @@
+# Artikel 436
+
+Een agentuurovereenkomst die na het verstrijken van de termijn waarvoor zij is aangegaan, door beide partijen wordt voortgezet, bindt partijen voor onbepaalde tijd op dezelfde voorwaarden.

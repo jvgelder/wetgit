@@ -1,0 +1,3 @@
+# Artikel 401
+
+De opdrachtnemer moet bij zijn werkzaamheden de zorg van een goed opdrachtnemer in acht nemen.

@@ -1,0 +1,3 @@
+# Artikel 415
+
+Indien een lastgeving met twee of meer lasthebbers is aangegaan, is ieder van hen bevoegd zelfstandig te handelen.
