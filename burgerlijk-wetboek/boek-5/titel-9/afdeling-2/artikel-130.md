@@ -1,6 +1,6 @@
 # Artikel 130
 
-**1.** In afwijking van artikel 15 lid 3 van Boek 2 geschiedt de vernietiging van een besluit van een orgaan van de vereniging van eigenaars door een uitspraak van de kantonrechter binnen wiens rechtsgebied het gebouw of het grootste gedeelte daarvan is gelegen, op verzoek van degene die de vernietiging krachtens dit lid kan vorderen.
+**1.** In afwijking van artikel 15 lid 3 van Boek 2 geschiedt de vernietiging van een besluit van een orgaan van de vereniging van eigenaars door een uitspraak van de kantonrechter van de rechtbank van het arrondissement waarin het gebouw of het grootste gedeelte daarvan is gelegen, op verzoek van degene die de vernietiging krachtens dit lid kan vorderen.
 
 **2.** Het verzoek tot vernietiging moet worden gedaan binnen een maand na de dag waarop de verzoeker van het besluit heeft kennis genomen of heeft kunnen kennis nemen.
 

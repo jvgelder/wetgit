@@ -14,4 +14,4 @@
 
 **5.** Geschillen terzake van de tenuitvoerlegging van de in lid 3 bedoelde veroordelingen, alsmede van de veroordeling tot betaling van een dwangsom, zo deze is opgelegd, worden bij uitsluiting door het Gerechtshof te 's-Gravenhage beslist.
 
-**6.** Tot kennisneming van vorderingen in kort geding strekkende tot veroordelingen als bedoeld in lid 3, ingesteld door rechtspersonen als bedoeld in artikel 240 lid 3, is de president van de arrondissementsrechtbank te 's-Gravenhage bij uitsluiting bevoegd. Lid 5, alsmede de artikelen 62, 116 lid 2, 1003, 1005, 1006 van het Wetboek van Burgerlijke Rechtsvordering zijn van overeenkomstige toepassing.
+**6.** Tot kennisneming van vorderingen in kort geding strekkende tot veroordelingen als bedoeld in lid 3, ingesteld door rechtspersonen als bedoeld in artikel 240 lid 3, is de voorzieningenrechter van de rechtbank te 's-Gravenhage bij uitsluiting bevoegd. Lid 5, alsmede de artikelen 62, 116 lid 2, 1003, 1005, 1006 van het Wetboek van Burgerlijke Rechtsvordering zijn van overeenkomstige toepassing.

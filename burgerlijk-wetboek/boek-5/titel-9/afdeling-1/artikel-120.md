@@ -4,6 +4,6 @@
 
 **2.** Voorschriften van het reglement omtrent gebruik, beheer en onderhoud zijn ook van toepassing op degeen die het gebruik verkrijgt. Andere bepalingen van het reglement kunnen in het reglement op de gebruiker van toepassing worden verklaard.
 
-**3.** Ten aanzien van een huurder geldt een na het tot stand komen van de huurovereenkomst ingeschreven reglementsbepaling niet, tenzij hij daarin heeft toegestemd. Weigert hij zijn toestemming of verklaart hij zich niet, dan kan de kantonrechter binnen wiens rechtsgebied het gebouw of het grootste deel daarvan is gelegen, op verzoek van iedere appartementseigenaar beslissen dat de reglementsbepaling ten aanzien van de huurder komt te gelden.
+**3.** Ten aanzien van een huurder geldt een na het tot stand komen van de huurovereenkomst ingeschreven reglementsbepaling niet, tenzij hij daarin heeft toegestemd. Weigert hij zijn toestemming of verklaart hij zich niet, dan kan de kantonrechter van de rechtbank van het arrondissement waarin het gebouw of het grootste deel daarvan is gelegen, op verzoek van iedere appartementseigenaar beslissen dat de reglementsbepaling ten aanzien van de huurder komt te gelden.
 
 **4.** Na opheffing van de splitsing zijn de gerechtigden tot de goederen die in de splitsing waren betrokken, verplicht een verhuur gestand te doen, mits de tijd van de verhuur in overeenstemming is met het plaatselijk gebruik en de verhuur niet op ongewone, voor hem bezwarende voorwaarden is geschied.

@@ -2,7 +2,7 @@
 
 **1.** De echtgenoot en ieder kind kunnen verlangen dat een boedelbeschrijving wordt opgemaakt. De boedelbeschrijving bevat een waardering van de goederen en de schulden van de nalatenschap.
 
-**2.** Heeft de echtgenoot of een kind niet het vrije beheer over zijn vermogen, dan levert zijn wettelijk vertegenwoordiger binnen een jaar na het overlijden van de erflater een ter bevestiging van haar deugdelijkheid door hem ondertekende boedelbeschrijving in ter griffie van het kantongerecht van de woonplaats van de echtgenoot onderscheidenlijk het kind. De kantonrechter kan bepalen dat de boedelbeschrijving bij notariële akte dient te geschieden.
+**2.** Heeft de echtgenoot of een kind niet het vrije beheer over zijn vermogen, dan levert zijn wettelijk vertegenwoordiger binnen een jaar na het overlijden van de erflater een ter bevestiging van haar deugdelijkheid door hem ondertekende boedelbeschrijving in ter griffie van de rechtbank van de woonplaats van de echtgenoot onderscheidenlijk het kind. De kantonrechter kan bepalen dat de boedelbeschrijving bij notariële akte dient te geschieden.
 
 **3.** Op de boedelbeschrijving en de waardering zijn de artikelen 673 tot en met 676 van het Wetboek van Burgerlijke Rechtsvordering van overeenkomstige toepassing. De echtgenoot en ieder kind zijn voor de toepassing van de in de vorige volzin genoemde bepalingen partij bij de boedelbeschrijving.
 

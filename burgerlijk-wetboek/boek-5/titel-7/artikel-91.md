@@ -6,4 +6,4 @@
 
 **3.** Een beding als in de vorige leden bedoeld kan ook worden gemaakt ten aanzien van de appartementsrechten, waarin een gebouw door de erfpachter wordt gesplitst. Het kan slechts aan een verkrijger onder bijzondere titel van een recht op het appartementsrecht worden tegengeworpen, indien het in de akte van splitsing is omschreven.
 
-**4.** Indien de eigenaar de vereiste toestemming zonder redelijke gronden weigert of zich niet verklaart, kan zijn toestemming op verzoek van degene die haar behoeft, worden vervangen door een machtiging van de kantonrechter binnen wiens rechtsgebied de zaak of het grootste gedeelte daarvan is gelegen.
+**4.** Indien de eigenaar de vereiste toestemming zonder redelijke gronden weigert of zich niet verklaart, kan zijn toestemming op verzoek van degene die haar behoeft, worden vervangen door een machtiging van de kantonrechter van de rechtbank van het arrondissement waarin de zaak of het grootste gedeelte daarvan is gelegen.
