@@ -1,6 +1,6 @@
 # Artikel 558
 
-**1.** Terzake van alle door de Nederlandse strafrechter onherroepelijk opgelegde hoofdstraffen en bijkomende straffen kan gratie worden verzocht en verleend, met uitzondering van onvoorwaardelijke geldboeten tot en met een bedrag van € 225.
+**1.** Terzake van alle door de Nederlandse strafrechter onherroepelijk opgelegde hoofdstraffen en bijkomende straffen kan gratie worden verzocht en verleend, met dien verstande dat geen gratie wordt verleend van onvoorwaardelijke geldboeten tot en met een bedrag van € 340.
 
 **2.** Gratie kan voorts worden verzocht en verleend terzake van straffen krachtens een rechterlijke beslissing in een vreemde staat opgelegd, en in Nederland ten uitvoer te leggen met toepassing van artikel 43 van de Wet overdracht tenuitvoerlegging strafvonnissen of na ongegrondverklaring van een bezwaarschrift ingediend krachtens artikel 35 van die wet, alsmede terzake van een gevangenisstraf die door het Internationaal Strafhof is opgelegd wegens een misdrijf gericht tegen de rechtspleging van het Strafhof en waarvan de tenuitvoerlegging in Nederland geschiedt overeenkomstig artikel 64 of 65 van de Uitvoeringswet Internationaal Strafhof.
 
