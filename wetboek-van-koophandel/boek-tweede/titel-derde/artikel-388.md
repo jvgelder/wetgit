@@ -1,0 +1,3 @@
+# Artikel 388
+
+Na afloop van eene reis is de kapitein verplicht de scheepspapieren aan de zeewerkgever af te geven tegen ontvangstbewijs.

@@ -1,0 +1,3 @@
+# Artikel 350
+
+De kapitein, de eigenaar en de rompbevrachter zijn verplicht aan belanghebbenden op hunne aanvrage inzage en, tegen betaling van de kosten, afschrift van de dagboeken te geven.

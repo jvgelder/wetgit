@@ -1,0 +1,3 @@
+# Artikel 375
+
+Op de arbeidsovereenkomst tusschen de zeewerkgever en de kapitein zijn de bepalingen van het Burgerlijk Wetboek van toepassing, voor zoover daarvan in dit wetboek niet is afgeweken.

@@ -1,0 +1,3 @@
+# Artikel 386
+
+De bepalingen van de vorige artikelen laten onaangetast de bevoegdheid van de zeewerkgever, te allen tijde den kapitein het gezag over het schip te ontnemen.
