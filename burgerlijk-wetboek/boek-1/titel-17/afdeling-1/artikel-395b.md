@@ -1,0 +1,5 @@
+# Artikel 395b
+
+**1.** Heeft de rechter het bedrag bepaald, dat een ouder of stiefouder dan wel de vader van een onwettig niet-erkend kind ter zake van de verzorging en opvoeding van zijn minderjarig kind of stiefkind moet betalen en is deze verplichting tot aan het meerderjarig worden van het kind van kracht geweest, dan geldt met ingang van dit tijdstip de rechterlijke beslissing als een tot bepaling van het bedrag ter zake van levensonderhoud en studie als in artikel 395*a* van dit boek bedoeld.
+
+**2.** Hetzelfde geldt, indien met toepassing van Hoofdstuk VII van de Wet op de jeugdhulpverlening het bedrag is vastgesteld dat de ouder of stiefouder ter bestrijding van de kosten van de in artikel 41*f*, tweede lid, van die wet bedoelde maatregelen aan het Landelijk Bureau Inning Onderhoudsbijdragen moet uitkeren.
