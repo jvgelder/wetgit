@@ -1,0 +1,3 @@
+# Artikel 34
+
+De gelden die gedurende de vereffening uit de kas der vennootschap kunnen gemist worden, zullen voorloopig worden verdeeld.

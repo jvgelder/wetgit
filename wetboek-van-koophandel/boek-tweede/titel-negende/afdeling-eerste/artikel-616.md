@@ -1,0 +1,3 @@
+# Artikel 616
+
+Vrachtpenningen kunnen voor hun vol beloop worden verzekerd.

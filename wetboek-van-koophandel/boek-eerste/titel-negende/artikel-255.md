@@ -1,0 +1,3 @@
+# Artikel 255
+
+De verzekering moet schriftelijk worden aangegaan bij eene akte, welke den naam van *polis* draagt.

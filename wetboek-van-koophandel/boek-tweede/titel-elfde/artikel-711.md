@@ -1,0 +1,3 @@
+# Artikel 711
+
+Indien de schade buiten ’s lands moet worden opgemaakt, worden daarin gevolgd de aldaar bestaande wetten of plaats hebbende gebruiken.
