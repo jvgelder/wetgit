@@ -1,6 +1,6 @@
 # Artikel 589
 
-**1.** Van iedere uitreiking als bedoeld in artikel 586 wordt een akte opgemaakt, waarin zijn vermeld:
+**1.** Van iedere uitreiking als bedoeld in artikel 585, tweede lid, wordt een akte opgemaakt, waarin zijn vermeld:
 
 - 1°. de autoriteit van welke het gerechtelijk schrijven uitgaat;
 - 2°. het nummer van het schrijven;

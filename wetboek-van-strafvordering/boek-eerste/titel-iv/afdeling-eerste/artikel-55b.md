@@ -8,4 +8,4 @@
 
 **4.** Van de uitoefening van de bevoegdheid, bedoeld in het derde lid, maken zij proces-verbaal op, dat aan de officier van justitie ter beschikking wordt gesteld.
 
-**5.** De met toepassing van het eerste of tweede lid verkregen informatie over het sociaal-fiscaal nummer van de verdachte wordt uitsluitend gebruikt voor de raadpleging van de gemeentelijke basisadministratie persoonsgegevens ter verificatie van de identiteit van die verdachte en wordt na raadpleging van de gemeentelijke basisadministratie persoonsgegevens vernietigd.
+**5.** De met toepassing van het eerste of tweede lid verkregen informatie over het sociaal-fiscaal nummer van de verdachte wordt uitsluitend gebruikt voor de raadpleging van de basisadministratie persoonsgegevens ter verificatie van de identiteit van die verdachte en wordt na raadpleging van de basisadministratie persoonsgegevens vernietigd.
