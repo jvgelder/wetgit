@@ -1,8 +1,8 @@
 # Artikel 629a
 
-**1.** De rechter wijst een vordering tot betaling van loon als bedoeld in artikel 629 af, indien bij de eis niet een verklaring is gevoegd van een deskundige, benoemd door het Uitvoeringsinstituut werknemersverzekeringen, genoemd in hoofdstuk 5 van de Wet structuur uitvoeringsorganisatie werk en inkomen, omtrent de verhindering van de werknemer om de bedongen of andere passende arbeid te verrichten.
+**1.** De rechter wijst een vordering tot betaling van loon als bedoeld in artikel 629 af, indien bij de eis niet een verklaring is gevoegd van een deskundige, benoemd door het Uitvoeringsinstituut werknemersverzekeringen, genoemd in hoofdstuk 5 van de Wet structuur uitvoeringsorganisatie werk en inkomen, omtrent de verhindering van de werknemer om de bedongen of andere passende arbeid te verrichten respectievelijk diens nakoming van de verplichtingen, bedoeld in artikel 660a.
 
-**2.** Lid 1 geldt niet indien de verhindering niet wordt betwist of het overleggen van de verklaring in redelijkheid niet van de werknemer kan worden gevergd.
+**2.** Lid 1 geldt niet indien de verhindering respectievelijk de nakoming niet wordt betwist of het overleggen van de verklaring in redelijkheid niet van de werknemer kan worden gevergd.
 
 **3.** De deskundige, die zijn benoeming heeft aanvaard, is verplicht zijn onderzoek onpartijdig en naar beste weten te volbrengen.
 
