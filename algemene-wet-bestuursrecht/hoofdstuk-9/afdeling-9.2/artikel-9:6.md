@@ -1,0 +1,3 @@
+# Artikel 9:6
+
+Het bestuursorgaan bevestigt de ontvangst van het klaagschrift schriftelijk.
