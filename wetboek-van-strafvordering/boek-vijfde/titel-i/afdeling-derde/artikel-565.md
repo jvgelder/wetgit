@@ -1,0 +1,3 @@
+# Artikel 565
+
+De met de tenuitvoerlegging belaste ambtenaar kan ter aanhouding van de te vatten persoon elke plaats betreden en doorzoeken.

@@ -1,0 +1,3 @@
+# Artikel 211
+
+De artikelen 203 en 204 vinden ten aanzien van het verhoor van getuigen, die zich in de Nederlandse Antillen of Aruba ophouden, overeenkomstige toepassing.

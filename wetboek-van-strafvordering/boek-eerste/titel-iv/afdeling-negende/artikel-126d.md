@@ -1,3 +1,3 @@
 # Artikel 126d
 
-De artikelen 98 en 99 zijn van overeenkomstige toepassing.
+De artikelen 98, 99 en 99a zijn van overeenkomstige toepassing.
