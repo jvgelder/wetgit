@@ -10,6 +10,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel 1.2 Uitvoering van bindende besluiten van organen van de Europese Gemeenschappen](hoofdstuk-1/titel-1.2/)
 - [Afdeling 2.1 Algemene bepalingen](hoofdstuk-2/afdeling-2.1/)
 - [Afdeling 2.2 Gebruik van de taal in het bestuurlijk verkeer](hoofdstuk-2/afdeling-2.2/)
+- [Afdeling 2.3 Verkeer langs elektronische weg](hoofdstuk-2/afdeling-2.3/)
 - [Afdeling 3.1 Inleidende bepalingen](hoofdstuk-3/afdeling-3.1/)
 - [Afdeling 3.2 Zorgvuldigheid en belangenafweging](hoofdstuk-3/afdeling-3.2/)
 - [Afdeling 3.3 Advisering](hoofdstuk-3/afdeling-3.3/)
