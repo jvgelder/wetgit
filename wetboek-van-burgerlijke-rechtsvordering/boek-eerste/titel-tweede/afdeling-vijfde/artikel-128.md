@@ -6,6 +6,6 @@
 
 **3.** De gedaagde brengt alle excepties en zijn antwoord ten principale tegelijk naar voren, op straffe van verval van de niet aangevoerde excepties en, indien niet ten principale is geantwoord, van het recht om dat alsnog te doen.
 
-**4.** Erfgenamen die in termen van beraad zijn en zij die na ontbinding van een gemeenschap van goederen in termen van beraad zijn, kunnen echter hun verweer tot een beroep daarop beperken.
+**4.** In afwijking van het derde lid kunnen zij die beroep willen doen op de termijn van artikel 104 van Boek 1 of van artikel 185 van Boek 4 van het Burgerlijk Wetboek, hun verweer tot dit beroep beperken.
 
 **5.** De conclusie van antwoord vermeldt de bewijsmiddelen waarover gedaagde kan beschikken tot staving van de gronden van zijn verweer, alsmede de getuigen die hij daartoe kan doen horen. De rechter kan gedaagde bevelen alsnog de ontbrekende gegevens te verstrekken.

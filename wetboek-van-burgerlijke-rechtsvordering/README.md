@@ -109,6 +109,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Tweede afdeling Van ontzegeling](boek-derde/titel-tweede/afdeling-tweede/)
   - [Derde afdeling Van boedelbeschrijving](boek-derde/titel-tweede/afdeling-derde/)
   - [Vierde afdeling Van geschillen in verband met verzegeling, ontzegeling en boedelbeschrijving](boek-derde/titel-tweede/afdeling-vierde/)
+  - [Vierde afdeling A Rechtsmiddelen tegen beschikkingen in procedures betreffende een nalatenschap](boek-derde/titel-tweede/afdeling-a/)
   - [Vijfde afdeling Van de verdeling van een gemeenschap](boek-derde/titel-tweede/afdeling-vijfde/)
 - [Vierde titel Van middelen tot bewaring van zijn recht](boek-derde/titel-vierde/)
   - [Eerste afdeling Algemene bepalingen](boek-derde/titel-vierde/afdeling-eerste/)
