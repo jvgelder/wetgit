@@ -10,7 +10,7 @@
 
 **3.** Indien door de raadkamer eene beslissing moet worden gegeven na den aanvang van het onderzoek op de terechtzitting, is zij zooveel mogelijk samengesteld uit de leden die op de terechtzitting over de zaak hebben gezeten.
 
-**4.** Het lid of plaatsvervangend lid dat als rechter- of raadsheer-commissaris eenig onderzoek in de zaak heeft verricht, neemt, op straffe van nietigheid, aan de behandeling door de raadkamer geen deel.
+**4.** Het lid of plaatsvervangend lid dat als rechter- of raadsheer-commissaris eenig onderzoek in de zaak heeft verricht, neemt, op straffe van nietigheid, aan de behandeling door de raadkamer geen deel, tenzij het onderzoek uitsluitend heeft plaatsgevonden op grond van artikel 316, tweede lid, en de rechter- of raadsheer-commissaris ook aan het verdere onderzoek ter terechtzitting kan deelnemen.
 
 **5.** Behandeling door een enkelvoudige kamer van de rechtbank kan geschieden indien de zaak van eenvoudige aard is. Behandeling door een enkelvoudige kamer vindt in elk geval plaats, indien de kantonrechter de zaak behandelt en beslist. Behandeling door een meervoudige kamer vindt in elk geval plaats, indien het betreft de behandeling van beroep tegen een beschikking van de rechter-commissaris, alsmede van de vordering van het openbaar ministerie tot gevangenhouding of gevangenneming als bedoeld in artikel 65 en 66a.
 

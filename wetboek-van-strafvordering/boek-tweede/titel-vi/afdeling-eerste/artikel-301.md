@@ -4,8 +4,6 @@
 
 **2.** Voorlezing heeft ook plaats op verzoek van de verdachte, tenzij de rechtbank ambtshalve of op vordering van de officier van justitie anders beveelt.
 
-**3.** Indien de verdachte daarom verzoekt, wordt een getuigenverklaring op de terechtzitting voorgelezen teneinde als daar afgelegd te worden aangemerkt.
+**3.** De voorlezing van de stukken kan, tenzij de officier van justitie of de verdachte zich daar op redelijke gronden tegen verzet, worden vervangen door een mondelinge mededeling van de korte inhoud door de voorzitter.
 
-**4.** De voorlezing van de stukken kan, tenzij de officier van justitie of de verdachte zich daartegen verzet, worden vervangen door een mondelinge mededeling van de korte inhoud door de voorzitter.
-
-**5.** Ten bezware van de verdachte wordt geen acht geslagen op stukken, die niet zijn voorgelezen of waarvan de korte inhoud niet overeenkomstig het vierde lid is meegedeeld.
+**4.** Ten bezware van de verdachte wordt geen acht geslagen op stukken, die niet zijn voorgelezen of waarvan de korte inhoud niet overeenkomstig het derde lid is meegedeeld.

@@ -6,7 +6,7 @@
 
 **3.** Ten aanzien van de niet verschenen getuigen beveelt de rechtbank:
 
-- a. de oproeping, indien de oproeping door de officier van justitie is verzuimd of op de voet van artikel 264, eerste lid, is geweigerd en de verdachte hierom verzoekt;
+- a. de oproeping, indien de oproeping door de officier van justitie is verzuimd of op de voet van artikel 264, eerste lid, is geweigerd en de verdachte hierom verzoekt of de rechtbank oproeping wenselijk oordeelt;
 - b. de hernieuwde oproeping, indien de getuige aan de eerdere oproeping geen gevolg heeft gegeven. De rechtbank kan daarbij tevens zijn medebrenging gelasten.
 
 **4.** Bij het horen van getuigen zijn de artikelen 274 tot en met 276, derde lid, van overeenkomstige toepassing.

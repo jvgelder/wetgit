@@ -6,4 +6,6 @@
 
 **3.** Opgave geschiedt in persoon ten parkette van de officier van justitie of schriftelijk. Schriftelijke opgave is gericht aan de officier van justitie. Bij schriftelijke opgave anders dan bij aangetekende brief verzekert de verdachte zich ervan dat deze de opgave tijdig heeft ontvangen. Hij vermeldt de namen, het beroep en de woon- of verblijfplaats, of, bij onbekendheid van een of ander, duidt hij hen zo nauwkeurig mogelijk aan. Bij schriftelijke opgave geldt de dag van ontvangst van de brief, welke onverwijld daarop wordt aangetekend, als dag van opgave.
 
-**4.** De officier van justitie doet de getuigen of deskundigen, opgegeven met inachtneming van het tweede lid, onverwijld oproepen.
+**4.** De voorzitter der rechtbank kan de officier van justitie bevelen getuigen en deskundigen ter terechtzitting te doen oproepen. De opgave geschiedt schriftelijk, onder vermelding van de namen, het beroep en de woon- of verblijfplaats, of, bij onbekendheid van een of ander, een zo nauwkeurig mogelijke aanduiding van de getuige of deskundige.
+
+**5.** De officier van justitie doet de getuigen of deskundigen, opgegeven met inachtneming van de voorgaande leden, onverwijld oproepen. De oproeping wordt onverwijld schriftelijk ter kennis gebracht van de rechtbank en de verdachte.
