@@ -1,0 +1,3 @@
+# Artikel 259
+
+Het bepaalde bij de artikelen 9, 241 en 248 vindt overeenkomstige toepassing ten aanzien van de taakvervulling door de raad van commissarissen.
