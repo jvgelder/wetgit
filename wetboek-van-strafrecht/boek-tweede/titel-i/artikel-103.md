@@ -1,0 +1,3 @@
+# Artikel 103
+
+De samenspanning tot het in artikel 102 omschreven misdrijf wordt gestraft met gevangenisstraf van ten hoogste tien jaren of geldboete van de vijfde categorie.

@@ -1,0 +1,3 @@
+# Artikel 407
+
+De schipper van een Nederlands schip die opzettelijk buiten noodzaak of in strijd met enig wettelijk voorschrift goederen werpt, wordt gestraft met gevangenisstraf van ten hoogste twee jaren of geldboete van de vierde categorie.

@@ -1,0 +1,3 @@
+# Artikel 205
+
+Hij die, zonder toestemming van de Koning, iemand voor vreemde krijgsdienst aanwerft, wordt gestraft met gevangenisstraf van ten hoogste een jaar of geldboete van de vierde categorie.

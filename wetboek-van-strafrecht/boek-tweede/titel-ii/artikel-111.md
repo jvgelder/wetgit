@@ -1,0 +1,3 @@
+# Artikel 111
+
+Opzettelijke belediging van de Koning wordt gestraft met gevangenisstraf van ten hoogste vijf jaren of geldboete van de vierde categorie.

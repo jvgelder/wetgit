@@ -1,0 +1,3 @@
+# Artikel 447
+
+Hij die een bekendmaking, vanwege het bevoegd gezag in het openbaar gedaan, wederrechtelijk afscheurt, onleesbaar maakt of beschadigt, wordt gestraft met geldboete van de eerste categorie.

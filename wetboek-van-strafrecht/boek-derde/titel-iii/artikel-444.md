@@ -1,0 +1,3 @@
+# Artikel 444
+
+Hij die, wettelijk als getuige, als deskundige of als tolk opgeroepen, wederrechtelijk wegblijft, wordt gestraft met geldboete van de eerste categorie.

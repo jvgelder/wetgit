@@ -1,0 +1,3 @@
+# Artikel 116
+
+Elke feitelijke aanranding van de persoon van een hoofd van een bevriende staat, die niet valt in een zwaardere strafbepaling, wordt gestraft met gevangenisstraf van ten hoogste zes jaren of geldboete van de vijfde categorie.
