@@ -1,0 +1,3 @@
+# Artikel 33
+
+Een rechtshandeling vereist een op een rechtsgevolg gerichte wil die zich door een verklaring heeft geopenbaard.

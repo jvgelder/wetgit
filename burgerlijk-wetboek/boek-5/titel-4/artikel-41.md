@@ -1,0 +1,3 @@
+# Artikel 41
+
+Van de artikelen 38, 39 en 40 lid 1 kan bij verordening worden afgeweken.

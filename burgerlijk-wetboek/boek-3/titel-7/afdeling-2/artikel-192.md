@@ -1,0 +1,3 @@
+# Artikel 192
+
+Tot de gemeenschap behorende schulden kunnen op de goederen van de gemeenschap worden verhaald.

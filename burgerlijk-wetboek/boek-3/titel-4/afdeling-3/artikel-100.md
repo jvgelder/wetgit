@@ -1,0 +1,3 @@
+# Artikel 100
+
+Hij die een nalatenschap in bezit heeft genomen, kan die nalatenschap en de daartoe behorende goederen niet eerder door verjaring ten nadele van de rechthebbende verkrijgen dan nadat diens vordering tot opeising van die nalatenschap is verjaard.

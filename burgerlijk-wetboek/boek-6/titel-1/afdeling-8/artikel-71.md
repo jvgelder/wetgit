@@ -1,0 +1,3 @@
+# Artikel 71
+
+De rechtsvordering tegen de schuldenaar verjaart niet later dan de rechtsvordering tot uitlevering van het in bewaring gestelde.

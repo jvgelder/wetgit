@@ -1,0 +1,3 @@
+# Artikel 14
+
+Een bevoegdheid die iemand krachtens het burgerlijk recht toekomt, mag niet worden uitgeoefend in strijd met geschreven of ongeschreven regels van publiekrecht.

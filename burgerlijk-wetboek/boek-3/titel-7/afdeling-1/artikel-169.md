@@ -1,0 +1,3 @@
+# Artikel 169
+
+Tenzij een regeling anders bepaalt, is iedere deelgenoot bevoegd tot het gebruik van een gemeenschappelijk goed, mits dit gebruik met het recht van de overige deelgenoten te verenigen is.

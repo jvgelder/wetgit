@@ -1,0 +1,3 @@
+# Artikel 302
+
+Op vordering van een bij een rechtsverhouding onmiddellijk betrokken persoon spreekt de rechter omtrent die rechtsverhouding een verklaring van recht uit.

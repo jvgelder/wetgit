@@ -1,0 +1,3 @@
+# Artikel 24
+
+Aan de Staat behoren onroerende zaken die geen andere eigenaar hebben.

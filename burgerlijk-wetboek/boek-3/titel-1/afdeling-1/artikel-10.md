@@ -1,0 +1,3 @@
+# Artikel 10
+
+Registergoederen zijn goederen voor welker overdracht of vestiging inschrijving in daartoe bestemde openbare registers noodzakelijk is.

@@ -1,0 +1,3 @@
+# Artikel 39
+
+Tenzij uit de wet anders voortvloeit, zijn rechtshandelingen die niet in de voorgeschreven vorm zijn verricht, nietig.

@@ -1,0 +1,3 @@
+# Artikel 32
+
+Ingeval de koper met de inontvangstneming in verzuim is, vindt artikel 30 overeenkomstige toepassing.

@@ -1,0 +1,3 @@
+# Artikel 318
+
+Erkenning van het recht tot welks bescherming een rechtsvordering dient, stuit de verjaring van de rechtsvordering tegen hem die het recht erkent.

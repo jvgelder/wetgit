@@ -1,0 +1,5 @@
+# Artikel 61
+
+**1.** Verzuim van de schuldeiser maakt een einde aan verzuim van de schuldenaar.
+
+**2.** Zolang de schuldeiser in verzuim is, kan de schuldenaar niet in verzuim geraken.

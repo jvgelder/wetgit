@@ -1,0 +1,3 @@
+# Artikel 116
+
+Hij die onder een algemene titel een ander opvolgt, volgt daarmede die ander op in diens bezit en houderschap, met alle hoedanigheden en gebreken daarvan.

@@ -1,0 +1,3 @@
+# Artikel 604
+
+De vruchten die de zaak in het tijdvak tussen de ontvangst en de teruggave oplevert, moeten door de bewaarnemer aan de bewaargever worden afgedragen.

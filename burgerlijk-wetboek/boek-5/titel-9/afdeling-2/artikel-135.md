@@ -1,0 +1,3 @@
+# Artikel 135
+
+De artikelen 45 lid 4 en 48 van Boek 2 zijn van toepassing.

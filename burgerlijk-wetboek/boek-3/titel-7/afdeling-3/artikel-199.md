@@ -1,0 +1,3 @@
+# Artikel 199
+
+Op een verdeling zijn de artikelen 228-230 van Boek 6 niet van toepassing.

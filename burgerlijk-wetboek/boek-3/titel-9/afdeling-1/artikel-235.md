@@ -1,0 +1,3 @@
+# Artikel 235
+
+Elk beding waarbij de pand- of hypotheekhouder de bevoegdheid wordt gegeven zich het verbonden goed toe te eigenen, is nietig.

@@ -1,0 +1,3 @@
+# Artikel 21
+
+Een verbintenis is voorwaardelijk, wanneer bij rechtshandeling haar werking van een toekomstige onzekere gebeurtenis afhankelijk is gesteld.

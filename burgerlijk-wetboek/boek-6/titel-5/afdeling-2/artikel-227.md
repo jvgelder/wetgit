@@ -1,0 +1,3 @@
+# Artikel 227
+
+De verbintenissen die partijen op zich nemen, moeten bepaalbaar zijn.

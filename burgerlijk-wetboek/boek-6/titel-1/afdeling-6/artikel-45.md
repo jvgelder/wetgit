@@ -1,0 +1,3 @@
+# Artikel 45
+
+Slechts met toestemming van de schuldeiser kan een schuldenaar zich van zijn verbintenis bevrijden door een andere prestatie dan de verschuldigde, al mocht zij van gelijke of zelfs hogere waarde zijn.

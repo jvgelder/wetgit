@@ -1,0 +1,6 @@
+# Artikel 135
+
+Een schuldenaar is niet bevoegd tot verrekening:
+
+- a. voor zover beslag op de vordering van de wederpartij niet geldig zou zijn;
+- b. indien zijn verplichting strekt tot vergoeding van schade die hij opzettelijk heeft toegebracht.

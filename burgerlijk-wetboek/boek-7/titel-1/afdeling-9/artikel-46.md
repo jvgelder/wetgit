@@ -1,0 +1,3 @@
+# Artikel 46
+
+Zolang de koop niet definitief is, is de zaak voor risico van de verkoper.

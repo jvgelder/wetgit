@@ -1,0 +1,3 @@
+# Artikel 101
+
+Een verjaring begint te lopen met de aanvang van de dag na het begin van het bezit.

@@ -1,0 +1,3 @@
+# Artikel 256
+
+De partij die een beding ten behoeve van een derde heeft gemaakt, kan nakoming jegens de derde vorderen, tenzij deze zich daartegen verzet.

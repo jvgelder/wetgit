@@ -1,0 +1,3 @@
+# Artikel 218
+
+Een aanbod is geldig, nietig of vernietigbaar overeenkomstig de regels voor meerzijdige rechtshandelingen.

@@ -1,0 +1,3 @@
+# Artikel 145
+
+Overgang van een vordering laat de verweermiddelen van de schuldenaar onverlet.

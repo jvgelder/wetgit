@@ -1,0 +1,3 @@
+# Artikel 8
+
+Een beperkt recht is een recht dat is afgeleid uit een meer omvattend recht, hetwelk met het beperkte recht is bezwaard.

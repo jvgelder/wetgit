@@ -1,0 +1,5 @@
+# Artikel 38
+
+**1.** Tenzij uit de wet of uit de aard van de rechtshandeling anders voortvloeit, kan een rechtshandeling onder een tijdsbepaling of een voorwaarde worden verricht.
+
+**2.** De vervulling van een voorwaarde heeft geen terugwerkende kracht.
