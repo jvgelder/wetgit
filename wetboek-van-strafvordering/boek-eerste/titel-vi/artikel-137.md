@@ -1,0 +1,3 @@
+# Artikel 137
+
+Onder de bevoegdheid tot kennisneming van processtukken wordt begrepen die tot het maken van aanteekeningen daaruit.

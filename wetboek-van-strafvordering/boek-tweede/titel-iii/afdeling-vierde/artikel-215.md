@@ -1,0 +1,3 @@
+# Artikel 215
+
+De getuige verklaart de geheele waarheid en niets dan de waarheid te zullen zeggen.

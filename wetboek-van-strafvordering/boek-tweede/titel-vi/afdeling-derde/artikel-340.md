@@ -1,0 +1,3 @@
+# Artikel 340
+
+Onder eigen waarneming van den rechter wordt verstaan die welke bij het onderzoek op de terechtzitting door hem persoonlijk is geschied.

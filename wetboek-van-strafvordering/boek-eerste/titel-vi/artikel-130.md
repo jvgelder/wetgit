@@ -1,0 +1,3 @@
+# Artikel 130
+
+Waar een termijn in dagen is uitgedrukt, worden daaronder verstaan vrije dagen, voor zoover niet uit eenige bepaling het tegendeel volgt.

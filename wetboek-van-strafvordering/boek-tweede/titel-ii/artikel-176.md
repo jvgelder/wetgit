@@ -1,0 +1,3 @@
+# Artikel 176
+
+Het proces-verbaal wordt door den rechter-commissaris met den griffier onderteekend.

@@ -1,0 +1,3 @@
+# Artikel 1
+
+Strafvordering heeft alleen plaats op de wijze bij de wet voorzien.

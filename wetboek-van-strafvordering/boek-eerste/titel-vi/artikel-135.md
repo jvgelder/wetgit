@@ -1,0 +1,3 @@
+# Artikel 135
+
+Bij de beantwoording der vraag of eene zaak al dan niet is geëindigd, wordt het rechtsgevolg, bij artikel 255 aan het bekend worden van nieuwe bezwaren verbonden, buiten beschouwing gelaten.
