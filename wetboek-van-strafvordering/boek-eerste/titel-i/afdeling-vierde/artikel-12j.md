@@ -1,0 +1,3 @@
+# Artikel 12j
+
+De leden van het gerechtshof die over het beklag hebben geoordeeld, nemen bij voorkeur geen deel aan de berechting.
