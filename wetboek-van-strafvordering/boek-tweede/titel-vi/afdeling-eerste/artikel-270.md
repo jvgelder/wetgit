@@ -1,0 +1,3 @@
+# Artikel 270
+
+De voorzitter begint het onderzoek door het doen uitroepen van de zaak tegen de verdachte.

@@ -1,0 +1,5 @@
+# Artikel 268
+
+**1.** De rechter die als rechter-commissaris enig onderzoek in de zaak heeft verricht, neemt op straffe van nietigheid aan het onderzoek op de terechtzitting geen deel.
+
+**2.** Behalve de rechters en de griffier neemt aan de tafel der rechtbank niemand plaats.

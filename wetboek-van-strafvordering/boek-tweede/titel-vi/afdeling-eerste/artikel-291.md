@@ -1,0 +1,3 @@
+# Artikel 291
+
+De getuige moet bij zijn verklaring zo veel mogelijk uitdrukkelijk opgeven wat hij heeft waargenomen en ondervonden en wat zijn redenen van wetenschap zijn.
