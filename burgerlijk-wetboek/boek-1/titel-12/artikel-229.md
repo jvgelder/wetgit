@@ -4,6 +4,6 @@
 
 **2.** Tegelijkertijd houdt de familierechtelijke betrekking tussen de geadopteerde, zijn oorspronkelijke ouders en hun bloedverwanten op te bestaan.
 
-**3.** In afwijking van het tweede lid blijft de familierechtelijke betrekking tussen de geadopteerde en zijn ouder en diens bloedverwanten bestaan, indien de echtgenoot van die ouder of de levensgezel van het andere geslacht dan die ouder het kind adopteert.
+**3.** In afwijking van het tweede lid blijft de familierechtelijke betrekking tussen de geadopteerde en zijn ouder en diens bloedverwanten bestaan, indien de echtgenoot, geregistreerde partner of andere levensgezel van die ouder het kind adopteert.
 
 **4.** Indien het kind op het tijdstip van de adoptie omgang heeft met een ouder ten aanzien van wie de familierechtelijke betrekking ophoudt te bestaan, kan de rechtbank bepalen dat zij gerechtigd blijven tot omgang met elkaar. De artikelen 377a, tweede en derde lid, 377e en 377g zijn van overeenkomstige toepassing.
