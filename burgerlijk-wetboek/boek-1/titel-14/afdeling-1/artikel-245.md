@@ -8,4 +8,4 @@
 
 **4.** Het gezag heeft betrekking op de persoon van de minderjarige, het bewind over zijn vermogen en zijn vertegenwoordiging in burgerlijke handelingen, zowel in als buiten rechte.
 
-**5.** Het gezag van de ouder die dit krachtens een rechterlijke beslissing overeenkomstig artikel 253t samen met een ander dan een ouder uitoefent, wordt aangemerkt als ouderlijk gezag dat door ouders gezamenlijk wordt uitgeoefend, tenzij uit een wettelijke bepaling het tegendeel voortvloeit.
+**5.** Het gezag van de ouder die dit krachtens artikel 253sa of krachtens een rechterlijke beslissing overeenkomstig artikel 253t samen met een ander dan een ouder uitoefent, wordt aangemerkt als ouderlijk gezag dat door ouders gezamenlijk wordt uitgeoefend, tenzij uit een wettelijke bepaling het tegendeel voortvloeit.
