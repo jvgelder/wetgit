@@ -1,0 +1,3 @@
+# Artikel 33
+
+Een persoon kan tegelijkertijd slechts met één andere persoon door het huwelijk verbonden zijn.
