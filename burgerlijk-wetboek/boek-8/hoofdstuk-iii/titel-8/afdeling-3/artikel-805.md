@@ -6,7 +6,7 @@
 - b. de koper te vrijwaren voor de gevolgen van
   - 1°. een staat of eigenschap van het schip
   - 2°. een op het schip gelegd beslag
-  - 3°. zijn faillissement
+  - 3°. zijn faillissement of het ten aanzien van hem van toepassing verklaren van de schuldsaneringsregeling natuurlijke personen
   - 4°. enige hem persoonlijk betreffende omstandigheid
     mits deze gevolgen ertoe leiden dat het schip aan de koper niet die mate van beschikking kan verschaffen die deze bij het aangaan van de overeenkomst er van mocht verwachten. De verkoper is niet verplicht de koper te vrijwaren voor de gevolgen van een feitelijke stoornis door derden zonder bewering van recht op het schip of van een bewering van recht op het schip zonder feitelijke stoornis;
 - c. zorg te dragen dat ten behoeve van de koper op de dag der overeenkomst hypotheek op de eigendom van het schip wordt gevestigd ten belope van een bedrag, gelijk aan driemaal de koopsom, terzake van hetgeen de verkoper aan de koper in verband met de scheepshuurkoop of de ontbinding daarvan verschuldigd is of zal worden;

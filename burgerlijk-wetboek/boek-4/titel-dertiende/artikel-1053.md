@@ -1,3 +1,3 @@
 # Artikel 1053
 
-Handelingsonbekwamen, zij van wie een of meer goederen onder een bewind als bedoeld in titel 19 van Boek 1 zijn gesteld, en zij die in staat van faillissement verkeren, kunnen niet uitvoerder van uiterste wilsbeschikkingen zijn.
+Handelingsonbekwamen, zij van wie een of meer goederen onder een bewind als bedoeld in titel 19 van Boek 1 zijn gesteld, zij die in staat van faillissement verkeren en zij ten aanzien van wie de schuldsaneringsregeling natuurlijke personen van toepassing is, kunnen niet uitvoerder van uiterste wilsbeschikkingen zijn.
