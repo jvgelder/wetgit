@@ -1,0 +1,7 @@
+# Artikel 35
+
+**1.** Een minderjarige mag geen huwelijk aangaan zonder toestemming van de ouders die tot hem in familierechtelijke betrekking staan.
+
+**2.** Zijn de geestvermogens van een ouder zodanig gestoord, dat hij niet in staat is zijn wil te bepalen of de betekenis van zijn verklaring te begrijpen, dan is zijn toestemming niet vereist.
+
+**3.** Een minderjarige die onder voogdij staat, heeft bovendien de toestemming van zijn voogd en van zijn toeziende voogd nodig.

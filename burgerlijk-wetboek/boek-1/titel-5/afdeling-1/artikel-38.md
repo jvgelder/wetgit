@@ -1,0 +1,3 @@
+# Artikel 38
+
+Hij die wegens een geestelijke stoornis onder curatele staat, mag geen huwelijk aangaan zonder toestemming van de kantonrechter.

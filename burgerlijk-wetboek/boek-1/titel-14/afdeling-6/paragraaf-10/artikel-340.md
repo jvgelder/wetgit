@@ -1,0 +1,5 @@
+# Artikel 340
+
+**1.** De kantonrechter kan bij gebleken noodzakelijkheid een langere termijn voor de inlevering van een boedelbeschrijving of een verklaring, als bedoeld in het vorige artikel, stellen.
+
+**2.** Indien binnen de daarvoor gestelde termijn geen boedelbeschrijving, noch een verklaring als bedoeld in het vorige artikel is ingeleverd, doet de kantonrechter binnen tien dagen na het einde van die termijn de voogd en de toeziende voogd ten verhore oproepen.

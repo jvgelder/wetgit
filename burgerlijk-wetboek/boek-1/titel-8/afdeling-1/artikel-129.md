@@ -1,0 +1,3 @@
+# Artikel 129
+
+Wanneer bij huwelijkse voorwaarden een deelgenootschap is overeengekomen, gelden de voorschriften van de volgende afdeling, voor zover daarvan niet uitdrukkelijk of door de aard der bedingen is afgeweken.
