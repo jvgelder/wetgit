@@ -1,0 +1,3 @@
+# Artikel 550
+
+Deze afdeling geldt slechts onder voorbehoud van de Astronautenovereenkomst (*Trb.* 1968, 134).
