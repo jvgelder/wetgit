@@ -1,0 +1,3 @@
+# Artikel 237
+
+Gedurende het faillissement der vennootschap kan in haar statuten geen wijziging worden aangebracht dan met toestemming van de curator.
