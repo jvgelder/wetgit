@@ -2,7 +2,7 @@
 
 **1.** In dit boek wordt onder jaarrekening verstaan: de balans en de winst- en verliesrekening met de toelichting.
 
-**2.** Coöperaties vervangen de winst- en verliesrekening door een exploitatierekening, indien het in artikel 362 lid 1 bedoelde inzicht daardoor wordt gediend; op deze rekening zijn de bepalingen omtrent de winst- en verliesrekening zoveel mogelijk van overeenkomstige toepassing. Bepalingen omtrent winst en verlies zijn zoveel mogelijk van overeenkomstige toepassing op het exploitatiesaldo.
+**2.** Coöperaties en de in artikel 360 lid 3 bedoelde stichtingen en verenigingen vervangen de winst- en verliesrekening door een exploitatierekening, indien het in artikel 362 lid 1 bedoelde inzicht daardoor wordt gediend; op deze rekening zijn de bepalingen omtrent de winst- en verliesrekening zoveel mogelijk van overeenkomstige toepassing. Bepalingen omtrent winst en verlies zijn zoveel mogelijk van overeenkomstige toepassing op het exploitatiesaldo.
 
 **3.** De bepalingen van deze titel gelden voor jaarrekeningen en hun onderdelen, zowel in de vorm waarin zij door het bestuur zijn opgemaakt als in de vorm waarin zij door het bevoegde orgaan van de rechtspersoon zijn vastgesteld of goedgekeurd.
 
