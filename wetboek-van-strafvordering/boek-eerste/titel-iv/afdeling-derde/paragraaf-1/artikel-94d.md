@@ -1,6 +1,6 @@
 # Artikel 94d
 
-**1.** Tot bewaring van het recht tot verhaal kan de officier van justitie namens de staat de bevoegdheden uitoefenen, welke in het Burgerlijk Wetboek zijn toegekend aan een schuldeiser die in zijn verhaalsmogelijkheden is benadeeld als gevolg van een onverplicht door de schuldenaar verrichte rechtshandeling.
+**1.** Tot bewaring van het recht tot verhaal kan de officier van justitie namens de staat de bevoegdheden uitoefenen, welke in het Burgerlijk Wetboek en in het Wetboek van Burgerlijke Rechtsvordering zijn toegekend aan een schuldeiser die in zijn verhaalsmogelijkheden is benadeeld als gevolg van een onverplicht door de schuldenaar verrichte rechtshandeling. Artikel 94c, onder c en e, is van overeenkomstige toepassing.
 
 **2.** Voor de toepassing van de artikelen 46 en 47, Boek 3, van het Burgerlijk Wetboek geldt het in die artikelen bedoelde vermoeden van wetenschap voor rechtshandelingen welke door de verdachte of veroordeelde zijn verricht binnen één jaar vóór het tijdstip waarop de vervolging tegen hem is aangevangen.
 
