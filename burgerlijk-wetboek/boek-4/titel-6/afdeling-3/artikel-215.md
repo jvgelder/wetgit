@@ -8,7 +8,7 @@
 
 **4.** Artikel 68 van Boek 3 is op de vereffenaar van overeenkomstige toepassing.
 
-**5.** Met betrekking tot door de erflater gesloten sommenverzekeringen zonder onherroepelijk geworden aanwijzing van een derde als begunstigde, is artikel 21a Faillissementswet van overeenkomstige toepassing, waarbij dient te worden gelezen voor:
+**5.** Met betrekking tot door de erflater gesloten sommenverzekeringen zonder onherroepelijk geworden aanwijzing van een derde als begunstigde, is artikel 22a Faillissementswet van overeenkomstige toepassing, waarbij dient te worden gelezen voor:
 
 - a. de curator: de vereffenaar
 - b. de rechter-commissaris: de kantonrechter
