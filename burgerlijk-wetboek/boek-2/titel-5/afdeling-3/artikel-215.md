@@ -1,0 +1,3 @@
+# Artikel 215
+
+Ten laste van de door de wet voorgeschreven reserves mag een tekort slechts worden gedelgd voor zover de wet dat toestaat.

@@ -1,0 +1,3 @@
+# Artikel 205
+
+De vennootschap kan geen eigen aandelen nemen.
