@@ -6,4 +6,4 @@
 
 **3.** Indien het feit de dood ten gevolge heeft, wordt levenslange gevangenisstraf of tijdelijke van ten hoogste twintig jaren of geldboete van de vijfde categorie opgelegd.
 
-**4.** De straffen in het eerste lid bepaald, zijn toepasselijk op degene die de in dit lid omschreven misdrijven pleegt ten aanzien van een vaartuig en een installatie ter zee.
+**4.** De straffen in het eerste lid bepaald, zijn toepasselijk op degene die de in dit lid omschreven misdrijven pleegt ten aanzien van een vaartuig, een installatie ter zee, een autobus, een trein of een ander middel van openbaar vervoer dan wel een vrachtwagen met een gevaarlijke lading.

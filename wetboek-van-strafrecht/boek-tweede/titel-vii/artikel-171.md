@@ -1,6 +1,6 @@
 # Artikel 171
 
-Hij aan wiens schuld de vernieling of beschadiging van enig gebouw of getimmerte te wijten is, wordt gestraft:
+Hij aan wiens schuld de vernieling of beschadiging van enig gebouw, getimmerte, installatie ter zee of voor het publiek toegankelijke plaats te wijten is, wordt gestraft:
 
 - 1°. met gevangenisstraf of hechtenis van ten hoogste drie maanden of geldboete van de vierde categorie, indien daardoor gemeen gevaar voor goederen ontstaat;
 - 2°. met gevangenisstraf of hechtenis van ten hoogste zes maanden of geldboete van de vierde categorie, indien daardoor levensgevaar voor een ander ontstaat;
