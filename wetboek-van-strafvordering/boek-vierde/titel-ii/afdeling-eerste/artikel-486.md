@@ -1,0 +1,3 @@
+# Artikel 486
+
+Niemand kan strafrechtelijk worden vervolgd wegens een feit, begaan voordat hij de leeftijd van twaalf jaren heeft bereikt.
