@@ -1,0 +1,5 @@
+# Artikel 393
+
+**1.** Scheepsofficieren zijn de schepelingen, aan wie de monsterrol den rang van officier toekent.
+
+**2.** Scheepsgezellen zijn alle overige schepelingen.

@@ -1,0 +1,3 @@
+# Artikel 479
+
+Het in werking treden van dit wetboek wordt nader bij de wet geregeld.
