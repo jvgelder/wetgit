@@ -1,0 +1,3 @@
+# Artikel 906
+
+De langstlevende vader of moeder erft alleen de geheele nalatenschap van zijn kind, hetwelk zonder nakomelingen, echtgenoot, broeders of zusters na te laten, overleden is.

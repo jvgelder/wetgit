@@ -1,0 +1,3 @@
+# Artikel 1104
+
+De erfgenaam, die de erfenis verwerpt, wordt geacht nooit erfgenaam geweest te zijn.
