@@ -1,3 +1,5 @@
 # Artikel 187b
 
-De rechter-commissaris kan, ambtshalve of op het verzet van de officier van justitie of de verdachte, beletten dat aan enige vraag door de officier van justitie, de verdachte of diens raadsman gedaan gevolg wordt gegeven.
+**1.** De rechter-commissaris kan ambtshalve, op vordering van de officier van justitie of op verzoek van de verdachte beletten dat aan enige vraag door de officier van justitie, de verdachte of diens raadsman gedaan, gevolg wordt gegeven.
+
+**2.** Van de omstandigheid dat het gevolg geven aan een bepaalde vraag door de rechter-commissaris is belet, wordt in het proces-verbaal van het verhoor melding gemaakt.

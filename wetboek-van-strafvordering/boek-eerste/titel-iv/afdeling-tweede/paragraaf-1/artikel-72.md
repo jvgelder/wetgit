@@ -6,7 +6,7 @@
 
 **3.** Bij alle einduitspraken wordt - behoudens het bepaalde in het zesde lid en artikel 17, tweede lid - het bevel tot voorlopige hechtenis opgeheven, indien, ter zake van het feit waarvoor dat bevel is verleend, aan de verdachte noch een vrijheidsstraf van langere duur dan de reeds door hem in voorlopige hechtenis doorgebrachte tijd, noch een maatregel welke vrijheidsbeneming medebrengt of kan medebrengen, onvoorwaardelijk is opgelegd.
 
-**4.** Indien de duur van de onvoorwaardelijk opgelegde vrijheidsstraf die van de reeds ondergane voorlopige hechtenis met minder dan dertig dagen overtreft en geen maatregel welke vrijheidsbeneming medebrengt of kan medebrengen onvoorwaardelijk is opgelegd, wordt, onverminderd het bepaalde in artikel 69, bij de einduitspraak het bevel tot voorlopige hechtenis opgeheven met ingang van het tijdstip waarop de duur van deze hechtenis gelijk wordt aan die van de straf.
+**4.** Indien de duur van de onvoorwaardelijk opgelegde vrijheidsstraf die van de reeds ondergane voorlopige hechtenis met minder dan zestig dagen overtreft en geen maatregel welke vrijheidsbeneming medebrengt of kan medebrengen onvoorwaardelijk is opgelegd, wordt, onverminderd het bepaalde in artikel 69, bij de einduitspraak het bevel tot voorlopige hechtenis opgeheven met ingang van het tijdstip waarop de duur van deze hechtenis gelijk wordt aan die van de straf.
 
 **5.** Voor de toepassing van het derde en vierde lid van dit artikel wordt onder de in voorlopige hechtenis doorgebrachte tijd begrepen: de tijd gedurende welke de verdachte in verzekering was gesteld.
 

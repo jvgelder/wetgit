@@ -2,4 +2,4 @@
 
 **1.** In gevallen waarin uit feiten of omstandigheden een redelijk vermoeden voortvloeit dat iemand beneden de leeftijd van twaalf jaren een strafbaar feit heeft begaan, zijn uitsluitend de artikelen 52 tot en met 56, 61, tweede lid, 95 tot en met 102, 118, 119, 552*a* en 552*d* tot en met 552*g* van toepassing. De artikelen 116 tot en met 117*a* zijn van overeenkomstige toepassing.
 
-**2.** Het afleggen van een verklaring als bedoeld in artikel 118 en het doen van beklag als bedoeld in artikel 552*a* geschiedt voor de minderjarige, bedoeld in het eerste lid, door zijn wettelijke vertegenwoordiger in burgerlijke zaken.
+**2.** Het afleggen van een verklaring als bedoeld in artikel 116, tweede lid, en het doen van beklag als bedoeld in artikel 552*a* geschiedt voor de minderjarige, bedoeld in het eerste lid, door zijn wettelijke vertegenwoordiger in burgerlijke zaken.

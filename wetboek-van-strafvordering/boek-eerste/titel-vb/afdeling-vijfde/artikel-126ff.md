@@ -9,3 +9,5 @@
 - a. de voorwerpen waar het betrekking op heeft,
 - b. het zwaarwegend opsporingsbelang en
 - c. het tijdstip waarop of de periode gedurende welke de verplichting tot inbeslagneming niet geldt.
+
+**4.** Het eerste, tweede en derde lid zijn van overeenkomstige toepassing indien de opsporingsambtenaar of de officier van justitie door de toepassing van een bevoegdheid als omschreven in titel Va de vindplaats weet van voorwerpen als bedoeld in de eerste volzin van het eerste lid.

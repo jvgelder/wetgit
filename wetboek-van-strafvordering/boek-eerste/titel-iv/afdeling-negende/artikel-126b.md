@@ -2,7 +2,7 @@
 
 **1.** Tijdens het strafrechtelijk financieel onderzoek is de officier van justitie bevoegd zonder verdere rechterlijke machtiging te gelasten dat voorwerpen op grond van artikel 94a in beslag worden genomen.
 
-**2.** Indien de officier van justitie zulks in het belang van het strafrechtelijk financieel onderzoek noodzakelijk acht, vordert hij dat de rechter-commissaris ter inbeslagneming een woning waarvan de toegang door de bewoner wordt geweigerd of een kantoor van een persoon met bevoegdheid tot verschoning als bedoeld in artikel 218, doorzoekt dan wel andere hem krachtens het derde lid toekomende bevoegdheden uitoefent.
+**2.** Indien de officier van justitie zulks in het belang van het strafrechtelijk financieel onderzoek noodzakelijk acht, vordert hij dat de rechter-commissaris ter inbeslagneming een plaats doorzoekt dan wel andere hem krachtens het derde lid toekomende bevoegdheden uitoefent.
 
 **3.** Aan de rechter-commissaris komen tijdens het strafrechtelijk financieel onderzoek dezelfde bevoegdheden toe als tijdens een gerechtelijk vooronderzoek, met dien verstande dat:
 

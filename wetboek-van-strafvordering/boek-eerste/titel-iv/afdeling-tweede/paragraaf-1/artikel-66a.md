@@ -14,4 +14,4 @@
 
 **5.** Indien nog geen dagvaarding is uitgebracht, worden de bepalingen in het tweede tot en met het vierde lid toegepast door de raadkamer.
 
-**6.** De termijnen bedoeld in artikelen 75, derde lid, en 277a zijn van overeenkomstige toepassing.
+**6.** De termijnen, bedoeld in de artikelen 75, derde lid, en 282 zijn van overeenkomstige toepassing.
