@@ -1,0 +1,3 @@
+# Artikel 189
+
+De trekker staat in voor de betaling. Elke clausule, waarbij hij deze verplichting uitsluit, wordt voor niet geschreven gehouden.
