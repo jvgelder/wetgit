@@ -8,4 +8,4 @@
 
 **4.** De beschikking houdende voorlopige voorzieningen, gegeven voordat een verzoek tot echtscheiding of tot scheiding van tafel en bed is gedaan, verliest haar kracht, indien niet binnen vier weken na haar dagtekening een verzoek tot echtscheiding of tot scheiding van tafel en bed is gedaan.
 
-**5.** De artikelen 810, 812 en 814 zijn van overeenkomstige toepassing.
+**5.** De artikelen 810 en 812 zijn van overeenkomstige toepassing.

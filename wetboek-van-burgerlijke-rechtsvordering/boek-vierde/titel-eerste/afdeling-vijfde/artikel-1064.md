@@ -1,6 +1,6 @@
 # Artikel 1064
 
-**1.** Tegen een geheel of gedeeltelijk arbitraal eindvonnis dat niet vatbaar is voor arbitraal hoger beroep, of tegen een geheel of gedeeltelijk eindvonnis, gewezen in arbitraal hoger beroep, staan slechts de rechtsmiddelen van vernietiging en van request civiel op de voet van deze afdeling open.
+**1.** Tegen een geheel of gedeeltelijk arbitraal eindvonnis dat niet vatbaar is voor arbitraal hoger beroep, of tegen een geheel of gedeeltelijk eindvonnis, gewezen in arbitraal hoger beroep, staan slechts de rechtsmiddelen van vernietiging en van herroeping op de voet van deze afdeling open.
 
 **2.** De vordering tot vernietiging wordt ingesteld bij de rechtbank ter griffie waarvan het origineel van het vonnis volgens artikel 1058, eerste lid, moet worden nedergelegd.
 

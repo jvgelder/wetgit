@@ -1,0 +1,3 @@
+# Artikel 594
+
+De deurwaarder kan zich door een of twee getuigen doen bijstaan.

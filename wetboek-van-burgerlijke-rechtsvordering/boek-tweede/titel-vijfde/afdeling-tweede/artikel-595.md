@@ -1,0 +1,3 @@
+# Artikel 595
+
+De deurwaarder kan de sterke arm verzoeken bij de aanhouding bijstand te verlenen.

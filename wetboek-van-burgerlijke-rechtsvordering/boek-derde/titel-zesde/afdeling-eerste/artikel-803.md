@@ -1,0 +1,3 @@
+# Artikel 803
+
+De behandeling geschiedt met gesloten deuren.

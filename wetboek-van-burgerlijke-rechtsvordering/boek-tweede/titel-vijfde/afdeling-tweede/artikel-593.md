@@ -1,0 +1,3 @@
+# Artikel 593
+
+De ingijzelingstelling kan op alle dagen en uren plaatsvinden.
