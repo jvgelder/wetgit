@@ -1,0 +1,3 @@
+# Artikel 492
+
+De kinderrechter treedt inzake de toepassing van de voorlopige hechtenis op als rechter-commissaris.
