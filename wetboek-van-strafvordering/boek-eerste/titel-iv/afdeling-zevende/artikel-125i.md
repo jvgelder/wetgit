@@ -1,6 +1,6 @@
 # Artikel 125i
 
-**1.** Tijdens het gerechtelijk vooronderzoek kan de rechter-commissaris, ambtshalve of op vordering van de officier van justitie, het bevel geven dat hij van wie redelijkerwijs kan worden vermoed dat hij toegang heeft tot bepaalde gegevens die kunnen dienen om de waarheid aan de dag te brengen, deze gegevens, voor zover deze zijn opgeslagen, worden verwerkt of overgedragen met gebruikmaking van een geautomatiseerd werk, zal vastleggen, hem daartoe toegang zal verlenen of naar de griffie van de rechtbank zal overbrengen, een en ander binnen de termijn en op de wijze bij het bevel te bepalen.
+**1.** De rechter-commissaris kan, op vordering van de officier van justitie en in het gerechtelijk vooronderzoek tevens ambtshalve, het bevel geven dat hij van wie redelijkerwijs kan worden vermoed dat hij toegang heeft tot bepaalde gegevens die kunnen dienen om de waarheid aan de dag te brengen, deze gegevens, voor zover deze zijn opgeslagen, worden verwerkt of overgedragen met gebruikmaking van een geautomatiseerd werk, zal vastleggen, hem daartoe toegang zal verlenen of naar de griffie van de rechtbank zal overbrengen, een en ander binnen de termijn en op de wijze bij het bevel te bepalen. De vordering vermeldt het strafbare feit en indien bekend de naam of anders een zo nauwkeurig mogelijke omschrijving van de verdachte, alsmede de feiten of omstandigheden waaruit blijkt dat de wettelijke voorwaarden voor uitoefening van de bevoegdheid zijn vervuld.
 
 **2.** Het bevel kan slechts betrekking hebben op gegevens
 
