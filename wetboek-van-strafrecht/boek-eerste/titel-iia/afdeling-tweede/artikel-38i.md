@@ -1,5 +1,6 @@
 # Artikel 38i
 
-**1.** Indien de rechter met toepassing van artikel 37a, vierde lid, in samenhang met artikel 37b van het Wetboek van Strafrecht plaatsing in een psychiatrisch ziekenhuis heeft gelast en tegelijkertijd verpleging van de ter beschikking gestelde van overheidswege heeft bevolen, wordt aangevangen met de tenuitvoerlegging van de last tot plaatsing in een psychiatrisch ziekenhuis.
+De rechter kan ambtshalve, op vordering van het openbaar ministerie of op verzoek van de ter beschikking gestelde of diens raadsman, met inachtneming van het bepaalde in de voorgaande artikelen van deze afdeling:
 
-**2.** De tenuitvoerlegging van het bevel tot verpleging van overheidswege neemt een aanvang zodra de verpleging in het psychiatrisch ziekenhuis is beëindigd overeenkomstig het bepaalde in artikel 51, tweede lid, laatste volzin, van de Wet bijzondere opnemingen in psychiatrische ziekenhuizen.
+- 1°. de voorwaarden aanvullen, wijzigen of opheffen;
+- 2°. aan een andere instelling dan die welke daarmede tevoren was belast het verlenen van hulp en steun bij de naleving van voorwaarden opdragen.
