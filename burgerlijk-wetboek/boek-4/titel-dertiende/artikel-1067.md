@@ -1,0 +1,3 @@
+# Artikel 1067
+
+Indien de erflater geene personen heeft aangewezen welke in de plaats van de ontbrekende bewindvoerders zullen optreden, wordt daarin door de Kantonrechter, op verhoor van het openbaar ministerie, voorzien.

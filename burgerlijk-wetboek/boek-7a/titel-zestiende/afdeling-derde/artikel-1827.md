@@ -1,0 +1,3 @@
+# Artikel 1827
+
+Van de vorige twee artikelen kan op generlei wijze worden afgeweken.

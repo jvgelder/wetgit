@@ -1,0 +1,3 @@
+# Artikel 931
+
+Een voorwaarde of een last die de strekking heeft de bevoegdheid tot vervreemding of bezwaring van goederen uit te sluiten, wordt voor niet geschreven gehouden.
