@@ -1,6 +1,6 @@
 # Artikel 566
 
-**1.** Het proces-verbaal van inbeslagneming van schepen die teboekstaan in het in artikel 193 of artikel 783 van Boek 8 van het Burgerlijk Wetboek genoemde register, zal worden ingeschreven in de in afdeling 2, Titel 1 van Boek 3 van het Burgerlijk Wetboek bedoelde openbare registers.
+**1.** Het proces-verbaal van inbeslagneming van schepen die te boek staan in de openbare registers, bedoeld in afdeling 2 van titel 1 van Boek 3 van het Burgerlijk Wetboek, zal worden ingeschreven in die registers.
 
 **2.** Een vervreemding, bezwaring, onderbewindstelling, verhuring of vervrachting, totstandgekomen na de inschrijving van het proces-verbaal, kan niet tegen de beslaglegger worden ingeroepen.
 

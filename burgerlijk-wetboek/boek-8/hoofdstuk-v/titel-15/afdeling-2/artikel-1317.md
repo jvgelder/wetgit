@@ -1,6 +1,6 @@
 # Artikel 1317
 
-**1.** Boven alle andere vorderingen waaraan bij deze of enige andere wet een voorrecht is toegekend zijn, behoudens artikel 1315, op een luchtvaartuig dat op het tijdstip van het ontstaan van de hierna genoemde vorderingen teboekstaat in het register of in een verdragsregister, bevoorrecht:
+**1.** Boven alle andere vorderingen waaraan bij deze of enige andere wet een voorrecht is toegekend zijn, behoudens artikel 1315, op een luchtvaartuig dat op het tijdstip van het ontstaan van de hierna genoemde vorderingen teboekstaat in de openbare registers of in een verdragsregister, bevoorrecht:
 
 - a. de vorderingen tot betaling van hulploon voor aan het luchtvaartuig verleende hulp;
 - b. de vorderingen tot betaling van buitengewone kosten, noodzakelijk voor het behoud van het luchtvaartuig.
