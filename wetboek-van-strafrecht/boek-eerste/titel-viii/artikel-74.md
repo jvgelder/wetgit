@@ -11,7 +11,7 @@
 - e. gehele of gedeeltelijke vergoeding van de door het strafbare feit veroorzaakte schade;
 - f. het verrichten van onbetaalde arbeid of het volgen van een leerproject gedurende ten hoogste honderdtwintig uren.
 
-**3.** De officier van justitie doet aan de rechtstreeks belanghebbende die daarom heeft verzocht, onverwijld mededeling van de datum waarop aan die voorwaarden is voldaan.
+**3.** De officier van justitie doet in geval van misdrijf aan de rechtstreeks belanghebbende die hem bekend is, onverwijld schriftelijk mededeling van de datum waarop hij die voorwaarden heeft gesteld.
 
 **4.** Op de in het tweede lid, onder f, bedoelde voorwaarde is het bepaalde bij of krachtens de artikelen 22c, eerste en vierde lid, 22e en 22k met betrekking tot taakstraffen, van overeenkomstige toepassing. De onbetaalde arbeid of het leerproject wordt binnen een termijn van zes maanden na instemming met de voorwaarde voltooid. Het openbaar ministerie kan deze termijn eenmaal met zes maanden verlengen. Het zendt hiervan zo spoedig mogelijk een kennisgeving aan de betrokkene.
 
