@@ -1,0 +1,3 @@
+# Artikel 341
+
+Onder opvarenden worden in dezen titel verstaan allen, die zich aan boord bevinden, buiten den kapitein.
