@@ -1,0 +1,5 @@
+# Artikel 17
+
+**1.** Er bestaan voor iedere gemeente registers van geboorten, van huwelijken en van overlijden.
+
+**2.** Er bestaat in de gemeente 's-Gravenhage, naast de in het eerste lid genoemde registers, een register voor de inschrijving van de in afdeling 6 bedoelde rechterlijke uitspraken.
