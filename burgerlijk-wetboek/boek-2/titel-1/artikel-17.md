@@ -1,0 +1,3 @@
+# Artikel 17
+
+Een rechtspersoon wordt opgericht voor onbepaalde tijd.
