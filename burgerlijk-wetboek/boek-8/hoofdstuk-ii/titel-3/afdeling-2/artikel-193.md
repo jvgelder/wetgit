@@ -1,0 +1,3 @@
+# Artikel 193
+
+Er wordt een afzonderlijk openbaar register gehouden voor de teboekstelling van zeeschepen, dat deel uitmaakt van de openbare registers.
