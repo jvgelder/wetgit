@@ -1,0 +1,3 @@
+# Artikel 428
+
+Tegen vonnissen of arresten die geen einduitspraken zijn, is het beroep in cassatie slechts gelijktijdig met dat tegen de einduitspraak toegelaten.

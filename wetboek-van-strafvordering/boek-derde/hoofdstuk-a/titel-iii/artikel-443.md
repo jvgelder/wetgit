@@ -1,0 +1,3 @@
+# Artikel 443
+
+Het arrest wordt op een openbare zitting van de enkelvoudige kamer van de Hoge Raad uitgesproken in aanwezigheid van de griffier en de procureur-generaal.

@@ -1,0 +1,3 @@
+# Artikel 429
+
+Het beroep in cassatie kan ook tegen een gedeelte van het vonnis of arrest worden ingesteld.
