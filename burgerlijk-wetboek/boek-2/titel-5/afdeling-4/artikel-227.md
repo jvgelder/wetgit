@@ -7,3 +7,5 @@
 **3.** De statuten kunnen bepalen dat een aandeelhouder niet gerechtigd is tot deelname aan de algemene vergadering zolang hij in gebreke is te voldoen aan een wettelijke of statutaire verplichting. De statuten kunnen bepalen, dat voor bijwoning van de aandeelhoudersvergadering vereist is, dat de aandeelhouder van zijn voornemen hiertoe kennis geeft aan het bestuur van de vennootschap. Bij de oproeping van de vergadering wordt alsdan vermeld de dag waarop de kennisgeving uiterlijk moet geschieden. Deze dag kan niet vroeger worden gesteld dan op de derde dag voor die der vergadering. Indien de statuten een voorschrift overeenkomstig de voorgaande bepalingen van dit lid voor de aandeelhouders bevatten, geldt dat mede voor de houders van de certificaten op naam van aandelen, die met medewerking van de vennootschap zijn uitgegeven.
 
 **4.** De bestuurders en de commissarissen hebben als zodanig in de algemene vergaderingen een raadgevende stem.
+
+**5.** Aan de eis van schriftelijkheid van de volmacht wordt voldaan indien de volmacht elektronisch is vastgelegd.

@@ -12,6 +12,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Derde afdeling Algemene voorschriften voor procedures](boek-eerste/titel-eerste/afdeling-derde/)
   - [Vierde afdeling Wraking en verschoning van rechters](boek-eerste/titel-eerste/afdeling-vierde/)
   - [Vijfde afdeling Het openbaar ministerie en de procureur-generaal bij de Hoge Raad](boek-eerste/titel-eerste/afdeling-vijfde/)
+  - [Vijfde A afdeling De directeur-generaal van de Nederlandse mededingingsautoriteit en de commissie van de Europese gemeenschappen](boek-eerste/titel-eerste/afdeling-vijfdea/)
   - [Zesde afdeling Exploten](boek-eerste/titel-eerste/afdeling-zesde/)
   - [Zevende afdeling Inlichtingen over buitenlands recht](boek-eerste/titel-eerste/afdeling-zevende/)
   - [Achtste afdeling Herstel van verkeerd inleiden van een procedure, verwijzing door of naar de kantonrechter en verwijzing bij absolute onbevoegdheid](boek-eerste/titel-eerste/afdeling-achtste/)
