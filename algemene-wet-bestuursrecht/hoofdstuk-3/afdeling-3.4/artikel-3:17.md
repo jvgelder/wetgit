@@ -1,0 +1,3 @@
+# Artikel 3:17
+
+Van hetgeen overeenkomstig artikel 3:15 mondeling naar voren is gebracht, wordt een verslag gemaakt.
