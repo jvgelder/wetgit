@@ -1,0 +1,3 @@
+# Artikel 577
+
+De wetsbepalingen omtrent zaakwaarneming vinden op hulpverlening geen toepassing.
