@@ -1,0 +1,3 @@
+# Artikel 1100
+
+Het aandeel van een erfgenaam behoort na de vernietiging van zijn aanvaarding niet door aanwas aan zijn mede-erfgenamen, dan voor zover zij het aanvaarden.

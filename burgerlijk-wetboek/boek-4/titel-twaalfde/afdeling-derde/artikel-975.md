@@ -1,0 +1,3 @@
+# Artikel 975
+
+De goederen, die uit krachte van vermindering in den boedel moeten terug keeren, worden daardoor vrij van beperkte rechten die daarop sinds de uitvoering van de gift zijn gevestigd.

@@ -1,0 +1,3 @@
+# Artikel 18
+
+In vennootschappen onder eene firma is elk der vennooten, wegens de verbindtenissen der vennootschap, hoofdelijk verbonden.

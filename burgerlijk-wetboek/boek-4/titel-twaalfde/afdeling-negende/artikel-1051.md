@@ -1,0 +1,3 @@
+# Artikel 1051
+
+De vervallen-verklaring van uiterste wilsbeschikkingen kan, na den dood des erflaters, worden gevraagd, ter zake van het niet ten uitvoer brengen der voorwaarden.

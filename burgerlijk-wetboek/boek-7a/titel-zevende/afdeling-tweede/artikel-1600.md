@@ -1,0 +1,5 @@
+# Artikel 1600
+
+**1.** De huurder is aansprakelijk voor schade aan de verhuurde zaak die is ontstaan door een hem toe te rekenen tekortschieten in de nakoming van een verplichting uit de huurovereenkomst.
+
+**2.** Alle schade behalve brandschade wordt vermoed daardoor te zijn ontstaan.

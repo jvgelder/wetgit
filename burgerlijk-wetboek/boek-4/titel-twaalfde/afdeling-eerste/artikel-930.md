@@ -1,0 +1,3 @@
+# Artikel 930
+
+Artikel 926 is niet van toepassing op een legaat van een vruchtgebruik.

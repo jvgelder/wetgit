@@ -1,0 +1,3 @@
+# Artikel 1010
+
+Het gelegateerde zal worden uitgekeerd met al hetgeen daartoe behoort, en in den staat waarin het zich op den dag van het overlijden van den erflater bevindt.
