@@ -1,0 +1,3 @@
+# Artikel 127
+
+Onder opsporingsambtenaren worden verstaan alle personen met de opsporing van het strafbare feit belast.

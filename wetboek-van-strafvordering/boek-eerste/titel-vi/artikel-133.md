@@ -1,0 +1,3 @@
+# Artikel 133
+
+Onder voorloopige hechtenis wordt verstaan de vrijheidsbeneming ingevolge eenig bevel van bewaring, gevangenneming of gevangenhouding.

@@ -1,0 +1,3 @@
+# Artikel 88
+
+Waar in deze paragraaf wordt gesproken van schorsing, wordt daaronder begrepen opschorting.

@@ -1,0 +1,3 @@
+# Artikel 584
+
+Ten aanzien van personen die tot het ondergaan van eenigen maatregel zijn aangehouden, vindt deze afdeeling overeenkomstige toepassing, met dien verstande dat, indien de identiteit wordt aangenomen, tot toepassing van den maatregel wordt overgegaan.

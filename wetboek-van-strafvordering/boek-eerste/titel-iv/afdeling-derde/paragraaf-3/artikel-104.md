@@ -1,0 +1,5 @@
+# Artikel 104
+
+**1.** De rechter-commissaris is tijdens het gerechtelijk vooronderzoek tot inbeslagneming van alle daarvoor vatbare voorwerpen bevoegd.
+
+**2.** Artikel 98, eerste lid, is van toepassing.

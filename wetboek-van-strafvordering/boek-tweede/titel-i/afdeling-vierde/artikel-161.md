@@ -1,0 +1,3 @@
+# Artikel 161
+
+Ieder die kennis draagt van een begaan strafbaar feit is bevoegd daarvan aangifte of klachte te doen.

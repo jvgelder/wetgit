@@ -1,0 +1,3 @@
+# Artikel 236
+
+De rechter-commissaris kan den deskundigen geheimhouding opleggen.

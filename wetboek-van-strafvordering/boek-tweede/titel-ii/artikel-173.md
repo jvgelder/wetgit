@@ -1,0 +1,3 @@
+# Artikel 173
+
+Geene vragen worden gedaan welke de strekking hebben verklaringen te verkrijgen, waarvan niet gezegd kan worden dat zij in vrijheid zijn afgelegd.

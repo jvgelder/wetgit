@@ -1,0 +1,3 @@
+# Artikel 132
+
+Onder het voorbereidende onderzoek wordt verstaan het onderzoek hetwelk aan de behandeling ter terechtzitting voorafgaat.
