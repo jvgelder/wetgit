@@ -5,3 +5,5 @@
 **2.** Indien van het vonnis op grond van artikel 366, tweede lid, geen mededeling behoeft te worden gedaan en indien artikel 14a of 77x van het Wetboek van Strafrecht is toegepast, wordt de mededeling bedoeld in het eerste lid, aan de niet op de terechtzitting waarop de uitspraak wordt gedaan verschenen verdachte toegezonden over de post. Deze toezending geschiedt ook indien de uitreiking in persoon, bedoeld in het eerste lid, niet heeft plaats gevonden.
 
 **3.** In alle overige gevallen wordt de mededeling, bedoeld in het eerste lid, aan de verdachte in persoon betekend. Deze mededeling bevat tevens de in artikel 366, eerste en derde lid, genoemde gegevens.
+
+**4.** Het eerste tot en met derde lid is van overeenkomstige toepassing ingeval artikel 22c of 77m van het Wetboek van Strafrecht is toegepast.
