@@ -6,4 +6,4 @@
 
 **3.** Bij aanvulling van het verkorte vonnis wordt ook het verkorte proces-verbaal zodanig aangevuld, dat het voldoet aan de in artikel 326 gestelde eisen. De aanvulling vindt plaats binnen de in artikel 365*a*, derde lid, bepaalde termijnen.
 
-**4.** Artikel 365, derde lid, is van overeenkomstige toepassing.
+**4.** Artikel 365, derde tot en met vijfde lid, is van overeenkomstige toepassing.
