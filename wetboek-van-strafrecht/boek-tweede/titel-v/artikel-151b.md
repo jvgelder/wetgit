@@ -7,4 +7,4 @@
 - a. degene die in het openbaar diensten aanbiedt, bestaande uit het teweegbrengen of bevorderen van onderhandelingen of een afspraak als bedoeld in het eerste lid;
 - b. degene die openbaar maakt dat een vrouw draagmoeder wenst te worden of als zodanig beschikbaar is, dan wel dat een vrouw die draagmoeder wenst te worden of als zodanig beschikbaar is, wordt gezocht.
 
-**3.** Als draagmoeder wordt aangemerkt de vrouw die zwanger is geworden met het voornemen een kind te baren ten behoeve van een ander die de ouderlijke macht over dat kind wil verwerven, dan wel anderszins duurzaam de verzorging en opvoeding van dat kind op zich wil nemen.
+**3.** Als draagmoeder wordt aangemerkt de vrouw die zwanger is geworden met het voornemen een kind te baren ten behoeve van een ander die het ouderlijk gezag over dat kind wil verwerven, dan wel anderszins duurzaam de verzorging en opvoeding van dat kind op zich wil nemen.
