@@ -11,7 +11,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel IIA Maatregelen](boek-eerste/titel-iia/)
   - [Eerste afdeling Onttrekking aan het verkeer, ontneming van het wederrechtelijk verkregen voordeel en schadevergoeding](boek-eerste/titel-iia/afdeling-eerste/)
   - [Tweede afdeling Plaatsing in een psychiatrisch ziekenhuis en terbeschikkingstelling](boek-eerste/titel-iia/afdeling-tweede/)
-  - [Derde afdeling Plaatsing in een inrichting voor de opvang van verslaafden](boek-eerste/titel-iia/afdeling-derde/)
+  - [Derde afdeling Plaatsing in een inrichting voor stelselmatige daders](boek-eerste/titel-iia/afdeling-derde/)
 - [Titel III Uitsluiting en verhoging van strafbaarheid](boek-eerste/titel-iii/)
 - [Titel IV Poging en voorbereiding](boek-eerste/titel-iv/)
 - [Titel V Deelneming aan strafbare feiten](boek-eerste/titel-v/)
