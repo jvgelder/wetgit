@@ -1,0 +1,3 @@
+# Artikel 131
+
+Onder ouders van een minderjarige worden verstaan de ouders die het gezag over de minderjarige uitoefenen.
