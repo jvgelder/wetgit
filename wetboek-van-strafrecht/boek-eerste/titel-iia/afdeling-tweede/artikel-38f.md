@@ -8,5 +8,5 @@
 
 **2.** In afwijking van het bepaalde in het eerste lid, aanhef en onder *a*, loopt de termijn van de terbeschikkingstelling wel indien de ter beschikking gestelde:
 
-- a. krachtens een last als bedoeld in artikel 13 of ingevolge het bepaalde bij en krachtens de Beginselenwet gevangeniswezen in een inrichting voor verpleging van ter beschikking gestelden of in een ander psychiatrisch ziekenhuis is opgenomen, tenzij hij zich langer dan een week achtereen ongeoorloofd ophoudt buiten die inrichting of dat ziekenhuis;
+- a. krachtens een last als bedoeld in artikel 13 of ingevolge het bepaalde bij en krachtens de Penitentiaire beginselenwet in een inrichting voor verpleging van ter beschikking gestelden of in een ander psychiatrisch ziekenhuis is opgenomen, tenzij hij zich langer dan een week achtereen ongeoorloofd ophoudt buiten die inrichting of dat ziekenhuis;
 - b. nadat de termijn van de terbeschikkingstelling een aanvang heeft genomen, in een psychiatrisch ziekenhuis is opgenomen, tenzij hij zich langer dan een week achtereen ongeoorloofd ophoudt buiten dat ziekenhuis.

@@ -1,0 +1,3 @@
+# Artikel 553
+
+De tenuitvoerlegging van rechterlijke beslissingen geschiedt door het openbaar ministerie dan wel op voordracht van deze door Onze Minister.
