@@ -1,6 +1,6 @@
 # Artikel 140
 
-**1.** Indien een of meer der in het eerste lid van het vorige artikel genoemden zich niet verklaren of zonder redelijke grond weigeren hun medewerking of toestemming te verlenen, kan deze worden vervangen door een machtiging van de kantonrechter binnen wiens rechtsgebied het gebouw of het grootste gedeelte daarvan is gelegen.
+**1.** Indien een of meer der in het eerste lid van het vorige artikel genoemden zich niet verklaren of zonder redelijke grond weigeren hun medewerking of toestemming te verlenen, kan deze worden vervangen door een machtiging van de kantonrechter van de rechtbank van het arrondissement waarin het gebouw of het grootste gedeelte daarvan is gelegen.
 
 **2.** De machtiging kan slechts worden verleend op verzoek van een of meer appartementseigenaars aan wie ten minste de helft van het aantal stemmen in de vergadering van eigenaars toekomt.
 

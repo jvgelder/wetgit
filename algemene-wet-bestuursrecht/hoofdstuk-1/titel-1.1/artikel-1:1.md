@@ -9,7 +9,7 @@
 
 - a. de wetgevende macht;
 - b. de kamers en de verenigde vergadering der Staten-Generaal;
-- c. onafhankelijke, bij de wet ingestelde organen die met rechtspraak zijn belast, alsmede de Raad voor de rechtspraak;
+- c. onafhankelijke, bij de wet ingestelde organen die met rechtspraak zijn belast, alsmede de Raad voor de rechtspraak en het College van afgevaardigden;
 - d. de Raad van State en zijn afdelingen;
 - e. de Algemene Rekenkamer;
 - f. de Nationale ombudsman en de substituut-ombudsmannen;

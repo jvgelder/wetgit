@@ -9,7 +9,7 @@
 
 **3.** Tot behandeling van de vordering is bevoegd de rechter die de straf heeft opgelegd. Indien de veroordeelde wordt vervolgd wegens een strafbaar feit, begaan voor het einde van de proeftijd, is tot behandeling van de vordering bevoegd:
 
-- a. de arrondissementsrechtbank, indien deze bevoegd is tot kennisneming in eerste aanleg van het feit,
+- a. de rechtbank, indien deze bevoegd is tot kennisneming in eerste aanleg van het feit,
 - b. de kantonrechter, indien deze bevoegd is tot kennisneming van dat feit en van feiten, terzake waarvan de veroordeling, waarop de vordering betrekking heeft, is uitgesproken.
 
 De vordering wordt in dat geval ingediend door het openbaar ministerie belast met de vervolging van het feit en kan slechts bij gelegenheid van een veroordeling terzake worden toegewezen. Strekt de vordering tot de tenuitvoerlegging van gevangenisstraf van meer dan een jaar, dan wordt zij niet door een enkelvoudige kamer van de rechtbank behandeld.

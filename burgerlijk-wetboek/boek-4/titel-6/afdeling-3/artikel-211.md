@@ -4,7 +4,7 @@
 
 **2.** Hij vertegenwoordigt bij de vervulling van zijn taak de erfgenamen in en buiten rechte. Zij zijn niet bevoegd zonder zijn medewerking of machtiging van de kantonrechter over de goederen der nalatenschap of hun aandeel daarin te beschikken.
 
-**3.** Hij moet met bekwame spoed een onderhandse of notariële boedelbeschrijving opmaken of doen opmaken, waarin de schulden der nalatenschap in de vorm van een voorlopige staat zijn opgenomen. Hij moet deze ten kantore van de boedelnotaris of, indien deze ontbreekt, ter griffie van het kantongerecht neerleggen, ter inzage van de erfgenamen en de schuldeisers der nalatenschap; andere schuldeisers van een erfgenaam, ook indien deze de nalatenschap verworpen heeft, kunnen tot inzage gemachtigd worden door de kantonrechter.
+**3.** Hij moet met bekwame spoed een onderhandse of notariële boedelbeschrijving opmaken of doen opmaken, waarin de schulden der nalatenschap in de vorm van een voorlopige staat zijn opgenomen. Hij moet deze ten kantore van de boedelnotaris of, indien deze ontbreekt, ter griffie van de rechtbank neerleggen, ter inzage van de erfgenamen en de schuldeisers der nalatenschap; andere schuldeisers van een erfgenaam, ook indien deze de nalatenschap verworpen heeft, kunnen tot inzage gemachtigd worden door de kantonrechter.
 
 **4.** De kantonrechter kan in geval van aanvaarding onder voorrecht van boedelbeschrijving de erfgenamen ontheffen van de verplichting om de boedelbeschrijving ter inzage te leggen.
 

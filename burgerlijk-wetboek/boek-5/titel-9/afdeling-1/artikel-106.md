@@ -10,4 +10,4 @@
 
 **5.** Onder gebouw wordt in deze titel mede verstaan een groep van gebouwen die in één splitsing zijn betrokken.
 
-**6.** Een erfpachter of opstaller is tot een splitsing in appartementsrechten slechts bevoegd na verkregen toestemming van de grondeigenaar. Indien deze de vereiste toestemming kennelijk zonder redelijke grond weigert of zich niet verklaart, kan de toestemming op verzoek van degene die haar behoeft worden vervangen door een machtiging van de kantonrechter binnen wiens rechtsgebied het gebouw of het grootste gedeelte daarvan is gelegen.
+**6.** Een erfpachter of opstaller is tot een splitsing in appartementsrechten slechts bevoegd na verkregen toestemming van de grondeigenaar. Indien deze de vereiste toestemming kennelijk zonder redelijke grond weigert of zich niet verklaart, kan de toestemming op verzoek van degene die haar behoeft worden vervangen door een machtiging van de kantonrechter van de rechtbank van het arrondissement waarin het gebouw of het grootste gedeelte daarvan is gelegen.

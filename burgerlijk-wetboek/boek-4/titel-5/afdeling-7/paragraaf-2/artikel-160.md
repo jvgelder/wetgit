@@ -1,6 +1,6 @@
 # Artikel 160
 
-**1.** De bewindvoerder moet zo spoedig mogelijk een beschrijving opmaken van de goederen waarop het bewind betrekking heeft. Is hij door de rechter benoemd, dan moet hij een afschrift van de beschrijving tegen ontvangstbewijs inleveren ter griffie van het kantongerecht van de woonplaats van de rechthebbende. Tot het stellen van zekerheid is hij slechts verplicht, indien dit bij de instelling van het bewind is bepaald.
+**1.** De bewindvoerder moet zo spoedig mogelijk een beschrijving opmaken van de goederen waarop het bewind betrekking heeft. Is hij door de rechter benoemd, dan moet hij een afschrift van de beschrijving tegen ontvangstbewijs inleveren ter griffie van de rechtbank van de woonplaats van de rechthebbende. Tot het stellen van zekerheid is hij slechts verplicht, indien dit bij de instelling van het bewind is bepaald.
 
 **2.** Tenzij bij de instelling van het bewind anders is bepaald, moet de bewindvoerder het bewind en zijn benoeming doen inschrijven:
 

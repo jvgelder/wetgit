@@ -1,6 +1,6 @@
 # Artikel 218
 
-**1.** Een vereffenaar is verplicht binnen zes maanden nadat de voor het indienen van vorderingen gestelde tijd is verstreken, een rekening en verantwoording benevens een uitdelingslijst ten kantore van de boedelnotaris of, indien deze ontbreekt, ter griffie van het kantongerecht ter kennisneming van een ieder neer te leggen. De kantonrechter kan deze termijn verlengen.
+**1.** Een vereffenaar is verplicht binnen zes maanden nadat de voor het indienen van vorderingen gestelde tijd is verstreken, een rekening en verantwoording benevens een uitdelingslijst ten kantore van de boedelnotaris of, indien deze ontbreekt, ter griffie van de rechtbank ter kennisneming van een ieder neer te leggen. De kantonrechter kan deze termijn verlengen.
 
 **2.** De vereffenaar maakt de neerlegging op dezelfde wijze openlijk bekend als de oproep tot aanmelding van vorderingen en bovendien per brief aan de erfgenamen, de legatarissen en allen die zich als schuldeiser hebben aangemeld.
 

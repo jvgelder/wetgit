@@ -2,7 +2,7 @@
 
 **1.** De bewaargever kan onverwijlde teruggave en de bewaarnemer onverwijlde terugneming van de zaak vorderen.
 
-**2.** Wegens gewichtige redenen kan de kantonrechter binnen wiens rechtsgebied de zaak zich bevindt, op verzoek van een van de partijen een van het vorige lid of van de overeenkomst afwijkend tijdstip voor de teruggave of terugneming bepalen. Dit lid is niet van toepassing in geval van gerechtelijke bewaring.
+**2.** Wegens gewichtige redenen kan de kantonrechter van de rechtbank van het arrondissement waarin de zaak zich bevindt, op verzoek van een van de partijen een van het vorige lid of van de overeenkomst afwijkend tijdstip voor de teruggave of terugneming bepalen. Dit lid is niet van toepassing in geval van gerechtelijke bewaring.
 
 **3.** De teruggave moet geschieden op de plaats waar de zaak volgens de overeenkomst moet worden bewaard, tenzij bij de overeenkomst een andere plaats voor de teruggave is aangewezen.
 
