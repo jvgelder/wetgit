@@ -4,7 +4,7 @@
 
 - a. inkomsten in geld uit arbeid van de veroordeelde;
 - b. pensioenen, wachtgelden en andere periodieke uitkeringen waarop de veroordeelde aanspraak heeft;
-- c. het tegoed van een rekening bij een kredietinstelling als bedoeld in artikel 1 van de Wet toezicht kredietwezen 1992 (*Stb.* 1992, 722) waarover de veroordeelde ten eigen bate vermag te beschikken.
+- c. het tegoed van een rekening bij een kredietinstelling als bedoeld in artikel 1, eerste lid, onderdeel a, onder 1°, van de Wet toezicht kredietwezen 1992 (*Stb.* 1992, 722) waarover de veroordeelde ten eigen bate vermag te beschikken.
 
 **2.** Verhaal met toepassing van het vorige lid geschiedt door middel van een schriftelijke kennisgeving van het openbaar ministerie dat met de tenuitvoerlegging van het vonnis of arrest is belast. De kennisgeving bevat een voor de uitoefening van het verhaal voldoende aanduiding van de persoon van de veroordeelde, en vermeldt welk bedrag uit hoofde van de veroordeling nog verschuldigd is, bij welke rechterlijke uitspraak de geldboete is opgelegd, alsmede de plaats waar de betaling moet geschieden. Zij wordt betekend aan de veroordeelde en aan degene onder wie het verhaal wordt genomen. De artikelen 529 tot en met 532 zijn van overeenkomstige toepassing.
 

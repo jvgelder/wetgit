@@ -7,7 +7,7 @@
 
 **2.** Indien vreemd geld is gestort, moet uit de verklaring blijken tegen hoeveel geld het vrijelijk kon worden gewisseld op een dag waarop krachtens artikel 80*a* lid 3 de koers bepalend is voor de stortingsplicht.
 
-**3.** Zulk een verklaring kan slechts worden afgelegd door een bankier die hetzij als kredietinstelling is geregistreerd ingevolge artikel 52 van de Wet toezicht kredietwezen 1992, hetzij in een andere lidstaat van de Europese Gemeenschappen of in een andere staat die partij is bij de Overeenkomst betreffende de Europese Economische Ruimte is onderworpen aan bedrijfseconomisch toezicht van overheidswege. Zij kan slechts worden afgegeven aan een notaris.
+**3.** Zulk een verklaring kan slechts worden afgelegd door een bankier, die een kredietinstelling is als bedoeld in artikel 1, eerste lid, onderdeel a, onder 1°, van de Wet toezicht kredietwezen 1992 en die hetzij als kredietinstelling is geregistreerd ingevolge artikel 52 van de Wet toezicht kredietwezen 1992, hetzij in een andere lidstaat van de Europese Gemeenschappen of in een andere staat die partij is bij de Overeenkomst betreffende de Europese Economische Ruimte is onderworpen aan bedrijfseconomisch toezicht van overheidswege. Zij kan slechts worden afgegeven aan een notaris.
 
 **4.** Worden voor de oprichting aan de rekening, bedoeld in onderdeel *b* van lid 1, bedragen onttrokken, dan zijn de oprichters hoofdelijk jegens de vennootschap verbonden tot vergoeding van die bedragen, totdat de vennootschap de onttrekkingen uitdrukkelijk heeft bekrachtigd.
 
