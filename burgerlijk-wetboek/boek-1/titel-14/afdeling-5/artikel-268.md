@@ -4,7 +4,7 @@
 
 **2.** Deze regel lijdt uitzondering:
 
-- a. indien na een ondertoezichtstelling van ten minste zes maanden blijkt, of na een opneming krachtens het bepaalde in de artikelen 262 en 263 van dit boek van meer dan een jaar en zes maanden gegronde vrees bestaat, dat deze maatregel - door de ongeschiktheid of onmacht van een ouder om zijn plicht tot verzorging en opvoeding te vervullen - onvoldoende is om het kind voor zedelijke of lichamelijke ondergang te behoeden;
+- a. indien na een ondertoezichtstelling van ten minste zes maanden blijkt, of na een uithuisplaatsing krachtens het bepaalde in artikel 261 van dit boek van meer dan een jaar en zes maanden gegronde vrees bestaat, dat deze maatregel - door de ongeschiktheid of onmacht van een ouder om zijn plicht tot verzorging en opvoeding te vervullen - onvoldoende is om de dreiging als bedoeld in artikel 254 af te wenden;
 - b. indien zonder de ontheffing van de ene ouder, de ontzetting van de andere ouder de kinderen niet aan diens invloed zou onttrekken;
 - c. indien de geestvermogens van de ouder zodanig zijn gestoord, dat hij niet in staat is zijn wil te bepalen of de betekenis van zijn verklaring te begrijpen;
 - d. indien na een verzorging en opvoeding met instemming van de ouder - anders dan uit hoofde van een ondertoezichtstelling of een voorlopige toevertrouwing aan de raad voor de kinderbescherming - van ten minste een jaar in een ander gezin dan het ouderlijke, een voortzetting daarvan noodzakelijk is en van terugkeer naar de ouder ernstig nadeel voor het kind moet worden gevreesd.
