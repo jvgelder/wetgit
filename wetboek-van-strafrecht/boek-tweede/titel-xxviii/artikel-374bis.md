@@ -1,6 +1,6 @@
 # Artikel 374bis
 
-Met gevangenisstraf van ten hoogste een jaar en zes maanden of geldboete van de vierde categorie wordt gestraft de ambtenaar of enig ander persoon belast met het toezicht op of met de dienst ten behoeve van de telecommunicatie-infrastructuur of van een telecommunicatie-inrichting die wordt aangewend voor dienstverlening aan het publiek:
+Met gevangenisstraf van ten hoogste een jaar en zes maanden of geldboete van de vierde categorie wordt gestraft de ambtenaar of enig ander persoon belast met het toezicht op of met de dienst ten behoeve van een openbaar telecommunicatienetwerk of een openbare telecommunicatiedienst:
 
 - 1°. die opzettelijk en wederrechtelijk een door tussenkomst van deze infrastructuur verzorgde, niet voor hem of niet mede voor hem bestemde gegevensoverdracht afluistert, aftapt of opneemt;
 - 2°. die de beschikking heeft over een voorwerp waaraan, naar hij weet of redelijkerwijs moet vermoeden, een gegeven kan worden ontleend, dat door wederrechtelijk afluisteren, aftappen of opnemen van zodanige gegevensoverdracht is verkregen;
