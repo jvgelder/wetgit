@@ -1,0 +1,3 @@
+# Artikel 10:14
+
+Delegatie geschiedt niet aan ondergeschikten.

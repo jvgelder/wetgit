@@ -1,0 +1,3 @@
+# Artikel 10:26
+
+Besluiten kunnen slechts aan goedkeuring worden onderworpen in bij of krachtens de wet bepaalde gevallen.

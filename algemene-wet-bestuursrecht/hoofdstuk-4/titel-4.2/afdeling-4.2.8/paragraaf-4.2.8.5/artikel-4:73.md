@@ -1,0 +1,3 @@
+# Artikel 4:73
+
+De subsidie wordt per boekjaar vastgesteld.

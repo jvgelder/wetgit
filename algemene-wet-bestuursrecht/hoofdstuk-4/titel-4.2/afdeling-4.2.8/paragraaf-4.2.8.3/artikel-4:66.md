@@ -1,0 +1,3 @@
+# Artikel 4:66
+
+De subsidie wordt slechts verleend aan een rechtspersoon met volledige rechtsbevoegdheid.

@@ -1,0 +1,5 @@
+# Artikel 10:8
+
+**1.** De mandaatgever kan het mandaat te allen tijde intrekken.
+
+**2.** Een algemeen mandaat wordt schriftelijk ingetrokken.

@@ -1,0 +1,3 @@
+# Artikel 11:4
+
+Deze wet wordt aangehaald als: Algemene wet bestuursrecht.

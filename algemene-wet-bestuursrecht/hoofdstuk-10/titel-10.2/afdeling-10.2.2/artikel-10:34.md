@@ -1,0 +1,3 @@
+# Artikel 10:34
+
+De vernietigingsbevoegdheid kan slechts worden verleend bij de wet.

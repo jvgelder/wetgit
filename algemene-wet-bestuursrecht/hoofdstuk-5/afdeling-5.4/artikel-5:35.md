@@ -1,0 +1,5 @@
+# Artikel 5:35
+
+**1.** De bevoegdheid tot invordering van verbeurde bedragen verjaart door verloop van zes maanden na de dag waarop zij zijn verbeurd.
+
+**2.** De verjaring wordt geschorst door faillissement en ieder wettelijk beletsel voor invordering van de dwangsom.

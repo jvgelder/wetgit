@@ -1,0 +1,3 @@
+# Artikel 10:1
+
+Onder mandaat wordt verstaan: de bevoegdheid om in naam van een bestuursorgaan besluiten te nemen.

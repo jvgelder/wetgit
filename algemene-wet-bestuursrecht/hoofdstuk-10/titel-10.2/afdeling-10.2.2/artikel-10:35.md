@@ -1,0 +1,3 @@
+# Artikel 10:35
+
+Vernietiging kan alleen geschieden wegens strijd met het recht of het algemeen belang.

@@ -1,0 +1,3 @@
+# Artikel 10:15
+
+Delegatie geschiedt slechts indien in de bevoegdheid daartoe bij wettelijk voorschrift is voorzien.

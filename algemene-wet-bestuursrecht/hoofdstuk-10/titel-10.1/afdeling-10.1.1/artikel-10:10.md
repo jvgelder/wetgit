@@ -1,0 +1,3 @@
+# Artikel 10:10
+
+Een krachtens mandaat genomen besluit vermeldt namens welk bestuursorgaan het besluit is genomen.

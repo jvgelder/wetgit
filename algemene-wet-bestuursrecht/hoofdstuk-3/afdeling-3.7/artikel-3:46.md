@@ -1,0 +1,3 @@
+# Artikel 3:46
+
+Een besluit dient te berusten op een deugdelijke motivering.
