@@ -1,6 +1,6 @@
 # Artikel 517
 
-**1.** Op grond van feiten of omstandigheden als bedoeld in artikel 29 kan elk van de rechters die een zaak behandelen, verzoeken zich te mogen verschonen.
+**1.** Op grond van feiten of omstandigheden als bedoeld in artikel 512 kan elk van de rechters die een zaak behandelen, verzoeken zich te mogen verschonen.
 
 **2.** Het verzoek geschiedt schriftelijk en is gemotiveerd. Tijdens de terechtzitting kan het ook mondeling geschieden.
 
