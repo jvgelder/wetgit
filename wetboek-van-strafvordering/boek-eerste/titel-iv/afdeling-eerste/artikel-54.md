@@ -1,6 +1,6 @@
 # Artikel 54
 
-**1.** Ook buiten het geval van ontdekking op heeter daad is de officier van justitie bevoegd den verdachte van eenig strafbaar feit waarvoor voorloopige hechtenis is toegelaten, of van het strafbare feit omschreven in artikel 435 onder 4°. van het Wetboek van Strafrecht, dan wel van het strafbare feit omschreven in artikel 34, eerste lid, onder *b*, van de Wet administratiefrechtelijke handhaving verkeersvoorschriften aan te houden en naar eene plaats van verhoor te geleiden; hij kan ook diens aanhouding of voorgeleiding bevelen.
+**1.** Ook buiten het geval van ontdekking op heeter daad is de officier van justitie bevoegd den verdachte van eenig strafbaar feit waarvoor voorloopige hechtenis is toegelaten, aan te houden en naar eene plaats van verhoor te geleiden; hij kan ook diens aanhouding of voorgeleiding bevelen.
 
 **2.** Kan het optreden van den officier van justitie niet worden afgewacht, dan komt gelijke bevoegdheid toe aan ieder zijner hulpofficieren. De hulpofficier geeft van de aanhouding onverwijld schriftelijk of mondeling kennis aan den officier van justitie.
 
