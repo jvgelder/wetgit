@@ -1,0 +1,5 @@
+# Artikel 132
+
+**1.** Deze afdeling is van toepassing op huwelijkse voorwaarden die een of meer verplichtingen inhouden tot verrekening van inkomsten of van vermogen.
+
+**2.** Tenzij anders is bepaald, kan van deze afdeling bij huwelijkse voorwaarden uitdrukkelijk of door de aard der bedingen worden afgeweken.

@@ -1,0 +1,7 @@
+# Artikel 137
+
+**1.** Onverminderd het derde lid, geschiedt een verrekening in geld.
+
+**2.** Indien op grond van een verrekenbeding over en weer opeisbare vorderingen ontstaan, worden beide vorderingen van rechtswege met elkaar verrekend tot aan hun gemeenschappelijk beloop.
+
+**3.** Een echtgenoot is slechts gehouden een inbetalinggeving van goederen te aanvaarden dan wel kan deze slechts verlangen in plaats van een verrekening in geld, voor zover de verrekening in geld naar maatstaven van redelijkheid en billijkheid onaanvaardbaar zou zijn.
