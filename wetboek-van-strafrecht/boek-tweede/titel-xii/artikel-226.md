@@ -1,6 +1,6 @@
 # Artikel 226
 
-**1.** De schuldige aan valsheid in geschrift wordt gestraft hetzij met gevangenisstraf van ten hoogste zeven jaren en geldboete van de vijfde categorie, hetzij met één van deze straffen, indien zij gepleegd is:
+**1.** De schuldige aan valsheid in geschrift wordt gestraft met gevangenisstraf van ten hoogste zeven jaren of geldboete van de vijfde categorie, indien zij gepleegd is:
 
 - 1°. in authentieke akten;
 - 2°. in schuldbrieven of certificaten van schuld van enige staat, enige provincie, gemeente of openbare instelling;
