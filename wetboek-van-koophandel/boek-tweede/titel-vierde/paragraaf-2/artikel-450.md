@@ -6,4 +6,4 @@
 
 **3.** De vordering tot schadeloosstelling is bevoorrecht op alle de roerende en onroerende goederen van den zeewerkgever; het voorrecht staat in rang gelijk met dat bedoeld in artikel 288 onder e van Boek 3 van het Burgerlijk Wetboek.
 
-**4.** De zeewerkgever, die vermeent, dat een of meer van de schepelingen ten aanzien van de schipbreuk grove schuld treft, kan zich wenden tot den kantonrechter met verzoek zijne in het eerste lid bedoelde verplichting tegenover bepaalde schepelingen op te schorten, totdat de Raad voor de scheepvaart omtrent de oorzaak van de ramp uitspraak heeft gedaan. De kantonrechter kan naar aanleiding van de uitspraak van den Raad voor de scheepvaart den zeewerkgever voor goed van zijne verplichting ontheffen.
+**4.** De zeewerkgever die meent dat een of meer van de schepelingen ten aanzien van de schipbreuk grove schuld treft, kan zich wenden tot de kantonrechter met het verzoek hem van zijn in het eerste lid bedoelde verplichting tegenover de betrokken schepelingen te ontheffen.
