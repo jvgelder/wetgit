@@ -1,0 +1,3 @@
+# Artikel 79
+
+Aanslag tot een feit bestaat, zodra het voornemen van de dader zich door een begin van uitvoering, in de zin van artikel 45, heeft geopenbaard.
