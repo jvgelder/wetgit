@@ -1,0 +1,3 @@
+# Artikel 254
+
+Alle rechterlijke beslissingen ingevolge deze titel genomen, met uitzondering van die bedoeld in artikel 250, vijfde en zesde lid, worden aan de verdachte betekend.
