@@ -4,7 +4,7 @@
 
 **2.** De rechter-commissaris geeft het bevel niet dan nadat de verdachte in de gelegenheid is gesteld, te worden gehoord. De verdachte is bevoegd zich bij het horen door een raadsman te doen bijstaan.
 
-**3.** Het bevel wordt ten uitvoer gelegd door afname van wangslijmvlies. Indien afname van wangslijmvlies om bijzondere geneeskundige redenen of vanwege het verzet van de verdachte onwenselijk is dan wel geen geschikt celmateriaal oplevert, wordt bloed afgenomen of worden haarwortels afgenomen, zo nodig met behulp van de sterke arm. Het celmateriaal wordt door een arts of een verpleegkundige afgenomen.
+**3.** Het bevel wordt ten uitvoer gelegd door afname van wangslijmvlies. Indien afname van wangslijmvlies om bijzondere geneeskundige redenen of vanwege het verzet van de verdachte onwenselijk is dan wel geen geschikt celmateriaal oplevert, wordt bloed afgenomen of worden haarwortels afgenomen, zo nodig met behulp van de sterke arm. Het celmateriaal wordt door een arts of een verpleegkundige afgenomen. In bij algemene maatregel van bestuur te bepalen gevallen kan het celmateriaal worden afgenomen door een persoon die voldoet aan bij of krachtens algemene maatregel van bestuur te stellen eisen.
 
 **4.** Het bevel, onderscheidenlijk de tenuitvoerlegging dan wel de verdere tenuitvoerlegging daarvan kan achterwege blijven indien zich naar het oordeel van de rechter-commissaris zwaarwegende redenen voordoen om het DNA-onderzoek aan ander celmateriaal te laten plaatsvinden, dan wel de verdachte schriftelijk toestemt in de afname van celmateriaal.
 

@@ -6,6 +6,6 @@
 
 **3.** De rechter-commissaris geeft, ingeval het onderzoek heeft plaatsgevonden aan afgenomen celmateriaal, de onderzochte persoon zo spoedig mogelijk schriftelijk kennis van de uitslag van het onderzoek. Indien het onderzoek heeft plaatsgevonden aan ander celmateriaal, geeft hij de verdachte, indien deze bekend is, zodra het belang van het onderzoek dat toelaat schriftelijk kennis van de uitslag van het onderzoek. Buiten het geval, bedoeld in het tweede lid, wijst hij de verdachte daarbij op het bepaalde in artikel 195b.
 
-**4.** DNA-profielen worden onder beperkingen, te stellen bij algemene maatregel van bestuur, opgenomen in een registratie. Bij of krachtens algemene maatregel van bestuur worden, het College bescherming persoonsgegevens gehoord, regels gesteld voor de verwerking van DNA-profielen, alsmede voor het bewaren en vernietigen van celmateriaal. DNA-profielen worden slechts verwerkt voor de opsporing, vervolging en berechting van strafbare feiten.
+**4.** DNA-profielen worden slechts verwerkt voor de voorkoming, opsporing, vervolging en berechting van strafbare feiten. Bij of krachtens algemene maatregel van bestuur worden, het College bescherming persoonsgegevens gehoord, regels gesteld voor het verwerken van DNA-profielen en celmateriaal.
 
 **5.** Bij of krachtens algemene maatregel van bestuur worden nadere regels omtrent de wijze van uitvoering van dit artikel gegeven.
