@@ -2,4 +2,4 @@
 
 **1.** De opschorting gaat in, zodra het openbaar ministerie dat met de tenuitvoerlegging van de rechterlijke beslissing is belast, kennis heeft gekregen van de indiening van het verzoekschrift om gratie. De opschorting duurt totdat op het verzoekschrift is beschikt.
 
-**2.** Wanneer een verzoekschrift om gratie van een vrijheidsstraf is ingediend, zonder dat de wet daaraan de opschorting van de tenuitvoerlegging verbindt, kan Onze Minister van Justitie niettemin bepalen dat de tenuitvoerlegging wordt of blijft opgeschort of wel dat zij wordt of blijft geschorst, zolang op het verzoek niet is beschikt.
+**2.** Wanneer een verzoekschrift om gratie van een vrijheidsstraf of van de maatregel van terbeschikkingstelling met verpleging van overheidswege is ingediend, zonder dat de wet daaraan de opschorting van de tenuitvoerlegging verbindt, kan Onze Minister van Justitie niettemin bepalen dat de tenuitvoerlegging wordt of blijft opgeschort of wel dat zij wordt of blijft geschorst, zolang op het verzoek niet is beschikt.
