@@ -1,0 +1,5 @@
+# Artikel 412
+
+**1.** De balansdatum voor de geconsolideerde jaarrekening is de zelfde als voor de jaarrekening van de rechtspersoon zelf.
+
+**2.** In geen geval mag de geconsolideerde jaarrekening worden opgemaakt aan de hand van gegevens, opgenomen meer dan drie maanden voor of na de balansdatum.
