@@ -1,0 +1,3 @@
+# Artikel 804
+
+Na afloop van de behandeling deelt de rechter aan de ter behandeling verschenen personen mede op welke terechtzitting de beschikking zal worden uitgesproken.

@@ -1,0 +1,3 @@
+# Artikel 416
+
+Geen hogere voorziening is toegelaten tegen beschikkingen, houdende bevel tot oproeping van de vermiste.
