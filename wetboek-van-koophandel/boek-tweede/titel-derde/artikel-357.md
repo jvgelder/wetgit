@@ -1,0 +1,3 @@
+# Artikel 357
+
+De kapitein is bevoegd, indien dit tot behoud van schip of lading noodzakelijk is, scheepstoebehooren en bestanddeelen van de lading zoowel over boord te werpen als te verbruiken.

@@ -1,0 +1,3 @@
+# Artikel 370
+
+De kapitein mag van den koers, welken hij moet volgen, afwijken ter redding van menschenlevens.
