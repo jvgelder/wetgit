@@ -1,0 +1,3 @@
+# Artikel 403
+
+Nietig is een beding waarbij de schepeling wordt beperkt in zijne vrijheid, na het einde der arbeidsovereenkomst arbeid te verrichten.
