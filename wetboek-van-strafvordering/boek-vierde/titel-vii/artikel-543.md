@@ -8,4 +8,4 @@
 
 **4.** Omtrent de zekerheidstelling gelden de bepalingen van artikel 80, derde en vierde lid.
 
-**5.** De bevelen mogen de godsdienstige of staatkundige vrijheid niet beperken.
+**5.** De bevelen mogen de vrijheid van godsdienst of levensovertuiging dan wel de staatkundige vrijheid niet beperken.
