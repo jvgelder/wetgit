@@ -2,7 +2,7 @@
 
 **1.** Hij die met iemand, die de leeftijd van twaalf jaren maar nog niet die van zestien jaren heeft bereikt, buiten echt, ontuchtige handelingen pleegt die bestaan uit of mede bestaan uit het seksueel binnendringen van het lichaam, wordt gestraft met gevangenisstraf van ten hoogste acht jaren of geldboete van de vijfde categorie.
 
-**2.** Vervolging heeft, buiten de gevallen van de artikelen 248 en 249, niet plaats dan op klacht.
+**2.** Vervolging heeft, buiten de gevallen van de artikelen 248 en 249 en de gevallen waarin degene ten aanzien van wie het feit is gepleegd zich beschikbaar stelt tot het verrichten van seksuele handelingen tegen betaling, niet plaats dan op klacht.
 
 **3.** Tot de klacht bedoeld in het tweede lid is naast de wettelijke vertegenwoordiger in burgerlijke zaken, bedoeld in artikel 65, eerste lid, tevens bevoegd de raad voor de kinderbescherming.
 
