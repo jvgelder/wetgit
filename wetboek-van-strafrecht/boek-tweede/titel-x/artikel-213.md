@@ -1,0 +1,3 @@
+# Artikel 213
+
+Hij die opzettelijk valse of vervalste muntspeciën of valse of vervalste munt- of bankbiljetten uitgeeft, wordt, behoudens artikel 209, gestraft met gevangenisstraf van ten hoogste vier jaar of geldboete van de vierde categorie.
