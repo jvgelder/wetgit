@@ -1,0 +1,3 @@
+# Artikel 99
+
+De wet regelt vrijstelling van militaire dienst wegens ernstige gewetensbezwaren.
