@@ -8,6 +8,6 @@
 
 **4.** Ingeval een der partijen schadeplichtig is, heeft de wederpartij de keus de in artikel 680 genoemde gefixeerde schadevergoeding of een volledige schadevergoeding te vorderen.
 
-**5.** Het niet in acht nemen van artikel 670 leden 1 tot en met 7, of van artikel 670a maakt de werkgever niet schadeplichtig.
+**5.** Het niet in acht nemen van artikel 670 leden 1 tot en met 8, of van artikel 670a maakt de werkgever niet schadeplichtig.
 
 De werknemer kan in die gevallen gedurende twee maanden na de opzegging van de arbeidsovereenkomst een beroep doen op de vernietigingsgrond. Het beroep op de vernietigingsgrond geschiedt door kennisgeving aan de werkgever. Artikel 55 van Boek 3 is niet van toepassing.
