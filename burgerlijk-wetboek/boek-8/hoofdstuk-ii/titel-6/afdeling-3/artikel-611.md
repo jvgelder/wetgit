@@ -1,0 +1,3 @@
+# Artikel 611
+
+Alleen zodanige verliezen, schaden of onkosten, die het onmiddellijke gevolg zijn van een avarij-grosse handeling, worden als avarij-grosse toegelaten.

@@ -1,0 +1,3 @@
+# Artikel 880
+
+Op de exploitatie van een binnenschip zijn de artikelen 361 tot en met 366 van overeenkomstige toepassing.

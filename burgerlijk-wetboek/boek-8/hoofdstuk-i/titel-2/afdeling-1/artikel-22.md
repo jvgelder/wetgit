@@ -1,0 +1,3 @@
+# Artikel 22
+
+Onverminderd artikel 21 is de vervoerder verplicht ten vervoer ontvangen zaken zonder vertraging te vervoeren.

@@ -1,0 +1,3 @@
+# Artikel 522
+
+De wederpartij van de vervoerder is verplicht deze de schade te vergoeden die hij lijdt doordat de reiziger, door welke oorzaak dan ook, niet tijdig ten vervoer aanwezig is.

@@ -1,0 +1,3 @@
+# Artikel 1005
+
+Indien de schade is veroorzaakt door de schuld van één binnenschip, is de eigenaar van dit schip verplicht de schade te vergoeden.

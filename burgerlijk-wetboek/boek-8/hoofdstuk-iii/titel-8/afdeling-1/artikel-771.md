@@ -1,0 +1,3 @@
+# Artikel 771
+
+Afdeling 1 van titel 3 is op de rederij van een binnenschip van overeenkomstige toepassing.

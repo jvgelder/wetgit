@@ -1,0 +1,3 @@
+# Artikel 172
+
+Op rederijen van zeevissersschepen is artikel 171 derde lid, onder a niet van toepassing.

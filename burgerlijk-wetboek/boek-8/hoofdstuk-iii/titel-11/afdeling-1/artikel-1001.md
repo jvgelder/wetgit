@@ -1,0 +1,3 @@
+# Artikel 1001
+
+Aanvaring is de aanraking van schepen met elkaar.

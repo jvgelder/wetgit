@@ -1,0 +1,3 @@
+# Artikel 20
+
+De overeenkomst van goederenvervoer is de overeenkomst, waarbij de ene partij (de vervoerder) zich tegenover de andere partij (de afzender) verbindt zaken te vervoeren.

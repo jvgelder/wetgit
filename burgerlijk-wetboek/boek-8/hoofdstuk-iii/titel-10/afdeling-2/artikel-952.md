@@ -1,0 +1,3 @@
+# Artikel 952
+
+Slechts een schriftelijk en ondubbelzinnig daartoe strekkend beding ontheft de afzender van zijn verplichtingen terzake van het vervoer.

@@ -1,0 +1,3 @@
+# Artikel 526
+
+Wanneer de reiziger na verlaten van het schip niet tijdig terugkeert kan de vervoerder de overeenkomst beschouwen als op dat tijdstip te zijn geëindigd.

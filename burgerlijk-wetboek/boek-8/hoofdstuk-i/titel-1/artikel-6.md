@@ -1,0 +1,3 @@
+# Artikel 6
+
+In dit wetboek worden de kapitein en de schipper aangemerkt als lid van de bemanning.

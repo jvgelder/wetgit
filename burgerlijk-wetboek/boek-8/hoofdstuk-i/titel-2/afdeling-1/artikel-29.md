@@ -1,0 +1,3 @@
+# Artikel 29
+
+De vracht is verschuldigd na aflevering van de zaken ter bestemming.
