@@ -1,0 +1,3 @@
+# Artikel 668
+
+De ontzegeling geschiedt door de in het verlof tot ontzegeling aangewezen notaris.

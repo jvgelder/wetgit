@@ -1,0 +1,3 @@
+# Artikel 519
+
+De verkoop vindt in het openbaar plaats, eerst bij opbod en vervolgens bij afmijning.

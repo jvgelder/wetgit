@@ -1,0 +1,3 @@
+# Artikel 614
+
+De schuldeiser kan in de schadestaat ook vereffening van de schade in andere vorm dan betaling van een geldsom vorderen.

@@ -1,0 +1,3 @@
+# Artikel 523
+
+De notaris is verplicht, voor zover hem dit mogelijk is, uiterlijk op de dag na de verkoop, van de verkoop schriftelijk kennis te geven aan de geëxecuteerde en aan alle in artikel 551 bedoelde beperkt gerechtigden en schuldeisers.
