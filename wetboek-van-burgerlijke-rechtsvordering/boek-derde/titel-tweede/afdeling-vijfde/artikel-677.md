@@ -6,4 +6,4 @@
 
 **3.** De notaris bepaalt dag en uur waarop partijen voor hem moeten verschijnen en roept hen tegen het vastgestelde tijdstip op. Indien zij niet allen verschijnen, kan hij partijen een of meer malen tegen een nieuwe dag oproepen.
 
-**4.** De bepalingen van deze afdeling zijn van overeenkomstige toepassing op verzoeken en beschikkingen betreffende de verdeling van een gemeenschap van goederen die door of tijdens een huwelijk is ontstaan.
+**4.** De bepalingen van deze afdeling zijn van overeenkomstige toepassing op verzoeken en beschikkingen betreffende de verdeling van een gemeenschap van goederen die door of tijdens een huwelijk of een geregistreerd partnerschap is ontstaan.
