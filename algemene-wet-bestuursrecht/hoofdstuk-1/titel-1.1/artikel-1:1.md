@@ -13,6 +13,6 @@
 - d. de Raad van State en zijn afdelingen;
 - e. de Algemene Rekenkamer;
 - f. de Nationale ombudsman en de substituut-ombudsmannen;
-- g. de voorzitters, leden, griffiers en secretarissen van de in de onderdelen *b* tot en met *f* bedoelde organen, de procureur-generaal en de advocaten-generaal bij de Hoge Raad, alsmede de commissies uit het midden van de in de onderdelen *b* tot en met *f* bedoelde organen.
+- g. de voorzitters, leden, griffiers en secretarissen van de in de onderdelen *b* tot en met *f* bedoelde organen, de procureur-generaal, de plaatsvervangend procureur-generaal en de advocaten-generaal bij de Hoge Raad, alsmede de commissies uit het midden van de in de onderdelen *b* tot en met *f* bedoelde organen.
 
 **3.** Een ingevolge het tweede lid uitgezonderd orgaan, persoon of college wordt wel als bestuursorgaan aangemerkt voor zover het orgaan, de persoon of het college besluiten neemt of handelingen verricht ten aanzien van een niet voor het leven benoemde ambtenaar als bedoeld in artikel 1 van de Ambtenarenwet als zodanig, zijn nagelaten betrekkingen of zijn rechtverkrijgenden.
