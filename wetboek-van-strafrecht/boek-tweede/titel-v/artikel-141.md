@@ -1,6 +1,6 @@
 # Artikel 141
 
-**1.** Zij die openlijk met verenigde krachten geweld plegen tegen personen of goederen, worden gestraft met gevangenisstraf van ten hoogste vier jaren en zes maanden of geldboete van de vierde categorie.
+**1.** Zij die openlijk in vereniging geweld plegen tegen personen of goederen, worden gestraft met gevangenisstraf van ten hoogste vier jaren en zes maanden of geldboete van de vierde categorie.
 
 **2.** De schuldige wordt gestraft:
 
