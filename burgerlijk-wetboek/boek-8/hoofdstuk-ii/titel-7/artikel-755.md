@@ -28,6 +28,6 @@
 
 **4.** Voor de toepassing van deze titel wordt onder tonnage van het schip verstaan de bruto-tonnage van het schip berekend overeenkomstig de voorschriften voor meting vervat in Bijlage I van het op 23 juni 1969 te Londen tot stand gekomen Internationaal Verdrag betreffende de meting van schepen, 1969.
 
-**5.** Op verzoek van de eigenaar kan door het hoofd van de scheepsmetingsdienst een verklaring worden afgegeven betreffende de bruto-tonnage van een schip, berekend overeenkomstig de voorschriften voor meting vervat in Bijlage I van het op 23 juni 1969 te Londen tot stand gekomen Internationaal Verdrag betreffende de meting van schepen, 1969.
+**5.** Op verzoek van de eigenaar kan door de inspecteur-generaal van de Inspectie Verkeer en Waterstaat een verklaring worden afgegeven betreffende de bruto-tonnage van een schip, berekend overeenkomstig de voorschriften voor meting vervat in Bijlage I van het op 23 juni 1969 te Londen tot stand gekomen Internationaal Verdrag betreffende de meting van schepen, 1969.
 
 **6.** Deze verklaring wordt afgegeven tegen betaling van de kosten volgens een door Onze Minister van Verkeer en Waterstaat vast te stellen tarief.
