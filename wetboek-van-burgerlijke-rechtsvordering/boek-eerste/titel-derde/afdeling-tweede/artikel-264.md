@@ -1,3 +1,3 @@
 # Artikel 264
 
-[Gereserveerd]
+In zaken betreffende huur van gebouwde onroerende zaken of een gedeelte daarvan is uitsluitend bevoegd de rechter binnen wiens rechtsgebied het gehuurde of het grootste gedeelte daarvan is gelegen.
