@@ -14,7 +14,7 @@
 
 **5.** Het in artikel 378 lid 1 genoemde overzicht wordt slechts gegeven voor de herwaarderingsreserve, behoudens de tweede zin van artikel 378 lid 3; opgegeven worden het aantal geplaatste aandelen en het bedrag per soort, aantal en bedrag van de in het boekjaar uitgegeven aandelen en van de aandelen en certificaten daarvan die de rechtspersoon of een dochtermaatschappij voor eigen rekening houdt. De artikelen 380 en 383 lid 1 zijn niet van toepassing.
 
-**6.** Artikel 391 is niet van toepassing, tenzij krachtens wettelijke verplichting een ondernemingsraad moet worden ingesteld. Artikel 393 lid 1 is niet van toepassing.
+**6.** De artikelen 383b tot en met 383e, 391 en 393 lid 1 zijn niet van toepassing.
 
 **7.** Artikel 394 is slechts van toepassing met betrekking tot een overeenkomstig lid 3 beperkte balans en de toelichting. In de openbaar gemaakte toelichting blijven achterwege de nadere gegevens omtrent de winst- en verliesrekening, alsmede de gegevens bedoeld in artikel 378 lid 3, tweede zin.
 
