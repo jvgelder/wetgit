@@ -1,0 +1,3 @@
+# Artikel 120
+
+De rechter treedt niet in de beoordeling van de grondwettigheid van wetten en verdragen.

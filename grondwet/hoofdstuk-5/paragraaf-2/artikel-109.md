@@ -1,0 +1,3 @@
+# Artikel 109
+
+De wet regelt de rechtspositie van de ambtenaren. Zij stelt tevens regels omtrent hun bescherming bij de arbeid en omtrent medezeggenschap.

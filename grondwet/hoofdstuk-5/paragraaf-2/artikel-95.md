@@ -1,0 +1,3 @@
+# Artikel 95
+
+De wet geeft regels omtrent de bekendmaking van verdragen en besluiten van volkenrechtelijke organisaties.

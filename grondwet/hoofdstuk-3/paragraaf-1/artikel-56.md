@@ -1,0 +1,3 @@
+# Artikel 56
+
+Om lid van de Staten-Generaal te kunnen zijn is vereist dat men Nederlander is, de leeftijd van achttien jaar heeft bereikt en niet is uitgesloten van het kiesrecht.

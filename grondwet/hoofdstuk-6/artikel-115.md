@@ -1,0 +1,3 @@
+# Artikel 115
+
+Ten aanzien van de in artikel 112, tweede lid, bedoelde geschillen kan administratief beroep worden opengesteld.

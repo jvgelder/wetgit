@@ -1,0 +1,3 @@
+# Artikel 141
+
+De tekst van de herziene Grondwet wordt bij koninklijk besluit bekendgemaakt, waarbij hoofdstukken, paragrafen en artikelen kunnen worden vernummerd en verwijzingen dienovereenkomstig kunnen worden veranderd.

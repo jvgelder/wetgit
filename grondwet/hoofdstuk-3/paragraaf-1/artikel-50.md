@@ -1,0 +1,3 @@
+# Artikel 50
+
+De Staten-Generaal vertegenwoordigen het gehele Nederlandse volk.

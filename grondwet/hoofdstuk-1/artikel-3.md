@@ -1,0 +1,3 @@
+# Artikel 3
+
+Alle Nederlanders zijn op gelijke voet in openbare dienst benoembaar.

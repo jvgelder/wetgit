@@ -1,0 +1,3 @@
+# Artikel 59
+
+Alles, wat verder het kiesrecht en de verkiezingen betreft, wordt bij de wet geregeld.

@@ -1,0 +1,3 @@
+# Artikel 104
+
+Belastingen van het Rijk worden geheven uit kracht van een wet. Andere heffingen van het Rijk worden bij de wet geregeld.
