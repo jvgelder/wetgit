@@ -1,0 +1,3 @@
+# Artikel 422
+
+De kapitein heeft disciplinair gezag over den schepeling. Hij kan tot handhaving van dit gezag de redelijkerwijze noodige maatregelen nemen.
