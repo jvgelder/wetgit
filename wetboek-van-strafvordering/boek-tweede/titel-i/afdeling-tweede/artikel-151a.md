@@ -10,7 +10,7 @@
 
 **5.** In geval van toepassing van het vierde lid, wordt de verdachte een deel van de kosten van het onderzoek, waarvan de hoogte bij algemene maatregel van bestuur wordt vastgesteld, in rekening gebracht indien dit onderzoek het in opdracht van de officier van justitie verrichte onderzoek bevestigt.
 
-**6.** DNA-profielen worden onder beperkingen, te stellen bij algemene maatregel van bestuur, opgenomen in een registratie. Bij of krachtens algemene maatregel van bestuur worden, het College bescherming persoonsgegevens gehoord, regels gesteld voor de verwerking van DNA-profielen, alsmede voor het bewaren en vernietigen van celmateriaal. DNA-profielen worden slechts verwerkt voor de opsporing, vervolging en berechting van strafbare feiten.
+**6.** DNA-profielen worden slechts verwerkt voor de voorkoming, opsporing, vervolging en berechting van strafbare feiten. Bij of krachtens algemene maatregel van bestuur worden, het College bescherming persoonsgegevens gehoord, regels gesteld voor het verwerken van DNA-profielen en celmateriaal.
 
 **7.** De bepalingen van de vijfde afdeling van de derde titel van het Tweede Boek zijn van overeenkomstige toepassing, behoudens voor zover daarvan in het eerste tot en met zesde lid is afgeweken.
 
