@@ -1,0 +1,3 @@
+# Artikel 468
+
+Acht de Hoge Raad de aanvrage niet gegrond, dan wijst hij die af.
