@@ -1,0 +1,3 @@
+# Artikel 210
+
+Een verzoek tot gegrondverklaring van de inroeping of betwisting van staat is niet aan verjaring onderworpen.
