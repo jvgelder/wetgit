@@ -1,0 +1,3 @@
+# Artikel 342
+
+De kapitein is verplicht met zoodanige bekwaamheid en nauwgezetheid en met zoodanig beleid te handelen als voor eene behoorlijke vervulling zijner taak noodig is.

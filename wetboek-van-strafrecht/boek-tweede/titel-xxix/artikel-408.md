@@ -1,0 +1,3 @@
+# Artikel 408
+
+Hij die zaken aan boord van een vaartuig, opzettelijk en wederrechtelijk vernielt, beschadigt of onbruikbaar maakt, wordt gestraft met gevangenisstraf van ten hoogste twee jaren of geldboete van de vierde categorie.

@@ -1,0 +1,3 @@
+# Artikel 319
+
+Op zeevissersschepen zijn de artikelen 311, 312 en 313 niet van toepassing.
