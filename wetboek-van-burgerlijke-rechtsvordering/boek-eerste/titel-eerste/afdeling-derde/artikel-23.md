@@ -1,0 +1,3 @@
+# Artikel 23
+
+De rechter beslist over al hetgeen partijen hebben gevorderd of verzocht.

@@ -1,0 +1,3 @@
+# Artikel 25
+
+De rechter vult ambtshalve de rechtsgronden aan.

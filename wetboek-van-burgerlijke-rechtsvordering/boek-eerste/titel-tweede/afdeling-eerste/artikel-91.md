@@ -1,0 +1,3 @@
+# Artikel 91
+
+De griffier verstrekt zo spoedig mogelijk een afschrift van processen-verbaal aan de eiser en aan de in het geding verschenen gedaagde.

@@ -1,0 +1,3 @@
+# Artikel 148
+
+Door verval van instantie na verzet vervalt ook het verstekvonnis.

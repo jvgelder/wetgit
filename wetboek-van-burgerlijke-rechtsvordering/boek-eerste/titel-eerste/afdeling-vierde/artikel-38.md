@@ -1,0 +1,3 @@
+# Artikel 38
+
+Een rechter van wie wraking is verzocht, kan in de wraking berusten.

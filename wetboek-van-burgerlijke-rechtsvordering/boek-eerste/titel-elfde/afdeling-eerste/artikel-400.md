@@ -1,0 +1,3 @@
+# Artikel 400
+
+Het beroep staat niet open voor hem, die in de uitspraak heeft berust.

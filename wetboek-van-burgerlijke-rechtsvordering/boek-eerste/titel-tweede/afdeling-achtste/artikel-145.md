@@ -1,0 +1,3 @@
+# Artikel 145
+
+Het verzet, mits tijdig en op de voorgeschreven wijze gedaan, schorst de tenuitvoerlegging van het vonnis, tenzij dit uitvoerbaar bij voorraad was verklaard.

@@ -1,0 +1,3 @@
+# Artikel 189
+
+De bepalingen omtrent het getuigenverhoor zijn op het voorlopig getuigenverhoor van overeenkomstige toepassing.

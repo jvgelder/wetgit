@@ -1,0 +1,3 @@
+# Artikel 14
+
+Voor de toepassing van de regels betreffende de rechtsmacht van de Nederlandse rechter wordt het Nederlandse gedeelte van het continentale plat gelijk gesteld met het grondgebied van Nederland.

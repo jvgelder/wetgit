@@ -1,0 +1,3 @@
+# Artikel 404
+
+Buiten de gevallen, waarin de rechter de voorlopige tenuitvoerlegging heeft toegestaan, heeft het beroep in cassatie schorsende kracht.

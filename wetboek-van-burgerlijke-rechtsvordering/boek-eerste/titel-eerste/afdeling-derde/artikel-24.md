@@ -1,0 +1,3 @@
+# Artikel 24
+
+De rechter onderzoekt en beslist de zaak op de grondslag van hetgeen partijen aan hun vordering, verzoek of verweer ten gronde hebben gelegd, tenzij uit de wet anders voortvloeit.

@@ -1,0 +1,3 @@
+# Artikel 30
+
+Vonnissen, arresten en beschikkingen houden de gronden in waarop zij rusten, tenzij uit de wet anders voortvloeit.

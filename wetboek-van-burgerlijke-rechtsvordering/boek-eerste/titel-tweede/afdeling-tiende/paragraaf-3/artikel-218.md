@@ -1,0 +1,3 @@
+# Artikel 218
+
+Deze vordering wordt ingesteld bij incidentele conclusie vóór of op de roldatum waarop de laatste conclusie in het aanhangige geding wordt genomen.

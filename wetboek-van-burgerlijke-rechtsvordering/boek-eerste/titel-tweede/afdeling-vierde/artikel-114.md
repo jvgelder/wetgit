@@ -1,0 +1,3 @@
+# Artikel 114
+
+De gewone termijn van dagvaarding is ten minste een week.
