@@ -2,7 +2,7 @@
 
 **1.** Op verzoek van de met het gezag belaste ouder of de minderjarige van twaalf jaren of ouder kan de kinderrechter een aanwijzing geheel of gedeeltelijk vervallen verklaren. Het verzoek heeft geen schorsende kracht, tenzij de kinderrechter het tegendeel bepaalt.
 
-**2.** Bij de indiening van het verzoek wordt de beslissing van de gezinsvoogdij-instelling overgelegd.
+**2.** Bij de indiening van het verzoek wordt de beslissing van de stichting, bedoeld in artikel 1, onder f, van de Wet op de jeugdzorg overgelegd.
 
 **3.** De termijn voor het indienen van het verzoek bij de kinderrechter bedraagt twee weken en vangt aan met ingang van de dag na die waarop de beslissing is toegezonden of uitgereikt.
 
