@@ -1,0 +1,3 @@
+# Artikel 7:22
+
+Op verzoek van de belanghebbende kunnen door hem meegebrachte getuigen en deskundigen worden gehoord.
