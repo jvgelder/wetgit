@@ -4,7 +4,7 @@
 
 **2.** De jaarrekening wordt ondertekend door de bestuurders en door de commissarissen; ontbreekt de ondertekening van een of meer hunner, dan wordt daarvan onder opgave van reden melding gemaakt.
 
-**3.** De jaarrekening wordt vastgesteld door de algemene vergadering die het bestuur uiterlijk een maand na afloop van de termijn doet houden.
+**3.** De jaarrekening wordt vastgesteld door de algemene vergadering die het bestuur uiterlijk een maand na afloop van de termijn doet houden. Vaststelling van de jaarrekening strekt niet tot kwijting aan een bestuurder onderscheidenlijk commissaris.
 
 **4.** Artikel 48 lid 1 is niet van toepassing op de vereniging bedoeld in artikel 360 lid 3. Artikel 48 lid 2 is hierop van toepassing met dien verstande dat onder stukken wordt verstaan de stukken die ingevolge lid 1 worden overgelegd.
 
