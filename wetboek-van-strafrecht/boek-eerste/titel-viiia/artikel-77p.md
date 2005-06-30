@@ -4,4 +4,4 @@
 
 **2.** Het openbaar ministerie doet deze kennisgeving zo spoedig mogelijk aan de veroordeelde betekenen. De kennisgeving behelst het aantal uren taakstraf dat naar het oordeel van het openbaar ministerie is verricht, alsmede het aantal dagen vervangende jeugddetentie.
 
-**3.** Tegen de kennisgeving, bedoeld in het tweede lid, kan de veroordeelde binnen veertien dagen na de betekening daarvan een bezwaarschrift indienen bij de rechter die de straf oplegde. De rechter kan de beslissing van het openbaar ministerie wijzigen. Het indienen van een bezwaarschrift schort de tenuitvoerlegging van de vervangende jeugddetentie op.
+**3.** Tegen de kennisgeving, bedoeld in het tweede lid, kan de veroordeelde binnen veertien dagen na de betekening daarvan een bezwaarschrift indienen bij de rechter die de straf oplegde. De rechter kan de beslissing van het openbaar ministerie wijzigen.

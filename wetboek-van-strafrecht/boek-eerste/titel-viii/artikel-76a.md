@@ -2,7 +2,7 @@
 
 **1.** De termijn van verjaring vangt aan op de dag na die waarop de rechterlijke uitspraak kan worden ten uitvoer gelegd.
 
-**2.** Bij ontvluchting van een veroordeelde uit het gesticht of de inrichting waarin hij zijn straf ondergaat, vangt een nieuwe verjaringstermijn aan op de dag na die van de ontvluchting. Bij herroeping van een voorwaardelijke invrijheidstelling vangt een nieuwe verjaringstermijn aan op de dag na die van de herroeping.
+**2.** Bij ongeoorloofde afwezigheid van een veroordeelde die zijn straf in een inrichting ondergaat, vangt een nieuwe verjaringstermijn aan op de dag na die waarop de ongeoorloofde afwezigheid aanving. Bij herroeping van een voorwaardelijke invrijheidstelling vangt een nieuwe verjaringstermijn aan op de dag na die van de herroeping.
 
 **3.** De termijn loopt niet gedurende de bij de wet bevolen schorsing van de tenuitvoerlegging, noch gedurende de tijd dat de veroordeelde, zij het ook ter zake van een andere veroordeling, in verzekerde bewaring is.
 

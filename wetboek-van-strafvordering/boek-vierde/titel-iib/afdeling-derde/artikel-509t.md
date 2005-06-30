@@ -6,6 +6,6 @@
 
 **3.** Indien zich na de indiening van de vordering als bedoeld in artikel 509*o*, eerste lid, een omstandigheid heeft voorgedaan, waaruit voortvloeit dat de rechtbank, gelet op de in het eerste lid gestelde termijn waarbinnen zij op de vordering tot verlenging moet beslissen, niet kan voldoen aan de ingevolge artikel 509*s*, derde lid, voorgeschreven hoorplicht, vindt het eerste lid geen toepassing. De rechtbank beslist in dat geval op de vordering tot verlenging binnen twee maanden nadat het beletsel om aan de hoorplicht te voldoen is weggevallen.
 
-**4.** De beslissing geeft de bijzondere redenen aan die de rechtbank doen besluiten tot de verlenging van de terbeschikkingstelling, dan wel tot afwijzing van de vordering. De beslissing wordt in geval van toewijzing van de vordering in het openbaar uitgesproken.
+**4.** De beslissing geeft de bijzondere redenen aan die de rechtbank doen besluiten tot de verlenging van de terbeschikkingstelling, dan wel tot afwijzing van de vordering.
 
 **5.** Indien de rechtbank in geval van verlenging van de terbeschikkingstelling voor de tijd van een jaar voorwaardelijke beëindiging of beëindiging van de verpleging overweegt en zij het voor de vorming van haar eindoordeel noodzakelijk acht zich nader te doen voorlichten omtrent de wijze waarop en de voorwaarden waaronder de terugkeer van de ter beschikking gestelde in het maatschappelijk verkeer zou kunnen geschieden, kan zij met gelijktijdige verlenging van de verpleging haar beslissing voor ten hoogste drie maanden aanhouden.
