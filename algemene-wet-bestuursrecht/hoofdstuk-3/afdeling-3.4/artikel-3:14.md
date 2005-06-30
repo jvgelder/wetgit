@@ -1,0 +1,5 @@
+# Artikel 3:14
+
+**1.** Het bestuursorgaan vult de ter inzage gelegde stukken aan met nieuwe relevante stukken en gegevens.
+
+**2.** Artikel 3:11, tweede tot en met vierde lid, is van toepassing.

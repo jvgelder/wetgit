@@ -1,3 +1,0 @@
-# Artikel 3:16
-
-De voorschriften van afdeling 4.1.1 inzake beschikkingen zijn mede van toepassing op andere besluiten die op aanvraag worden genomen en die worden voorbereid overeenkomstig deze afdeling.
