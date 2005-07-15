@@ -1,10 +1,10 @@
 # Artikel 125n
 
-**1.** Zodra blijkt dat de gegevens die zijn vastgelegd tijdens een doorzoeking of met toepassing van één van de bevoegdheden, genoemd in deze Afdeling, van geen betekenis zijn voor het onderzoek, worden zij vernietigd.
+**1.** Zodra blijkt dat de gegevens die zijn vastgelegd tijdens een doorzoeking, van geen betekenis zijn voor het onderzoek, worden zij vernietigd.
 
 **2.** De vernietiging vindt plaats door of op last van degeen die de gegevens heeft opgenomen. Van de vernietiging wordt proces-verbaal opgemaakt, dat wordt toegevoegd aan de processtukken.
 
-**3.** De officier van justitie kan bepalen dat gegevens, vastgelegd tijdens een doorzoeking of met toepassing van een van de bevoegdheden, genoemd in deze Afdeling, kunnen worden gebruikt voor:
+**3.** De officier van justitie kan bepalen dat gegevens, vastgelegd tijdens een doorzoeking, kunnen worden gebruikt voor:
 
 - a. een ander strafrechtelijk onderzoek dan waartoe de bevoegdheid is uitgeoefend;
 - b. opslag in een register zware criminaliteit, indien het gegevens betreft omtrent een persoon als bedoeld in artikel 13a, eerste lid, onderdeel a tot en met c, van de Wet politieregisters.

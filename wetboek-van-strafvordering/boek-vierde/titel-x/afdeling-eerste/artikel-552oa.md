@@ -1,6 +1,6 @@
 # Artikel 552oa
 
-**1.** Voor zover een voor inwilliging vatbaar en op een verdrag gegrond verzoek van een buitenlandse autoriteit daartoe strekt, kunnen de in de artikelen 126l, 126m, 126nd, zesde lid, 126ne, derde lid, 126nf, 126s, 126t, 126ue, derde lid, en 126uf omschreven bevoegdheden worden uitgeoefend.
+**1.** Voor zover een voor inwilliging vatbaar en op een verdrag gegrond verzoek van een buitenlandse autoriteit daartoe strekt, kunnen de in de artikelen 126l, 126m, 126nd, zesde lid, 126ne, derde lid, 126nf, 126ng, 126s en 126t, 126ue, derde lid, 126uf en 126ug omschreven bevoegdheden worden uitgeoefend.
 
 **2.** Andere bevoegdheden, omschreven in de titels IVa, V, Va en Vc van het Eerste Boek, kunnen worden uitgeoefend en aan artikel 126ff kan toepassing worden gegeven, indien een voor inwilliging vatbaar rechtshulpverzoek daartoe strekt.
 
