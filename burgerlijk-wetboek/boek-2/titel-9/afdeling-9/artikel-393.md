@@ -8,8 +8,23 @@
 
 **4.** De accountant brengt omtrent zijn onderzoek verslag uit aan de raad van commissarissen en aan het bestuur. Hij maakt daarbij ten minste melding van zijn bevindingen met betrekking tot de betrouwbaarheid en continuïteit van de geautomatiseerde gegevensverwerking.
 
-**5.** De accountant geeft de uitslag van zijn onderzoek weer in een verklaring omtrent de getrouwheid van de jaarrekening; voor het onderzoek volgens de tweede zin van lid 3 mag hij volstaan met de vermelding van hem gebleken tekortkomingen.
+**5.** De accountant geeft de uitslag van zijn onderzoek weer in een verklaring omtrent de getrouwheid van de jaarrekening. De accountant kan een afzonderlijke verklaring afgeven voor de enkelvoudige jaarrekening en voor de geconsolideerde jaarrekening. De accountantsverklaring omvat ten minste:
 
-**6.** De jaarrekening kan niet worden vastgesteld, indien het daartoe bevoegde orgaan geen kennis heeft kunnen nemen van de verklaring van de accountant, die aan de jaarrekening moest zijn toegevoegd, tenzij onder de overige gegevens een wettige grond wordt medegedeeld waarom de verklaring ontbreekt.
+- a. een vermelding op welke jaarrekening het onderzoek betrekking heeft en welke wettelijke voorschriften op de jaarrekening toepasselijk zijn;
+- b. een beschrijving van de reikwijdte van het onderzoek, waarin ten minste wordt vermeld welke richtlijnen voor de accountantscontrole in acht zijn genomen;
+- c. een oordeel of de jaarrekening het vereiste inzicht geeft en aan de bij en krachtens de wet gestelde regels voldoet;
+- d. een verwijzing naar bepaalde zaken waarop de accountant in het bijzonder de aandacht vestigt, zonder een verklaring als bedoeld in lid 6, onderdeel b, af te geven;
+- e. een oordeel over de verenigbaarheid van het jaarverslag met de jaarrekening.
 
-**7.** Iedere belanghebbende kan van de rechtspersoon nakoming van de in lid 1 omschreven verplichting vorderen.
+**6.** De accountantsverklaring, bedoeld in lid 5, heeft de vorm van:
+
+- a. een goedkeurende verklaring;
+- b. een verklaring met beperking;
+- c. een afkeurende verklaring; of
+- d. een verklaring van oordeelonthouding.
+
+De accountant ondertekent en dagtekent de accountantsverklaring.
+
+**7.** De jaarrekening kan niet worden vastgesteld, indien het daartoe bevoegde orgaan geen kennis heeft kunnen nemen van de verklaring van de accountant, die aan de jaarrekening moest zijn toegevoegd, tenzij onder de overige gegevens een wettige grond wordt medegedeeld waarom de verklaring ontbreekt.
+
+**8.** Iedere belanghebbende kan van de rechtspersoon nakoming van de in lid 1 omschreven verplichting vorderen.

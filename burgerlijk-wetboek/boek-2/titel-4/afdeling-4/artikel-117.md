@@ -8,4 +8,6 @@
 
 **4.** De bestuurders en de commissarissen hebben als zodanig in de algemene vergaderingen een raadgevende stem.
 
-**5.** Aan de eis van schriftelijkheid van de volmacht wordt voldaan indien de volmacht elektronisch is vastgelegd.
+**5.** De accountant aan wie de opdracht tot het onderzoek van de jaarrekening is verleend, bedoeld in artikel 393 lid 1, is bevoegd de algemene vergadering die besluit over de vaststelling van de jaarrekening bij te wonen en daarin het woord te voeren.
+
+**6.** Aan de eis van schriftelijkheid van de volmacht wordt voldaan indien de volmacht elektronisch is vastgelegd.

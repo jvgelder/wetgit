@@ -4,4 +4,4 @@
 
 **2.** Het eerste lid is eveneens van toepassing op de waardeverminderingen en ongedaanmakingen van de afboekingen ter zake van vorderingen op bankiers, klanten en voorzieningen voor voorwaardelijke verplichtingen en onherroepelijk toegezegde verplichtingen die tot een kredietrisico kunnen leiden.
 
-**3.** Waardestijgingen van de niet tot de vaste activa, maar wel tot de handelsportefeuille behorende effecten die tegen marktwaarde worden gewaardeerd, worden in de winst- en verliesrekening in aanmerking genomen. Waardeverminderingen van deze effecten worden overeenkomstig artikel 387 leden 1 tot en met 3 in aanmerking genomen.
+**3.** Waardestijgingen van de niet tot de vaste activa, maar wel tot de handelsportefeuille behorende effecten die tegen actuele waarde worden gewaardeerd, worden in de winst- en verliesrekening in aanmerking genomen. Waardeverminderingen van deze effecten worden overeenkomstig artikel 387 leden 1 tot en met 3 in aanmerking genomen.

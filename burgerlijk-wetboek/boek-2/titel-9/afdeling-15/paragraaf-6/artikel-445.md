@@ -1,6 +1,6 @@
 # Artikel 445
 
-**1.** In de geconsolideerde jaarrekening van een verzekeringsmaatschappij worden groepsmaatschappijen die geen verzekeringsmaatschappij zijn en die in de geconsolideerde jaarrekening worden opgenomen, verantwoord overeenkomstig de voorschriften voor verzekeringsmaatschappijen. Is de groepsmaatschappij die in de geconsolideerde jaarrekening van een verzekeringsgroep wordt opgenomen, een bank als bedoeld in artikel 415, dan wordt deze geconsolideerd overeenkomstig de voorschriften voor banken.
+**1.** Maatschappijen die geen verzekeringsmaatschappij zijn en die in de geconsolideerde jaarrekening van een verzekeringsmaatschappij worden opgenomen, worden verantwoord overeenkomstig de voorschriften voor verzekeringsmaatschappijen.
 
 **2.** De groepsmaatschappij aan het hoofd van de groep die de gegevens consolideert van een groep of een groepsdeel, welke geen of nagenoeg geen andere werkzaamheid heeft dan de uitoefening van het verzekeringsbedrijf, wordt in de geconsolideerde jaarrekening opgenomen overeenkomstig de voorschriften voor verzekeringsmaatschappijen. Dit geldt slechts, indien deze groepsmaatschappij geen of nagenoeg geen andere werkzaamheid heeft dan het beheren en financieren van groepsmaatschappijen en deelnemingen.
 
