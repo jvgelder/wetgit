@@ -1,5 +1,5 @@
 # Artikel 405
 
-**1.** Een geconsolideerde jaarrekening is de jaarrekening waarin de activa, passiva, baten en lasten van de rechtspersonen en vennootschappen die een groep of groepsdeel vormen, als één geheel worden opgenomen.
+**1.** Een geconsolideerde jaarrekening is de jaarrekening waarin de activa, passiva, baten en lasten van de rechtspersonen en vennootschappen die een groep of groepsdeel vormen en andere in de consolidatie meegenomen rechtspersonen en vennootschappen, als één geheel worden opgenomen.
 
-**2.** De geconsolideerde jaarrekening moet overeenkomstig artikel 362 lid 1 inzicht geven betreffende de groep of het groepsdeel.
+**2.** De geconsolideerde jaarrekening moet overeenkomstig artikel 362 lid 1 inzicht geven betreffende het geheel van de in de consolidatie opgenomen rechtspersonen en vennootschappen.

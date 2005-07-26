@@ -2,7 +2,7 @@
 
 **1.** Waardeverminderingen van activa worden onafhankelijk van het resultaat van het boekjaar in aanmerking genomen.
 
-**2.** Vlottende activa worden gewaardeerd tegen marktwaarde, indien deze op de balansdatum lager is dan de verkrijgings- of vervaardigingsprijs. De waardering geschiedt tegen een andere lagere waarde, indien het in artikel 362 lid 1 bedoelde inzicht daardoor wordt gediend.
+**2.** Vlottende activa worden gewaardeerd tegen actuele waarde, indien deze op de balansdatum lager is dan de verkrijgings- of vervaardigingsprijs. De waardering geschiedt tegen een andere lagere waarde, indien het in artikel 362 lid 1 bedoelde inzicht daardoor wordt gediend.
 
 **3.** Indien redelijkerwijs een buitengewone waardevermindering van vlottende activa op korte termijn valt te voorzien, mag bij de waardering hiermede rekening worden gehouden.
 

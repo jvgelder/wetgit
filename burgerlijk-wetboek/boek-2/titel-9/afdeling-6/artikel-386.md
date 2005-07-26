@@ -4,7 +4,7 @@
 
 **2.** De methoden volgens welke de afschrijvingen zijn berekend, worden in de toelichting uiteengezet.
 
-**3.** De geactiveerde kosten in verband met de oprichting en met de uitgifte van aandelen en de kosten van onderzoek en ontwikkeling worden afgeschreven in ten hoogste vijf jaren. De geactiveerde kosten van goodwill worden afgeschreven naar gelang van de verwachte gebruiksduur. De afschrijvingsduur mag vijf jaren slechts te boven gaan, indien de goodwill aan een aanzienlijk langer tijdvak kan worden toegerekend; alsdan moet de afschrijvingsduur met de redenen hiervoor worden opgegeven.
+**3.** De geactiveerde kosten in verband met de oprichting en met de uitgifte van aandelen worden afgeschreven in ten hoogste vijf jaren. De kosten van onderzoek en ontwikkeling voor zover geactiveerd en de geactiveerde kosten van goodwill worden afgeschreven naar gelang van de verwachte gebruiksduur. De afschrijvingsduur mag vijf jaren slechts te boven gaan, indien de goodwill aan een aanzienlijk langer tijdvak kan worden toegerekend; alsdan moet de afschrijvingsduur met de redenen hiervoor worden opgegeven.
 
 **4.** Op vaste activa met beperkte gebruiksduur wordt jaarlijks afgeschreven volgens een stelsel dat op de verwachte toekomstige gebruiksduur is afgestemd.
 

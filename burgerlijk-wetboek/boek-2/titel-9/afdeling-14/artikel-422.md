@@ -4,4 +4,4 @@
 
 **2.** Indien deze waardepapieren tegen aflossingswaarde in de balans worden opgenomen, wordt het verschil tussen de verkrijgingsprijs en de aflossingswaarde vermeld en over de jaren sinds de aanschaf gespreid als resultaat verantwoord. Het verschil mag ook in één keer worden verantwoord, indien de verkrijgingsprijs hoger was dan de aflossingswaarde.
 
-**3.** De niet tot de vaste activa behorende effecten worden gewaardeerd op de grondslag van de verkrijgingsprijs of tegen marktwaarde. Het verschil tussen beide waarden wordt voor het geheel van deze effecten vermeld.
+**3.** De niet tot de vaste activa behorende effecten worden gewaardeerd op de grondslag van de verkrijgingsprijs, tegen aflossingswaarde of tegen actuele waarde. In geval van waardering tegen aflossingswaarde wordt de eerste zin van lid 2 op overeenkomstige wijze toegepast.

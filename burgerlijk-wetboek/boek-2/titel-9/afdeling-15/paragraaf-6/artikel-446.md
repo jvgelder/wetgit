@@ -1,6 +1,6 @@
 # Artikel 446
 
-**1.** Winsten en verliezen die voortvloeien uit overeenkomsten tussen in de consolidatie opgenomen groepsmaatschappijen behoeven niet te worden geëlimineerd, indien de overeenkomsten op basis van marktvoorwaarden zijn aangegaan en daaruit ten gunste van tot uitkering gerechtigden rechten voortvloeien. De toepassing van deze uitzondering wordt vermeld, alsmede de invloed daarvan op het vermogen en resultaat, tenzij deze invloed van ondergeschikte betekenis is.
+**1.** Winsten en verliezen die voortvloeien uit overeenkomsten tussen in de consolidatie opgenomen maatschappijen behoeven niet te worden geëlimineerd, indien de overeenkomsten op basis van marktvoorwaarden zijn aangegaan en daaruit ten gunste van tot uitkering gerechtigden rechten voortvloeien. De toepassing van deze uitzondering wordt vermeld, alsmede de invloed daarvan op het vermogen en resultaat, tenzij deze invloed van ondergeschikte betekenis is.
 
 **2.** De termijn van drie maanden, bedoeld in artikel 412 lid 2, wordt verlengd tot zes maanden voor in de geconsolideerde jaarrekening op te nemen gegevens ter zake van herverzekering.
 
