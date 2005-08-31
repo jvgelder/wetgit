@@ -9,8 +9,8 @@
 **4.** Koop en verkoop op afbetaling in de zin der wet zijn niet de overeenkomsten welke betrekking hebben op:
 
 - a. onroerende zaken,
-- b. zeeschepen waarvan de bruto-inhoud tenminste twintig kubieke meters of de bruto-tonnage tenminste 6 bedraagt, die teboekstaan of die teboekgesteld kunnen worden in het in artikel 193 van Boek 8 genoemde register,
-- c. binnenschepen die teboekstaan of die teboekgesteld moeten worden doch niet teboekstaan, in het in artikel 783 van Boek 8 genoemde register,
-- d. luchtvaartuigen teboekstaand in het register genoemd in titel 15 van Boek 8.
+- b. zeeschepen waarvan de bruto-inhoud tenminste twintig kubieke meters of de bruto-tonnage tenminste 6 bedraagt, die te boek staan of die te boek gesteld kunnen worden in de openbare registers, bedoeld in afdeling 2 van titel 1 van Boek 3,
+- c. binnenschepen die te boek staan of die te boek gesteld moeten worden doch niet te boek staan in de openbare registers, bedoeld in afdeling 2 van titel 1 van Boek 3,
+- d. luchtvaartuigen die te boek staan in de openbare registers, bedoeld in afdeling 2 van titel 1 van Boek 3.
 
 **5.** Het in deze titel bepaalde vindt overeenkomstige toepassing op vermogensrechten, niet zijnde registergoederen, voor zover dat in overeenstemming is met de aard van het recht.

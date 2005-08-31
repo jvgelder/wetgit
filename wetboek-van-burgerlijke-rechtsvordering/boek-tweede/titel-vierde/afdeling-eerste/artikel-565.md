@@ -6,7 +6,7 @@
 - b. de vermelding van de titel uit hoofde waarvan het beslag wordt gelegd;
 - c. een opgave van het bedrag dat krachtens deze titel aan de executant verschuldigd is;
 - d. de naam en de woonplaats van de eigenaar of de boekhouder, de naam van de kapitein of de schipper, telkens indien zij bekend zijn, en de naam en woonplaats van hem jegens wie de onder *b* bedoelde titel luidt, indien deze een ander is dan de eigenaar;
-- e. de naam, de soort en de ruimte van het schip en zo het schip teboekstaat in het register, genoemd in artikel 193 of 783 van Boek 8 van het Burgerlijk Wetboek, de gegevens omschreven in artikel 21, eerste lid onder *c* Kadasterwet (*Stb.* 1989, 186);
+- e. de naam, de soort en de ruimte van het schip en, zo het schip te boek staat in de openbare registers, bedoeld in afdeling 2 van titel 1 van Boek 3 van het Burgerlijk Wetboek, de gegevens omschreven in artikel 21, eerste lid onder c Kadasterwet;
 - f. de algemene omschrijving van het scheepstoebehoren.
 
 **2.** In het proces-verbaal moet de executant tot het einde van de executie woonplaats kiezen in Nederland:
