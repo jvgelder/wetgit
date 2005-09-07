@@ -8,4 +8,4 @@
 
 **4.** Verwijzing of terugwijzing kan geschieden in elke stand van de procedure. De behandeling van een verwezen of teruggewezen zaak wordt voortgezet in de stand waarin zij zich bevindt.
 
-**5.** De meervoudige kamer kan bepalen dat de behandeling geheel of gedeeltelijk zal geschieden door een uit haar midden aangewezen raadsheer-commissaris. De raadsheer-commissaris oefent daarbij de bevoegdheden uit, aan het gerechtshof toegekend.
+**5.** De meervoudige kamer kan bepalen dat de behandeling geheel of gedeeltelijk zal geschieden door een zoveel als mogelijk uit haar midden aangewezen rechter-commissaris. De raadsheer-commissaris oefent daarbij de bevoegdheden uit, aan het gerechtshof toegekend.

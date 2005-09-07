@@ -4,4 +4,4 @@ Hij die in staat van faillissement is verklaard, wordt, als schuldig aan eenvoud
 
 - 1°. indien zijn verteringen buitensporig zijn geweest;
 - 2°. indien hij, met het oogmerk om zijn faillissement uit te stellen, wetende dat het daardoor niet kon worden voorkomen, op bezwarende voorwaarden geldopnemingen heeft gedaan;
-- 3°. indien hij de boeken, bescheiden en andere gegevensdragers waarmee hij ingevolge artikel 15*a* van Boek 3 van het Burgerlijk Wetboek een administratie gevoerd heeft en de boeken, bescheiden en andere gegevensdragers die hij ingevolge dat artikel bewaard heeft, niet in ongeschonden staat te voorschijn brengt.
+- 3°. indien hij de boeken, bescheiden en andere gegevensdragers waarmee hij ingevolge artikel 15i van Boek 3 van het Burgerlijk Wetboek een administratie gevoerd heeft en de boeken, bescheiden en andere gegevensdragers die hij ingevolge dat artikel bewaard heeft, niet in ongeschonden staat te voorschijn brengt.

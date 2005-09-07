@@ -4,4 +4,4 @@
 
 **2.** Partijen kunnen ook vrijwillig ter terechtzitting van de voorzieningenrechter in kort geding verschijnen. Het eerste lid is van toepassing.
 
-**3.** In andere korte gedingen niet ingeleid met een dagvaarding, is ook de eiser niet verplicht bij procureur te procederen.
+**3.** In andere korte gedingen niet ingeleid met een dagvaarding, kunnen partijen behalve bij procureur ook in persoon procederen, maar niet vertegenwoordigd door een gemachtigde die geen procureur is.

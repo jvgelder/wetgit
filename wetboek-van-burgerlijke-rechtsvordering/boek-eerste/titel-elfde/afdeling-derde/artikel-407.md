@@ -1,8 +1,8 @@
 # Artikel 407
 
-**1.** Het beroep in cassatie wordt ingesteld bij een dagvaarding in dezelfde vorm en met dezelfde vereisten als in eerste aanleg, behoudens de volgende wijzigingen:
+**1.** Het beroep in cassatie wordt ingesteld bij een dagvaarding in dezelfde vorm en met dezelfde vereisten als in eerste aanleg, behoudens de volgende leden:
 
-**2.** De dagvaarding behelst, in plaats van hetgeen in artikel 111, tweede lid, onder d, is vermeld, de omschrijving van de middelen, waarop het beroep steunt.
+**2.** De dagvaarding behelst, in plaats van hetgeen in artikel 111, tweede lid, onder d, is vermeld, de omschrijving van de middelen, waarop het beroep steunt. Artikel 111, tweede lid, onder i, en derde lid, is niet van toepassing.
 
 **3.** De eiser is gehouden in het exploit van dagvaarding een advocaat bij de Hoge Raad aan te wijzen, die hem in het geding zal vertegenwoordigen, op straffe van nietigheid.
 

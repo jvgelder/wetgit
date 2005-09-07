@@ -1,3 +1,3 @@
 # Artikel 147
 
-Het geding verloopt als in de vijfde afdeling bepaald, met dien verstande dat het exploot van verzet als conclusie van antwoord geldt.
+Door het verzet wordt de instantie heropend. Het geding verloopt als in de vijfde afdeling bepaald, met dien verstande dat het exploot van verzet als conclusie van antwoord geldt.

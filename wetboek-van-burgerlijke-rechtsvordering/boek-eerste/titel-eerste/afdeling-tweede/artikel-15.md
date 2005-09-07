@@ -6,4 +6,6 @@
 
 **3.** Verwijzing kan geschieden in elke stand van de procedure. De behandeling van een verwezen zaak wordt voortgezet in de stand waarin zij zich bevindt.
 
-**4.** De meervoudige kamer kan bepalen dat de behandeling geheel of gedeeltelijk zal geschieden door een uit haar midden aangewezen rechter-commissaris. De rechter-commissaris oefent daarbij de bevoegdheden uit, aan de rechtbank toegekend.
+**4.** De meervoudige kamer kan bepalen dat de behandeling geheel of gedeeltelijk zal geschieden door een zoveel als mogelijk uit haar midden aangewezen rechter-commissaris. De rechter-commissaris oefent daarbij de bevoegdheden uit, aan de rechtbank toegekend.
+
+**5.** De meervoudige kamer kan na het wijzen van een tussenvonnis de zaak verwijzen naar de enkelvoudige kamer voor verdere behandeling. Het tweede lid en het derde lid, tweede volzin, zijn van overeenkomstige toepassing.

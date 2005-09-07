@@ -6,6 +6,6 @@
 
 **3.** De termijn loopt in zaken die volgens afdeling 7 van titel 5 van Boek 4 van het Burgerlijk Wetboek met een verzoekschrift moeten worden ingeleid, vanaf de dag van de uitspraak, behoudens voor zover het niet verschenen belanghebbenden betreft die, hoewel zij ten tijde van de indiening van het verzoekschrift bekend waren, niet bij name, en zo zij toen onbekend waren, in het geheel niet zijn opgeroepen. Voor de in de vorige zin bedoelde belanghebbenden loopt de termijn vanaf de betekening van de beschikking of het tijdstip waarop de beschikking hun op andere wijze bekend geworden is. Hetzelfde geldt in zaken betreffende executele en vereffening van een nalatenschap.
 
-**4.** Van tussenbeschikkingen kan hoger beroep slechts tegelijk met dat van de eindbeschikking worden ingesteld, tenzij de rechter anders heeft bepaald of artikel 75, eerste lid, van toepassing is.
+**4.** Van tussenbeschikkingen kan hoger beroep slechts tegelijk met dat van de eindbeschikking worden ingesteld, tenzij de rechter anders heeft bepaald.
 
 **5.** Indien hoger beroep is ingesteld, kan ondanks het verstrijken van de in de eerste zin van het tweede lid genoemde termijn en ondanks berusting ieder van de aldaar genoemde personen alsnog bij verweerschrift incidenteel hoger beroep instellen.

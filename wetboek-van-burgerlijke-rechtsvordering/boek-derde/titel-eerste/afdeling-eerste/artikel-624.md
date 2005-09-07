@@ -4,4 +4,4 @@
 
 **2.** Machtiging wordt slechts verleend na verhoor of behoorlijke oproeping van degenen van wier recht of beslag uit een inschrijving blijkt of te wier gunste voorlopige aantekeningen bestaan. Deze machtiging wordt door de griffier der rechtbank op het verzoekschrift aangetekend.
 
-**3.** De tussenkomst van een procureur is niet vereist bij de verzoeken, bedoeld in de artikelen 1303, vierde lid, of 1304, vierde lid, van Boek 8 van het Burgerlijk Wetboek.
+**3.** Bij de verzoeken, bedoeld in het eerste lid, is de tussenkomst van een procureur niet vereist.
