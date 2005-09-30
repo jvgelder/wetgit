@@ -7,4 +7,4 @@
 - a. alle omstandigheden in aanmerking genomen, aannemelijk is dat het gebrek niet bestond op het tijdstip waarop het produkt in het verkeer is gebracht of dat het gebrek op een later tijdstip is ontstaan; of
 - b. het betreft zaakschade ter zake waarvan krachtens afdeling 3 van titel 3 geen recht op vergoeding bestaat op grond van de in die afdeling geregelde franchise.
 
-**3.** De vorige leden zijn niet van toepassing op dieren, motorrijtuigen, schepen en luchtvaartuigen.
+**3.** De vorige leden zijn niet van toepassing op dieren, schepen en luchtvaartuigen.
