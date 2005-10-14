@@ -2,7 +2,7 @@
 
 **1.** Is een nalatenschap niet onder voorrecht van boedelbeschrijving aanvaard, dan kan de rechtbank een vereffenaar benoemen:
 
-- a. op verzoek van een belanghebbende of op vordering van het openbaar ministerie, wanneer er geen erfgenamen zijn, wanneer het niet bekend is of er erfgenamen zijn, of wanneer de nalatenschap niet door een executeur wordt beheerd en de erfgenamen die bekend zijn haar geheel of ten dele onbeheerd laten;
+- a. op verzoek van een belanghebbende of van het openbaar ministerie, wanneer er geen erfgenamen zijn, wanneer het niet bekend is of er erfgenamen zijn, of wanneer de nalatenschap niet door een executeur wordt beheerd en de erfgenamen die bekend zijn haar geheel of ten dele onbeheerd laten;
 - b. op verzoek van een schuldeiser van de nalatenschap, wanneer tot een verdeling van de nalatenschap wordt overgegaan voordat de opeisbare schulden daarvan zijn voldaan, of wanneer voor hem het gevaar bestaat dat hij niet ten volle of niet binnen redelijke tijd zal worden voldaan, hetzij omdat de nalatenschap niet toereikend is of niet behoorlijk beheerd en afgewikkeld wordt, hetzij omdat een schuldeiser zich op de goederen van de nalatenschap gaat verhalen;
 - c. op verzoek van een of meer andere schuldeisers van een erfgenaam, wanneer hun belangen door een gedraging van de erfgenamen of van de executeur ernstig worden geschaad.
 

@@ -4,7 +4,7 @@
 
 **2.** De dagvaarding vermeldt in welk opzicht de jaarrekening, het jaarverslag of de overige gegevens herziening behoeven.
 
-**3.** De zaak wordt overeenkomstig artikel 113 ingeschreven op de rol van een enkelvoudige kamer en na het nemen van de conclusie van antwoord naar de ondernemingskamer verwezen.
+**3.** De zaak wordt overeenkomstig artikel 125, tweede en derde lid, ingeschreven op de rol van een enkelvoudige kamer en na het nemen van de conclusie van antwoord naar de ondernemingskamer verwezen.
 
 **4.** De zaak zal met gesloten deuren worden behandeld; de uitspraak geschiedt echter in het openbaar.
 

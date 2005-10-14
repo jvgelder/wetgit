@@ -2,7 +2,7 @@
 
 **1.** De deskundige die zijn benoeming heeft aanvaard, is verplicht de opdracht onpartijdig en naar beste weten te volbrengen.
 
-**2.** De deskundigen stellen hun onderzoek in, hetzij onder leiding van de rechter, hetzij zelfstandig. De deskundigen moeten bij hun onderzoek partijen in de gelegenheid stellen opmerkingen te maken en verzoeken te doen. Uit het schriftelijke bericht moet blijken of aan dit voorschrift is voldaan. Van de inhoud van de opmerkingen en verzoeken wordt in het schriftelijke bericht melding gemaakt. Indien een partij schriftelijke opmerkingen aan de deskundigen doet toekomen, verstrekt zij daarvan terstond afschrift aan de wederpartij.
+**2.** De deskundigen stellen hun onderzoek in, hetzij onder leiding van de rechter, hetzij zelfstandig. De deskundigen moeten bij hun onderzoek partijen in de gelegenheid stellen opmerkingen te maken en verzoeken te doen. Uit het schriftelijke bericht moet blijken of aan dit voorschrift is voldaan. Van de inhoud van de opmerkingen en verzoeken wordt in het schriftelijke bericht melding gemaakt. Indien een partij schriftelijke opmerkingen of verzoeken aan de deskundigen doet toekomen, verstrekt zij daarvan terstond afschrift aan de wederpartij.
 
 **3.** Partijen zijn verplicht mee te werken aan een onderzoek door deskundigen. Wordt aan deze verplichting niet voldaan, dan kan de rechter daaruit de gevolgtrekking maken die hij geraden acht.
 

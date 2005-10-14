@@ -1,6 +1,6 @@
 # Artikel 474g
 
-**1.** Binnen één maand na het exploit van beslag zal de beslaglegger, op straffe van verval van het gelegde beslag, aan de rechtbank van het arrondissement waarin hij bij het beslagexploit woonplaats heeft gekozen, zo mogelijk onder overlegging van de mededeling bedoeld in het voorgaande artikel en de statuten der vennootschap, verzoeken bij beschikking te bepalen, dat en binnen welke termijn tot verkoop en overdracht van de in beslag genomen aandelen kan worden overgegaan.
+**1.** Binnen één maand na het exploit van beslag zal de beslaglegger, op straffe van verval van het gelegde beslag, aan de rechtbank van de plaats van vestiging van de vennootschap, zo mogelijk onder overlegging van de mededeling bedoeld in het voorgaande artikel en de statuten der vennootschap, verzoeken bij beschikking te bepalen, dat en binnen welke termijn tot verkoop en overdracht van de in beslag genomen aandelen kan worden overgegaan.
 
 **2.** De rechtbank gelast alvorens de gevraagde beschikking te geven de oproeping van de deurwaarder, de beslaglegger, de geëxecuteerde, de vennootschap, en, zo zij dit nodig acht, van verdere belanghebbenden, om op het verzoek te worden gehoord. Verzet tegen de verkoop door derden-rechthebbenden, kan uitsluitend geschieden door tijdige indiening van een daartoe strekkend verzoekschrift, waarvan afschrift wordt betekend aan de beslaglegger en aan de deurwaarder, die het beslag heeft gelegd.
 

@@ -1,5 +1,5 @@
 # Artikel 418
 
-**1.** Na de pleidooien, of nadat partijen recht op de stukken hebben verzocht, neemt de procureur-generaal bij de Hoge Raad conclusie, hetzij onmiddellijk, hetzij op een daartoe te bepalen dag.
+Na de pleidooien, of nadat partijen recht op de stukken hebben verzocht, neemt de procureur-generaal bij de Hoge Raad conclusie, hetzij onmiddellijk, hetzij op een daartoe te bepalen dag.
 
-**2.** Tenzij de Hoge Raad dadelijk uitspraak doet, bepaalt hij de dag, waarop dit zal geschieden.
+Tenzij de Hoge Raad dadelijk uitspraak doet, bepaalt hij de dag, waarop dit zal geschieden.

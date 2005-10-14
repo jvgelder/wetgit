@@ -4,4 +4,4 @@
 
 **2.** Een overeenkomst tot arbitrage belet niet dat een partij de gewone rechter verzoekt om een maatregel tot bewaring van recht dan wel zich wendt tot de voorzieningenrechter van de rechtbank in kort geding overeenkomstig artikel 254; deze besluit in dit geval met inachtneming van het bepaalde in artikel 1051.
 
-**3.** Een overeenkomst van arbitrage belet niet dat een partij de gewone rechter verzoekt een voorlopig getuigenverhoor, een voorlopig deskundigenbericht of een voorlopige plaatsopneming en bezichtiging te bevelen, tenzij ten tijde van dit verzoek arbiters zijn benoemd. Artikel 187, eerste lid, vindt toepassing alsof geen overeenkomst tot arbitrage van kracht is.
+**3.** Een overeenkomst van arbitrage belet niet dat een partij de gewone rechter verzoekt een voorlopig getuigenverhoor, een voorlopig deskundigenbericht of een voorlopige plaatsopneming en bezichtiging te bevelen, tenzij ten tijde van dit verzoek arbiters zijn benoemd. De artikelen 187, eerste lid, en 203, eerste lid, vinden toepassing alsof geen overeenkomst tot arbitrage van kracht is.

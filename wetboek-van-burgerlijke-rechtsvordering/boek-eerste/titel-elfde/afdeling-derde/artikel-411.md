@@ -4,4 +4,4 @@
 
 **2.** Hij is op straffe van verval van het recht exceptiën aan te voeren, gehouden deze met zijn antwoord ten principale te verenigen.
 
-**3.** Alleen de in artikel 128, derde lid, bedoelde exceptie wordt op straffe van verval afzonderlijk voor alle weren van rechten voorgedragen.
+**3.** Alleen de in artikel 128, vierde lid, bedoelde exceptie wordt op straffe van verval afzonderlijk voor alle weren van rechten voorgedragen.
