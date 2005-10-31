@@ -1,6 +1,6 @@
 # Artikel 273
 
-**1.** De voorzitter begint het onderzoek tegen de verdachte door het vragen naar diens naam, voornamen, geboorteplaats en geboortedatum, het adres waarop hij in de gemeentelijke basisadministratie persoonsgegevens is ingeschreven en dat van diens feitelijke verblijfplaats.
+**1.** De voorzitter begint het onderzoek tegen de verdachte door het vragen naar diens naam, voornamen, geboorteplaats en geboortedatum, het adres waarop hij in de basisadministratie persoonsgegevens is ingeschreven en dat van diens feitelijke verblijfplaats.
 
 **2.** De voorzitter vermaant de verdachte oplettend te zijn op hetgeen hij zal horen en deelt hem mee dat hij niet tot antwoorden verplicht is.
 

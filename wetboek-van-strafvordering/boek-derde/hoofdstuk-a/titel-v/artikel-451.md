@@ -1,6 +1,6 @@
 # Artikel 451
 
-**1.** Van iedere verklaring of inlevering, als bedoeld in de beide voorgaande artikelen, maakt de griffier eene akte op, die hij met dengene, die de verklaring aflegt of het bezwaarschrift inlevert, onderteekent. Indien deze niet kan teekenen, wordt de oorzaak van het beletsel in de akte vermeld.
+**1.** Van iedere verklaring of inlevering, als bedoeld in de beide voorgaande artikelen, maakt de griffier eene akte op, die hij met dengene, die de verklaring aflegt of het bezwaarschrift inlevert, onderteekent. Indien deze niet kan teekenen, wordt de oorzaak van het beletsel in de akte vermeld. De griffier vraagt aan degene die de verklaring aflegt, naar het adres in Nederland waaraan de dagvaarding of oproeping voor de terechtzitting kan worden toegezonden.
 
 **2.** De schriftelijke volmacht in het eerste lid van het voorgaande artikel bedoeld, of, zoo zij voor een notaris in minuut is verleden, een authentiek afschrift daarvan, wordt aan de akte gehecht.
 
