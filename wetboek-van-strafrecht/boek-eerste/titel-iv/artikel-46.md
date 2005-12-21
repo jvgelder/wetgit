@@ -4,7 +4,7 @@
 
 **2.** Het maximum van de hoofdstraffen op het misdrijf gesteld wordt bij voorbereiding met de helft verminderd.
 
-**3.** Geldt het een misdrijf waarop levenslange gevangenisstraf is gesteld, dan wordt gevangenisstraf opgelegd van ten hoogste tien jaren.
+**3.** Geldt het een misdrijf waarop levenslange gevangenisstraf is gesteld, dan wordt gevangenisstraf opgelegd van ten hoogste vijftien jaren.
 
 **4.** De bijkomende straffen zijn voor voorbereiding dezelfde als voor het voltooide misdrijf.
 
