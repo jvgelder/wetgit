@@ -1,6 +1,6 @@
 # Artikel 1680
 
-**1.** Hij die gebruik wenst te maken van de hem in artikel 1678 gegeven bevoegdheid tot beperking van zijn aansprakelijkheid, verzoekt een arrondissementsrechtbank die bevoegd is kennis te nemen van de vorderingen tot vergoeding van schade, het bedrag waartoe zijn aansprakelijkheid is beperkt, vast te stellen en te bevelen dat tot een procedure ter verdeling van dit bedrag zal worden overgegaan.
+**1.** Hij die gebruik wenst te maken van de hem in artikel 1678 gegeven bevoegdheid tot beperking van zijn aansprakelijkheid, verzoekt een rechtbank die bevoegd is kennis te nemen van de vorderingen tot vergoeding van schade, het bedrag waartoe zijn aansprakelijkheid is beperkt, vast te stellen en te bevelen dat tot een procedure ter verdeling van dit bedrag zal worden overgegaan.
 
 **2.** Op het verzoek en de procedure ter verdeling zijn de artikelen 642a, tweede tot en met vierde lid, 642b, 642c, 642e, eerste lid, 642f tot en met 642t, eerste lid, en 642u tot en met 642z van het Wetboek van Burgerlijke Rechtsvordering van overeenkomstige toepassing.
 
