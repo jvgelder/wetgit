@@ -60,3 +60,5 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 2 Borgtocht, aangegaan buiten beroep of bedrijf](titel-14/afdeling-2/)
   - [Afdeling 3 De gevolgen van de borgtocht tussen de hoofdschuldenaar en de borg en tussen borgen en voor de verbintenis aansprakelijke niet-schuldenaren onderling](titel-14/afdeling-3/)
 - [Titel 15 Vaststellingsovereenkomst](titel-15/)
+- [Titel 17 Verzekering](titel-17/)
+- [Titel 18 Lijfrente](titel-18/)
