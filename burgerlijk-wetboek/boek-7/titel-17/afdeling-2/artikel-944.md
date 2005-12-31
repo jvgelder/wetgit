@@ -1,0 +1,3 @@
+# Artikel 944
+
+Schadeverzekering is de verzekering strekkende tot vergoeding van vermogensschade die de verzekerde zou kunnen lijden.

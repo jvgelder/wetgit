@@ -1,0 +1,3 @@
+# Artikel 953
+
+Indien een verzekering tegen aansprakelijkheid bepaalde erkenningen door de verzekerde verbiedt, heeft overtreding van dat verbod geen gevolg voor zover de erkenning juist is. Een verbod tot erkenning van feiten heeft nimmer gevolg.

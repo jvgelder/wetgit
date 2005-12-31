@@ -1,0 +1,3 @@
+# Artikel 973
+
+Aan de overeenkomst kunnen geen rechten worden ontleend door degeen die onherroepelijk veroordeeld is ter zake dat hij de verwezenlijking van het risico opzettelijk teweeg heeft gebracht of daaraan opzettelijk meegewerkt heeft.

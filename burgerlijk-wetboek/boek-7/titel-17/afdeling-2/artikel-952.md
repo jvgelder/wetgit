@@ -1,0 +1,3 @@
+# Artikel 952
+
+De verzekeraar vergoedt geen schade aan de verzekerde die de schade met opzet of door roekeloosheid heeft veroorzaakt.
