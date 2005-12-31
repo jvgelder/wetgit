@@ -6,4 +6,4 @@
 
 **3.** Indien de ontvanger in de gevallen, bedoeld in de leden 1–2, de zaak terugzendt, komen de kosten hiervan voor rekening van de verzender.
 
-**4.** Lid 2 is van overeenkomstige toepassing op het verrichten ten behoeve van een natuurlijk persoon die niet handelt in de uitoefening van een beroep of bedrijf van een niet door deze opgedragen dienst die niet een financiële dienst is.
+**4.** Lid 2 is van overeenkomstige toepassing op het verrichten ten behoeve van een natuurlijk persoon die niet handelt in de uitoefening van een beroep of bedrijf van een niet door deze opgedragen dienst.
