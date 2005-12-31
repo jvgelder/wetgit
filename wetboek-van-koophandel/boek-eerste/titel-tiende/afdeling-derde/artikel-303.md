@@ -1,3 +1,0 @@
-# Artikel 303
-
-De belanghebbende kan de verzekering sluiten, zelfs buiten kennis of toestemming van dengenen, wiens leven wordt verzekerd.
