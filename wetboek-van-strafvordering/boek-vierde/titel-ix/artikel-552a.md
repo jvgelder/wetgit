@@ -1,6 +1,6 @@
 # Artikel 552a
 
-**1.** De belanghebbenden kunnen schriftelijk zich beklagen over inbeslagneming, over het gebruik van inbeslaggenomen voorwerpen, over het uitblijven van een last tot teruggave of over de kennisneming of het gebruik van gegevens opgeslagen door middel van een geautomatiseerd werk en vastgelegd tijdens een huiszoeking, alsmede over de kennisneming of het gebruik van gegevens, als bedoeld in de artikelen 100, 101, 114, 125i, 125j, 126nc tot en met 126nf en 126uc tot en met 126uf.
+**1.** De belanghebbenden kunnen zich schriftelijk beklagen over inbeslagneming, over het gebruik van in beslag genomen voorwerpen, over het uitblijven van een last tot teruggave, over de vordering van gegevens, over de vordering medewerking te verlenen aan het ontsleutelen van gegevens, over de kennisneming of het gebruik van gegevens, vastgelegd tijdens een doorzoeking of op vordering verstrekt, en over de kennisneming of het gebruik van gegevens als bedoeld in de artikelen 100, 101 en 114.
 
 **2.** De belanghebbenden kunnen schriftelijk verzoeken om vernietiging van gegevens, vastgelegd tijdens een doorzoeking of op vordering verstrekt.
 
