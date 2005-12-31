@@ -2,7 +2,7 @@
 
 **1.** Onder subsidie wordt verstaan: de aanspraak op financiële middelen, door een bestuursorgaan verstrekt met het oog op bepaalde activiteiten van de aanvrager, anders dan als betaling voor aan het bestuursorgaan geleverde goederen of diensten.
 
-**2.** Deze titel is niet van toepassing op aanspraken of verplichtingen die voortvloeien uit een wettelijk voorschrift inzake belastingen of de heffing van een premie dan wel een premievervangende belasting ingevolge de Wet financiering volksverzekeringen.
+**2.** Deze titel is niet van toepassing op aanspraken of verplichtingen die voortvloeien uit een wettelijk voorschrift inzake belastingen of de heffing van een premie dan wel een premievervangende belasting ingevolge de Wet financiering sociale verzekeringen of de Ziekenfondswet.
 
 **3.** Deze titel is niet van toepassing op de aanspraak op financiële middelen die wordt verstrekt op grond van een wettelijk voorschrift dat uitsluitend voorziet in verstrekking aan rechtspersonen die krachtens publiekrecht zijn ingesteld.
 
