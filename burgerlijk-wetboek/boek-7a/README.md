@@ -33,8 +33,6 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Vierde afdeeling Van het ter leen geven op interessen](titel-veertiende/afdeling-vierde/)
 - [Vijftiende titel Van gevestigde of altijddurende renten](titel-vijftiende/)
 - [Zestiende titel Van kans-overeenkomsten](titel-zestiende/)
-  - [Eerste afdeeling Algemeene bepalingen](titel-zestiende/afdeling-eerste/)
-  - [Tweede afdeeling Van de overeenkomst van lijfrenten en derzelver gevolgen](titel-zestiende/afdeling-tweede/)
   - [Derde afdeeling Van spel en weddingschap](titel-zestiende/afdeling-derde/)
 - [Zeventiende titel Van lastgeving](titel-zeventiende/)
 - [Negentiende titel Van dading](titel-negentiende/)
