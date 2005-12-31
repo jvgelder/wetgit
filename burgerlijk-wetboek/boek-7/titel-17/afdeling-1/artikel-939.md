@@ -1,0 +1,3 @@
+# Artikel 939
+
+Behalve bij opzegging wegens opzet de verzekeraar te misleiden, wordt bij tussentijdse opzegging de lopende premie naar billijkheid verminderd.
