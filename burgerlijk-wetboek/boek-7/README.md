@@ -20,6 +20,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 10 Koop van vermogensrechten](titel-1/afdeling-10/)
   - [Afdeling 10A Koop van rechten van gebruik in deeltijd van onroerende zaken](titel-1/afdeling-10a/)
   - [Afdeling 12 Ruil](titel-1/afdeling-12/)
+- [Titel 2 Financiëlezekerheidsovereenkomsten](titel-2/)
 - [Titel 3 Schenking](titel-3/)
 - [Titel 4 Huur](titel-4/)
   - [Afdeling 1 Algemene bepalingen](titel-4/afdeling-1/)
