@@ -6,6 +6,6 @@
 
 **3.** De beschikking wordt onverwijld, zo mogelijk op dezelfde dag, betekend aan de aandeelhouders en de vennootschap. De griffier draagt zorg voor de inschrijving van de beschikking in het register waarin de rechtspersoon is ingeschreven.
 
-**4.** Binnen acht dagen na de betekening in het vorige lid vermeld kunnen de aandeelhouders tegen de beschikking in verzet komen. Het verzet schorst het bevel niet, behoudens de bevoegdheid van de aandeelhouders om daarop in kort geding door de president van de rechtbank te doen beslissen. Verzet tegen de beschikking kan niet gegrond zijn op de bewering dat de aandeelhouder zijn aandelen wil overdragen.
+**4.** Binnen acht dagen na de betekening in het vorige lid vermeld kunnen de aandeelhouders tegen de beschikking in verzet komen. Het verzet schorst het bevel niet, behoudens de bevoegdheid van de aandeelhouders om daarop in kort geding door de voorzieningenrechter van de rechtbank te doen beslissen. Verzet tegen de beschikking kan niet gegrond zijn op de bewering dat de aandeelhouder zijn aandelen wil overdragen.
 
 **5.** Het verzoek tot ontbinding moet binnen acht dagen nadat deze is ingesteld aan de aandeelhouder worden betekend.
