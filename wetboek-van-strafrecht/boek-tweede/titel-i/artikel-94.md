@@ -1,3 +1,3 @@
 # Artikel 94
 
-De aanslag ondernomen met het oogmerk om de grondwettige regeringsvorm of de orde van troonopvolging te vernietigen of op onwettige wijze te veranderen, wordt gestraft met levenslange gevangenisstraf of tijdelijke van ten hoogste twintig jaren of geldboete van de vijfde categorie.
+De aanslag ondernomen met het oogmerk om de grondwettige regeringsvorm of de orde van troonopvolging te vernietigen of op onwettige wijze te veranderen, wordt gestraft met levenslange gevangenisstraf of tijdelijke van ten hoogste dertig jaren of geldboete van de vijfde categorie.

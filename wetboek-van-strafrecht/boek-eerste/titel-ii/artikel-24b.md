@@ -1,8 +1,8 @@
 # Artikel 24b
 
-**1.** Wanneer een ingevolge een onherroepelijke veroordeling tot geldboete te betalen bedrag binnen de daarvoor gestelde termijn niet in zijn geheel is voldaan, wordt de veroordeelde door het openbaar ministerie schriftelijk tot betaling aangemaand. Het bedrag wordt dan van rechtswege verhoogd met € 10. Het openbaar ministerie wijst de veroordeelde op het bepaalde in het tweede lid.
+**1.** Wanneer een ingevolge een onherroepelijke veroordeling tot geldboete te betalen bedrag binnen de daarvoor gestelde termijn niet in zijn geheel is voldaan, wordt de veroordeelde door het openbaar ministerie schriftelijk tot betaling aangemaand. Het bedrag wordt dan van rechtswege verhoogd met € 15. Het openbaar ministerie wijst de veroordeelde op het bepaalde in het tweede lid.
 
-**2.** Is het overeenkomstig het eerste lid verhoogde bedrag na verloop van de bij de aanmaning gestelde termijn geheel of ten dele onbetaald gebleven, dan wordt het bedrag, dan wel het nog verschuldigde gedeelte daarvan, van rechtswege verder verhoogd met een vijfde, doch ten minste met € 20.
+**2.** Is het overeenkomstig het eerste lid verhoogde bedrag na verloop van de bij de aanmaning gestelde termijn geheel of ten dele onbetaald gebleven, dan wordt het bedrag, dan wel het nog verschuldigde gedeelte daarvan, van rechtswege verder verhoogd met een vijfde, doch ten minste met € 30.
 
 **3.** Een geldboete die krachtens een rechterlijke beslissing overeenkomstig artikel 24*a* in gedeelten mag worden voldaan, of ten aanzien waarvan het openbaar ministerie betaling in termijnen heeft toegestaan, is onmiddellijk in haar geheel opeisbaar, zodra een verhoging krachtens het eerste lid is ingetreden.
 

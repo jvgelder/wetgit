@@ -7,4 +7,4 @@
 
 **2.** Op de in het eerste lid, onder b, bedoelde voorwaarden zijn de artikelen 77m, eerste en negende lid, 77o, eerste lid, en 77ff, vierde lid, met betrekking tot taakstraffen van overeenkomstige toepassing.
 
-**3.** De geldsom vermeld in artikel 74, tweede lid, onder *a*, bedraagt ten hoogste € 2 250.
+**3.** De geldsom vermeld in artikel 74, tweede lid, onder a, bedraagt ten hoogste het maximum van een geldboete van de tweede categorie.

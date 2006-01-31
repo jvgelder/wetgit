@@ -4,7 +4,7 @@
 
 **2.** De volgende voorwaarden kunnen worden gesteld:
 
-- a. betaling aan de staat van een geldsom, te bepalen op ten minste € 2 en ten hoogste het maximum van de geldboete die voor het feit kan worden opgelegd;
+- a. betaling aan de staat van een geldsom, te bepalen op ten minste € 3 en ten hoogste het maximum van de geldboete die voor het feit kan worden opgelegd;
 - b. afstand van voorwerpen die in beslag zijn genomen en vatbaar zijn voor verbeurdverklaring of onttrekking aan het verkeer;
 - c. uitlevering, of voldoening aan de staat van de geschatte waarde, van voorwerpen die vatbaar zijn voor verbeurdverklaring;
 - d. voldoening aan de staat van een geldbedrag of overdracht van inbeslaggenomen voorwerpen ter gehele of gedeeltelijke ontneming van het ingevolge artikel 36e voor ontneming vatbare wederrechtelijk verkregen voordeel;

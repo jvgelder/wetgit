@@ -4,6 +4,6 @@
 
 **2.** Het maximum van de hoofdstraffen op het misdrijf gesteld wordt bij poging met een derde verminderd.
 
-**3.** Geldt het een misdrijf waarop levenslange gevangenisstraf is gesteld, dan wordt gevangenisstraf opgelegd van ten hoogste vijftien jaren.
+**3.** Geldt het een misdrijf waarop levenslange gevangenisstraf is gesteld, dan wordt gevangenisstraf opgelegd van ten hoogste twintig jaren.
 
 **4.** De bijkomende straffen zijn voor poging dezelfde als voor het voltooide misdrijf.

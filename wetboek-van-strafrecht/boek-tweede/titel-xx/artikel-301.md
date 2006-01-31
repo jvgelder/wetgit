@@ -1,6 +1,6 @@
 # Artikel 301
 
-**1.** Mishandeling gepleegd met voorbedachten rade wordt gestraft met gevangenisstraf van ten hoogste drie jaren of geldboete van de vierde categorie.
+**1.** Mishandeling gepleegd met voorbedachten rade wordt gestraft met gevangenisstraf van ten hoogste vier jaren of geldboete van de vierde categorie.
 
 **2.** Indien het feit zwaar lichamelijk letsel ten gevolge heeft, wordt de schuldige gestraft met gevangenisstraf van ten hoogste zes jaren of geldboete van de vierde categorie.
 

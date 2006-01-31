@@ -2,7 +2,7 @@
 
 **1.** Het maximum van de hoofdstraffen op het misdrijf gesteld wordt bij medeplichtigheid met een derde verminderd.
 
-**2.** Geldt het een misdrijf waarop levenslange gevangenisstraf is gesteld, dan wordt gevangenisstraf opgelegd van ten hoogste vijftien jaren.
+**2.** Geldt het een misdrijf waarop levenslange gevangenisstraf is gesteld, dan wordt gevangenisstraf opgelegd van ten hoogste twintig jaren.
 
 **3.** De bijkomende straffen zijn voor medeplichtigheid dezelfde als voor het misdrijf zelf.
 
