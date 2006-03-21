@@ -46,3 +46,9 @@ een onder *a*, b of *c* vermelde categorie die een tiende gedeelte of minder bed
 telkens indien dat bedrag groter is dan het twintigste deel van het totaal van de geboekte premies.
 
 **8.** Opgegeven wordt het bedrag van de betaalde en verschuldigde provisies, ongeacht de aard van de provisie.
+
+**9.** In de toelichting wordt vermeld:
+
+- a. het bedrag van de solvabiliteit waarover de verzekeringsmaatschappij tenminste moet beschikken;
+- b. het bedrag van de solvabiliteit dat het bestuur van de verzekeringsmaatschappij noodzakelijk acht;
+- c. het bedrag van de aanwezige solvabiliteit.

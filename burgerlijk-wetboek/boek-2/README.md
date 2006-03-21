@@ -61,6 +61,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
     - [§ 1 Algemene bepalingen](titel-9/afdeling-15/paragraaf-1/)
     - [§ 2 Voorschriften omtrent de balans en de toelichting daarop](titel-9/afdeling-15/paragraaf-2/)
     - [§ 3 Voorschriften omtrent de winst- en verliesrekening en de toelichting daarop](titel-9/afdeling-15/paragraaf-3/)
+    - [§ 2a Het overzicht van de samenstelling van het totaalresultaat](titel-9/afdeling-15/paragraaf-2a/)
     - [§ 4 Bijzondere voorschriften omtrent de toelichting](titel-9/afdeling-15/paragraaf-4/)
     - [§ 5 Bijzondere voorschriften omtrent de grondslagen van waardering en van bepaling van het resultaat](titel-9/afdeling-15/paragraaf-5/)
     - [§ 6 Bijzondere bepalingen voor de geconsolideerde jaarrekening](titel-9/afdeling-15/paragraaf-6/)

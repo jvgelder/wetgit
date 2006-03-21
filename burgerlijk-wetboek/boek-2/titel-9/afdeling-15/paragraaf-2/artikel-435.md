@@ -2,12 +2,13 @@
 
 **1.** Onder de technische voorzieningen worden afzonderlijk opgenomen:
 
-- a. de voorziening voor niet-verdiende premies en lopende risico's;
+- a. de voorziening voor niet-verdiende premies en de voorziening voor lopende risico’s, waaronder de catastrofevoorziening indien deze is getroffen;
 - b. de voorziening voor levensverzekering;
 - c. de voorziening voor te betalen schaden of voor te betalen uitkeringen;
 - d. de voorziening voor winstdeling en kortingen;
-- e. de egalisatievoorziening, voor zover egalisatie van winsten en verliezen bij of krachtens de wet is toegestaan;
-- f. de overige technische voorzieningen.
+- e. de voorziening voor latente winstdelingsverplichtingen;
+- f. de egalisatievoorziening, voor zover egalisatie van winsten en verliezen bij of krachtens de wet is toegestaan;
+- g. de overige technische voorzieningen.
 
 **2.** Artikel 374 is van toepassing op de verzekeringstechnische voorzieningen, voor zover de aard van de technische voorzieningen zich daartegen niet verzet.
 
@@ -15,7 +16,7 @@
 
 **4.** Indien op de technische voorzieningen acquisitiekosten in mindering zijn gebracht, worden deze afzonderlijk vermeld.
 
-**5.** Indien de technische voorziening voor lopende risico’s niet wordt opgenomen bij de technische voorziening niet-verdiende premies, wordt zij in de overige technische voorzieningen opgenomen. Tenzij de voorziening voor lopende risico’s van ondergeschikte betekenis is op het geheel van de voorziening niet-verdiende premies wordt de omvang toegelicht.
+**5.** Tenzij de voorziening voor lopende risico’s van ondergeschikte betekenis is op het geheel van de voorziening niet-verdiende premies wordt de omvang toegelicht.
 
 **6.** In het levensverzekeringsbedrijf behoeft geen technische voorziening voor niet-verdiende premies onderscheidenlijk voor te betalen uitkeringen te worden vermeld.
 
