@@ -8,6 +8,8 @@
 
 of van schriftelijke bescheiden als bedoeld in artikel 344a, derde lid, geeft het vonnis in het bijzonder reden.
 
-**2.** Indien na schorsing der vervolging wegens een geschilpunt van burgerlijk recht van de uitspraak van den burgerlijken rechter wordt afgeweken, geeft het vonnis ook daarvan in het bijzonder reden.
+**2.** Indien het bewijs mede wordt aangenomen op de verklaring van een getuige met wie op grond van artikel 226h, derde lid, of 226k door de officier van justitie een afspraak is gemaakt, geeft het vonnis daarvan in het bijzonder reden.
+
+**3.** Indien na schorsing der vervolging wegens een geschilpunt van burgerlijk recht van de uitspraak van den burgerlijken rechter wordt afgeweken, geeft het vonnis ook daarvan in het bijzonder reden.
 
 **4.** Alles op straffe van nietigheid.

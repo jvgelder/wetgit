@@ -6,7 +6,7 @@
 
 **3.** De beslissing dat het feit door de verdachte is begaan, moet steunen op de inhoud van in het vonnis opgenomen bewijsmiddelen, houdende daartoe redengevende feiten en omstandigheden. Voor zover de verdachte het bewezen verklaarde heeft bekend, kan een opgave van bewijsmiddelen volstaan, tenzij hij nadien anders heeft verklaard dan wel hij of zijn raadsman vrijspraak heeft bepleit.
 
-**4.** Bij toepassing van artikel 9*a* van het Wetboek van Strafrecht, geeft het vonnis in het bijzonder de redenen op die tot de beslissing hebben geleid.
+**4.** Bij toepassing van artikel 9a of artikel 44a van het Wetboek van Strafrecht geeft het vonnis in het bijzonder redenen op die tot de beslissing hebben geleid.
 
 **5.** Het vonnis geeft in het bijzonder de redenen op, die de straf hebben bepaald of tot de maatregel hebben geleid.
 
