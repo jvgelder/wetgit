@@ -4,7 +4,7 @@
 
 - a. de personen aan wie door Onze Minister van Justitie, onderscheidenlijk het College van procureurs-generaal een akte van opsporingsbevoegdheid is verleend;
 - b. de meerderjarige personen, behorend tot door Onze Minister van Justitie aangewezen categorieën of eenheden;
-- c. de personen die bij bijzondere wetten met de opsporing van de daarin bedoelde strafbare feiten worden belast, of die bij verordeningen zijn belast met het toezicht op de naleving daarvan, een en ander voor zover het die feiten betreft en de personen zijn beëdigd.
+- c. de personen die bij bijzondere wetten met de opsporing van de daarin bedoelde strafbare feiten worden belast, met uitzondering van de opsporingsambtenaren van de bijzondere opsporingsdiensten als bedoeld in artikel 2 van de Wet op de bijzondere opsporingsdiensten, of die bij verordeningen zijn belast met het toezicht op de naleving daarvan, een en ander voor zover het die feiten betreft en de personen zijn beëdigd.
 
 **2.** De opsporingsbevoegdheid strekt zich uit tot de in de akte of aanwijzing aangeduide strafbare feiten; de akte of aanwijzing kan bepalen dat de opsporingsbevoegdheid alle strafbare feiten omvat.
 

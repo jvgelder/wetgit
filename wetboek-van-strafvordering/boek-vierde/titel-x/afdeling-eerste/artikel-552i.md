@@ -1,6 +1,6 @@
 # Artikel 552i
 
-**1.** Het verzoek wordt, zo het niet tot een officier van justitie is gericht, door de geadresseerde onverwijld doorgezonden aan de officier van justitie in het arrondissement waarin de gevraagde handeling moet worden verricht, of waarin het verzoek is ontvangen, dan wel aan de officier van justitie bij het landelijk parket.
+**1.** Het verzoek wordt, zo het niet tot een officier van justitie is gericht, door de geadresseerde onverwijld doorgezonden aan de officier van justitie in het arrondissement waarin de gevraagde handeling moet worden verricht, of waarin het verzoek is ontvangen, dan wel aan een officier van justitie bij het landelijk parket of bij het functioneel parket.
 
 **2.** Indien uitsluitend om inlichtingen is gevraagd en voor het verkrijgen daarvan geen dwangmiddelen of bevoegdheden als bedoeld in de artikelen 126g tot en met 126z, de artikelen 126zd tot en met 126zu en artikel 126gg dan wel toepassing van artikel 126ff nodig zijn, kan de doorzending achterwege blijven.
 
