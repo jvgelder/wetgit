@@ -5,10 +5,8 @@
 - 1°. anders dan in opdracht van een deelnemer aan dat gesprek afluistert;
 - 2°. zonder deelnemer aan dat gesprek te zijn en anders dan in opdracht van zulk een deelnemer opneemt.
 
-**2.** Met dezelfde straf wordt gestraft hij die gegevens die in een woning, besloten lokaal of erf, door middel van een geautomatiseerd werk worden overgedragen, met een technisch hulpmiddel opzettelijk, zonder daartoe gerechtigd te zijn, aftapt of opneemt.
+**2.** Het eerste lid is niet van toepassing op het opnemen:
 
-**3.** Het eerste en tweede lid zijn niet van toepassing op het aftappen of opnemen:
-
-- 1°. van telecommunicatie via een openbaar telecommunicatienetwerk,
+- 1°. van gegevens die worden verwerkt of overgedragen door middel van telecommunicatie of door middel van een geautomatiseerd werk;
 - 2°. behoudens in geval van kennelijk misbruik, met een technisch hulpmiddel dat op gezag van degene bij wie de woning, het lokaal of het erf in gebruik is, niet heimelijk aanwezig is;
 - 3°. ter uitvoering van de Wet op de inlichtingen- en veiligheidsdiensten 2002.

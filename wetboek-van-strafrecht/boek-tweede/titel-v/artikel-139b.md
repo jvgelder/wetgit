@@ -5,6 +5,4 @@
 - 1°. anders dan in opdracht van een deelnemer aan dat gesprek afluistert;
 - 2°. zonder deelnemer aan dat gesprek te zijn en anders dan in opdracht van zulk een deelnemer opneemt.
 
-**2.** Met dezelfde straf wordt gestraft hij die gegevensoverdracht elders dan in een woning, besloten lokaal of erf door middel van een geautomatiseerd werk of telecommunicatie, met een technisch hulpmiddel opzettelijk, zonder daartoe gerechtigd te zijn, heimelijk aftapt of opneemt.
-
-**3.** Op het eerste en tweede lid is artikel 139*a*, derde lid, onder 1° en 3°, van overeenkomstige toepassing. Op het tweede lid is artikel 139*c*, tweede lid, van overeenkomstige toepassing.
+**2.** Artikel 139a, tweede lid, onder 1° en 3°, is van overeenkomstige toepassing.

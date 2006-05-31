@@ -1,4 +1,4 @@
-# Artikel 273a
+# Artikel 273f
 
 **1.** Als schuldig aan mensenhandel wordt met gevangenisstraf van ten hoogste zes jaren of geldboete van de vijfde categorie gestraft:
 

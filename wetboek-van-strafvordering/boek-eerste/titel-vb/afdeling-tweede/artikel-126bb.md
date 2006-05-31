@@ -12,4 +12,4 @@
 
 **4.** Het eerste lid is niet van toepassing op de uitoefening van de bevoegdheid, bedoeld in de artikelen 126nc en 126uc.
 
-**5.** Degene tot wie een vordering als bedoeld in de artikelen 126nc tot en met 126nh en 126uc tot en met 126uh is gericht neemt in het belang van het onderzoek geheimhouding in acht omtrent al hetgeen hem terzake van de vordering bekend is.
+**5.** Degene tot wie een vordering als bedoeld in de artikelen 126nc tot en met 126ni en 126uc tot en met 126ui is gericht neemt in het belang van het onderzoek geheimhouding in acht omtrent al hetgeen hem terzake van de vordering bekend is.
