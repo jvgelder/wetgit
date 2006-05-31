@@ -4,7 +4,7 @@
 
 - a. indien de huurder zich niet heeft gedragen zoals een goed huurder betaamt;
 - b. indien de verhuurder zijn vordering grondt op een beding als omschreven in lid 2 en aan de eisen van dat lid is voldaan, tenzij de verhuurder geen belang meer heeft bij de ontruiming;
-- c. indien de verhuurder aannemelijk maakt dat hij het verhuurde zo dringend nodig heeft voor eigen gebruik, vervreemding van de gehuurde woonruimte niet daaronder begrepen, dat van hem, de belangen van beide partijen en van onderhuurders naar billijkheid in aanmerking genomen, niet kan worden gevergd dat de huurovereenkomst wordt verlengd, en tevens blijkt dat de huurder andere passende woonruimte kan verkrijgen;
+- c. indien de verhuurder aannemelijk maakt dat hij het verhuurde zo dringend nodig heeft voor eigen gebruik, vervreemding van de gehuurde woonruimte niet daaronder begrepen, dat van hem, de belangen van beide partijen en van onderhuurders naar billijkheid in aanmerking genomen, niet kan worden gevergd dat de huurovereenkomst wordt verlengd, en tevens blijkt dat de huurder, met uitzondering van de huurder, bedoeld in lid 4, andere passende woonruimte kan verkrijgen;
 - d. indien de huurder niet toestemt in een redelijk aanbod tot het aangaan van een nieuwe huurovereenkomst met betrekking tot dezelfde woonruimte, voor zover, in het geval dat onderafdeling 2 op de opgezegde huurovereenkomst van toepassing is, dit aanbod niet een wijziging inhoudt van de huurprijs of van de servicekosten;
 - e. indien de verhuurder een krachtens een geldend bestemmingsplan op het verhuurde liggende bestemming wil verwezenlijken;
 - f. indien de huurovereenkomst een onzelfstandige woning betreft, die deel uitmaakt van de woning waarin de verhuurder zijn hoofdverblijf heeft, en de verhuurder aannemelijk maakt dat zijn belangen bij beëindiging van de huur zwaarder wegen dan die van de huurder bij voortzetting daarvan.
@@ -25,9 +25,17 @@
 
 Bij de beoordeling van de vraag of andere woonruimte voor de huurder passend is, houdt de rechter geen rekening met de bijdragen van het Rijk, die de huurder ter tegemoetkoming in de kosten, verbonden aan het genot van een woning, kan verkrijgen.
 
-**4.** Een vordering, gegrond op eigen gebruik in de zin van lid 1 onder c is niet toewijsbaar
+**4.** Onder eigen gebruik in de zin van lid 1 onder c, wordt bovendien mede begrepen het verstrekken van woonruimte aan een student, indien:
+
+- 1°. die woonruimte krachtens de huurovereenkomst bestemd is voor studenten, als bedoeld in dit lid;
+- 2°. de huurder, tegen wie de in lid 1 bedoelde vordering is ingesteld, niet heeft voldaan aan een schriftelijk verzoek van de verhuurder, dat deze jaarlijks kan doen, om binnen drie maanden een kopie van het bewijs van zijn inschrijving aan een instelling, universiteit of hogeschool als bedoeld in dit lid inzake het lopende studiejaar over te leggen, en
+- 3°. in de huurovereenkomst met de huurder tegen wie de in lid 1 bedoelde vordering is ingesteld, is bepaald dat die woonruimte na beëindiging van de huurovereenkomst opnieuw aan een student als bedoeld in dit lid zal worden verhuurd.
+
+Onder student wordt in dit lid verstaan een deelnemer die is ingeschreven aan een instelling als bedoeld in artikel 1.1.1, onderdeel b, van de Wet educatie en beroepsopleidingen of een student die is ingeschreven aan een universiteit of hogeschool als bedoeld in artikel 1.2, onderdelen a en b, van de Wet op het hoger onderwijs en wetenschappelijk onderzoek.
+
+**5.** Een vordering, gegrond op eigen gebruik in de zin van lid 1 onder c is niet toewijsbaar
 
 - a. ten aanzien van woonruimte waarop hoofdstuk II van de Huisvestingswet van toepassing is, zolang de verhuurder geen huisvestingsvergunning als bedoeld in artikel 7 lid 1 van die wet overlegt behoudens het geval dat het eigen gebruik in iets anders bestaat dan bewoning;
 - b. indien de verhuurder de rechtsopvolger van de vorige verhuurder is en de opzegging is geschied binnen drie jaar nadat de rechtsopvolging schriftelijk ter kennis van de huurder is gebracht.
 
-**5.** In de gevallen bedoeld in lid 1 onder a en d kan de rechter, voordat hij de vordering toewijst, aan de huurder een termijn van ten hoogste een maand toestaan om alsnog aan zijn verplichtingen te voldoen of het aanbod te aanvaarden.
+**6.** In de gevallen bedoeld in lid 1 onder a en d kan de rechter, voordat hij de vordering toewijst, aan de huurder een termijn van ten hoogste een maand toestaan om alsnog aan zijn verplichtingen te voldoen of het aanbod te aanvaarden.
