@@ -1,6 +1,6 @@
 # Artikel 12i
 
-**1.** Indien het beklag tot de kennisneming van het gerechtshof behoort, de klager ontvankelijk is en het gerechtshof van oordeel is dat vervolging of verdere vervolging had moeten plaats hebben, beveelt het gerechtshof dat de vervolging zal worden ingesteld of voortgezet ter zake van het feit waarop het beklag betrekking heeft.
+**1.** Indien het beklag tot de kennisneming van het gerechtshof behoort, de klager ontvankelijk is en het gerechtshof van oordeel is dat vervolging of verdere vervolging had moeten plaats hebben, beveelt het gerechtshof dat de vervolging zal worden ingesteld of voortgezet ter zake van het feit waarop het beklag betrekking heeft. Tenzij het gerechtshof anders bepaalt, kan de vervolging niet worden ingesteld of voortgezet door het uitvaardigen van een strafbeschikking.
 
 **2.** Het gerechtshof kan het geven van zodanig bevel ook weigeren op gronden aan het algemeen belang ontleend.
 
