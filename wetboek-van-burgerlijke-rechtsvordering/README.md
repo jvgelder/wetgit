@@ -142,7 +142,6 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Eerste afdeling Algemene bepalingen](boek-derde/titel-negende/afdeling-eerste/)
   - [Tweede afdeling Bijzondere bepalingen](boek-derde/titel-negende/afdeling-tweede/)
 - [Tiende titel Van rechtspleging in zaken van rechtspersonen](boek-derde/titel-tiende/)
-- [Elfde titel Van rechtspleging inzake jaarrekeningen en jaarverslagen](boek-derde/titel-elfde/)
 - [Twaalfde titel Van rechtspleging in zaken betreffende onredelijk bezwarende bedingen in algemene voorwaarden](boek-derde/titel-twaalfde/)
 - [Titel 13 Van rechtspleging in zaken betreffende de teruggave van cultuurgoederen](boek-derde/titel-13/)
 - [Titel 14 Van rechtspleging in zaken betreffende de verbindendverklaring van overeenkomsten strekkende tot collectieve schadeafwikkeling](boek-derde/titel-14/)
