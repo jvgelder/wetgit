@@ -4,7 +4,7 @@
 
 - 1°. beslissingen in den wettelijken vorm opgemaakt door colleges of personen met rechtspraak belast;
 - 2°. processen-verbaal en andere geschriften, in den wettelijken vorm opgemaakt door colleges en personen, die daartoe bevoegd zijn, en behelzende hunne mededeeling van feiten of omstandigheden, door hen zelf waargenomen of ondervonden;
-- 3°. geschriften opgemaakt door openbare colleges of ambtenaren, betreffende onderwerpen behoorende tot den onder hun beheer gestelden dienst, en bestemd om tot bewijs van eenig feit of van eenige omstandigheid te dienen;
+- 3°. geschriften opgemaakt door openbare colleges of ambtenaren, betreffende onderwerpen behoorende tot den onder hun beheer gestelden dienst, alsmede geschriften, opgemaakt door een persoon in de openbare dienst van een vreemde staat of van een volkenrechtelijke organisatie;
 - 4°. verslagen van deskundigen behelzende hun gevoelen betreffende hetgeen hunne wetenschap hen leert omtrent datgene wat aan hun oordeel onderworpen is;
 - 5°. alle andere geschriften; doch deze kunnen alleen gelden in verband met den inhoud van andere bewijsmiddelen.
 
