@@ -6,6 +6,6 @@
 
 **3.** De vennootschap legt binnen acht dagen na een besluit van de algemene vergadering tot uitgifte of tot aanwijzing een volledige tekst daarvan neer ten kantore van het handelsregister.
 
-**4.** De vennootschap doet binnen acht dagen na elke uitgifte van aandelen hiervan opgave ten kantore van het handelsregister, met vermelding van aantal en soort.
+**4.** De vennootschap doet binnen acht dagen na afloop van elk kalenderkwartaal ten kantore van het handelsregister opgave van elke uitgifte van aandelen in het afgelopen kalenderkwartaal, met vermelding van aantal en soort.
 
 **5.** Dit artikel is van overeenkomstige toepassing op het verlenen van rechten tot het nemen van aandelen, maar is niet van toepassing op het uitgeven van aandelen aan iemand die een voordien reeds verkregen recht tot het nemen van aandelen uitoefent.

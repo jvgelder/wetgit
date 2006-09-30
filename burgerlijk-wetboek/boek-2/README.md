@@ -65,3 +65,4 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
     - [§ 4 Bijzondere voorschriften omtrent de toelichting](titel-9/afdeling-15/paragraaf-4/)
     - [§ 5 Bijzondere voorschriften omtrent de grondslagen van waardering en van bepaling van het resultaat](titel-9/afdeling-15/paragraaf-5/)
     - [§ 6 Bijzondere bepalingen voor de geconsolideerde jaarrekening](titel-9/afdeling-15/paragraaf-6/)
+  - [Afdeling 16 Rechtspleging](titel-9/afdeling-16/)
