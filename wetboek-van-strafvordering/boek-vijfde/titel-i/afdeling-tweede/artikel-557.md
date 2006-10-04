@@ -2,7 +2,7 @@
 
 **1.** Voor zoover niet anders is bepaald, mag geen beslissing worden ten uitvoer gelegd, zoolang daartegen nog eenig gewoon rechtsmiddel openstaat en, zoo dit is aangewend, totdat het is ingetrokken of daarop is beslist.
 
-**2.** Is een mededeling als bedoeld in artikel 366 voorgeschreven, dan kan de tenuitvoerlegging van het vonnis of arrest geschieden na de betekening van die mededeling. Bij vonnissen of arresten bij verstek gewezen, waarbij zodanige mededeling niet behoeft te geschieden, kan de tenuitvoerlegging geschieden na de uitspraak. Door verzet, hoger beroep of beroep in cassatie wordt de tenuitvoerlegging geschorst of opgeschort.
+**2.** Is een mededeling als bedoeld in artikel 366 voorgeschreven, dan kan de tenuitvoerlegging van het vonnis of arrest geschieden na de betekening van die mededeling. Bij vonnissen of arresten bij verstek gewezen, waarbij zodanige mededeling niet behoeft te geschieden, kan de tenuitvoerlegging geschieden na de uitspraak. Door hoger beroep of beroep in cassatie wordt de tenuitvoerlegging geschorst of opgeschort.
 
 **3.** De laatste volzin van het tweede lid geldt niet:
 

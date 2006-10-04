@@ -4,7 +4,7 @@
 
 **2.** De schriftelijke volmacht in het eerste lid van het voorgaande artikel bedoeld, of, zoo zij voor een notaris in minuut is verleden, een authentiek afschrift daarvan, wordt aan de akte gehecht.
 
-**3.** Is verzet, hoger beroep of beroep in cassatie gedaan bij aangetekende brief, zo tekent de griffier onverwijld dag en uur van ontvangst op de brief aan.
+**3.** Is hoger beroep of beroep in cassatie gedaan bij aangetekende brief, zo tekent de griffier onverwijld dag en uur van ontvangst op de brief aan.
 
 **4.** De akte of de aangeteekende brief wordt bij de processtukken gevoegd.
 
