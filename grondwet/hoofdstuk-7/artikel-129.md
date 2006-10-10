@@ -4,7 +4,7 @@
 
 **2.** De leden worden gekozen op de grondslag van evenredige vertegenwoordiging binnen door de wet te stellen grenzen.
 
-**3.** De artikelen 53, tweede lid, en 59 zijn van toepassing.
+**3.** De artikelen 53, tweede lid, en 59 zijn van toepassing. Artikel 57a is van overeenkomstige toepassing.
 
 **4.** De zittingsduur van provinciale staten en de gemeenteraad is vier jaren, behoudens bij de wet te bepalen uitzonderingen.
 
