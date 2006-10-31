@@ -77,6 +77,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Vierde afdeling B Toezeggingen aan getuigen die tevens verdachte zijn](boek-tweede/titel-iii/afdeling-b/)
   - [Vierde afdeling C Toezeggingen aan getuigen die reeds veroordeeld zijn](boek-tweede/titel-iii/afdeling-c/)
   - [Vierde afdeling D Maatregelen tot bescherming van getuigen](boek-tweede/titel-iii/afdeling-d/)
+  - [Vierde afdeling E Afgeschermde getuigen](boek-tweede/titel-iii/afdeling-e/)
   - [Vijfde afdeeling Deskundigen](boek-tweede/titel-iii/afdeling-vijfde/)
   - [Zesde afdeeling Sluiting van het gerechtelijk vooronderzoek](boek-tweede/titel-iii/afdeling-zesde/)
   - [Zevende afdeeling Handelingen van de rechter-commissaris na de sluiting of beëindiging van het gerechtelijk vooronderzoek](boek-tweede/titel-iii/afdeling-zevende/)

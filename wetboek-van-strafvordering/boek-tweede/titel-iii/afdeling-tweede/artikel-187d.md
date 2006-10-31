@@ -2,8 +2,9 @@
 
 **1.** De rechter-commissaris kan hetzij ambtshalve, hetzij op de vordering van de officier van justitie of het verzoek van de verdachte of diens raadsman of de getuige beletten dat antwoorden op vragen betreffende een bepaald gegeven ter kennis komen van de officier van justitie, de verdachte en diens raadsman, indien er gegrond vermoeden bestaat dat door de openbaarmaking van dit gegeven:
 
-- a. de getuige ernstige overlast zal ondervinden of in de uitoefening van zijn ambt of beroep ernstig zal worden belemmerd, of
-- b. een zwaarwegend opsporingsbelang wordt geschaad.
+- a. de getuige ernstige overlast zal ondervinden of in de uitoefening van zijn ambt of beroep ernstig zal worden belemmerd,
+- b. een zwaarwegend opsporingsbelang wordt geschaad, of
+- c. het belang van de staatsveiligheid wordt geschaad.
 
 **2.** De rechter-commissaris maakt in zijn proces-verbaal melding van de redenen waarom het bepaalde in het eerste lid toepassing heeft gevonden.
 

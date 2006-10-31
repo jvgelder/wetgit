@@ -8,7 +8,7 @@
 
 **2.** De officier van justitie kan bij een met redenen omklede beslissing een door de verdachte of de voorzitter der rechtbank opgegeven getuige of deskundige weigeren te doen oproepen of weigeren een door de rechtbank gegeven bevel tot oproeping van de getuige ten uitvoer te leggen:
 
-- a. indien de getuige een bedreigde getuige is, of
-- b. indien de officier van justitie op grond van zijn aanvankelijk oordeel, dat de getuige voldoet aan de in artikel 226a, eerste lid onder a en b, genoemde voorwaarden, hem heeft toegezegd dat hij op geen andere wijze dan overeenkomstig het bepaalde in de artikelen 226c-226f zal worden verhoord.
+- a. indien de getuige een bedreigde getuige is of een afgeschermde getuige wiens identiteit verborgen is gehouden, dan wel
+- b. indien de officier van justitie de getuige heeft toegezegd dat hij op geen andere wijze zal worden gehoord dan als bedreigde getuige of als afgeschermde getuige wiens identiteit verborgen wordt gehouden.
 
 **3.** De weigering wordt onverwijld schriftelijk ter kennis gebracht van de rechtbank en de verdachte.

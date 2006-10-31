@@ -7,3 +7,5 @@
 **3.** De rechter-commissaris maakt in zijn proces-verbaal melding van de redenen waarom het bepaalde in het tweede lid toepassing heeft gevonden.
 
 **4.** In geval van een verhoor van een bedreigde getuige vindt het eerste lid geen toepassing.
+
+**5.** In geval van een verhoor van een afgeschermde getuige wiens identiteit verborgen wordt gehouden, blijft het eerste lid buiten toepassing.
