@@ -1,6 +1,6 @@
 # Artikel 1170
 
-**1.** De verhuisovereenkomst in de zin van deze titel is de overeenkomst van goederenvervoer, waarbij de vervoerder (de verhuizer) zich tegenover de afzender (de opdrachtgever) verbindt verhuisgoederen te vervoeren, hetzij uitsluitend in een gebouw of woning, hetzij uitsluitend ten dele in een gebouw of woning en ten dele over de weg, hetzij uitsluitend over de weg. Vervoer langs spoorstaven wordt niet als vervoer over de weg beschouwd.
+**1.** De verhuisovereenkomst in de zin van deze titel is de overeenkomst van goederenvervoer, waarbij de vervoerder (de verhuizer) zich tegenover de afzender (de opdrachtgever) verbindt verhuisgoederen te vervoeren, hetzij uitsluitend in een gebouw of woning, hetzij uitsluitend ten dele in een gebouw of woning en ten dele over de weg, hetzij uitsluitend over de weg. Vervoer over spoorwegen wordt niet als vervoer over de weg beschouwd.
 
 **2.** Verhuisgoederen in de zin van deze titel zijn zaken die zich in een overdekte ruimte bevinden en die tot de stoffering, meubilering of inrichting van die ruimte bestemd zijn en als zodanig reeds zijn gebruikt met uitzondering van die zaken die volgens verkeersopvatting niet tot de gebruikelijke inhoud van die ruimte behoren.
 

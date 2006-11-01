@@ -6,4 +6,4 @@
 
 **3.** Indien het krachtens artikel 1678, eerste lid, bepaalde bedrag voor vorderingen ter zake van dood of letsel onvoldoende is voor volledige vergoeding van deze vorderingen, worden deze vorderingen in evenredigheid gekort en zal het krachtens artikel 1678, eerste lid, bepaalde bedrag voor andere vorderingen naar evenredigheid worden verdeeld onder die vorderingen en de vorderingen ter zake van dood of letsel, voor zover deze onvoldaan zouden zijn.
 
-**4.** De vorderingen van de exploitant ter zake van door hem vrijwillig en binnen de grenzen der redelijkheid gedane uitgaven en gebrachte offers ter voorkoming of beperking van schade staan in rang gelijk met andere vorderingen op het krachtens artikel 1678, eerste lid, bepaalde bedrag voor andere vorderingen dan die ter zake van dood of letsel.
+**4.** De vorderingen van de spoorwegonderneming ter zake van door hem vrijwillig en binnen de grenzen der redelijkheid gedane uitgaven en gebrachte offers ter voorkoming of beperking van schade staan in rang gelijk met andere vorderingen op het krachtens artikel 1678, eerste lid, bepaalde bedrag voor andere vorderingen dan die ter zake van dood of letsel.

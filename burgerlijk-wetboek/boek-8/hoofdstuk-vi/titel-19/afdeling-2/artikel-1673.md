@@ -1,0 +1,26 @@
+# Artikel 1673
+
+**1.** De spoorwegonderneming die ten tijde van een gebeurtenis met een spoorvoertuig aan boord waarvan zich een gevaarlijke stof bevindt, de zeggenschap heeft over het gebruik van dat spoorvoertuig, is aansprakelijk voor de schade door deze stof veroorzaakt ten gevolge van deze gebeurtenis. Indien de gevaarlijke stof zich bevindt in een spoorvoertuig, voortbewogen door middel van tractie, berust de zeggenschap over het gebruik van dat spoorvoertuig bij de spoorwegonderneming die de zeggenschap over de tractie heeft. Bestaat de gebeurtenis uit een opeenvolging van feiten met dezelfde oorzaak, dan rust de aansprakelijkheid op de spoorwegonderneming die ten tijde van het eerste feit de zeggenschap over het gebruik van het spoorvoertuig had.
+
+**2.** De spoorwegonderneming is niet aansprakelijk indien:
+
+- a. de schade is veroorzaakt door een oorlogshandeling, vijandelijkheden, burgeroorlog, opstand of natuurgebeuren van uitzonderlijke, onvermijdelijke en onweerstaanbare aard;
+- b. de schade uitsluitend is veroorzaakt door een handelen of nalaten van een derde, niet zijnde een persoon genoemd in het vijfde lid, onderdeel *a*, geschied met het opzet de schade te veroorzaken;
+- c. de afzender of enige andere persoon niet heeft voldaan aan zijn verplichting hem in te lichten over de gevaarlijke aard van de stof, en noch de spoorwegonderneming, noch de in het vijfde lid, onderdeel *a*, genoemde personen wisten of hadden behoren te weten dat deze gevaarlijk was.
+
+**3.** Indien de spoorwegonderneming bewijst dat de schade geheel of gedeeltelijk het gevolg is van een handelen of nalaten van de persoon die de schade heeft geleden, met het opzet de schade te veroorzaken, of van de schuld van die persoon, kan hij geheel of gedeeltelijk worden ontheven van zijn aansprakelijkheid tegenover die persoon.
+
+**4.** De spoorwegonderneming kan voor schade slechts uit anderen hoofde dan deze afdeling worden aangesproken in het geval van het tweede lid, onderdeel c, alsmede in het geval dat hij uit hoofde van arbeidsovereenkomst kan worden aangesproken. In het geval van het tweede lid, onderdeel c, kan de spoorwegonderneming deze aansprakelijkheid beperken als ware hij op grond van deze afdeling aansprakelijk.
+
+**5.** Behoudens de artikelen 1674 en 1675 zijn voor schade niet aansprakelijk:
+
+- a. de ondergeschikten, vertegenwoordigers of lasthebbers van de spoorwegonderneming,
+- b. ieder die ten behoeve van het spoorrijtuig werkzaamheden verricht,
+- c. zij die anders dan tegen een uitdrukkelijk en redelijk verbod vanwege de spoorwegonderneming in hulp verlenen aan het spoorrijtuig, de zich aan boord daarvan bevindende zaken of personen,
+- d. zij die op aanwijzing van een bevoegde overheidsinstantie hulp verlenen aan het spoorrijtuig, de zich aan boord daarvan bevindende zaken of personen,
+- e. zij die preventieve maatregelen nemen met uitzondering van de spoorwegonderneming,
+- f. de ondergeschikten, vertegenwoordigers of lasthebbers van de in dit lid, onderdelen *b, c, d* en *e*, van aansprakelijkheid vrijgestelde personen, tenzij de schade is ontstaan uit hun eigen handelen of nalaten, geschied hetzij met het opzet die schade te veroorzaken, hetzij roekeloos en met de wetenschap dat die schade er waarschijnlijk uit zou voortvloeien.
+
+**6.** De spoorwegonderneming heeft, voor zover niet anders is overeengekomen, verhaal op de in het zesde lid bedoelde personen, doch uitsluitend indien dezen ingevolge het slot van dit lid voor de schade kunnen worden aangesproken.
+
+**7.** Voor de toepassing van dit en het volgende artikel wordt de beheerder van de door de spoorwegonderneming gebruikte spoorweginfrastructuur begrepen onder de in lid 5 onder a bedoelde personen.

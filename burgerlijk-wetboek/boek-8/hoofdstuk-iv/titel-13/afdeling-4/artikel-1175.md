@@ -5,7 +5,7 @@
 **2.** De verhuizer kan niet om zich van zijn aansprakelijkheid uit hoofde van de artikelen 1173 of 1174 te ontheffen beroep doen op:
 
 - a. de gebrekkigheid van het voertuig dat voor de verhuizing wordt gebezigd;
-- b. de gebrekkigheid van het materiaal, waarvan hij zich bedient, tenzij dit door de opdrachtgever te zijner beschikking is gesteld; onder materiaal wordt niet begrepen een schip, luchtvaartuig of spoorwagon, waarop het voertuig, dat voor de verhuizing wordt gebezigd, zich bevindt;
+- b. de gebrekkigheid van het materiaal, waarvan hij zich bedient, tenzij dit door de opdrachtgever te zijner beschikking is gesteld; onder materiaal wordt niet begrepen een schip, luchtvaartuig of spoorvoertuig, waarop het voertuig, dat voor de verhuizing wordt gebezigd, zich bevindt;
 - c. de gebrekkigheid van steunpunten benut voor de bevestiging van hijswerktuigen;
 - d. enig door toedoen van derden, wier handelingen niet voor rekening van de opdrachtgever komen, aan de verhuisgoederen overkomen ongeval.
 

@@ -9,4 +9,6 @@
 
 **3.** Bij de toepassing van het eerste lid wordt slechts dan rekening gehouden met een gedraging van een derde, indien geen andere omstandigheid die mede tot het voorval leidde voor rekening van de vervoerder is.
 
-**4.** Dit artikel laat de artikelen 545 en 1006 onverlet.
+**4.** In geval van vervoer over spoorwegen worden de beheerders van de spoorweginfrastructuur waarop het vervoer wordt verricht, beschouwd als personen van wier diensten de vervoerder bij de uitvoering van het vervoer gebruik maakt, en wordt die infrastructuur beschouwd als materiaal waarvan de vervoerder zich voor het vervoer bedient.
+
+**5.** Dit artikel laat de artikelen 545 en 1006 onverlet.
