@@ -15,7 +15,7 @@
 
 **6.** De leden 1-4 gelden niet voor aandelen die de vennootschap onder algemene titel verkrijgt.
 
-**7.** De leden 2-4 gelden niet voor aandelen die een ingevolge artikel 52 van de Wet toezicht kredietwezen 1992 (*Stb.* 1992, 722) geregistreerde kredietinstelling als bedoeld in artikel 1, eerste lid, onderdeel a, onder 1°, van die wet in opdracht en voor rekening van een ander verkrijgt.
+**7.** De leden 2–4 gelden niet voor aandelen die een financiële onderneming die ingevolge de Wet op het financieel toezicht in Nederland het bedrijf van bank mag uitoefenen, in opdracht en voor rekening van een ander verkrijgt.
 
 **8.** De leden 2-4 gelden niet voor een beleggingsmaatschappij met veranderlijk kapitaal. Het geplaatste kapitaal van zulk een beleggingsmaatschappij, verminderd met het bedrag van de aandelen die zij zelf houdt, moet ten minste een tiende van het maatschappelijke kapitaal bedragen.
 

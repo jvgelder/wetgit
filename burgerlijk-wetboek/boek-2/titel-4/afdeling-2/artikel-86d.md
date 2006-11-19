@@ -4,7 +4,7 @@
 
 **2.** De houder dient aannemelijk te maken dat het aandeelbewijs is verloren gegaan, onder vermelding van de identiteit van het betrokken aandeelbewijs.
 
-**3.** De vennootschap publiceert de aanvraag om een duplicaat in de prijscourant van een beurs als bedoeld in artikel 86c lid 1 of, indien de aandelen daarin niet zijn opgenomen, in een landelijk verspreid dagblad.
+**3.** De vennootschap publiceert de aanvraag om een duplicaat in de prijscourant van een markt in financiële instrumenten als bedoeld in artikel 1:1 van de Wet op het financieel toezicht als bedoeld in artikel 86c lid 1 of, indien de aandelen daarin niet zijn opgenomen, in een landelijk verspreid dagblad.
 
 **4.** Iedere belanghebbende kan binnen zes weken vanaf de dag na de publicatie van de aanvraag door een verzoekschrift aan de rechtbank in verzet komen tegen de verstrekking van het duplicaat.
 
