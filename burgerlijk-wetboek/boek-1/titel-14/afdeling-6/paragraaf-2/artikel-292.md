@@ -4,4 +4,4 @@
 
 **2.** Hij kan geen rechtspersoon als voogd aanwijzen.
 
-**3.** Hebben beide ouders van deze bevoegdheid gebruik gemaakt, en sterven zij, zonder dat men kan weten wie het eerst overleden is, dan bepaalt de kantonrechter ambtshalve wiens beschikking gevolg heeft.
+**3.** Hebben beide ouders van deze bevoegdheid gebruik gemaakt, en sterven zij, zonder dat men kan weten wie het eerst overleden is, dan bepaalt de rechtbank ambtshalve wiens beschikking gevolg heeft.

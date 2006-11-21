@@ -4,4 +4,4 @@
 
 **2.** Indien het belang van het kind zulks vereist kan de rechter zowel op verzoek van de met het gezag belaste ouder als ambtshalve bepalen dat het eerste lid van dit artikel buiten toepassing blijft.
 
-**3.** De artikelen 377*a*, vierde lid, en 377*e* van dit boek zijn van overeenkomstige toepassing.
+**3.** Artikel 377e is van overeenkomstige toepassing.

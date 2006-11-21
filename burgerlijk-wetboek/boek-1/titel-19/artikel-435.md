@@ -1,6 +1,6 @@
 # Artikel 435
 
-**1.** De rechter die het bewind instelt, benoemt daarbij of zo spoedig mogelijk daarna een bewindvoerder. In alle andere gevallen geschiedt de benoeming door de kantonrechter. De rechter vergewist zich van de bereidheid van de door hem te benoemen persoon.
+**1.** De rechter die het bewind instelt, benoemt daarbij of zo spoedig mogelijk daarna een bewindvoerder. Hij vergewist zich van de bereidheid van de door hem te benoemen persoon.
 
 **2.** Zo nodig kan een tijdelijke bewindvoerder worden benoemd.
 

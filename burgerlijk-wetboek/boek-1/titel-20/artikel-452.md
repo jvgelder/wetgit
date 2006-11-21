@@ -1,6 +1,6 @@
 # Artikel 452
 
-**1.** De rechter die het mentorschap instelt, benoemt daarbij of zo spoedig mogelijk daarna een mentor. In geval van vervanging van de mentor geschiedt de benoeming door de kantonrechter. De rechter vergewist zich van de bereidheid en vormt zich een oordeel over de geschiktheid van de te benoemen persoon.
+**1.** De rechter die het mentorschap instelt, benoemt daarbij of zo spoedig mogelijk daarna een mentor. Hij vergewist zich van de bereidheid en vormt zich een oordeel over de geschiktheid van de te benoemen persoon.
 
 **2.** Zo nodig kan een tijdelijke mentor worden benoemd.
 

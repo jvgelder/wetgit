@@ -1,6 +1,6 @@
 # Artikel 378
 
-**1.** Een meerderjarige kan door de rechtbank onder curatele worden gesteld:
+**1.** Een meerderjarige kan door de kantonrechter onder curatele worden gesteld:
 
 - a. wegens een geestelijke stoornis, waardoor de gestoorde, al dan niet met tussenpozen, niet in staat is of bemoeilijkt wordt zijn belangen behoorlijk waar te nemen;
 - b. wegens verkwisting;
