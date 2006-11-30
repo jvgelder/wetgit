@@ -1,0 +1,3 @@
+# Artikel 1596
+
+De vervoerders kunnen onderling overeenkomsten afsluiten die afwijken van de artikelen 1593 en 1594.

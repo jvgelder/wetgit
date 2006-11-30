@@ -1,0 +1,3 @@
+# Artikel 1672
+
+Indien een gevaarlijke stof zich bevindt in een vervoermiddel dat zich aan boord van een spoorvoertuig bevindt zonder dat de gevaarlijke stof uit dit gestapelde vervoermiddel wordt gelost, zal de gevaarlijke stof voor die periode geacht worden zich alleen aan boord van genoemd spoorvoertuig te bevinden. Gedurende de handelingen bedoeld in artikel 1673, vijfde lid, onderdelen c, d en e, echter zal de gevaarlijke stof geacht worden zich alleen aan boord van het gestapelde vervoermiddel te bevinden.
