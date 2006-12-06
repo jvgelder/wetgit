@@ -6,8 +6,8 @@
 
 **3.** De leden 1 en 2 zijn niet van toepassing op het beding waarbij de werknemer zich verbindt:
 
-- a. deel te nemen in een fonds waarop de Pensioen- en spaarfondsenwet van toepassing is en ten aanzien waarvan aan de voorschriften van die wet wordt voldaan;
-- b. bij te dragen tot de premiebetaling voor een verzekering overeenkomstig de voorschriften dienaangaande door de Pensioen- en spaarfondsenwet gesteld;
+- a. deel te nemen in een pensioenfonds als bedoeld in artikel 1 van de Pensioenwet en ten aanzien waarvan aan de voorschriften van die wet wordt voldaan;
+- b. bij te dragen tot de premiebetaling voor een verzekering overeenkomstig de voorschriften dienaangaande door de Pensioenwet gesteld;
 - c. deel te nemen in enig ander fonds dan in onderdeel a bedoeld, mits dat fonds voldoet aan de voorwaarden, bij algemene maatregel van bestuur gesteld;
 - d. deel te nemen aan een regeling tot sparen te zijnen behoeve, anders dan in de onderdelen *a* tot en met *c* bedoeld, mits die regeling voldoet aan de voorwaarden, bij algemene maatregel van bestuur gesteld.
 
