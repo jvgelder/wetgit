@@ -4,7 +4,7 @@
 
 **2.** De mondelinge aangifte wordt door den ambtenaar die haar ontvangt, in geschrifte gesteld en na voorlezing door hem met den aangever of diens gemachtigde onderteekend. Indien deze niet kan teekenen, wordt de reden van het beletsel vermeld.
 
-**3.** De schriftelijke aangifte wordt door den aangever of diens gemachtigde onderteekend.
+**3.** De schriftelijke aangifte wordt door den aangever of diens gemachtigde onderteekend. Met een ondertekende aangifte wordt gelijkgesteld de aangifte die langs elektronische weg is gedaan, mits deze voldoet aan de bij of krachtens algemene maatregel van bestuur gestelde eisen. Bij algemene maatregel van bestuur kunnen beperkingen worden aangebracht in de gevallen waarin aangifte langs elektronische weg kan worden gedaan.
 
 **4.** De schriftelijke volmacht, of, zoo zij voor een notaris in minuut is verleden, een authentiek afschrift daarvan, wordt aan de akte gehecht.
 
