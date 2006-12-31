@@ -4,10 +4,10 @@
 
 **2.** Artikel 396 leden 3 tot en met 7 en artikel 397 leden 3 tot en met 7 zijn van toepassing voor zover de algemene vergadering uiterlijk zes maanden na het begin van het boekjaar niet anders heeft besloten.
 
-**3.** De artikelen 396 en 397 zijn niet van toepassing op een rechtspersoon:
+**3.** De artikelen 396 en 397 zijn niet van toepassing op:
 
-- a. die effecten heeft uitstaan die zijn toegelaten tot de handel op een effectenbeurs als bedoeld in artikel 1, onderdeel e, van de Wet toezicht effectenverkeer 1995; of
-- b. waarvoor artikel 401 lid 1 geldt.
+- a. een rechtspersoon die effecten heeft uitstaan die zijn toegelaten tot de handel op een markt in financiële instrumenten als bedoeld in artikel 1:1 van de Wet op het financieel toezicht; of
+- b. een beleggingsmaatschappij waarvoor artikel 401 lid 1 geldt.
 
 **4.** Bij algemene maatregel van bestuur worden de in artikel 396 lid 1 en artikel 397 lid 1 genoemde bedragen verlaagd, indien het recht van de Europese Gemeenschappen daartoe verplicht, en kunnen zij worden verhoogd, voor zover geoorloofd.
 

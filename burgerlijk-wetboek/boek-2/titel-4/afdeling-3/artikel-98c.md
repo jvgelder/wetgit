@@ -4,4 +4,4 @@
 
 **2.** Het verbod geldt niet indien aandelen of certificaten van aandelen worden genomen of verkregen door of voor werknemers in dienst van de vennootschap of van een groepsmaatschappij.
 
-**3.** Het verbod geldt niet voor een ingevolge artikel 52 van de Wet toezicht kredietwezen 1992 (*Stb.* 1992, 722) geregistreerde kredietinstelling als bedoeld in artikel 1, eerste lid, onderdeel a, onder 1°, van die wet, voor zover zij in de gewone uitoefening van het kredietbedrijf handelt.
+**3.** Het verbod geldt niet voor een financiële onderneming die ingevolge de Wet op het financieel toezicht in Nederland het bedrijf van bank mag uitoefenen, voorzover zij handelt in de gewone uitoefening van haar bedrijf.

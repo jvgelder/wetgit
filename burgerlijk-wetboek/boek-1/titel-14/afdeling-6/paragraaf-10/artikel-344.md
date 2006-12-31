@@ -1,6 +1,9 @@
 # Artikel 344
 
-**1.** Voor zover de kantonrechter niet anders bepaalt, geeft de voogd de effecten aan toonder van de minderjarige in bewaring bij de Nederlandsche Bank of een ingevolge artikel 52 van de Wet toezicht kredietwezen 1992 (*Stb.* 1992, 722) geregistreerde kredietinstelling.
+**1.** Voorzover de kantonrechter niet anders bepaalt, geeft de voogd de effecten aan toonder van de minderjarige in bewaring bij:
+
+- a. de Nederlandsche Bank N.V.;
+- b. een financiële onderneming die ingevolge de Wet op het financieel toezicht in Nederland het bedrijf van bank mag uitoefenen;
 
 **2.** De kantonrechter kan aanwijzingen geven omtrent de wijze, waarop spaarbankboekjes en gelden van de minderjarige moeten worden bewaard. De kantonrechter onder wiens goedkeuring een verdeling tot stand komt, kan ter gelegenheid daarvan aanwijzingen als hier bedoeld geven. Overigens is de kantonrechter, aangewezen in de tweede afdeling van de derde titel van het eerste boek van het Wetboek van Burgerlijke Rechtsvordering bevoegd.
 

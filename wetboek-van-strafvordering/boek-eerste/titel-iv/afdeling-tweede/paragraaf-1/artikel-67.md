@@ -12,7 +12,7 @@
   artikel 31 van de Wet op de kansspelen;
   artikel 11, tweede lid, van de Opiumwet;
   artikel 55, tweede lid, van de Wet wapens en munitie;
-  de artikelen 46, 46a en 46b van de Wet toezicht effectenverkeer 1995.
+  de artikelen 5:56, 5:57 en 5:58 van de Wet op het financieel toezicht.
 
 **2.** Het bevel kan voorts worden gegeven indien geen vaste woon- of verblijfplaats in Nederland van de verdachte kan worden vastgesteld en hij verdacht wordt van een misdrijf waarvan de rechtbanken kennis nemen en waarop, naar de wettelijke omschrijving gevangenisstraf is gesteld.
 
