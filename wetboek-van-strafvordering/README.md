@@ -103,7 +103,6 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel VII Bijzondere bepalingen voor het rechtsgeding voor de politierechter](boek-tweede/titel-vii/)
 - [Titel VIII Bijzondere bepalingen voor het rechtsgeding voor de kantonrechter](boek-tweede/titel-viii/)
 - [A Gewone rechtsmiddelen](boek-derde/hoofdstuk-a/)
-  - [Titel I Verzet tegen einduitspraken](boek-derde/hoofdstuk-a/titel-i/)
   - [Titel II Hooger beroep van uitspraken](boek-derde/hoofdstuk-a/titel-ii/)
   - [Titel III Beroep in cassatie van uitspraken](boek-derde/hoofdstuk-a/titel-iii/)
   - [Titel IV Hooger beroep en beroep in cassatie van beschikkingen. Bezwaarschriften](boek-derde/hoofdstuk-a/titel-iv/)

@@ -1,6 +1,6 @@
 # Artikel 426
 
-**1.** Behoudens artikel 425, vierde lid, en indien er schriftelijk arrest wordt gewezen, blijft het opmaken van een proces-verbaal van de terechtzitting achterwege en wordt de uitspraak binnen twee maal vier en twintig uur op een aan het dubbel van de dagvaarding te hechten stuk aangetekend. De aantekening wordt door de enkelvoudige kamer gewaarmerkt.
+**1.** Behoudens artikel 425, derde lid, en indien er schriftelijk arrest wordt gewezen, blijft het opmaken van een proces-verbaal van de terechtzitting achterwege en wordt de uitspraak binnen twee maal vier en twintig uur op een aan het dubbel van de dagvaarding te hechten stuk aangetekend. De aantekening wordt door de enkelvoudige kamer gewaarmerkt.
 
 **2.** De gegevens die de aantekening, bedoeld in het eerste lid, moet bevatten, worden vastgesteld door de Minister van Justitie. De aantekening vermeldt in elk geval:
 
@@ -10,6 +10,6 @@
 
 **3.** Zodra de aantekening is gewaarmerkt, kunnen de verdachte en zijn raadsman daarvan kennisnemen. De enkelvoudige kamer verstrekt desgevraagd een afschrift van de aantekening aan de verdachte en zijn raadsman.
 
-**4.** Wordt alsnog aan artikel 425, vierde lid, onder b of c toepassing gegeven, dan komt de in het eerste lid bedoelde aantekening te vervallen. De griffier haalt alsdan de aantekening door.
+**4.** Wordt alsnog aan artikel 425, derde lid, onder b of c toepassing gegeven, dan komt de in het eerste lid bedoelde aantekening te vervallen. De griffier haalt alsdan de aantekening door.
 
 **5.** De enkelvoudige kamer is bevoegd een schriftelijk arrest te wijzen. Op vordering van de advocaat-generaal of op verzoek van de verdachte of zijn raadsman of van de benadeelde partij is zij daartoe verplicht, tenzij naar haar oordeel daarmee geen redelijk belang is gediend. De uitspraak mag alsdan in geen geval later plaatsvinden dan op de veertiende dag na sluiting van het onderzoek. De uitspraak geschiedt zo veel mogelijk door de rechter die over de zaak heeft geoordeeld.

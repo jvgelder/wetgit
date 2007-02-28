@@ -9,4 +9,4 @@
 
 **3.** Tegen de arresten, bedoeld in het tweede lid, onder a en b, staat niettemin beroep in cassatie open indien zij een overtreding betreffen van een verordening van een provincie, een gemeente, een waterschap of een met toepassing van de Wet gemeenschappelijke regelingen ingesteld openbaar lichaam.
 
-**4.** Verzet en hoger beroep schorsen de rechtsgevolgen van beroep in cassatie; indien in de lagere aanleg een uitspraak wordt gegeven over een of meer van de vragen, bedoeld in de artikelen 351 en 352 vervalt het ingestelde beroep in cassatie.
+**4.** Hoger beroep schorst de rechtsgevolgen van beroep in cassatie; indien in de lagere aanleg een uitspraak wordt gegeven over een of meer van de vragen, bedoeld in de artikelen 351 en 352 vervalt het ingestelde beroep in cassatie.
