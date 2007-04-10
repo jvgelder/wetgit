@@ -6,4 +6,4 @@
 
 **3.** Wordt het pandrecht gevestigd op een roerende zaak waarvan de eigenaar het bezit door diefstal heeft verloren, of op een vruchtgebruik op een zodanige zaak, dan zijn lid 3, aanhef en onder *b*, en lid 4 van artikel 86 van overeenkomstige toepassing.
 
-**4.** Dit artikel kan niet worden tegengeworpen aan degene die de zaak opeist, indien volgens artikel 86*a* leden 1 en 2 ook artikel 86 niet aan hem tegengeworpen zou kunnen worden.
+**4.** Dit artikel kan niet worden tegengeworpen aan degene die de zaak opeist, indien volgens artikel 86a, leden 1 en 2, of volgens artikel 7 van de Wet tot teruggave cultuurgoederen afkomstig uit bezet gebied ook artikel 86 niet aan hem tegengeworpen zou kunnen worden.
