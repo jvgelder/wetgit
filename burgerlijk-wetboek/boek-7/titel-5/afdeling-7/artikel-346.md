@@ -1,0 +1,3 @@
+# Artikel 346
+
+De pachter is verplicht de tegenprestatie op de overeengekomen wijze en tijdstippen te voldoen.

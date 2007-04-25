@@ -1,0 +1,3 @@
+# Artikel 314
+
+In deze titel wordt onder pleegkind verstaan degenen die duurzaam als eigen kind is onderhouden en opgevoed.

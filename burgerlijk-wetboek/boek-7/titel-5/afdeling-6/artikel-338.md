@@ -1,0 +1,3 @@
+# Artikel 338
+
+De uit deze afdeling voortvloeiende rechten van de pachter komen aan deze toe, onverminderd alle andere rechten en vorderingen.
