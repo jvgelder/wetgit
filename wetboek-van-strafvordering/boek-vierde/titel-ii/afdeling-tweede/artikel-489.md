@@ -2,9 +2,9 @@
 
 **1.** Aan de verdachte die geen raadsman heeft, wordt ambtshalve een raadsman toegevoegd wanneer
 
-- a. het openbaar ministerie een voorwaarde wil stellen als bedoeld in artikel 77f, eerste lid, onder b, van het Wetboek van Strafrecht en deze meer zal bedragen dat twintig uren;
-- b. het openbaar ministerie een voorwaarde wil stellen als bedoeld in artikel 74, tweede lid, van het Wetboek van Strafrecht en het bedrag dat daarmee is gemoeid het bedrag van € 115 overschrijdt of
-- c. tegen hem een vervolging is aangevangen wegens een feit waarvan in eerste aanleg de rechtbank, niet zijnde de kantonrechter, kennis neemt.
+- a. de officier van justitie in een strafbeschikking een taakstraf als bedoeld in artikel 77f, tweede lid, van het Wetboek van Strafrecht wil opleggen en deze meer dan twintig uren zal belopen;
+- b. de officier van justitie een strafbeschikking wil uitvaardigen en het bedrag dat daarmee is gemoeid het bedrag van € 115 overschrijdt of
+- c. tegen hem een vervolging, anders dan door een strafbeschikking, is aangevangen wegens een feit waarvan in eerste aanleg de rechtbank, niet zijnde de kantonrechter, kennis neemt.
 
 **2.** Aan de veroordeelde die geen raadsman heeft, wordt ambtshalve een raadsman toegevoegd, indien de veroordeelde, gelet op de aard van een krachtens de artikelen 77u of 77ee, eerste lid, in verband met artikel 14i, derde lid, van het Wetboek van Strafrecht, af te nemen verhoor, diens bijstand behoeft.
 
