@@ -1,3 +1,3 @@
 # Artikel 36
 
-Voor zover een volgens het vorige artikel vereiste toestemming niet wordt verkregen, kan zij op verzoek van de minderjarige door die van de kantonrechter worden vervangen.
+Voor zover een volgens het vorige artikel vereiste toestemming niet wordt verkregen, kan zij op verzoek van de minderjarige door die van de rechtbank worden vervangen.

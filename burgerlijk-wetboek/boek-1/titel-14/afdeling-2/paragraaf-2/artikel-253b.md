@@ -4,8 +4,8 @@
 
 **2.** De in het eerste lid bedoelde moeder die ten tijde van haar bevalling onbevoegd was tot het gezag, verkrijgt dit van rechtswege op het tijdstip waarop zij daartoe bevoegd wordt, tenzij op dat tijdstip een ander met het gezag is belast.
 
-**3.** Indien op bedoeld tijdstip een ander het gezag heeft, kan de tot het gezag bevoegde ouder de kantonrechter verzoeken hem met het gezag over het kind te belasten.
+**3.** Indien op bedoeld tijdstip een ander het gezag heeft, kan de tot het gezag bevoegde ouder de rechtbank verzoeken hem met het gezag over het kind te belasten.
 
-**4.** Wanneer de andere ouder het gezag over het kind uitoefent, wordt dit verzoek slechts ingewilligd, indien de kantonrechter dit in het belang van het kind wenselijk oordeelt.
+**4.** Wanneer de andere ouder het gezag over het kind uitoefent, wordt dit verzoek slechts ingewilligd, indien de rechter dit in het belang van het kind wenselijk oordeelt.
 
 **5.** Wanneer een voogd het gezag over het kind uitoefent, wordt het verzoek slechts afgewezen, indien gegronde vrees bestaat dat bij inwilliging de belangen van het kind zouden worden verwaarloosd.
