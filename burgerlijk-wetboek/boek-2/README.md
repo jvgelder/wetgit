@@ -39,6 +39,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel 8 Geschillenregeling en het recht van enquête](titel-8/)
   - [Afdeling 1 Geschillenregeling](titel-8/afdeling-1/)
   - [Afdeling 2 Het recht van enquête](titel-8/afdeling-2/)
+  - [Afdeling 3 Het openbaar bod](titel-8/afdeling-3/)
 - [Titel 9 De jaarrekening en het jaarverslag](titel-9/)
   - [Afdeling 1 Algemene bepaling](titel-9/afdeling-1/)
   - [Afdeling 2 Algemene bepalingen omtrent de jaarrekening](titel-9/afdeling-2/)
