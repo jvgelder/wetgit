@@ -33,6 +33,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
     - [Onderafdeling 3 Medehuur en voortzetting van de huur](titel-4/afdeling-5/paragraaf-onderafdeling3/)
     - [Onderafdeling 4 Het eindigen van de huur](titel-4/afdeling-5/paragraaf-onderafdeling4/)
   - [Afdeling 6 Huur van bedrijfsruimte](titel-4/afdeling-6/)
+- [Titel 5 Pacht](titel-5/)
 - [Titel 7 Opdracht](titel-7/)
   - [Afdeling 1 Opdracht in het algemeen](titel-7/afdeling-1/)
   - [Afdeling 2 Lastgeving](titel-7/afdeling-2/)
