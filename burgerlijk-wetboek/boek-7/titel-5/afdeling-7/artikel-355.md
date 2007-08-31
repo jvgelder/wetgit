@@ -1,0 +1,3 @@
+# Artikel 355
+
+De pachter is niet dan met schriftelijke toestemming van de verpachter bevoegd tot onderverpachting.

@@ -1,0 +1,3 @@
+# Artikel 1019p
+
+De pachtkamer van het gerechtshof neemt kennis van alle jurisdictie geschillen tussen de pachtkamers van de rechtbanken.

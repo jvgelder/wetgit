@@ -1,0 +1,3 @@
+# Artikel 335
+
+Op grond van artikel 258 van Boek 6 kan geen wijziging van de tegenprestatie dan wel van de vergoeding worden gevorderd.
