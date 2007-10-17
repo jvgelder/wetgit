@@ -4,7 +4,7 @@
 
 **2.** Bij ontbinding voor een gedeelte van het verpachte vermindert de rechter de tegenprestatie dienovereenkomstig. De pachter kan alsdan de pachtovereenkomst voor het overige beëindigen op het in vorige lid bedoelde tijdstip. Hij geeft hiervan bij aangetekende brief kennis aan de verpachter binnen een maand nadat het vonnis in kracht van gewijsde is gegaan.
 
-**3.** Indien de rechter de pachtovereenkomst op grond van de leden 1 en 2 ontbindt, veroordeelt deze de verpachter de pachter schadeloos te stellen over de tijd, welke de pachter bij niet-ontbinding ingevolge de pachtovereenkomst nog op het gepachte had kunnen blijven.
+**3.** Indien de rechter de pachtovereenkomst op grond van de leden 1 en 2 ontbindt, veroordeelt hij de verpachter de pachter schadeloos te stellen over de tijd, welke de pachter bij niet-ontbinding ingevolge de pachtovereenkomst nog op het gepachte had kunnen blijven.
 
 **4.** Indien de pachtovereenkomst voor de in artikel 325, eerste of tweede lid, bedoelde duur is aangegaan of geldt, dan wel voor een kortere duur is aangegaan, doch nadien voor zes jaren is verlengd, wordt bij de bepaling van de schadeloosstelling rekening gehouden met de mogelijkheid, dat de pachtovereenkomst zou zijn verlengd. Bij de beoordeling van de mogelijkheid van verlenging houdt de rechter geen rekening met het voornemen van de verpachter het verpachte of een gedeelte daarvan te bestemmen voor niet tot de landbouw betrekkelijke doeleinden.
 

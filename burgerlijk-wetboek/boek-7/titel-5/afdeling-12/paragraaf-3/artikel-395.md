@@ -1,6 +1,6 @@
 # Artikel 395
 
-**1.** De artikelen 313 lid 2, 317–329, 332, 333, 348 leden 2–4, 350 en 366–384 zijn niet toepassing op pachtovereenkomsten betreffende los land dat niet groter is dan één hectare.
+**1.** De artikelen 313 lid 2, 317–329, 332, 333, 348 leden 2–4, 350, 363, 364 en 366–384 zijn niet van toepassing op pachtovereenkomsten betreffende los land dat niet groter is dan één hectare.
 
 **2.** De grondkamer is bevoegd hetzij voor haar gehele ressort, hetzij voor een gedeelte daarvan, bij besluit voor een bepaalde tak van bodemcultuur de in het vorige lid genoemde oppervlakte te verlagen, doch niet tot minder dan 50 are. De besluiten van de grondkamer worden in de Nederlandse Staatscourant bekendgemaakt.
 

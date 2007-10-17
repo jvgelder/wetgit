@@ -1,6 +1,6 @@
 # Artikel 365
 
-**1.** De medepachter, die niet of niet meer persoonlijk betrokken is bij de exploitatie van het gepachte, kan zich tot de rechter wenden met de vordering uit de pacht te worden ontslagen. De rechter beslist naar billijkheid met dien verstande, dat zij de vordering toewijst, tenzij de belangen van de verpachter of van de medepachter daardoor ernstig zouden worden geschaad.
+**1.** De medepachter, die niet of niet meer persoonlijk betrokken is bij de exploitatie van het gepachte, kan zich tot de rechter wenden met de vordering uit de pacht te worden ontslagen. De rechter beslist naar billijkheid met dien verstande, dat hij de vordering toewijst, tenzij de belangen van de verpachter of van de medepachter daardoor ernstig zouden worden geschaad.
 
 **2.** De verpachter kan zich tot de rechter wenden met de vordering de medepachter die niet of niet meer persoonlijk betrokken is bij de exploitatie van het gepachte, te ontslaan uit de pacht. De tweede volzin van het eerste lid is van overeenkomstige toepassing.
 

@@ -8,7 +8,7 @@
 
 **4.** De grondkamer verleent haar goedkeuring aan de kortere duur alleen op grond van de bijzondere omstandigheden van het geval en indien de algemene belangen van de landbouw daardoor niet worden geschaad. Zij vermeldt in haar beschikking de reden van haar goedkeuring. Als bijzondere omstandigheden worden niet beschouwd beperkingen, aan de verpachter door derden opgelegd.
 
-**5.** De pachtovereenkomst die geldt voor de duur van tenminste twaalf jaren voor een hoeve en tenminste zes jaren voor los land, wordt telkens van rechtswege met zes jaren verlengd.
+**5.** De pachtovereenkomst die geldt voor de duur van ten minste twaalf jaren voor een hoeve en ten minste zes jaren voor los land, wordt telkens van rechtswege met zes jaren verlengd.
 
 **6.** Heeft de grondkamer een kortere termijn goedgekeurd, dan vindt geen verlenging van rechtswege plaats, maar kan de rechter op vordering van de pachter de overeenkomst verlengen voor een door de rechter vast te stellen periode op de grond dat de bijzondere omstandigheden, bedoeld in lid 4 zich niet hebben voorgedaan en zich ook niet meer kunnen voordoen. De vordering moet worden ingesteld binnen een daartoe door de grondkamer in haar beschikking vastgestelde termijn. Op de verlengde overeenkomst is lid 5 van toepassing.
 
