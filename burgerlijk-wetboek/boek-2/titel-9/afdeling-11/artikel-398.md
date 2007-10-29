@@ -6,7 +6,7 @@
 
 **3.** De artikelen 396 en 397 zijn niet van toepassing op:
 
-- a. een rechtspersoon die effecten heeft uitstaan die zijn toegelaten tot de handel op een markt in financiële instrumenten als bedoeld in artikel 1:1 van de Wet op het financieel toezicht; of
+- a. een rechtspersoon die effecten heeft uitstaan die zijn toegelaten tot de handel op een gereglementeerde markt of een multilaterale handelsfaciliteit, als bedoeld in artikel 1:1 van de Wet op het financieel toezicht of een met een gereglementeerde markt of multilaterale handelsfaciliteit vergelijkbaar systeem uit een staat die geen lidstaat is; of
 - b. een beleggingsmaatschappij waarvoor artikel 401 lid 1 geldt.
 
 **4.** Bij algemene maatregel van bestuur worden de in artikel 396 lid 1 en artikel 397 lid 1 genoemde bedragen verlaagd, indien het recht van de Europese Gemeenschappen daartoe verplicht, en kunnen zij worden verhoogd, voor zover geoorloofd.
