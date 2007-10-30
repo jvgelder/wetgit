@@ -1,6 +1,6 @@
 # Artikel 378
 
-**1.** De verpachter die tot vervreemding van het verpachte of een deel daarvan wil overgaan, is verplicht de pachter uit hoofde van een door de grondkamer goedgekeurde pachtovereenkomst die voor tenminste de wettelijke duur is aangegaan dan wel is aangegaan voor een kortere duur, doch nadien voor tenminste zes jaren is verlengd, bij voorkeur in de gelegenheid te stellen het recht dat hij voornemens is aan te bieden, te verkrijgen overeenkomstig de regels van deze afdeling. Onder vervreemding worden begrepen overdracht van eigendom of vestiging of overdracht van erfpacht, opstal of vruchtgebruik.
+**1.** De verpachter die tot vervreemding van het verpachte of een deel daarvan wil overgaan, is verplicht de pachter uit hoofde van een door de grondkamer goedgekeurde pachtovereenkomst die voor ten minste de wettelijke duur is aangegaan dan wel is aangegaan voor een kortere duur, doch nadien voor ten minste zes jaren is verlengd, bij voorkeur in de gelegenheid te stellen het recht dat hij voornemens is aan te bieden, te verkrijgen overeenkomstig de regels van deze afdeling. Onder vervreemding worden begrepen overdracht van eigendom of vestiging of overdracht van erfpacht, opstal of vruchtgebruik.
 
 **2.** De verpachter geeft van zijn voornemen tot vervreemding onder vermelding van de prijs bij exploot of bij aangetekende brief kennis aan de pachter.
 

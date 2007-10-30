@@ -10,8 +10,8 @@
 
 **5.** De rechter wijst de vordering af, indien de voorgestelde pachter niet voldoende waarborgen voor een behoorlijke bedrijfsvoering biedt.
 
-**6.** Indien de rechter de vordering zou moeten afwijzen, omdat op grond van het gestelde in artikel 319 lid 1, onder d en e, eerste zinsnede, de goedkeuring aan een nieuwe pachtovereenkomst zou zijn onthouden, is zij bevoegd de pachtovereenkomst te wijzigen op het punt of de punten, welke die goedkeuring zouden verhinderen. Het bepaalde in artikel 320 lid 2 is van overeenkomstige toepassing.
+**6.** Indien de rechter de vordering zou moeten afwijzen, omdat op grond van het gestelde in artikel 319 lid 1, onder d en e, eerste zinsnede, de goedkeuring aan een nieuwe pachtovereenkomst zou zijn onthouden, is hij bevoegd de pachtovereenkomst te wijzigen op het punt of de punten, welke die goedkeuring zouden verhinderen. Het bepaalde in artikel 320 lid 2 is van overeenkomstige toepassing.
 
-**7.** De rechter kan de toewijzing van de vordering afhankelijk stellen van de vervulling van zodanige voorwaarden, als zij in het belang van de verpachter noodzakelijk oordeelt.
+**7.** De rechter kan de toewijzing van de vordering afhankelijk stellen van de vervulling van zodanige voorwaarden, als hij in het belang van de verpachter noodzakelijk oordeelt.
 
-**8.** Indien de pachtovereenkomst ingevolge het in het zevende lid bepaalde tegen de wil van de voorgestelde pachter is gewijzigd, kan deze, mits binnen een maand na de dag van het vonnis, van de indeplaatsstelling afzien door een kennisgeving bij aangetekende brief aan de verpachter. In dat geval staat de voorgestelde pachter geen beroep open.
+**8.** Indien de pachtovereenkomst ingevolge het in het zesde lid bepaalde tegen de wil van de voorgestelde pachter is gewijzigd, kan deze, mits binnen een maand na de dag van het vonnis, van de indeplaatsstelling afzien door een kennisgeving bij aangetekende brief aan de verpachter. In dat geval staat de voorgestelde pachter geen beroep open.

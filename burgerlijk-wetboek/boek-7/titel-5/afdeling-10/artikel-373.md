@@ -4,6 +4,6 @@
 
 **2.** Behoudens tegenbewijs wordt die wil geacht niet aanwezig te zijn geweest, indien niet binnen een jaar na het einde van de pachtovereenkomst het verpachte door de verpachter of door de echtgenoot of geregistreerde partner, door een bloed of aanverwant in de eerste graad of door een pleegkind van de verpachter in duurzaam gebruik is genomen, onderscheidenlijk aan het verpachte de in artikel 377 bedoelde bestemming is gegeven.
 
-**3.** De rechter is bevoegd op verzoek van de verpachter of ambtshalve in haar in artikel 372 bedoelde beslissing een bedrag te bepalen, dat de verpachter aan de pachter moet betalen, indien later mocht blijken dat die wil in werkelijkheid niet aanwezig is geweest, onverminderd het recht van de pachter op verdere vergoeding.
+**3.** De rechter is bevoegd op verzoek van de verpachter of ambtshalve in zijn in artikel 372 bedoelde beslissing een bedrag te bepalen, dat de verpachter aan de pachter moet betalen, indien later mocht blijken dat die wil in werkelijkheid niet aanwezig is geweest, onverminderd het recht van de pachter op verdere vergoeding.
 
 **4.** De vordering van de pachter tot schadevergoeding of tot betaling van het in lid 3 bedoelde bedrag vervalt vijf jaren na het einde van de pachtovereenkomst.
