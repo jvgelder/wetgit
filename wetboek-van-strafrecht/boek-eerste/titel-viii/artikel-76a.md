@@ -11,3 +11,5 @@
 **5.** De termijn loopt niet gedurende de tijd dat de tenuitvoerlegging aan een vreemde Staat is overgedragen, zolang de Minister van Justitie van de autoriteiten van die Staat geen mededeling, houdende een beslissing omtrent de overname van de tenuitvoerlegging, heeft ontvangen.
 
 **6.** Indien, nadat de tenuitvoerlegging door een vreemde Staat is overgenomen, die Staat afstand doet van zijn recht tot tenuitvoerlegging ten behoeve van Nederland, vangt een nieuwe verjaringstermijn aan op de dag waarop de Minister van Justitie de mededeling van de autoriteiten van die Staat omtrent de afstand heeft ontvangen.
+
+**7.** De termijn loopt ten aanzien van veroordelingen tot betaling als bedoeld in artikel 358, vierde lid, onder a tot en met c, van de Faillissementswet niet gedurende de tijd dat de schuldsaneringsregeling natuurlijke personen op de veroordeelde van toepassing is.
