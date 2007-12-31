@@ -8,17 +8,17 @@
 
 **4.** Er zijn zes categorieën:
 
-de eerste categorie, € 335;
+de eerste categorie, € 335 Per 1 januari 2008: € 370.;
 
-de tweede categorie, € 3 350;
+de tweede categorie, € 3 350 Per 1 januari 2008: € 3 700.;
 
-de derde categorie, € 6 700;
+de derde categorie, € 6 700 Per 1 januari 2008: € 7 400.;
 
-de vierde categorie, € 16 750;
+de vierde categorie, € 16 750 Per 1 januari 2008: € 18 500.;
 
-de vijfde categorie, € 67 000;
+de vijfde categorie, € 67 000 Per 1 januari 2008: € 74 000.;
 
-de zesde categorie, € 670 000.
+de zesde categorie, € 670 000 Per 1 januari 2008: € 740 000..
 
 **5.** Voor een overtreding, onderscheidenlijk een misdrijf, waarop geen geldboete is gesteld, kan de rechter een geldboete opleggen tot ten hoogste het bedrag van de eerste, onderscheidenlijk de derde categorie.
 
