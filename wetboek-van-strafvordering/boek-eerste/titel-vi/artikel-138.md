@@ -2,9 +2,9 @@
 
 Worden verstaan:
 
-onder rechterlijke beslissingen zoowel de beschikkingen als de uitspraken;
-
 onder beschikkingen de niet op de terechtzitting gegeven beslissingen;
+
+onder rechterlijke beslissingen zowel de beschikkingen van een rechter als de uitspraken;
 
 onder uitspraken de op de terechtzitting gegeven beslissingen;
 

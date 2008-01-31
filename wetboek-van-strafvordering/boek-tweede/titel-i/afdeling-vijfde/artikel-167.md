@@ -1,7 +1,7 @@
 # Artikel 167
 
-**1.** Indien naar aanleiding van het ingestelde opsporingsonderzoek het openbaar ministerie van oordeel is dat vervolging moet plaats hebben, gaat het daartoe zoo spoedig mogelijk over.
+**1.** Indien naar aanleiding van het ingestelde opsporingsonderzoek het openbaar ministerie van oordeel is dat vervolging moet plaats hebben, door het uitvaardigen van een strafbeschikking of anderszins, gaat het daartoe zoo spoedig mogelijk over.
 
-**2.** Van vervolging kan worden afgezien op gronden aan het algemeen belang ontleend.
+**2.** Van vervolging kan worden afgezien op gronden aan het algemeen belang ontleend. Het openbaar ministerie kan, onder het stellen van bepaalde voorwaarden, de beslissing of vervolging plaats moet hebben voor een daarbij te bepalen termijn uitstellen.
 
-**3.** Indien het eerste lid toepassing vindt, doet het openbaar ministerie een ieder, die te kennen heeft gegeven zich terzake van zijn vordering tot schadevergoeding overeenkomstig artikel 51*a* als benadeelde partij te willen voegen in het strafproces, zo spoedig mogelijk als het dit gelet op het belang van het onderzoek in de zaak mogelijk acht, hiervan schriftelijk mededeling. Het openbaar ministerie zendt betrokkene onverwijld het formulier, bedoeld in artikel 51*b*, eerste lid, toe.
+**3.** Indien het eerste lid toepassing vindt, doet het openbaar ministerie een ieder, die te kennen heeft gegeven zich terzake van zijn vordering tot schadevergoeding overeenkomstig artikel 51a als benadeelde partij te willen voegen in het strafproces, zo spoedig mogelijk als het dit gelet op het belang van het onderzoek in de zaak mogelijk acht, hiervan schriftelijk mededeling. Het openbaar ministerie zendt betrokkene onverwijld het formulier, bedoeld in artikel 51b, eerste lid, toe.
