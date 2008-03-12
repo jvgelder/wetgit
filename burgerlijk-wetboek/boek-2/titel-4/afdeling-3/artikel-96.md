@@ -1,6 +1,6 @@
 # Artikel 96
 
-**1.** De naamloze vennootschap kan na de oprichting slechts aandelen uitgeven ingevolge een besluit van de algemene vergadering van aandeelhouders of van een ander vennootschapsorgaan dat daartoe bij besluit van de algemene vergadering of bij de statuten voor een bepaalde duur van ten hoogste vijf jaren is aangewezen. Bij de aanwijzing moet zijn bepaald hoeveel aandelen mogen worden uitgegeven. De aanwijzing kan telkens voor niet langer dan vijf jaren worden verlengd. Tenzij bij de aanwijzing anders is bepaald, kan zij niet worden ingetrokken.
+**1.** De naamloze vennootschap kan na de oprichting slechts aandelen uitgeven ingevolge een besluit van de algemene vergadering of van een ander vennootschapsorgaan dat daartoe bij besluit van de algemene vergadering of bij de statuten voor een bepaalde duur van ten hoogste vijf jaren is aangewezen. Bij de aanwijzing moet zijn bepaald hoeveel aandelen mogen worden uitgegeven. De aanwijzing kan telkens voor niet langer dan vijf jaren worden verlengd. Tenzij bij de aanwijzing anders is bepaald, kan zij niet worden ingetrokken.
 
 **2.** Zijn er verschillende soorten aandelen, dan is voor de geldigheid van het besluit van de algemene vergadering tot uitgifte of tot aanwijzing vereist een voorafgaand of gelijktijdig goedkeurend besluit van elke groep houders van aandelen van een zelfde soort aan wier rechten de uitgifte afbreuk doet.
 

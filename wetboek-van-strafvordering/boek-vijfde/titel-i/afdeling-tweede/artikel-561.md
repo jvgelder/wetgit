@@ -8,4 +8,4 @@
 
 **4.** Bij toepassing van het vorige lid moet het totale bedrag in elk geval worden voldaan binnen twee jaar en drie maanden na de dag waarop de strafbeschikking of het vonnis of arrest voor tenuitvoerlegging vatbaar is geworden.
 
-**5.** Indien het openbaar ministerie uitstel van betaling heeft verleend of betaling in termijnen heeft toegestaan in het kader van een schuldregeling als bedoeld in artikel 287a van de Faillissementswet, is het vierde lid niet van toepassing. Indien na het einde van de schuldregeling nog een bedrag resteert, dient dit bedrag te worden voldaan binnen twee jaar en drie maanden na de dag waarop de schuldregeling ten einde is gekomen.
+**5.** Indien het openbaar ministerie uitstel van betaling heeft verleend of betaling in termijnen heeft toegestaan in het kader van een buitengerechtelijke schuldregeling, is het vierde lid niet van toepassing. Indien na het einde van de schuldregeling nog een bedrag resteert, dient dit bedrag te worden voldaan binnen twee jaar en drie maanden na de dag waarop de schuldregeling ten einde is gekomen.

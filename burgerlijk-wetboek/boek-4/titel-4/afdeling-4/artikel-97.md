@@ -6,4 +6,4 @@ Bij een onderhands, door de erflater geheel met de hand geschreven, gedagtekend 
   - 1°. kleren, lijfstoebehoren en bepaalde lijfsieraden;
   - 2°. bepaalde tot de inboedel behorende zaken en bepaalde boeken;
 - b. bepaling dat goederen, bedoeld onder a, buiten een huwelijksgemeenschap vallen;
-- c. aanwijzing van een persoon als bedoeld in artikel 25, tweede en vierde lid, van de Auteurswet 1912 en artikel 5, tweede lid, van de Wet op de naburige rechten.
+- c. aanwijzing van een persoon als bedoeld in artikel 25, tweede en vierde lid, van de Auteurswet en artikel 5, tweede lid, van de Wet op de naburige rechten.

@@ -8,4 +8,4 @@
 
 moeten in haar geheel worden opgenomen in de akte van oprichting of in een geschrift dat daaraan in origineel of in authentiek afschrift wordt gehecht en waarnaar de akte van oprichting verwijst. Indien de vorige zin niet in acht is genomen, kunnen voor de vennootschap uit deze rechtshandelingen geen rechten of verplichtingen ontstaan.
 
-**2.** Na de oprichting kunnen de in het vorige lid bedoelde rechtshandelingen zonder voorafgaande goedkeuring van de algemene vergadering van aandeelhouders slechts worden verricht, indien en voor zover aan het bestuur de bevoegdheid daartoe uitdrukkelijk bij de statuten is verleend.
+**2.** Na de oprichting kunnen de in het vorige lid bedoelde rechtshandelingen zonder voorafgaande goedkeuring van de algemene vergadering slechts worden verricht, indien en voor zover aan het bestuur de bevoegdheid daartoe uitdrukkelijk bij de statuten is verleend.

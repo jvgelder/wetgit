@@ -8,4 +8,4 @@
 
 **4.** Het vorige lid is van overeenkomstige toepassing op elk niet volgestort eigen aandeel dat de vennootschap onder algemene titel heeft verkregen en niet binnen drie jaren daarna heeft vervreemd of ingetrokken.
 
-**5.** Het derde lid is van overeenkomstige toepassing op elk eigen aandeel of certificaat daarvan dat de vennootschap ingevolge het vijfde lid van het vorige artikel heeft verkregen zonder machtiging van de algemene vergadering van aandeelhouders en dat zij gedurende een jaar houdt.
+**5.** Het derde lid is van overeenkomstige toepassing op elk eigen aandeel of certificaat daarvan dat de vennootschap ingevolge het vijfde lid van het vorige artikel heeft verkregen zonder machtiging van de algemene vergadering en dat zij gedurende een jaar houdt.

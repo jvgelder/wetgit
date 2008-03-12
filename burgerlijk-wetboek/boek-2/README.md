@@ -15,7 +15,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 1 Algemene bepalingen](titel-4/afdeling-1/)
   - [Afdeling 2 De aandelen](titel-4/afdeling-2/)
   - [Afdeling 3 Het vermogen van de naamloze vennootschap](titel-4/afdeling-3/)
-  - [Afdeling 4 De algemene vergadering van aandeelhouders](titel-4/afdeling-4/)
+  - [Afdeling 4 De algemene vergadering](titel-4/afdeling-4/)
   - [Afdeling 5 Het bestuur van de naamloze vennootschap en het toezicht op het bestuur](titel-4/afdeling-5/)
   - [Afdeling 6 De raad van commissarissen bij de grote naamloze vennootschap](titel-4/afdeling-6/)
   - [Afdeling 7 De ontbinding van de naamloze vennootschap](titel-4/afdeling-7/)

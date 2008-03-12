@@ -6,7 +6,7 @@
 
 **3.** Van artikel 947, tweede zin, kan niet ten nadele van de derde worden afgeweken.
 
-**4.** Van artikel 954 kan niet ten nadele van de benadeelde worden afgeweken;
+**4.** Van artikel 954 kan niet ten nadele van de benadeelde worden afgeweken.
 
 **5.** Van artikel 957 lid 2 kan niet ten nadele van de verzekeringnemer of de verzekerde worden afgeweken.
 
