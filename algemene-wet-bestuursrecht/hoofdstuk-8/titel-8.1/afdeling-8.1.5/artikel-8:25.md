@@ -4,4 +4,4 @@
 
 **2.** De betrokken partij en de in het eerste lid bedoelde persoon worden onverwijld in kennis gesteld van de weigering en de reden daarvoor.
 
-**3.** Het eerste lid is niet van toepassing ten aanzien van advocaten en procureurs.
+**3.** Het eerste lid is niet van toepassing ten aanzien van advocaten.

@@ -4,4 +4,4 @@
 
 **2.** De belanghebbende en de in het eerste lid bedoelde persoon worden van de weigering onverwijld schriftelijk in kennis gesteld.
 
-**3.** Het eerste lid is niet van toepassing ten aanzien van advocaten en procureurs.
+**3.** Het eerste lid is niet van toepassing ten aanzien van advocaten.

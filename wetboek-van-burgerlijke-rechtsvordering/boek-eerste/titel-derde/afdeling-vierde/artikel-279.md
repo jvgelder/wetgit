@@ -4,7 +4,7 @@
 
 **2.** De oproepingen, behalve die van de verzoeker, gaan vergezeld van een afschrift van het verzoekschrift, tenzij een oproeping op andere wijze dan bij brief of exploot geschiedt, of de rechter anders bepaalt; in deze gevallen bevat de oproeping een korte omschrijving van het verzoek.
 
-**3.** De opgeroepene verschijnt ter terechtzitting in persoon of bij een gemachtigde. In zaken waarin het verzoekschrift door een procureur moet worden ingediend, verschijnt de opgeroepene in persoon of bij procureur. De rechter kan verschijning in persoon bevelen. De opgeroepene die in persoon verschijnt, mag zich laten bijstaan door zijn raadsman. In zaken waarin het verzoekschrift door een procureur moet worden ingediend, is de raadsman een advocaat of procureur.
+**3.** De opgeroepene verschijnt ter terechtzitting in persoon of bij een gemachtigde. In zaken waarin het verzoekschrift door een advocaat moet worden ingediend, verschijnt de opgeroepene in persoon of bij advocaat. De rechter kan verschijning in persoon bevelen. De opgeroepene die in persoon verschijnt, mag zich laten bijstaan door zijn raadsman. In zaken waarin het verzoekschrift door een advocaat moet worden ingediend, is de raadsman een advocaat.
 
 **4.** Van het verhandelde en van de zakelijke inhoud van de afgelegde verklaringen wordt een proces-verbaal opgemaakt, dat door de rechter voor wie de mondelinge behandeling heeft plaatsgevonden, en de griffier wordt ondertekend.
 

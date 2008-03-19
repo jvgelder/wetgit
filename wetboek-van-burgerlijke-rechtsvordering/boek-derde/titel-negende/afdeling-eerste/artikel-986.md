@@ -1,6 +1,6 @@
 # Artikel 986
 
-**1.** Het verlof tot tenuitvoerlegging wordt gevraagd bij verzoekschrift. Het verzoekschrift wordt ingediend door een procureur en houdt tevens in de keuze van een woonplaats binnen het arrondissement van de rechtbank.
+**1.** Het verlof tot tenuitvoerlegging wordt gevraagd bij verzoekschrift. Het verzoekschrift wordt ingediend door een advocaat en houdt tevens in de keuze van een woonplaats binnen het arrondissement van de rechtbank.
 
 **2.** Bij het verzoekschrift wordt een authentiek afschrift van de beslissing overgelegd, benevens de stukken, waardoor kan worden vastgesteld dat zij uitvoerbaar is in het land, waar zij is gewezen.
 

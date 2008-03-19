@@ -1,6 +1,6 @@
 # Artikel 74
 
-**1.** Betreft de verwijzing een zaak die bij dagvaarding moet worden ingeleid, dan heeft iedere partij het recht de overige partijen bij exploot op te roepen tegen de dag waarop zij de zaak ter rolle wil doen dienen. Voor deze oproeping moeten de voor dagvaarding voorgeschreven termijnen in acht worden genomen. Het exploot kan ook worden gedaan aan het kantoor van de advocaat, procureur of deurwaarder bij wie degene voor wie het exploot bestemd is, laatstelijk ter zake woonplaats heeft gekozen. Deze advocaat, procureur of deurwaarder bevordert dat het exploot degene voor wie het is bestemd, tijdig bereikt.
+**1.** Betreft de verwijzing een zaak die bij dagvaarding moet worden ingeleid, dan heeft iedere partij het recht de overige partijen bij exploot op te roepen tegen de dag waarop zij de zaak ter rolle wil doen dienen. Voor deze oproeping moeten de voor dagvaarding voorgeschreven termijnen in acht worden genomen. Het exploot kan ook worden gedaan aan het kantoor van de advocaat of deurwaarder bij wie degene voor wie het exploot bestemd is, laatstelijk ter zake woonplaats heeft gekozen. Deze advocaat of deurwaarder bevordert dat het exploot degene voor wie het is bestemd, tijdig bereikt.
 
 **2.** Betreft de verwijzing een zaak die met een verzoekschrift moet worden ingeleid, dan zendt de griffier een afschrift van de beschikking aan de rechter naar wie de zaak is verwezen.
 

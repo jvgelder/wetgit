@@ -4,4 +4,4 @@
 
 **2.** De rechtbank kan van een gemachtigde een schriftelijke machtiging verlangen.
 
-**3.** Het tweede lid is niet van toepassing ten aanzien van advocaten en procureurs.
+**3.** Het tweede lid is niet van toepassing ten aanzien van advocaten.

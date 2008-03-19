@@ -2,7 +2,7 @@
 
 **1.** Indien een partij zich bij dagvaarding, conclusie of akte op enig stuk beroept, is zij verplicht een afschrift van het stuk bij te voegen, tenzij een afschrift reeds bij een eerder processtuk in dezelfde zaak was gevoegd. De in de vorige volzin bedoelde verplichting vervalt indien de wederpartij verklaart geen afschrift te verlangen.
 
-**2.** Indien de wederpartij verklaart inzage in het stuk zelf te verlangen, is de partij die zich op het stuk beroept bovendien verplicht dit ter griffie te deponeren. In zaken waarin partijen niet in persoon kunnen procederen, kan in plaats daarvan het stuk aan de procureur van de wederpartij tegen ontvangstbewijs worden afgegeven.
+**2.** Indien de wederpartij verklaart inzage in het stuk zelf te verlangen, is de partij die zich op het stuk beroept bovendien verplicht dit ter griffie te deponeren. In zaken waarin partijen niet in persoon kunnen procederen, kan in plaats daarvan het stuk aan de advocaat van de wederpartij tegen ontvangstbewijs worden afgegeven.
 
 **3.** Indien een partij nog enig stuk in het geding wenst te brengen nadat de dag voor een verschijning van partijen ter terechtzitting of het houden van pleidooien is bepaald, zendt zij een afschrift aan de wederpartij. Tegelijkertijd verstrekt zij een afschrift van het stuk aan de griffier.
 

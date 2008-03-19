@@ -1,6 +1,6 @@
 # Artikel 81
 
-**1.** De kantonrechter kan bij met redenen omklede beschikking bijstand of vertegenwoordiging door een persoon tegen wie ernstige bezwaren bestaan en die geen advocaat, procureur of deurwaarder is, weigeren. De weigering geldt voor een bepaalde zaak of voor een door de kantonrechter te bepalen tijd.
+**1.** De kantonrechter kan bij met redenen omklede beschikking bijstand of vertegenwoordiging door een persoon tegen wie ernstige bezwaren bestaan en die geen advocaat of deurwaarder is, weigeren. De weigering geldt voor een bepaalde zaak of voor een door de kantonrechter te bepalen tijd.
 
 **2.** De weigering wordt aan de desbetreffende partij en aan de in het eerste lid bedoelde persoon schriftelijk meegedeeld met vermelding van de reden van de weigering. Tevens stelt de kantonrechter de partij in de gelegenheid een andere persoon aan te wijzen. Daartoe houdt hij de zaak zo nodig aan.
 

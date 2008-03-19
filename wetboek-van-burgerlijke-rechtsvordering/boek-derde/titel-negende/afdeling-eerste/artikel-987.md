@@ -8,6 +8,6 @@
 
 **4.** De rechtbank kan, indien een opgeroepene niet verschijnt, zijn nadere oproeping bevelen. Hetzelfde geldt, indien een partij ten onrechte niet is opgeroepen.
 
-**5.** De verzoeker en de andere partijen verschijnen bij procureur.
+**5.** De verzoeker en de andere partijen verschijnen bij advocaat.
 
 **6.** Na afloop van het verhoor deelt de rechter mede, wanneer de uitspraak zal plaatsvinden.
