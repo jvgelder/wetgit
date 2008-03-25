@@ -1,6 +1,6 @@
 # Artikel 99
 
-**1.** De algemene vergadering van aandeelhouders kan besluiten tot vermindering van het geplaatste kapitaal door intrekking van aandelen of door het bedrag van aandelen bij statutenwijziging te verminderen. In dit besluit moeten de aandelen waarop het besluit betrekking heeft, worden aangewezen en moet de uitvoering van het besluit zijn geregeld.
+**1.** De algemene vergadering kan besluiten tot vermindering van het geplaatste kapitaal door intrekking van aandelen of door het bedrag van aandelen bij statutenwijziging te verminderen. In dit besluit moeten de aandelen waarop het besluit betrekking heeft, worden aangewezen en moet de uitvoering van het besluit zijn geregeld.
 
 **2.** Een besluit tot intrekking kan slechts betreffen aandelen die de vennootschap zelf houdt of waarvan zij de certificaten houdt, dan wel alle aandelen van een soort waarvan voor de uitgifte in de statuten is bepaald dat zij kunnen worden ingetrokken met terugbetaling, of wel de uitgelote aandelen van een soort waarvan voor de uitgifte in de statuten is bepaald dat zij kunnen worden uitgeloot met terugbetaling.
 

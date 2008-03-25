@@ -1,6 +1,6 @@
 # Artikel 206a
 
-**1.** Voor zover de statuten niet anders bepalen, heeft iedere aandeelhouder bij uitgifte van aandelen een voorkeursrecht naar evenredigheid van het gezamenlijke bedrag van zijn aandelen, behoudens de beide volgende leden. Hij heeft geen voorkeursrecht op aandelen die worden uitgegeven aan werknemers van de vennootschap of van een groepsmaatschappij. Het voorkeursrecht kan, telkens voor een enkele uitgifte, worden beperkt of uitgesloten bij besluit van de algemene vergadering van aandeelhouders, voor zover de statuten niet anders bepalen.
+**1.** Voor zover de statuten niet anders bepalen, heeft iedere aandeelhouder bij uitgifte van aandelen een voorkeursrecht naar evenredigheid van het gezamenlijke bedrag van zijn aandelen, behoudens de beide volgende leden. Hij heeft geen voorkeursrecht op aandelen die worden uitgegeven aan werknemers van de vennootschap of van een groepsmaatschappij. Het voorkeursrecht kan, telkens voor een enkele uitgifte, worden beperkt of uitgesloten bij besluit van de algemene vergadering, voor zover de statuten niet anders bepalen.
 
 **2.** Voor zover de statuten niet anders bepalen, hebben houders van aandelen die
 

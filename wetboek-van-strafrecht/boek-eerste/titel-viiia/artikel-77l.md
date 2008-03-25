@@ -8,7 +8,7 @@
 
 **4.** De taakstraf, bedoeld in het derde lid, wordt opgelegd in evenredigheid met het nog verschuldigde bedrag. De artikelen 77m tot en met 77q en 77ff, vierde lid, zijn van overeenkomstige toepassing. De straf kan slechts worden opgelegd zolang de veroordeelde de leeftijd van achttien jaren niet heeft bereikt.
 
-**5.** Indien de veroordeelde bij aanvang van de tenuitvoerlegging van de vervangende jeugddetentie meerderjarig is, wordt deze ten uitvoer gelegd als vervangende hechtenis, tenzij in het vonnis of de beslissing op grond van het derde lid is bepaald dat de veroordeelde ook in geval van meerderjarigheid in aanmerking komt voor vervangende jeugddetentie.
+**5.** Indien de veroordeelde bij aanvang van de tenuitvoerlegging van de vervangende jeugddetentie de leeftijd van achttien jaren heeft bereikt, wordt deze ten uitvoer gelegd als vervangende hechtenis, tenzij in het vonnis of de beslissing op grond van het derde lid is bepaald dat de veroordeelde ook in het geval hij de leeftijd van achttien jaren heeft bereikt in aanmerking komt voor vervangende jeugddetentie.
 
 **6.** De duur van de vervangende jeugddetentie of vervangende hechtenis is ten minste één dag en ten hoogste drie maanden. Voor elke volle € 15 van de nog te betalen geldboete wordt niet meer dan één dag opgelegd. Door betaling van het nog te betalen bedrag vervalt de vervangende jeugddetentie of de vervangende hechtenis. Artikel 24c, vierde lid, is van overeenkomstige toepassing.
 

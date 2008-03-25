@@ -1,6 +1,6 @@
 # Artikel 94c
 
-**1.** Een rechtshandeling die de naamloze vennootschap heeft verricht zonder goedkeuring van de algemene vergadering van aandeelhouders of zonder de verklaring, bedoeld in lid 3, kan ten behoeve van de vennootschap worden vernietigd, indien de rechtshandeling:
+**1.** Een rechtshandeling die de naamloze vennootschap heeft verricht zonder goedkeuring van de algemene vergadering of zonder de verklaring, bedoeld in lid 3, kan ten behoeve van de vennootschap worden vernietigd, indien de rechtshandeling:
 
 - a. strekt tot het verkrijgen van goederen, met inbegrip van vorderingen die worden verrekend, die een jaar voor de oprichting of nadien toebehoorden aan een oprichter, en
 - b. is verricht voordat twee jaren zijn verstreken na de inschrijving van de vennootschap in het handelsregister.

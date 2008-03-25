@@ -10,7 +10,7 @@
 
 **2.** De statuten van de vereniging van eigenaars moeten bevatten:
 
-- a. de naam van de vereniging en de gemeente waar zij haar zetel heeft. De naam van de vereniging moet aanvangen met de woorden: "Vereniging van Eigenaars", hetzij voluit geschreven, hetzij afgekort tot "V. v. E.", en voorts melding maken van de ligging van het gebouw;
+- a. de naam van de vereniging en de gemeente waar zij haar zetel heeft. De naam van de vereniging moet aanvangen met de woorden: "Vereniging van Eigenaars", hetzij voluit geschreven, hetzij afgekort tot "V. v. E.", en voorts melding maken van de ligging van het gebouw of de grond;
 - b. het doel van de vereniging;
 - c. een regeling omtrent door de appartementseigenaars periodiek, tenminste jaarlijks, aan de vereniging verschuldigde bijdragen;
 - d. de wijze van bijeenroeping van de vergadering van eigenaars en de bepaling van het aantal stemmen dat ieder der appartementseigenaars in de vergadering kan uitbrengen.

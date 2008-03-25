@@ -6,4 +6,4 @@
 
 **3.** Tegen de kennisgeving, bedoeld in het tweede lid, kan de veroordeelde binnen veertien dagen na de betekening daarvan een bezwaarschrift indienen bij de rechter die de straf oplegde. De rechter kan de beslissing van het openbaar ministerie wijzigen.
 
-**4.** Indien de veroordeelde bij aanvang van de tenuitvoerlegging meerderjarig is, wordt de vervangende jeugddetentie ten uitvoer gelegd als vervangende hechtenis, tenzij in het vonnis is bepaald dat de veroordeelde ook in geval van meerderjarigheid in aanmerking komt voor vervangende jeugddetentie.
+**4.** Indien de veroordeelde bij aanvang van de tenuitvoerlegging de leeftijd van achttien jaren heeft bereikt, wordt de vervangende jeugddetentie ten uitvoer gelegd als vervangende hechtenis, tenzij in het vonnis is bepaald dat de veroordeelde ook in het geval hij de leeftijd van achttien jaren heeft bereikt in aanmerking komt voor vervangende jeugddetentie.

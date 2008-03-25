@@ -9,7 +9,7 @@
 
 **3.** Voor het vereiste in lid 2 onder *a* is bepalend de grootte van het eigen vermogen volgens de laatst vastgestelde balans, verminderd met de verkrijgingsprijs voor aandelen in het kapitaal van de vennootschap en uitkeringen uit winst of reserves aan anderen die zij en haar dochtermaatschappijen na de balansdatum verschuldigd werden. Is een boekjaar meer dan zes maanden verstreken zonder dat de jaarrekening is vastgesteld, dan is verkrijging overeenkomstig lid 2 niet toegestaan.
 
-**4.** Verkrijging anders dan om niet moet door de statuten zijn toegelaten en de algemene vergadering van aandeelhouders moet het bestuur daartoe hebben gemachtigd. Deze machtiging geldt voor ten hoogste achttien maanden. De algemene vergadering moet in de machtiging bepalen hoeveel aandelen mogen worden verkregen, hoe zij mogen worden verkregen en tussen welke grenzen de prijs moet liggen.
+**4.** Verkrijging anders dan om niet moet door de statuten zijn toegelaten en de algemene vergadering moet het bestuur daartoe hebben gemachtigd. Deze machtiging geldt voor ten hoogste achttien maanden. De algemene vergadering moet in de machtiging bepalen hoeveel aandelen mogen worden verkregen, hoe zij mogen worden verkregen en tussen welke grenzen de prijs moet liggen.
 
 **5.** De machtiging is niet vereist, voor zover de statuten toestaan dat de vennootschap eigen aandelen verkrijgt om, krachtens een voor hen geldende regeling, over te dragen aan werknemers in dienst van de vennootschap of van een groepsmaatschappij. Deze aandelen moeten zijn opgenomen in de prijscourant van een beurs.
 

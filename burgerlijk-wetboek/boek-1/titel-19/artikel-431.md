@@ -1,6 +1,6 @@
 # Artikel 431
 
-**1.** Indien een meerderjarige als gevolg van zijn lichamelijke of geestelijke toestand tijdelijk of duurzaam niet in staat is ten volle zijn vermogensrechtelijke belangen zelf behoorlijk waar te nemen, kan de kantonrechter een bewind instellen over één of meer van de goederen, die hem als rechthebbende toebehoren of zullen toebehoren. Onder aan de meerderjarige toebehorende goederen zijn in deze titel begrepen goederen die behoren tot een huwelijksgemeenschap waarin hij gehuwd is, en die niet uitsluitend onder het bestuur van zijn echtgenoot staan.
+**1.** Indien een meerderjarige als gevolg van zijn lichamelijke of geestelijke toestand tijdelijk of duurzaam niet in staat is ten volle zijn vermogensrechtelijke belangen zelf behoorlijk waar te nemen, kan de kantonrechter een bewind instellen over één of meer van de goederen, die hem als rechthebbende toebehoren of zullen toebehoren. Onder aan de meerderjarige toebehorende goederen zijn in deze titel begrepen goederen die behoren tot zijn huwelijksgemeenschap of gemeenschap van geregistreerd partnerschap en die niet uitsluitend onder het bestuur van zijn echtgenoot dan wel geregistreerd partner staan.
 
 **2.** Indien te verwachten is dat een minderjarige op het tijdstip waarop hij meerderjarig zal worden, in de in het vorige lid bedoelde toestand zal verkeren, kan het bewind reeds voor de meerderjarigheid worden ingesteld.
 

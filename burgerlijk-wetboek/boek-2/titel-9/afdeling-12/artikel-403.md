@@ -14,6 +14,6 @@
 
 **3.** Voor een rechtspersoon waarop lid 1 van toepassing is, gelden de artikelen 391 tot en met 394 niet.
 
-**4.** Indien de tot de groep behorende rechtspersoon een bank als bedoeld in artikel 415 is, vermeldt de balans in afwijking van lid 1, onder *a*, in elk geval de som van de activa en van de passiva en het bedrag van het eigen vermogen en vermeld de winst- en verliesrekening in elk geval het resultaat uit de gewone bedrijfsuitoefening, het bedrag der belastingen en het saldo der overige baten en lasten.
+**4.** Indien de tot de groep behorende rechtspersoon een bank als bedoeld in artikel 415 is, vermeldt de balans in afwijking van lid 1, onder *a*, in elk geval de som van de activa en van de passiva en het bedrag van het eigen vermogen en vermeldt de winst- en verliesrekening in elk geval het resultaat uit de gewone bedrijfsuitoefening, het bedrag der belastingen en het saldo der overige baten en lasten.
 
 **5.** Indien de tot de groep behorende rechtspersoon een verzekeringsmaatschappij als bedoeld in artikel 427 is, vermeldt de balans in afwijking van lid 1, onder *a*, in elk geval de som van de beleggingen en van de vorderingen, en het bedrag van het eigen vermogen, van de technische voorzieningen en van de schulden, en bestaat de winst- en verliesrekening in elk geval uit de niet-technische rekening, waarop ten minste worden vermeld de resultaten voor belastingen uit de gewone uitoefening van het schade- en levensverzekeringsbedrijf, het saldo der overige baten en lasten en het resultaat uit de gewone bedrijfsuitoefening na belastingen.
