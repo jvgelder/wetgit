@@ -2,7 +2,7 @@
 
 **1.** Artikel 396 of artikel 397 geldt voor het eerste en tweede boekjaar ook voor een rechtspersoon die op de balansdatum van het eerste boekjaar aan de desbetreffende vereisten heeft voldaan.
 
-**2.** Artikel 396 leden 3 tot en met 7 en artikel 397 leden 3 tot en met 7 zijn van toepassing voor zover de algemene vergadering uiterlijk zes maanden na het begin van het boekjaar niet anders heeft besloten.
+**2.** Artikel 396 leden 3 tot en met 8 en artikel 397 leden 3 tot en met 7 zijn van toepassing voor zover de algemene vergadering uiterlijk zes maanden na het begin van het boekjaar niet anders heeft besloten.
 
 **3.** De artikelen 396 en 397 zijn niet van toepassing op:
 
