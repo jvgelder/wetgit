@@ -34,6 +34,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 1 Algemene bepaling](titel-7/afdeling-1/)
   - [Afdeling 2 Algemene bepalingen omtrent fusies](titel-7/afdeling-2/)
   - [Afdeling 3 Bijzondere bepalingen voor fusies van naamloze en besloten vennootschappen](titel-7/afdeling-3/)
+  - [Afdeling 3A Bijzondere bepalingen voor grensoverschrijdende fusies](titel-7/afdeling-3a/)
   - [Afdeling 4 Algemene bepalingen omtrent splitsingen](titel-7/afdeling-4/)
   - [Afdeling 5 Bijzondere bepalingen voor splitsingen waarbij een naamloze of besloten vennootschap wordt gesplitst of wordt opgericht](titel-7/afdeling-5/)
 - [Titel 8 Geschillenregeling en het recht van enquête](titel-8/)
