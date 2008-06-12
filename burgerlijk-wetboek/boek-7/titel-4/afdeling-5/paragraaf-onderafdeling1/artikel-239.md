@@ -1,3 +1,3 @@
 # Artikel 239
 
-Onder Onze Minister wordt verstaan de Minister van Volkshuisvesting, Ruimtelijke Ordening en Milieubeheer.
+Onder Onze Minister wordt verstaan de Minister voor Wonen, Wijken en Integratie.
