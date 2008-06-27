@@ -1,6 +1,6 @@
 # Artikel 410
 
-**1.** De bepalingen van deze titel over de jaarrekening en onderdelen daarvan, uitgezonderd de artikelen 365 lid 2, 378, 379, 383, 383b tot en met 383e, 389 leden 6 en 8, en 390, zijn van overeenkomstige toepassing op de geconsolideerde jaarrekening.
+**1.** De bepalingen van deze titel over de jaarrekening en onderdelen daarvan, uitgezonderd de artikelen 365 lid 2, 378, 379, 382a, 383, 383b tot en met 383e, 389 leden 6 en 8, en 390, zijn van overeenkomstige toepassing op de geconsolideerde jaarrekening.
 
 **2.** Voorraden hoeven niet te worden uitgesplitst, indien dat wegens bijzondere omstandigheden onevenredige kosten zou vergen.
 
