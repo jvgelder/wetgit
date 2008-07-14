@@ -5,4 +5,4 @@
 - a. de aangenomen voorstellen en de ongewijzigd gebleven bepalingen van de Grondwet voor zoveel nodig aan elkaar worden aangepast;
 - b. de indeling in en de plaats van hoofdstukken, paragrafen en artikelen, alsmede de opschriften worden gewijzigd.
 
-**2.** Een voorstel van wet, houdende voorzieningen als bedoeld in het eerste lid onder *a*, kunnen de kamers alleen aannemen met ten minste twee derden van het aantal uitgebrachte stemmen.
+**2.** Een voorstel van wet, houdende voorzieningen als bedoeld in het eerste lid onder a, kunnen de kamers alleen aannemen met ten minste twee derden van het aantal uitgebrachte stemmen.

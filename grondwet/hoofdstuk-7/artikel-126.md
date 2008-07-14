@@ -1,3 +1,3 @@
 # Artikel 126
 
-Bij de wet kan worden bepaald, dat de commissaris van de Koning voorts wordt belast met de uitvoering van een door de regering te geven ambtsinstructie.
+Bij de wet kan worden bepaald, dat de commissaris van de Koning wordt belast met de uitvoering van een door de regering te geven ambtsinstructie.
