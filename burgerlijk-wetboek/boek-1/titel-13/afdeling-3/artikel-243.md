@@ -4,6 +4,6 @@
 
 **2.** Alle verzoeken die de raad voor de kinderbescherming ter uitvoering van zijn taak tot de rechter richt, worden kosteloos behandeld; de grossen, afschriften en uittreksels, die hij tot dat doel aanvraagt, worden hem door de griffiers vrij van alle kosten uitgereikt.
 
-**3.** Exploiten door de deurwaarders ten verzoeke van de raad voor de kinderbescherming uitgebracht, worden volgens het gewone tarief vergoed. Procureurs kunnen voor hun aan de raad voor de kinderbescherming bewezen diensten salaris in rekening brengen.
+**3.** Exploiten door de deurwaarders ten verzoeke van de raad voor de kinderbescherming uitgebracht, worden volgens het gewone tarief vergoed. Advocaten kunnen voor hun aan de raad voor de kinderbescherming bewezen diensten salaris in rekening brengen.
 
-**4.** Wanneer de raad voor de kinderbescherming op grond van een van de bepalingen van deze titel, of van de titels 9, 10, 12, 14, 15 en 17 van dit boek in rechte optreedt, kan hij dit zonder procureur of advocaat doen, behalve in gedingen die met een dagvaarding aanvangen.
+**4.** Wanneer de raad voor de kinderbescherming op grond van een van de bepalingen van deze titel, of van de titels 9, 10, 12, 14, 15 en 17 van dit boek in rechte optreedt, kan hij dit zonder advocaat doen, behalve in gedingen die met een dagvaarding aanvangen.
