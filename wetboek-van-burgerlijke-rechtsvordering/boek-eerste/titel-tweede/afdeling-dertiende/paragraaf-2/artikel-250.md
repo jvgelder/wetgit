@@ -2,7 +2,7 @@
 
 **1.** Afstand van instantie wordt gedaan bij akte ter rolle.
 
-**2.** Indien de afstand door een procureur of een gemachtigde wordt gedaan, legt deze een hem daartoe door de eiser verstrekte bijzondere volmacht over.
+**2.** Indien de afstand door een advocaat of een gemachtigde wordt gedaan, legt deze een hem daartoe door de eiser verstrekte bijzondere volmacht over.
 
 **3.** Door afstand van instantie worden partijen van rechtswege hersteld in de toestand als ware het geding niet in deze instantie aanhangig geweest, onverminderd het bepaalde in artikel 316, tweede lid, van Boek 3 van het Burgerlijk Wetboek.
 

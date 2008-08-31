@@ -4,6 +4,6 @@
 
 - a. de voornaam, de naam en de woonplaats van degene die de vordering instelt;
 - b. de vordering en de gronden waarop zij berust;
-- c. in zaken waarin partijen niet in persoon kunnen procederen, de naam van degene die als procureur wordt gesteld.
+- c. in zaken waarin partijen niet in persoon kunnen procederen, de naam van degene die als advocaat wordt gesteld.
 
 **2.** De in het eerste lid aangeduide gegevens worden vermeld op straffe van nietigheid. Artikel 122 is van overeenkomstige toepassing.

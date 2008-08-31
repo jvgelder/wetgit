@@ -4,6 +4,6 @@
 
 **2.** Het verzoekschrift wordt ondertekend en ter griffie ingediend. Indien de voorzieningenrechter daarop moet beschikken, kan het aan deze ter hand worden gesteld.
 
-**3.** Tenzij indiening bij de kantonrechter plaatsvindt of ingevolge bijzondere wettelijke bepaling niet door een procureur behoeft te geschieden, wordt het verzoekschrift ondertekend door een procureur. Het kantoor van die procureur geldt als gekozen woonplaats van de verzoeker.
+**3.** Tenzij indiening bij de kantonrechter plaatsvindt of ingevolge bijzondere wettelijke bepaling niet door een advocaat behoeft te geschieden, wordt het verzoekschrift ondertekend door een advocaat. Het kantoor van die advocaat geldt als gekozen woonplaats van de verzoeker.
 
 **4.** De griffier tekent de dag van indiening of de dag van terhandstelling aan de voorzieningenrechter op het verzoekschrift aan.

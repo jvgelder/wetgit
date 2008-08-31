@@ -1,6 +1,6 @@
 # Artikel 816
 
-**1.** Betreft het een verzoek van één der echtgenoten, dan doet de verzoeker binnen veertien dagen na de indiening van het verzoekschrift een afschrift daarvan betekenen aan de andere echtgenoot. Uiterlijk op een in het exploit vermeld tijdstip kan de andere echtgenoot hetzij een verweerschrift indienen, hetzij om uitstel te dier zake verzoeken. Het exploit vermeldt dat een en ander slechts kan geschieden door een procureur. Het originele exploit moet ter griffie worden ingediend.
+**1.** Betreft het een verzoek van één der echtgenoten, dan doet de verzoeker binnen veertien dagen na de indiening van het verzoekschrift een afschrift daarvan betekenen aan de andere echtgenoot. Uiterlijk op een in het exploit vermeld tijdstip kan de andere echtgenoot hetzij een verweerschrift indienen, hetzij om uitstel te dier zake verzoeken. Het exploit vermeldt dat een en ander slechts kan geschieden door een advocaat. Het originele exploit moet ter griffie worden ingediend.
 
 **2.** Het tijdstip dat ingevolge lid 1 in het exploit moet worden vermeld, wordt bepaald met inachtneming van een termijn van ten minste zes weken, te rekenen vanaf de dag van de betekening. Heeft de andere echtgenoot geen bekende woonplaats in Nederland, dan bedraagt deze termijn ten minste drie maanden.
 

@@ -4,4 +4,4 @@
 
 **2.** De ter beschikking gestelde en de reclasseringsmedewerker kunnen, voor de aanvang van het onderzoek, ter griffie kennis nemen van de stukken. Het bepaalde bij en krachtens artikel 34 is van toepassing.
 
-**3.** De voorzitter kan indien hij ernstig gevaar voor de geestelijke gezondheid van de ter beschikking gestelde vreest, bepalen dat het inzien van geneeskundige en psychologische rapporten de ter beschikking gestelde persoonlijk niet wordt toegestaan, maar uitsluitend aan een gemachtigde, die reclasseringsmedewerker, arts, advocaat of procureur is, dan wel van de voorzitter bijzondere toestemming heeft verkregen.
+**3.** De voorzitter kan indien hij ernstig gevaar voor de geestelijke gezondheid van de ter beschikking gestelde vreest, bepalen dat het inzien van geneeskundige en psychologische rapporten de ter beschikking gestelde persoonlijk niet wordt toegestaan, maar uitsluitend aan een gemachtigde, die reclasseringsmedewerker, arts of advocaat is, dan wel van de voorzitter bijzondere toestemming heeft verkregen.

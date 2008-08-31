@@ -2,7 +2,7 @@
 
 **1.** In geval van tegenspraak verwijst de rechter-commissaris de partijen, zo hij ze niet kan verenigen, en voor zover het geschil niet reeds aanhangig is, naar een door hem te bepalen terechtzitting van de rechtbank, zonder dat daartoe een dagvaarding is vereist.
 
-**2.** De procureurs, die voor partijen optreden, verklaren dit bij het uitroepen ter terechtzitting.
+**2.** De advocaten, die voor partijen optreden, verklaren dit bij het uitroepen ter terechtzitting.
 
 **3.** Verschijnt de schuldeiser, wiens vordering is tegengesproken, op de bepaalde terechtzitting niet, dan wordt hij geacht de aanmelding van zijn vordering te hebben ingetrokken; verschijnt hij die de tegenspraak doet niet, dan wordt hij geacht zijn tegenspraak te hebben laten varen.
 

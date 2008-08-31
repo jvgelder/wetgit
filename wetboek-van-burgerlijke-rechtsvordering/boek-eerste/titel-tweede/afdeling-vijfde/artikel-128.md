@@ -1,6 +1,6 @@
 # Artikel 128
 
-**1.** Indien de gedaagde bij gemachtigde of bij procureur procedeert, deelt hij op de eerste roldatum de naam en het adres van de gemachtigde of de naam en het kantooradres van de procureur mede.
+**1.** Indien de gedaagde bij gemachtigde of bij advocaat procedeert, deelt hij op de eerste roldatum de naam en het adres van de gemachtigde of de naam en het kantooradres van de advocaat mede.
 
 **2.** De gedaagde neemt zijn met redenen omklede conclusie van antwoord op de eerste of op een door de rechter nader te bepalen roldatum.
 
