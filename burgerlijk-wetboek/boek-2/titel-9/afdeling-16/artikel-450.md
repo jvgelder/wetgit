@@ -1,6 +1,6 @@
 # Artikel 450
 
-**1.** De ondernemingskamer behandelt het verzoek met de meeste spoed. De zaak zal met gesloten deuren worden behandeld; de uitspraak geschiedt in het openbaar.
+**1.** De ondernemingskamer behandelt het in artikel 447 bedoelde verzoek met de meeste spoed. De zaak zal met gesloten deuren worden behandeld; de uitspraak geschiedt in het openbaar.
 
 **2.** Bij de bepaling van de dag waarop de behandeling aanvangt bepaalt de ondernemingskamer tevens een termijn waarbinnen de rechtpersoon, vennootschap, effectenuitgevende instelling of beleggingsinstelling, bedoeld in artikel 447, lid 1, waarop het verzoek betrekking heeft, een verweerschrift kan indienen.
 
