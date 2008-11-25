@@ -9,3 +9,5 @@
 **4.** De accountants zijn bij alle fuserende vennootschappen gelijkelijk tot onderzoek bevoegd.
 
 **5.** Op de verklaring van de accountant is artikel 314 van overeenkomstige toepassing en op zijn verslag de leden 2 en 3 van artikel 314.
+
+**6.** De eerste volzin van lid 1 en lid 2 blijven buiten toepassing indien de aandeelhouders van de fuserende vennootschappen daarmee instemmen.
