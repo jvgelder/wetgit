@@ -31,7 +31,6 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 3 Stuiting van het huwelijk](titel-5/afdeling-3/)
   - [Afdeling 4 De voltrekking van het huwelijk](titel-5/afdeling-4/)
   - [Afdeling 5 Nietigverklaring van een huwelijk](titel-5/afdeling-5/)
-  - [Afdeling 5A Omzetting van een huwelijk in een geregistreerd partnerschap](titel-5/afdeling-5a/)
   - [Afdeling 6 Bewijs van het bestaan van het huwelijk](titel-5/afdeling-6/)
 - [Titel 5A Het geregistreerd partnerschap](titel-5a/)
 - [Titel 6 Rechten en verplichtingen van echtgenoten](titel-6/)
