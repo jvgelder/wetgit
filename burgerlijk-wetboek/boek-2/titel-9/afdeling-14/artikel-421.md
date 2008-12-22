@@ -6,6 +6,6 @@
 
 **3.** Gelijksoortige handelingen als bedoeld in artikel 378 lid 3, tweede zin, mogen gezamenlijk worden verantwoord. Artikel 378 lid 4 onder a geldt niet voor de aandelen of certificaten daarvan die de bank in de gewone bedrijfsuitoefening in pand heeft genomen.
 
-**4.** Artikel 381, eerste volzin, is slechts van toepassing voor zover de desbetreffende gegevens niet in de posten buiten de balanstelling zijn opgenomen.
+**4.** Artikel 381 lid 1, eerste volzin, is slechts van toepassing voor zover de desbetreffende gegevens niet in de posten buiten de balanstelling zijn opgenomen. Artikel 381 leden 2 en 3 is niet van toepassing.
 
 **5.** Met uitzondering van de nog openstaande bedragen is de tweede zin van artikel 383 lid 2 niet van toepassing.
