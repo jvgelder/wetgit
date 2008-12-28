@@ -7,7 +7,7 @@
 **3.** Het griffierecht bedraagt:
 
 - a. € 39 indien door een natuurlijke persoon beroep is ingesteld tegen:
-  - 1°. een besluit, genomen op grond van een wettelijk voorschrift dat is opgenomen in de onderdelen B en C, onder 1 tot en met 25, 29 en 33, dit laatste voor zover het een besluit betreft dat is genomen op grond van artikel 21a van de Wet structuur uitvoeringsorganisatie werk en inkomen, van de bijlage die bij de Beroepswet behoort,
+  - 1°. een besluit, genomen op grond van een wettelijk voorschrift dat is opgenomen in de onderdelen B en C, onder 1 tot en met 25, 29 en 33, dit laatste voor zover het een besluit betreft dat is genomen op grond van artikel 30d van de Wet structuur uitvoeringsorganisatie werk en inkomen, van de bijlage die bij de Beroepswet behoort,
   - 2°. een besluit inzake een uitkering bij werkloosheid of ziekte, genomen ten aanzien van een ambtenaar als bedoeld in artikel 1 van de Ambtenarenwet als zodanig of een dienstplichtige als bedoeld in hoofdstuk 2 van de Kaderwet dienstplicht als zodanig, hun nagelaten betrekkingen of hun rechtverkrijgenden, of
   - 3°. een besluit inzake een uitkering op grond van blijvende arbeidsongeschiktheid op grond van een wettelijk voorschrift waarbij de natuurlijke persoon ter zake van zijn arbeidsongeschiktheid vanwege het Rijk invaliditeitspensioen is verzekerd of een besluit, genomen op grond van artikel P 9 van de Algemene burgerlijke pensioenwet,
   - 4e een besluit genomen op grond van de Wet op de huurtoeslag,
