@@ -3,7 +3,7 @@
 **1.** De werkgever kan niet opzeggen gedurende de tijd dat de werknemer ongeschikt is tot het verrichten van zijn arbeid wegens ziekte, tenzij de ongeschiktheid:
 
 - a. ten minste twee jaren heeft geduurd, of
-- b. een aanvang heeft genomen nadat een verzoek om toestemming als bedoeld in artikel 6 van het Buitengewoon Besluit Arbeidsverhoudingen 1945 door de Centrale organisatie werk en inkomen, genoemd in hoofdstuk 4 van de Wet structuur uitvoeringsorganisatie werk en inkomen is ontvangen.
+- b. een aanvang heeft genomen nadat een verzoek om toestemming als bedoeld in artikel 6 van het Buitengewoon Besluit Arbeidsverhoudingen 1945 door het Uitvoeringsinstituut werknemersverzekeringen, genoemd in hoofdstuk 5 van de Wet structuur uitvoeringsorganisatie werk en inkomen is ontvangen.
 
 Voor de berekening van de termijn, bedoeld in onderdeel a, worden perioden van ongeschiktheid tot het verrichten van arbeid tengevolge van zwangerschap voorafgaand aan het zwangerschapsverlof en perioden van ongeschiktheid tijdens het zwangerschaps- of bevallingsverlof, bedoeld in artikel 3:1, tweede en derde lid, van de Wet arbeid en zorg, niet in aanmerking genomen. Voorts worden perioden van ongeschiktheid tot het verrichten van arbeid, anders dan bedoeld in de vorige zin, samengeteld, indien zij elkaar met een onderbreking van minder dan vier weken opvolgen, of indien zij direct voorafgaan aan en aansluiten op een periode waarin zwangerschaps- of bevallingsverlof wordt genoten overeenkomstig artikel 3:1, tweede en derde lid, van de Wet arbeid en zorg, tenzij de ongeschiktheid redelijkerwijs niet geacht kan worden voort te vloeien uit dezelfde oorzaak.
 
