@@ -1,6 +1,6 @@
 # Artikel 448
 
-**1.** Tot het indienen van het verzoek is bevoegd:
+**1.** Tot het indienen van het in artikel 447 bedoelde verzoek is bevoegd:
 
 - a. iedere belanghebbende;
 - b. de advocaat-generaal bij het gerechtshof te Amsterdam in het openbaar belang.
