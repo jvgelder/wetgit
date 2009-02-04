@@ -20,6 +20,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Tweede afdeeling Toevoeging van een raadsman](boek-eerste/titel-iii/afdeling-tweede/)
   - [Derde afdeeling Bevoegdheden van den raadsman betreffende het verkeer met den verdachte en de kennisneming van processtukken](boek-eerste/titel-iii/afdeling-derde/)
 - [Titel IIIA De benadeelde partij](boek-eerste/titel-iiia/)
+- [Titel IIIC : De deskundige](boek-eerste/titel-iiic/)
 - [Titel IV Eenige bijzondere dwangmiddelen](boek-eerste/titel-iv/)
   - [Eerste afdeeling Aanhouding en inverzekeringstelling](boek-eerste/titel-iv/afdeling-eerste/)
   - [Tweede afdeeling Voorloopige hechtenis](boek-eerste/titel-iv/afdeling-tweede/)
