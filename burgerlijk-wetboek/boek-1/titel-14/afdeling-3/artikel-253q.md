@@ -8,4 +8,4 @@
 
 **4.** De in het tweede en derde lid bedoelde beslissingen worden gegeven op verzoek van een ouder, bloed- of aanverwanten van de minderjarige, de raad voor de kinderbescherming of ambtshalve.
 
-**5.** Wanneer de grond van de onbevoegdheid van de in het derde lid eerstgenoemde ouder is vervallen, wordt hij, op zijn verzoek, wederom met het gezag belast, indien de rechtbank overtuigd is dat het kind wederom aan de ouder mag worden toevertrouwd. Indien de ouders gezamenlijk met het gezag wensen te worden belast, dient het verzoek daartoe van beiden afkomstig te zijn.
+**5.** Wanneer de grond van de onbevoegdheid van de in het derde lid eerstgenoemde ouder is vervallen, wordt hij, op zijn verzoek, wederom met het gezag belast, indien de rechtbank overtuigd is dat het kind wederom aan de ouder mag worden toevertrouwd. Op verzoek van de ouders of een van hen kan zij de ouders gezamenlijk met het gezag belasten.
