@@ -70,7 +70,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 2 Ouderlijk gezag](titel-14/afdeling-2/)
     - [§ 1 Het gezamenlijk gezag van ouders binnen en buiten huwelijk en het gezag van één ouder na scheiding](titel-14/afdeling-2/paragraaf-1/)
     - [Paragraaf 1a Het gezamenlijk gezag van ouders binnen een geregistreerd partnerschap](titel-14/afdeling-2/paragraaf-1a/)
-    - [§ 2 Het gezag van één ouder anders dan na scheiding](titel-14/afdeling-2/paragraaf-2/)
+    - [§ 2 Het gezag van ouders anders dan na scheiding](titel-14/afdeling-2/paragraaf-2/)
     - [§ 2a Gezag na meerderjarigverklaring](titel-14/afdeling-2/paragraaf-2a/)
     - [§ 3 Het bewind van de ouders](titel-14/afdeling-2/paragraaf-3/)
   - [Afdeling 3 Gemeenschappelijke bepalingen betreffende de gezagsuitoefening door de ouders en de gezagsuitoefening door één van hen](titel-14/afdeling-3/)

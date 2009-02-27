@@ -4,9 +4,9 @@
 
 **2.** Artikel 253i is van overeenkomstige toepassing, tenzij de met het gezag belaste ouder het bewind niet voert ingevolge artikel 253i, vierde lid, onder a of c.
 
-**3.** Artikel 253n is van overeenkomstige toepassing, met dien verstande dat de rechtbank een beslissing tot beëindiging van het gezamenlijk gezag, bedoeld in artikel 253t, niet geeft dan nadat zij de niet met het gezag belaste ouder dan wel beide ouders tezamen in de gelegenheid heeft gesteld te verzoeken in het belang van het kind onderscheidenlijk hem met het gezag over het kind te belasten of hen gezamenlijk daarmee te belasten.
+**3.** Artikel 253n is van overeenkomstige toepassing. De rechtbank geeft geen beslissing tot beëindiging van het gezamenlijk gezag, bedoeld in artikel 253t, dan nadat zij de ouders of de niet met het gezag belaste ouder in de gelegenheid heeft gesteld te verzoeken in het belang van het kind de ouders gezamenlijk met het gezag over het kind te belasten of de niet met het gezag belaste ouder daarmee te belasten.
 
-**4.** Indien de rechtbank na beëindiging van het gezamenlijk gezag van de ouder en de ander, deze ander met de voogdij heeft belast, kan zij te allen tijde wegens wijziging van omstandigheden een ouder op diens verzoek in het belang van het kind met het gezag belasten dan wel de ouders die gezamenlijk het gezag hebben uitgeoefend, op hun beider verzoek in het belang van het kind gezamenlijk met het gezag belasten.
+**4.** Indien de rechtbank na beëindiging van het gezamenlijk gezag van de ouder en de ander, deze ander met de voogdij heeft belast, kan zij te allen tijde wegens wijziging van omstandigheden op verzoek van de ouders of van één van hen in het belang van het kind één ouder met het gezag of de ouders met het gezamenlijk gezag belasten.
 
 **5.** Artikel 253q, tweede lid, is van overeenkomstige toepassing met dien verstande dat de rechtbank geen voogd benoemt dan nadat zij de niet met het gezag belaste ouder in de gelegenheid heeft gesteld te verzoeken in het belang van het kind hem met het gezag over het kind te belasten. Het verzoek, bedoeld in artikel 253q, tweede lid, kan tevens door de ander dan de ouder worden gedaan.
 
