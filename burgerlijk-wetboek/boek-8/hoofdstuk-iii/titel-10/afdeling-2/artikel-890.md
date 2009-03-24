@@ -6,4 +6,4 @@
 
 **3.** Vervoer over zee en binnenwateren aan boord van een en eenzelfde schip, dat zonder eigen beweegkracht deze beide wateren bevaart, wordt beschouwd als vervoer over binnenwateren voor zover, met inachtneming tevens van het tweede lid van dit artikel, het varen van het beweegkracht overbrengende schip als varen over binnenwateren wordt beschouwd. Voor zover dit niet het geval is, wordt het als vervoer over zee beschouwd.
 
-**4.** Deze afdeling is niet van toepassing op overeenkomsten tot het vervoeren van postzendingen door of in opdracht van de houder van de concessie, bedoeld in de Postwet of onder een internationale postovereenkomst. Onder voorbehoud van artikel 980 is deze afdeling niet van toepassing op overeenkomsten tot het vervoeren van bagage.
+**4.** Deze afdeling is niet van toepassing op overeenkomsten tot het vervoeren van poststukken ter uitvoering van de universele postdienst bedoeld in de Postwet 2009 of onder een internationale postovereenkomst. Onder voorbehoud van artikel 980 is deze afdeling niet van toepassing op overeenkomsten tot het vervoeren van bagage.
