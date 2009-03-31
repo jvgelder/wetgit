@@ -1,6 +1,6 @@
 # Artikel 101
 
-**1.** De officier van justitie geeft inbeslaggenomen pakketten, brieven, stukken en andere berichten, welke aan de houder van de concessie als bedoeld in artikel 2, eerste lid, van de Postwet of een geregistreerde ingevolge artikel 2.1, vierde lid, van de Telecommunicatiewet dan wel aan een andere instelling van vervoer waren toevertrouwd en welker inbeslagneming niet wordt gehandhaafd onverwijld aan de vervoerder ter verzending terug.
+**1.** De officier van justitie geeft inbeslaggenomen pakketten, brieven, stukken en andere berichten, welke aan een postvervoerbedrijf als bedoeld in de Postwet 2009 of een geregistreerde ingevolge artikel 2.1, vierde lid, van de Telecommunicatiewet dan wel aan een andere instelling van vervoer waren toevertrouwd en welker inbeslagneming niet wordt gehandhaafd onverwijld aan de vervoerder ter verzending terug.
 
 **2.** Tot de kennisneming van de inhoud der overige zaken, voor zover deze gesloten zijn, gaat de officier van justitie niet over dan na daartoe door de rechter-commissaris te zijn gemachtigd.
 
