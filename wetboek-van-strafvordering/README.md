@@ -131,6 +131,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Derde afdeling Verlenging van de terbeschikkingstelling](boek-vierde/titel-iib/afdeling-derde/)
   - [Vierde afdeling Beroep](boek-vierde/titel-iib/afdeling-vierde/)
 - [TITEL IIC Rechtsplegingen in verband met de plaatsing in een inrichting voor stelselmatige daders](boek-vierde/titel-iic/)
+- [Titel IID Gedragsaanwijzing ter beëindiging van ernstige overlast](boek-vierde/titel-iid/)
 - [Titel III Vervolging en berechting van rechterlijke ambtenaren](boek-vierde/titel-iii/)
 - [Titel IIIb Strafvordering ter zake van ontneming van wederrechtelijk verkregen voordeel](boek-vierde/titel-iiib/)
 - [Titel IV Wraking en verschoning van rechters](boek-vierde/titel-iv/)
