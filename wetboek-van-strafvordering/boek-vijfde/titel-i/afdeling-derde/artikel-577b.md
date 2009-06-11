@@ -1,6 +1,6 @@
 # Artikel 577b
 
-**1.** Indien de maatregel bedoeld in artikel 36e van het Wetboek van Strafrecht is opgelegd, vinden de artikelen 561, tweede en derde lid, 572, 573, eerste en tweede lid, en 574 tot en met 576 overeenkomstige toepassing.
+**1.** Indien de maatregel bedoeld in artikel 36e van het Wetboek van Strafrecht is opgelegd, vinden de artikelen 561, tweede en derde lid, 572, eerste, tweede en vierde lid, 573, eerste en tweede lid, en 574 tot en met 576 overeenkomstige toepassing.
 
 **2.** Op vordering van het openbaar ministerie dat met de tenuitvoerlegging is belast, of op schriftelijk en gemotiveerd verzoek van de veroordeelde of van een benadeelde derde kan de rechter die de in het eerste lid genoemde maatregel heeft opgelegd, het daarin vastgestelde bedrag verminderen of kwijtschelden. Is het bedrag reeds betaald of verhaald, dan kan de rechter bevelen dat het geheel of gedeeltelijk zal worden teruggegeven of aan een door hem aangewezen derde zal worden uitgekeerd. Het bevel laat ieders recht op het teruggegeven of uitgekeerde bedrag onverlet.
 
@@ -14,4 +14,4 @@
 
 **7.** De rechter kan ambtshalve bevelen dat de maatregel, hangende zijn beslissing, niet ten uitvoer zal worden gelegd. Het bevel wordt onverwijld ter kennis gebracht van het openbaar ministerie dat met de tenuitvoerlegging is belast.
 
-**8.** Door vermindering of kwijtschelding vervalt van rechtswege een reeds krachtens artikel 24*b* van het Wetboek van Strafrecht ingetreden verhoging.
+**8.** Door vermindering of kwijtschelding vervalt van rechtswege een reeds krachtens artikel 24b van het Wetboek van Strafrecht ingetreden verhoging.
