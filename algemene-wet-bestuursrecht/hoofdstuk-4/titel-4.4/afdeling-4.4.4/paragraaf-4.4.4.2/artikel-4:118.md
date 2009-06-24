@@ -1,0 +1,3 @@
+# Artikel 4:118
+
+Artikel 4:8 is niet van toepassing op de aanmaning en het dwangbevel.

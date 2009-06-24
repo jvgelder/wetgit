@@ -1,0 +1,5 @@
+# Artikel 5:32
+
+**1.** Een bestuursorgaan dat bevoegd is een last onder bestuursdwang op te leggen, kan in plaats daarvan aan de overtreder een last onder dwangsom opleggen.
+
+**2.** Voor een last onder dwangsom wordt niet gekozen, indien het belang dat het betrokken voorschrift beoogt te beschermen, zich daartegen verzet.

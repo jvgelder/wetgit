@@ -1,0 +1,3 @@
+# Artikel 5:54
+
+Deze titel is van overeenkomstige toepassing op andere bestraffende sancties, voor zover dit bij wettelijk voorschrift is bepaald.

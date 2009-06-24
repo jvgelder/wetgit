@@ -1,3 +1,0 @@
-# Artikel 5:28
-
-Tot de bevoegdheid tot toepassing van bestuursdwang behoort het verzegelen van gebouwen, terreinen en hetgeen zich daarin of daarop bevindt.

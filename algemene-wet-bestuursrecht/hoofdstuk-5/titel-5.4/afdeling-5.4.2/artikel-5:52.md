@@ -1,0 +1,6 @@
+# Artikel 5:52
+
+De beschikking tot oplegging van de bestuurlijke boete vermeldt:
+
+- a. de naam van de overtreder;
+- b. het bedrag van de boete.

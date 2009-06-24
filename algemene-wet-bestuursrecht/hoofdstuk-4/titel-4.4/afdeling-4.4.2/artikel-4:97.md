@@ -1,0 +1,3 @@
+# Artikel 4:97
+
+De schuldenaar is in verzuim indien hij niet binnen de voorgeschreven termijn heeft betaald.

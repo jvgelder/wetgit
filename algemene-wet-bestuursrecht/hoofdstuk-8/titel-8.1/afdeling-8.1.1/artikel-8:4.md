@@ -13,4 +13,5 @@ Geen beroep kan worden ingesteld tegen een besluit:
 - i. houdende een ambtshandeling van een gerechtsdeurwaarder of notaris,
 - j. als bedoeld in artikel 7:1a, vierde lid,
 - k. inhoudende een weigering op grond van artikel 2:15;
-- l. een besluit als bedoeld in artikel 3:21, eerste lid, onderdeel b.
+- l. een besluit als bedoeld in artikel 3:21, eerste lid, onderdeel b;
+- m. inhoudende een aanmaning als bedoeld in artikel 4:112 of een dwangbevel.

@@ -1,0 +1,3 @@
+# Artikel 4:116
+
+Een dwangbevel levert een executoriale titel op, die met toepassing van de voorschriften van het Wetboek van Burgerlijke Rechtsvordering kan worden tenuitvoergelegd.

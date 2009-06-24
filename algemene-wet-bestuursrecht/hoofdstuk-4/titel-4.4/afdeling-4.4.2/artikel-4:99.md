@@ -1,0 +1,3 @@
+# Artikel 4:99
+
+Het bestuursorgaan stelt het bedrag van de verschuldigde wettelijke rente bij beschikking vast.

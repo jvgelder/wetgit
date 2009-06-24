@@ -1,0 +1,3 @@
+# Artikel 5:5
+
+Het bestuursorgaan legt geen bestuurlijke sanctie op voor zover voor de overtreding een rechtvaardigingsgrond bestond.

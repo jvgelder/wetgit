@@ -12,4 +12,4 @@
 
 **6.** De rechtbank kan bepalen dat een voorlopige voorziening vervalt op een later tijdstip dan het tijdstip waarop zij uitspraak heeft gedaan.
 
-**7.** De rechtbank kan bepalen dat, indien of zolang het bestuursorgaan niet voldoet aan een uitspraak, de door haar aangewezen rechtspersoon aan een door haar aangewezen partij een in de uitspraak vast te stellen dwangsom verbeurt. De artikelen 611a tot en met 611i van het Wetboek van Burgerlijke Rechtsvordering zijn van overeenkomstige toepassing.
+**7.** De rechtbank kan bepalen dat, indien of zolang het bestuursorgaan niet voldoet aan een uitspraak, het bestuursorgaan aan een door haar aangewezen partij een in de uitspraak vast te stellen dwangsom verbeurt. De artikelen 611a tot en met 611i van het Wetboek van Burgerlijke Rechtsvordering zijn van overeenkomstige toepassing.

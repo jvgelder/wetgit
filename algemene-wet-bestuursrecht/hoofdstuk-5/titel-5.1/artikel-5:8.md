@@ -1,0 +1,3 @@
+# Artikel 5:8
+
+Indien twee of meer voorschriften zijn overtreden, kan voor de overtreding van elk afzonderlijk voorschrift een bestuurlijke sanctie worden opgelegd.
