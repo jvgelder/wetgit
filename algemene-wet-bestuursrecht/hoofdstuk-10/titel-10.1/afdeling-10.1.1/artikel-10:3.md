@@ -10,3 +10,5 @@
 - d. tot het vernietigen van of tot het onthouden van goedkeuring aan een besluit van een ander bestuursorgaan.
 
 **3.** Mandaat tot het beslissen op een bezwaarschrift of op een verzoek als bedoeld in artikel 7:1a, eerste lid, wordt niet verleend aan degene die het besluit waartegen het bezwaar zich richt, krachtens mandaat heeft genomen.
+
+**4.** Indien artikel 5:53 van toepassing is, wordt mandaat tot het opleggen van een bestuurlijke boete niet verleend aan degene die van de overtreding een rapport of proces-verbaal heeft opgemaakt.

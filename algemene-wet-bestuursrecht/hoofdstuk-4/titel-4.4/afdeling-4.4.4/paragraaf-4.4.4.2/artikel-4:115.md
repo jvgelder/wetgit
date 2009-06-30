@@ -1,0 +1,3 @@
+# Artikel 4:115
+
+De bevoegdheid tot uitvaardiging van een dwangbevel bestaat slechts indien zij bij de wet is toegekend.

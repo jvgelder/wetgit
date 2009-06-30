@@ -1,0 +1,6 @@
+# Artikel 5:21
+
+Onder last onder bestuursdwang wordt verstaan: de herstelsanctie, inhoudende:
+
+- a. een last tot geheel of gedeeltelijk herstel van de overtreding, en
+- b. de bevoegdheid van het bestuursorgaan om de last door feitelijk handelen ten uitvoer te leggen, indien de last niet of niet tijdig wordt uitgevoerd.

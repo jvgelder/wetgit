@@ -1,0 +1,6 @@
+# Artikel 5:9
+
+De beschikking tot oplegging van een bestuurlijke sanctie vermeldt:
+
+- a. de overtreding alsmede het overtreden voorschrift;
+- b. zo nodig een aanduiding van de plaats waar en het tijdstip waarop de overtreding is geconstateerd.

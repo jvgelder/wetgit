@@ -1,0 +1,3 @@
+# Artikel 5:33
+
+Een verbeurde dwangsom wordt betaald binnen zes weken nadat zij van rechtswege is verbeurd.

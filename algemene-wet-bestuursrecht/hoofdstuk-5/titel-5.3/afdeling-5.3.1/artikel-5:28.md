@@ -1,0 +1,3 @@
+# Artikel 5:28
+
+Het bestuursorgaan dat bestuursdwang toepast, is bevoegd tot het verzegelen van gebouwen, terreinen en hetgeen zich daarin of daarop bevindt.

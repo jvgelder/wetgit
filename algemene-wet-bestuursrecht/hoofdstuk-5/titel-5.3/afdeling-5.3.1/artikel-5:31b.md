@@ -1,0 +1,3 @@
+# Artikel 5:31b
+
+De beschikking omtrent de toepassing vervalt, voor zover de last onder bestuursdwang wordt ingetrokken of vernietigd.

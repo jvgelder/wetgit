@@ -1,0 +1,3 @@
+# Artikel 5:35
+
+In afwijking van artikel 4:104 verjaart de bevoegdheid tot invordering van een verbeurde dwangsom door verloop van een jaar na de dag waarop zij is verbeurd.
