@@ -4,7 +4,7 @@
 
 - - van de getuige, bedoeld in artikel 216a, tweede lid of
 - - van de bedreigde of afgeschermde getuige, of
-- - van de getuige verhoord op de wijze als voorzien in de artikelen 190, tweede lid, en 290, eerste lid, tweede en derde volzin,
+- - van de getuige verhoord op de wijze als voorzien in de artikelen 190, derde lid, en 290, derde lid,
 
 of van schriftelijke bescheiden als bedoeld in artikel 344a, derde lid, geeft het vonnis in het bijzonder reden.
 

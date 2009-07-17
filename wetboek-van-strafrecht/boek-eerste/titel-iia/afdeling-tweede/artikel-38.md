@@ -1,12 +1,14 @@
 # Artikel 38
 
-**1.** Indien de rechter niet een bevel als bedoeld in artikel 37b geeft, stelt hij ter bescherming van de veiligheid van anderen dan wel de algemene veiligheid van personen of goederen voorwaarden betreffende het gedrag van de ter beschikking gestelde. De rechter geeft tevens een in de uitspraak aangewezen instelling, die aan bepaalde, bij of krachtens algemene maatregel van bestuur te stellen, eisen voldoet opdracht de ter beschikking gestelde bij de naleving van de voorwaarden hulp en steun te verlenen.
+**1.** Indien de rechter niet een bevel als bedoeld in artikel 37b geeft, stelt hij ter bescherming van de veiligheid van anderen dan wel de algemene veiligheid van personen of goederen voorwaarden betreffende het gedrag van de ter beschikking gestelde. Als algemene voorwaarde geldt dat de ter beschikking gestelde ten behoeve van het vaststellen van zijn identiteit medewerking verleent aan het nemen van een of meer vingerafdrukken of een identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht ter inzage aanbiedt.
 
-**2.** Indien bij de uitspraak tevens een vrijheidsstraf wordt opgelegd, kan deze in het in het eerste lid van dit artikel bedoelde geval ten hoogste op vijf jaar worden bepaald.
+**2.** De rechter geeft tevens een in de uitspraak aangewezen instelling, die aan bepaalde bij of krachtens algemene maatregel van bestuur te stellen eisen voldoet, opdracht de ter beschikking gestelde bij de naleving van de voorwaarden hulp en steun te verlenen. Bij het verlenen van hulp en steun bij de naleving van de voorwaarden wordt de identiteit van de ter beschikking gestelde vastgesteld op de wijze, bedoeld in artikel 27a, eerste lid, eerste volzin, en tweede lid, van het Wetboek van Strafvordering.
 
-**3.** Indien bij de uitspraak tevens een vrijheidsstraf wordt opgelegd voor een langere periode dan drie jaar legt de rechter in de uitspraak de aard van de zorgverlening vast, die als voorwaarde is vastgesteld.
+**3.** Indien bij de uitspraak tevens een vrijheidsstraf wordt opgelegd, kan deze in het in het eerste lid van dit artikel bedoelde geval ten hoogste op vijf jaar worden bepaald.
 
-**4.** In het geval als bedoeld in het derde lid, stelt de rechter voorafgaand aan het ontslag uit detentie zo nodig opnieuw de voorwaarden vast betreffende het gedrag van de ter beschikking gestelde. Het openbaar ministerie kan hiertoe, uiterlijk zes maanden voorafgaand aan het ontslag uit detentie, een met redenen omklede vordering indienen.
+**4.** Indien bij de uitspraak tevens een vrijheidsstraf wordt opgelegd voor een langere periode dan drie jaar legt de rechter in de uitspraak de aard van de zorgverlening vast, die als voorwaarde is vastgesteld.
+
+**5.** In het geval als bedoeld in het derde lid, stelt de rechter voorafgaand aan het ontslag uit detentie zo nodig opnieuw de voorwaarden vast betreffende het gedrag van de ter beschikking gestelde. Het openbaar ministerie kan hiertoe, uiterlijk zes maanden voorafgaand aan het ontslag uit detentie, een met redenen omklede vordering indienen.
 
 **5.** Een voorwaarde als bedoeld in het eerste en vierde lid kan de rechter slechts stellen, indien de ter beschikking gestelde zich bereid heeft verklaard tot naleving van de voorwaarde.
 
