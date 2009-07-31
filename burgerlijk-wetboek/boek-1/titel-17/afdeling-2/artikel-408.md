@@ -1,6 +1,6 @@
 # Artikel 408
 
-**1.** Een uitkering tot voorziening in de kosten van verzorging en opvoeding of tot voorziening in de kosten van levensonderhoud en studie, waarvan het bedrag in een rechterlijke beslissing, daaronder begrepen de beslissing op grond van artikel 822, eerste lid, onder *c*, van het Wetboek van Burgerlijke Rechtsvordering, is vastgelegd, wordt ten behoeve van de minderjarige aan de ouder die het kind verzorgt en opvoedt of aan de voogd onderscheidenlijk aan de meerderjarige betaald.
+**1.** Een uitkering tot voorziening in de kosten van verzorging en opvoeding of tot voorziening in de kosten van levensonderhoud en studie, waarvan het bedrag in een rechterlijke beslissing, daaronder begrepen de beslissing op grond van artikel 822, eerste lid, onder c, van het Wetboek van Burgerlijke Rechtsvordering, is vastgelegd, wordt ten behoeve van de minderjarige aan de ouder die het kind verzorgt en opvoedt of aan de voogd onderscheidenlijk aan de meerderjarige betaald.
 
 **2.** Op verzoek van een gerechtigde als bedoeld in het eerste lid, van een onderhoudsplichtige dan wel op gezamenlijk verzoek van een gerechtigde en onderhoudsplichtige neemt het Landelijk Bureau Inning Onderhoudsbijdragen de invordering van de onderhoudsgelden op zich. De executoriale titel wordt daartoe door de onderhoudsgerechtigde in handen gesteld van dit Bureau. De overhandiging daarvan machtigt het Bureau tot het doen van de invordering, zo nodig door middel van executie.
 
@@ -20,6 +20,8 @@
 
 **10.** Een betaling door de onderhoudsplichtige strekt in de eerste plaats in mindering van de kosten, bedoeld in het derde lid, vervolgens in mindering van eventueel verschenen rente en ten slotte in mindering van de verschuldigde onderhoudsgelden en de eventueel lopende rente.
 
-**11.** Het Landelijk Bureau Inning Onderhoudsbijdragen draagt zorg, dat de gelden die ten behoeve van het onderhoud van minderjarigen worden uitgekeerd, aan de daarop rechthebbenden worden uitbetaald. Indien uitbetaling plaatsvindt aan een gemeente als rechthebbende, wordt op de aan het Bureau uitgekeerde gelden een door Onze Minister van Justitie te bepalen deel in mindering gebracht ter bestrijding van de kosten welke met de invordering van de gelden zijn gemoeid.
+**11.** Het Landelijk Bureau Inning Onderhoudsbijdragen draagt zorg, dat de gelden die ten behoeve van het onderhoud van minderjarigen worden uitgekeerd, aan de daarop rechthebbenden worden uitbetaald.
 
 **12.** Artikel 243, tweede tot en met vierde lid, is van overeenkomstige toepassing.
+
+**13.** Met uitzondering van de leden 1, 7 en 11, is dit artikel van overeenkomstige toepassing op de ten behoeve van een echtgenoot of geregistreerd partner bij rechterlijke uitspraak vastgestelde uitkering tot levensonderhoud, daaronder begrepen de beschikking inzake een voorlopige voorziening betreffende een uitkering tot levensonderhoud, met dien verstande dat invorderingen die tien jaar na de indiening van het verzoek om invordering nog niet zijn verwezenlijkt door het Landelijk Bureau Inning Onderhoudsbijdragen, mogen worden beëindigd.
