@@ -74,6 +74,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 8.2.2 Vooronderzoek](hoofdstuk-8/titel-8.2/afdeling-8.2.2/)
   - [Afdeling 8.2.3 Versnelde behandeling](hoofdstuk-8/titel-8.2/afdeling-8.2.3/)
   - [Afdeling 8.2.4 Vereenvoudigde behandeling](hoofdstuk-8/titel-8.2/afdeling-8.2.4/)
+  - [Afdeling 8.2.4a Beroep bij niet tijdig beslissen](hoofdstuk-8/titel-8.2/afdeling-8.2.4a/)
   - [Afdeling 8.2.5 Onderzoek ter zitting](hoofdstuk-8/titel-8.2/afdeling-8.2.5/)
   - [Afdeling 8.2.6 Uitspraak](hoofdstuk-8/titel-8.2/afdeling-8.2.6/)
 - [Titel 8.3 Voorlopige voorziening en onmiddellijke uitspraak in de hoofdzaak](hoofdstuk-8/titel-8.3/)
