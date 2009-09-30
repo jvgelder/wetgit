@@ -10,12 +10,12 @@
 
 **2.** De beslagvrije voet bedraagt voor schuldenaren die kunnen worden aangemerkt als:
 
-- a. echtgenoten of geregistreerde partners zonder ten laste komende kinderen die beiden jonger zijn dan 21 jaar: 90 procent van de norm genoemd in artikel 20, eerste lid, onderdeel b, van de Wet werk en bijstand;
-- b. echtgenoten of geregistreerde partners zonder ten laste komende kinderen waarvan een van hen jonger is dan 21 jaar: 90 procent van de norm genoemd in artikel 20, eerste lid, onderdeel c, van de Wet werk en bijstand;
-- c. een alleenstaande jonger dan 21 jaar: 90 procent van de norm genoemd in artikel 20, eerste lid, onderdeel a, van de Wet werk en bijstand;
-- d. een alleenstaande ouder jonger dan 21 jaar: 90 procent van de norm genoemd in artikel 20, tweede lid, onderdeel a, van de Wet werk en bijstand;
-- e. echtgenoten of geregistreerde partners die beiden jonger zijn dan 21 jaar met een of meer ten laste komende kinderen: 90 procent van de norm genoemd in artikel 20, tweede lid, onderdeel b, van de Wet werk en bijstand;
-- f. echtgenoten of geregistreerde partners waarvan een van hen jonger is dan 21 jaar met een of meer ten laste komende kinderen: 90 procent van de norm genoemd in artikel 20, tweede lid, onderdeel c, van de Wet werk en bijstand.
+- a. echtgenoten of geregistreerde partners zonder ten laste komende kinderen waarvan beide echtgenoten zich in de leeftijdscategorie van 18 tot en met 20 jaar bevinden: 90 procent van de norm genoemd in artikel 28, eerste lid, onderdeel a, van de Wet investeren in jongeren;
+- b. echtgenoten of geregistreerde partners zonder ten laste komende kinderen waarvan een echtgenoot zich in de leeftijdscategorie van 18 tot en met 20 jaar bevindt en de andere 21 jaar of ouder is: 90 procent van de norm genoemd in artikel 28, eerste lid, onderdeel b, van de Wet investeren in jongeren;
+- c. echtgenoten of geregistreerde partners met een of meer ten laste komende kinderen waarvan beide echtgenoten zich in de leeftijdscategorie van 18 tot en met 20 jaar bevinden: 90 procent van de norm genoemd in artikel 28, tweede lid, onderdeel a, van de Wet investeren in jongeren;
+- d. echtgenoten of geregistreerde partners met een of meer ten laste komende kinderen waarvan een echtgenoot zich in de leeftijdscategorie van 18 tot en met 20 jaar bevindt en de andere 21 jaar of ouder is: 90 procent van de norm genoemd in artikel 28, tweede lid, onderdeel b, van de Wet investeren in jongeren;
+- e. een alleenstaande ouder jonger dan 21 jaar: 90 procent van de norm genoemd in artikel 27, onderdeel a, van de Wet investeren in jongeren;
+- f. een alleenstaande die jonger is dan 21 jaar: 90 procent van de norm genoemd in artikel 26, onderdeel a, van de Wet investeren in jongeren.
 
 **3.** Voor zover het echtgenoten of geregistreerde partners betreft, wordt de beslagvrije voet voor ten hoogste de helft verminderd met het eigen, niet onder beslag liggende periodieke inkomen inclusief vakantie-aanspraak van degene aan wie de bijstand samen met de schuldenaar zou kunnen toekomen.
 
