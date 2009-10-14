@@ -1,6 +1,6 @@
 # Artikel 36
 
-**1.** Tenzij de statuten anders bepalen, kan opzegging van het lidmaatschap slechts geschieden tegen het einde van een boekjaar en met inachtneming van een opzeggingstermijn van vier weken; op deze termijn is de Algemene termijnenwet niet van toepassing. In ieder geval kan het lidmaatschap worden beëindigd door opzegging tegen het eind van het boekjaar, volgend op dat waarin wordt opgezegd, of onmiddellijk, indien redelijkerwijs niet gevergd kan worden het lidmaatschap te laten voortduren.
+**1.** Tenzij de statuten anders bepalen, kan opzegging van het lidmaatschap slechts geschieden tegen het einde van een boekjaar en met inachtneming van een opzeggingstermijn van vier weken; op deze termijn is de Algemene termijnenwet niet van toepassing. In ieder geval kan het lidmaatschap worden beëindigd tegen het eind van het boekjaar, volgend op dat waarin wordt opgezegd, of onmiddellijk, indien redelijkerwijs niet gevergd kan worden het lidmaatschap te laten voortduren.
 
 **2.** Een opzegging in strijd met het in het vorige lid bepaalde, doet het lidmaatschap eindigen op het vroegst toegelaten tijdstip volgende op de datum waartegen was opgezegd.
 
