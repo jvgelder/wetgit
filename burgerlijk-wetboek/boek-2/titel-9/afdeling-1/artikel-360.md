@@ -1,6 +1,6 @@
 # Artikel 360
 
-**1.** Deze titel is van toepassing op de coöperatie, de onderlinge waarborgmaatschappij, de naamloze vennootschap en de besloten vennootschap met beperkte aansprakelijkheid. Ongeacht hun rechtsvorm is deze titel op banken als bedoeld in artikel 415 van toepassing.
+**1.** Deze titel is van toepassing op de coöperatie, de onderlinge waarborgmaatschappij, de naamloze vennootschap en de besloten vennootschap met beperkte aansprakelijkheid. Ongeacht hun rechtsvorm is deze titel op banken als bedoeld in artikel 415 en betaalinstellingen als bedoeld in artikel 1:1 van de Wet op het financieel toezicht van toepassing.
 
 **2.** Deze titel is eveneens van toepassing op een commanditaire vennootschap of een vennootschap onder firma waarvan alle vennoten die volledig jegens schuldeisers aansprakelijk zijn voor de schulden, kapitaalvennootschappen naar buitenlands recht zijn.
 

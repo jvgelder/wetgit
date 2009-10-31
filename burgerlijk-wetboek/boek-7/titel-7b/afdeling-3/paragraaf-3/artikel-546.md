@@ -1,0 +1,3 @@
+# Artikel 546
+
+Deze paragraaf geldt onverminderd het recht op aanvullende schadevergoeding uit hoofde van de algemene regels van overeenkomstenrecht.
