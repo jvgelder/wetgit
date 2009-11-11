@@ -17,4 +17,4 @@
 
 **3.** De beslissing kan eenmaal voor ten hoogste vier weken worden verdaagd.
 
-**4.** Indien omtrent de toestemming niet tijdig is beslist, wordt de toestemming geacht te zijn verleend.
+**4.** Paragraaf 4.1.3.3 is van toepassing.

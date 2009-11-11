@@ -43,6 +43,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel 5 Overeenkomsten in het algemeen](titel-5/)
   - [Afdeling 1 Algemene bepalingen](titel-5/afdeling-1/)
   - [Afdeling 2 Het tot stand komen van overeenkomsten](titel-5/afdeling-2/)
+  - [Afdeling 2a Informatie over dienstverrichters en hun diensten naar aanleiding van de dienstenrichtlijn](titel-5/afdeling-2a/)
   - [Afdeling 3 Algemene voorwaarden](titel-5/afdeling-3/)
   - [Afdeling 4 Rechtsgevolgen van overeenkomsten](titel-5/afdeling-4/)
   - [Afdeling 5 Wederkerige overeenkomsten](titel-5/afdeling-5/)
