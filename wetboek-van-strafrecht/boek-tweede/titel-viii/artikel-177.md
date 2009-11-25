@@ -7,4 +7,6 @@
 
 **2.** Met dezelfde straf wordt gestraft hij die een feit als in het eerste lid, onder 1°, omschreven, begaat jegens een persoon in het vooruitzicht van een aanstelling als ambtenaar, indien de aanstelling als ambtenaar is gevolgd.
 
-**3.** Ontzetting van de in artikel 28, eerste lid, onder 1°, 2° en 4°, vermelde rechten kan worden uitgesproken.
+**3.** Indien de schuldige een van de misdrijven omschreven in dit artikel in zijn beroep begaat, kan hij van de uitoefening van dat beroep worden ontzet.
+
+**4.** Ontzetting van de in artikel 28, eerste lid, onder 1°, 2° en 4°, vermelde rechten kan worden uitgesproken.
