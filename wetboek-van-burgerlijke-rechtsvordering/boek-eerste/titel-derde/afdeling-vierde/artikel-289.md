@@ -1,3 +1,3 @@
 # Artikel 289
 
-De eindbeschikking kan tevens een veroordeling in de proceskosten inhouden. De artikelen 243 en 244 zijn van toepassing.
+De eindbeschikking kan tevens een veroordeling in de proceskosten inhouden. Artikel 244 is van toepassing.
