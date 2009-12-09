@@ -1,6 +1,6 @@
 # Artikel 4
 
-**1.** Een rechtspersoon ontstaat niet bij het ontbreken van een door een notaris ondertekende akte of een verklaring van geen bezwaar, voor zover door de wet voor de totstandkoming vereist. Het ontbreken van kracht van authenticiteit aan een door een notaris ondertekende akte verhindert het ontstaan van de rechtspersoon slechts, indien die rechtspersoon in een bij die akte gemaakte uiterste wilsbeschikking in het leven zou zijn geroepen.
+**1.** Een rechtspersoon ontstaat niet bij het ontbreken van een door een notaris ondertekende akte voor zover door de wet voor de totstandkoming vereist. Het ontbreken van kracht van authenticiteit aan een door een notaris ondertekende akte verhindert het ontstaan van de rechtspersoon slechts, indien die rechtspersoon in een bij die akte gemaakte uiterste wilsbeschikking in het leven zou zijn geroepen.
 
 **2.** Vernietiging van de rechtshandeling waardoor een rechtspersoon is ontstaan, tast diens bestaan niet aan. Het vervallen van de deelneming van een of meer oprichters van een rechtspersoon heeft op zichzelf geen invloed op de rechtsgeldigheid van de deelneming der overblijvende oprichters.
 
