@@ -6,4 +6,4 @@
 
 **3.** Besluiten van het bestuur kunnen bij of krachtens de statuten slechts worden onderworpen aan de goedkeuring van een ander orgaan van de vennootschap.
 
-**4.** De statuten kunnen bepalen dat het bestuur zich dient te gedragen naar de aanwijzingen van een orgaan van de vennootschap die de algemene lijnen van het te voeren beleid op nader in de statuten aangegeven terreinen betreffen.
+**4.** De statuten kunnen bepalen dat het bestuur zich dient te gedragen naar de aanwijzingen van een ander orgaan van de vennootschap. Het bestuur is gehouden de aanwijzingen op te volgen, tenzij deze in strijd zijn met het belang van de vennootschap en de met haar verbonden onderneming.

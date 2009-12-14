@@ -5,3 +5,5 @@
 **2.** Een bepaling in de statuten, die de bevoegdheid tot wijziging van een of meer andere bepalingen der statuten beperkt, kan slechts worden gewijzigd met inachtneming van gelijke beperking.
 
 **3.** Een bepaling in de statuten, die de bevoegdheid tot wijziging van een of meer andere bepalingen uitsluit, kan slechts worden gewijzigd met algemene stemmen in een vergadering waarin het gehele geplaatste kapitaal is vertegenwoordigd.
+
+**4.** Een besluit tot statutenwijziging dat specifiek afbreuk doet aan enig recht van houders van aandelen van een bepaalde soort of aanduiding, behoeft, tenzij ten tijde van de toekenning van het recht de bevoegdheid tot wijziging bij die bepaling uitdrukkelijk was voorbehouden, een goedkeurend besluit van deze groep van aandeelhouders, onverminderd het vereiste van instemming waar dit uit de wet voortvloeit.

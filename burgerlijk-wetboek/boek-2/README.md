@@ -25,7 +25,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 1 Algemene bepalingen](titel-5/afdeling-1/)
   - [Afdeling 2 De aandelen](titel-5/afdeling-2/)
   - [Afdeling 3 Het vermogen van de vennootschap](titel-5/afdeling-3/)
-  - [Afdeling 4 De algemene vergadering van aandeelhouders](titel-5/afdeling-4/)
+  - [Afdeling 4 De algemene vergadering](titel-5/afdeling-4/)
   - [Afdeling 5 Het bestuur van de vennootschap en het toezicht op het bestuur](titel-5/afdeling-5/)
   - [Afdeling 6 De raad van commissarissen bij de grote besloten vennootschap met beperkte aansprakelijkheid](titel-5/afdeling-6/)
   - [Afdeling 7 De ontbinding van de vennootschap](titel-5/afdeling-7/)

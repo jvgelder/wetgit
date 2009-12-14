@@ -4,6 +4,6 @@
 
 **2.** Indien krachtens de ruilverhouding van de aandelen recht bestaat op geld of schuldvorderingen, mag het gezamenlijke bedrag daarvan een tiende van het nominale bedrag van de toegekende aandelen niet te boven gaan.
 
-**3.** Bij de akte van fusie kan de verkrijgende vennootschap aandelen in haar kapitaal die zij zelf of een andere fuserende vennootschap houdt, intrekken tot ten hoogste het bedrag van de aandelen die zij toekent aan haar nieuwe aandeelhouders. De artikelen 99, 100, 208 en 209 gelden niet voor dit geval.
+**3.** Bij de akte van fusie kan de verkrijgende vennootschap aandelen in haar kapitaal die zij zelf of een andere fuserende vennootschap houdt, intrekken tot ten hoogste het bedrag van de aandelen die zij toekent aan haar nieuwe aandeelhouders. De artikelen 99, 100, 208 en 216 gelden niet voor dit geval.
 
 **4.** Aandelen in het kapitaal van de verdwijnende vennootschappen die worden gehouden door of voor rekening van de fuserende vennootschappen, vervallen.

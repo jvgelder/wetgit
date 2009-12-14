@@ -1,6 +1,6 @@
 # Artikel 201a
 
-**1.** Hij die als aandeelhouder voor eigen rekening ten minste 95% van het geplaatste kapitaal van de vennootschap verschaft, kan tegen de gezamenlijke andere aandeelhouders een vordering instellen tot overdracht van hun aandelen aan de eiser. Hetzelfde geldt, indien twee of meer groepsmaatschappijen dit deel van het geplaatste kapitaal samen verschaffen en samen de vordering instellen tot overdracht aan een hunner.
+**1.** Hij die als aandeelhouder voor eigen rekening ten minste 95% van het geplaatste kapitaal van de vennootschap verschaft en ten minste 95% van de stemrechten in de algemene vergadering kan uitoefenen, kan tegen de gezamenlijke andere aandeelhouders een vordering instellen tot overdracht van hun aandelen aan de eiser. Hetzelfde geldt, indien twee of meer groepsmaatschappijen dit deel van het geplaatste kapitaal samen verschaffen en dit deel van de stemrechten samen kunnen uitoefenen en samen de vordering instellen tot overdracht aan een hunner.
 
 **2.** Over de vordering oordeelt in eerste aanleg de ondernemingskamer van het gerechtshof te Amsterdam. Van de uitspraak staat uitsluitend beroep in cassatie open.
 
