@@ -4,4 +4,4 @@
 
 **2.** De artikelen 263, tweede tot en met vijfde lid, en 264 zijn van overeenkomstige toepassing. Indien de verdachte hoger beroep heeft ingesteld kan de advocaat-generaal bij een met redenen omklede beslissing een niet bij schriftuur door de verdachte opgegeven getuige of deskundige weigeren te doen oproepen, indien horen ter terechtzitting niet noodzakelijk is te achten.
 
-**3.** Het slachtoffer of de nabestaande die in eerste aanleg geen gebruik heeft gemaakt van zijn recht om te verklaren op grond van artikel 302, kan van zijn voornemen daartoe schriftelijk kennis geven aan de advocaat-generaal of het gerechtshof. Artikel 260, tweede lid, is van overeenkomstige toepassing.
+**3.** Het slachtoffer of de nabestaande die in eerste aanleg geen gebruik heeft gemaakt van zijn recht om te verklaren op grond van artikel 51e, kan van zijn voornemen daartoe schriftelijk kennis geven aan de advocaat-generaal of het gerechtshof. Artikel 260, tweede lid, is van overeenkomstige toepassing.

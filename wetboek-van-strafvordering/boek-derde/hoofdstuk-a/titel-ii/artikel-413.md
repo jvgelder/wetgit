@@ -4,4 +4,4 @@
 
 **2.** Heeft de benadeelde partij zich in eerste aanleg in het geding gevoegd, dan doet de advocaat-generaal haar den dag schriftelijk mededelen waarop de zaak op de terechtzitting zal worden behandeld.
 
-**3.** Indien het slachtoffer of de nabestaande in eerste aanleg gebruik heeft gemaakt van zijn recht om te verklaren op grond van artikel 302, doet de advocaat-generaal deze schriftelijk mededeling van de datum en het tijdstip waarop de zaak op de terechtzitting zal worden behandeld.
+**3.** Indien het slachtoffer of de nabestaande in eerste aanleg gebruik heeft gemaakt van zijn recht om te verklaren op grond van artikel 51e, doet de advocaat-generaal deze schriftelijk mededeling van de datum en het tijdstip waarop de zaak op de terechtzitting zal worden behandeld.

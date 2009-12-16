@@ -6,8 +6,10 @@
 
 **3.** De schriftelijke aangifte wordt door den aangever of diens gemachtigde onderteekend. Met een ondertekende aangifte wordt gelijkgesteld de aangifte die langs elektronische weg is gedaan, mits deze voldoet aan de bij of krachtens algemene maatregel van bestuur gestelde eisen. Bij algemene maatregel van bestuur kunnen beperkingen worden aangebracht in de gevallen waarin aangifte langs elektronische weg kan worden gedaan.
 
-**4.** De schriftelijke volmacht, of, zoo zij voor een notaris in minuut is verleden, een authentiek afschrift daarvan, wordt aan de akte gehecht.
+**4.** Op zijn verzoek ontvangt de aangever een kopie van de aangifte dan wel een kopie van het proces-verbaal van aangifte.
 
-**5.** Tot het ontvangen van de aangiften bedoeld in de artikelen 160 en 161, zijn de opsporingsambtenaren, en tot het ontvangen van de aangiften bedoeld in artikel 162, de daarbij genoemde ambtenaren verplicht.
+**5.** De schriftelijke volmacht, of, zoo zij voor een notaris in minuut is verleden, een authentiek afschrift daarvan, wordt aan de akte gehecht.
 
-**6.** Artikel 155 is van toepassing.
+**6.** Tot het ontvangen van de aangiften bedoeld in de artikelen 160 en 161, zijn de opsporingsambtenaren, en tot het ontvangen van de aangiften bedoeld in artikel 162, de daarbij genoemde ambtenaren verplicht.
+
+**7.** Artikel 155 is van toepassing.
