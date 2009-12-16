@@ -7,6 +7,6 @@
 
 In het andere geval wijst hij de vordering of het verzoek af.
 
-**2.** De officier van justitie, de verdachte, en de getuige worden in de gelegenheid gesteld daaromtrent te worden gehoord. Aan de getuige die nog geen rechtsbijstand heeft, wordt een advocaat toegevoegd. De toevoeging geschiedt op last van de rechter-commissaris door het bureau rechtsbijstandvoorziening.
+**2.** De officier van justitie, de verdachte, en de getuige worden in de gelegenheid gesteld daaromtrent te worden gehoord. Aan de getuige die nog geen rechtsbijstand heeft, wordt een advocaat toegevoegd. De toevoeging geschiedt op last van de rechter-commissaris door het bestuur van de raad voor rechtsbijstand.
 
 **3.** De rechter-commissaris gaat niet over tot het verhoor van de getuige, zolang tegen zijn beschikking nog hoger beroep openstaat en, zo dit is ingesteld, totdat het is ingetrokken of daarop is beslist, tenzij het belang van het onderzoek geen uitstel van het verhoor gedoogt. In dat geval houdt de rechter-commissaris het proces-verbaal van verhoor van de getuige onder zich totdat op het hoger beroep is beslist.
