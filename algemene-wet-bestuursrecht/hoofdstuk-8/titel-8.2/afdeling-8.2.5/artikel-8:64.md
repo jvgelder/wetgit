@@ -8,4 +8,4 @@
 
 **4.** De rechtbank kan bepalen dat het onderzoek ter zitting opnieuw wordt aangevangen.
 
-**5.** Indien partijen daarvoor toestemming hebben gegeven, kan de rechtbank bepalen dat de nadere zitting achterwege blijft. In dat geval sluit de rechtbank het onderzoek.
+**5.** De rechtbank kan bepalen dat de nadere zitting achterwege blijft indien partijen daarvoor toestemming hebben gegeven. Artikel 8:57, tweede en derde lid, is van toepassing.

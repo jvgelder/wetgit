@@ -6,7 +6,11 @@
 
 **3.** De rechtbank kan bepalen dat de rechtsgevolgen van het vernietigde besluit of het vernietigde gedeelte daarvan geheel of gedeeltelijk in stand blijven.
 
-**4.** Indien de rechtbank het beroep gegrond verklaart, kan zij het bestuursorgaan opdragen een nieuw besluit te nemen of een andere handeling te verrichten met inachtneming van haar uitspraak, dan wel kan zij bepalen dat haar uitspraak in de plaats treedt van het vernietigde besluit of het vernietigde gedeelte daarvan.
+**4.** Indien de rechtbank het beroep gegrond verklaart, kan zij:
+
+- a. het bestuursorgaan opdragen een nieuw besluit te nemen of een andere handeling te verrichten met inachtneming van deze uitspraak;
+- b. bepalen dat de voorbereiding van het nieuwe besluit niet of niet geheel overeenkomstig de eisen bedoeld in afdeling 3.4, hoeft te geschieden;
+- c. bepalen dat haar uitspraak in de plaats treedt van het vernietigde besluit of het vernietigde gedeelte daarvan.
 
 **5.** De rechtbank kan het bestuursorgaan een termijn stellen voor het nemen van een nieuw besluit of het verrichten van een andere handeling, alsmede zo nodig een voorlopige voorziening treffen. In het laatste geval bepaalt de rechtbank het tijdstip waarop de voorlopige voorziening vervalt.
 
