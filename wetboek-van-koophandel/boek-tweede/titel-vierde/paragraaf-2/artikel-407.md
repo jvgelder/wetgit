@@ -6,7 +6,7 @@
 
 **3.** Wanneer de inrichting van de verblijven, van de kombuis en van de andere ruimten voor de voeding niet meer voldoet aan de in het zesde lid bedoelde voorschriften, wordt het certificaat door de inspecteur-generaal van de Inspectie Verkeer en Waterstaat ingetrokken.
 
-**4.** Zowel van de weigering als van de intrekking van een certificaat door de inspecteur-generaal van de Inspectie Verkeer en Waterstaat kunnen zowel de eigenaar als de kapitein beroep instellen bij de voorzitter van de Raad van de Scheepvaart. Het bepaalde bij of krachtens de artikelen 18, derde lid, 19-22 van de Schepenwet vindt overeenkomstige toepassing.
+**4.** Tegen besluiten van het hoofd van de Scheepvaartinspectie op grond van het tweede en derde lid kan iedere belanghebbende beroep instellen bij de Minister van Verkeer en Waterstaat.
 
 **5.** De kapitein mag met zijn schip geen reis ondernemen, zonder dat voor het schip een geldig certificaat voor de verblijven bestaat.
 
