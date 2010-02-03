@@ -13,4 +13,4 @@ De huurder legt bij dit verzoek een afschrift over van het voorstel en van dat s
 
 **4.** Indien de huurder het in het tweede lid bedoelde verzoek doet, stelt de huurcommissie de verhuurder daarvan onverwijld in kennis.
 
-**5.** Indien de verhuurder een voorstel als bedoeld in artikel 252 lid 1 aanhef bij aangetekend schrijven heeft gedaan, kan hij, indien voldaan is aan lid 2 onder a en b, binnen zes weken na het in lid 1 bedoelde tijdstip de huurcommissie verzoeken uitspraak te doen over de redelijkheid van het voorstel. De verhuurder legt bij dit verzoek een afschrift over van het voorstel en een bewijs van aangetekende verzending.
+**5.** Indien de verhuurder een voorstel als bedoeld in artikel 252 lid 1 aanhef bij aangetekend schrijven heeft gedaan, kan hij, indien voldaan is aan lid 2 onder a, binnen zes weken na het in lid 1 bedoelde tijdstip de huurcommissie verzoeken uitspraak te doen over de redelijkheid van het voorstel. De verhuurder legt bij dit verzoek een afschrift over van het voorstel en een bewijs van aangetekende verzending.
