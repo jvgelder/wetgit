@@ -11,4 +11,6 @@
 
 **4.** De termijn van opzegging wordt berekend vanaf het tijdstip van totstandkoming van de eerste arbeidsovereenkomst als bedoeld onder a of b van lid 1.
 
-**5.** Van de leden 1 tot en met 4 kan slechts bij collectieve arbeidsovereenkomst of bij regeling door of namens een daartoe bevoegd bestuursorgaan worden afgeweken ten nadele van de werknemer.
+**5.** Van de leden 1 tot en met 4 en lid 6 kan slechts bij collectieve arbeidsovereenkomst of bij regeling door of namens een daartoe bevoegd bestuursorgaan worden afgeweken ten nadele van de werknemer.
+
+**6.** Voor werknemers jonger dan 27 jaar wordt in lid 1 onder a en in lid 3 in plaats van «36 maanden» gelezen: 48 maanden en in lid 1 onder b in plaats van «3 voor bepaalde tijd aangegane arbeidsovereenkomsten»: 4 voor bepaalde tijd aangegane arbeidsovereenkomsten.
