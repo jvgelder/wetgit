@@ -9,7 +9,7 @@
 
 **2.** De echtgenoot behoeft de toestemming niet, indien hij tot het verrichten der rechtshandeling is verplicht op grond van de wet of op grond van een voorafgaande rechtshandeling waarvoor die toestemming is verleend of niet was vereist.
 
-**3.** De toestemming moet schriftelijk worden verleend, indien de wet voor het verrichten van de rechtshandeling een vorm voorschrijft.
+**3.** De toestemming moet schriftelijk of langs elektronische weg worden verleend, indien de wet voor het verrichten van de rechtshandeling een vorm voorschrijft.
 
 **4.** In afwijking van lid 1, onder b, is geen toestemming vereist voor giften welke de strekking hebben dat zij pas zullen worden uitgevoerd na het overlijden van degene die de gift doet, en niet reeds tijdens diens leven worden uitgevoerd. Bestaat de gift in de aanwijzing van een begunstigde bij een sommenverzekering die tijdens het leven van de verzekeringnemer is aanvaard of kan worden aanvaard, dan is daarvoor wel toestemming vereist.
 
