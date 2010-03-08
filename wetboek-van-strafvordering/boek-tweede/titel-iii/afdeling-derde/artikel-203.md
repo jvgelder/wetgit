@@ -1,3 +1,3 @@
 # Artikel 203
 
-Indien de verdachte zich ophoudt in de Nederlandse Antillen of Aruba, kan de rechter-commissaris het verhoor opdragen aan den bevoegden rechterlijken ambtenaar aldaar.
+Indien de verdachte zich ophoudt in Aruba, Curaçao of Sint Maarten dan wel in de openbare lichamen Bonaire, Sint Eustatius en Saba, kan de rechter-commissaris het verhoor opdragen aan den bevoegden rechterlijken ambtenaar aldaar.

@@ -5,7 +5,7 @@
 **2.** Geen verplichting tot het stellen van zekerheid bestaat:
 
 - a. indien dit voortvloeit uit een verdrag of uit een EG-verordening;
-- b. indien een veroordeling tot betaling van proceskosten en schadevergoeding op grond van het Statuut voor het Koninkrijk der Nederlanden, een verdrag of een EG-verordening ten uitvoer zal kunnen worden gelegd ter plaatse waar degene van wie zekerheid gevorderd wordt, zijn woonplaats of gewone verblijfplaats heeft;
+- b. indien een veroordeling tot betaling van proceskosten en schadevergoeding op grond van het Statuut voor het Koninkrijk der Nederlanden, een verdrag, een EG-verordening of een wet ten uitvoer zal kunnen worden gelegd ter plaatse waar degene van wie zekerheid gevorderd wordt, zijn woonplaats of gewone verblijfplaats heeft;
 - c. indien redelijkerwijs aannemelijk is dat verhaal voor een veroordeling tot betaling van proceskosten en schadevergoeding in Nederland mogelijk zal zijn;
 - d. indien daardoor voor degene van wie zekerheid wordt gevorderd de effectieve toegang tot de rechter zou worden belemmerd.
 
