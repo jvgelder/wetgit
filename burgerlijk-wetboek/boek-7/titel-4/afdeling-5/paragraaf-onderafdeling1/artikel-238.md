@@ -1,3 +1,3 @@
 # Artikel 238
 
-Onder huurcommissie wordt verstaan de huurcommissie bedoeld in artikel 21 van de Uitvoeringswet huurprijzen woonruimte.
+Onder huurcommissie wordt verstaan de huurcommissie bedoeld in artikel 3a van de Uitvoeringswet huurprijzen woonruimte.
