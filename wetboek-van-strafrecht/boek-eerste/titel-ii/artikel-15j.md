@@ -6,4 +6,4 @@
 
 **3.** De beslissing van de rechtbank omtrent de vordering is met redenen omkleed en wordt in het openbaar uitgesproken. Het openbaar ministerie stelt de veroordeelde onverwijld in kennis van de beslissing van de rechtbank.
 
-**4.** Tegen de beslissing van de rechtbank over de vordering tot herroeping van de voorwaardelijke invrijheidstelling staat, voor zover zij geen deel uitmaakt van uitspraken terzake van andere strafbare feiten, geen rechtsmiddel open.
+**4.** Tegen de beslissing van de rechtbank over de vordering tot herroeping van de voorwaardelijke invrijheidstelling staat, voor zover zij geen deel uitmaakt van uitspraken terzake van andere strafbare feiten, geen rechtsmiddel open. De rechter die in hoger beroep of beroep in cassatie kennisneemt van een vordering tot herroeping van de voorwaardelijke invrijheidstelling, heeft gelijke bevoegdheid als in het eerste lid en in artikel 15h, achtste lid, aan de rechtbank is toegekend.

@@ -10,6 +10,6 @@
 
 **5.** De verdachte of andere belanghebbende is op straffe van niet-ontvankelijkheid verplicht binnen een maand nadat de aanzegging is betekend, bij de Hoge Raad door zijn raadsman onderscheidenlijk door een advocaat een schriftuur te doen indienen, houdende zijn middelen van cassatie.
 
-**6.** Artikel 439, tweede en vierde lid, is van overeenkomstige toepassing.
+**6.** Artikel 439, derde en vijfde lid, is van overeenkomstige toepassing.
 
 **7.** De schriftuur wordt onverwijld bij de processtukken gevoegd.

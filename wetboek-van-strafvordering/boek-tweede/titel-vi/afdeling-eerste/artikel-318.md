@@ -1,6 +1,6 @@
 # Artikel 318
 
-**1.** Indien de rechtbank het houden van eene schouw of het hooren van getuigen of verdachten elders dan in de gehoorzaal doch binnen haar rechtsgebied noodzakelijk acht, kan zij te dien einde, met schorsing der zaak, bevelen dat de terechtzitting tijdelijk zal worden verplaatst.
+**1.** Indien de rechtbank het houden van eene schouw of het hooren van getuigen of verdachten elders dan in de gehoorzaal noodzakelijk acht, kan zij te dien einde, met schorsing der zaak, bevelen dat de terechtzitting tijdelijk zal worden verplaatst.
 
 **2.** De rechtbank is bevoegd daartoe met de personen door haar aangewezen elke plaats te betreden. Artikel 146, tweede lid, is te haren aanzien van toepassing.
 

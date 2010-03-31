@@ -4,6 +4,6 @@
 
 **2.** Een vordering als bedoeld in het eerste lid kan niet worden gericht tot de verdachte. Artikel 96a, derde lid, is van overeenkomstige toepassing.
 
-**3.** Een vordering als bedoeld in het eerste lid kan slechts worden gedaan na voorafgaande schriftelijke machtiging, op vordering van de officier van justitie te verlenen door de rechter-commissaris.
+**3.** Een vordering als bedoeld in het eerste lid kan slechts worden gedaan na voorafgaande schriftelijke machtiging, op vordering van de officier van justitie te verlenen door de rechter-commissaris. Artikel 126l, zevende lid, is van overeenkomstige toepassing.
 
 **4.** Artikel 126nd, derde tot en met vijfde en zevende lid, is van overeenkomstige toepassing.

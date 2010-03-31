@@ -10,6 +10,6 @@
 
 **3.** Indien de betrokkene de verdachte is, kan mededeling achterwege blijven, indien hij op grond van artikel 126aa, eerste of vierde lid, met de bevoegdheidstoepassing op de hoogte komt.
 
-**4.** Het eerste lid is niet van toepassing op de uitoefening van de bevoegdheid, bedoeld in de artikelen 126nc, 126uc en 126zq tot en met 126zs.
+**4.** Het eerste lid is niet van toepassing op de uitoefening van de bevoegdheid, bedoeld in de artikelen 126na, 126ua, 126nc, 126uc, 126zi, 126zk en 126zq tot en met 126zs.
 
 **5.** Degene tot wie een vordering als bedoeld in de artikelen 126nc tot en met 126ni, 126uc tot en met 126ui en 126zja tot en met 126zp is gericht neemt in het belang van het onderzoek geheimhouding in acht omtrent al hetgeen hem terzake van de vordering bekend is.

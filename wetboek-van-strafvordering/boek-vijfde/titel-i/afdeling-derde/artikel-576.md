@@ -17,3 +17,5 @@
 **6.** Iedere belanghebbende kan zich binnen zeven dagen na de betekening van de in het tweede lid van dit artikel bedoelde kennisgeving bij met redenen omkleed bezwaarschrift verzetten tegen het verhaal. Artikel 575, derde lid, is op dit verzet van toepassing.
 
 **7.** Een ieder, behoudens de veroordeelde, is verplicht desgevorderd aan het openbaar ministerie, dat met de tenuitvoerlegging van het vonnis, het arrest of de strafbeschikking is belast, de inlichtingen te verstrekken welke naar het redelijk oordeel van het openbaar ministerie noodzakelijk zijn ten behoeve van de toepassing van het eerste lid van dit artikel. De artikelen 217 en 218 zijn van overeenkomstige toepassing.
+
+**8.** De kosten van het verhaal krachtens dit artikel worden op gelijke voet als de geldboete, onderscheidenlijk de maatregel van artikel 36f van het Wetboek van Strafrecht, verhaald op de veroordeelde. Onder de kosten van verhaal zijn begrepen de invorderingskosten.

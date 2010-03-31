@@ -2,7 +2,7 @@
 
 **1.** De rechter die bepaalt dat een door hem opgelegde straf geheel of gedeeltelijk niet zal worden tenuitvoergelegd, stelt daarbij een proeftijd vast.
 
-**2.** De proeftijd bedraagt in de gevallen bedoeld in artikel 14c, eerste lid en tweede lid, onder 3° en 4°, ten hoogste twee jaren en in de overige gevallen ten hoogste drie jaren. De proeftijd kan ten hoogste tien jaren bedragen indien er ernstig rekening mee moet worden gehouden dat de veroordeelde wederom een misdrijf zal begaan dat gericht is tegen of gevaar veroorzaakt voor de onaantastbaarheid van het lichaam van een of meer personen.
+**2.** De proeftijd bedraagt in de gevallen bedoeld in artikel 14c, eerste lid en tweede lid, onder 3° en 5°, ten hoogste twee jaren en in de overige gevallen ten hoogste drie jaren. De proeftijd kan ten hoogste tien jaren bedragen indien er ernstig rekening mee moet worden gehouden dat de veroordeelde wederom een misdrijf zal begaan dat gericht is tegen of gevaar veroorzaakt voor de onaantastbaarheid van het lichaam van een of meer personen.
 
 **3.** De proeftijd gaat in:
 

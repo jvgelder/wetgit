@@ -13,4 +13,4 @@
 
 **4.** Zodra het proces-verbaal van de terechtzitting is getekend, kunnen de verdachte en zijn raadsman daarvan kennis nemen. De enkelvoudige kamer verstrekt desgevraagd een afschrift van het proces-verbaal aan de verdachte en zijn raadsman.
 
-**5.** De artikelen 365, vierde en vijfde lid, en 381, eerste en tweede lid, zijn van overeenkomstige toepassing.
+**5.** De artikelen 365, vierde en vijfde lid, 381, eerste en tweede lid, en 397a, eerste tot en met derde lid, zijn van overeenkomstige toepassing.

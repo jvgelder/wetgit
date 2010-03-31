@@ -4,7 +4,10 @@
 
 **2.** De veroordeelde tot tijdelijke gevangenisstraf van meer dan twee jaren wordt voorwaardelijk in vrijheid gesteld wanneer hij tweederde gedeelte daarvan heeft ondergaan.
 
-**3.** Het eerste en het tweede lid zijn niet van toepassing indien de rechter op grond van artikel 14a heeft bepaald dat een gedeelte van de vrijheidsstraf niet ten uitvoer zal worden gelegd.
+**3.** Het eerste en het tweede lid zijn niet van toepassing indien:
+
+- a. de rechter op grond van artikel 14a heeft bepaald dat een gedeelte van de vrijheidsstraf niet ten uitvoer zal worden gelegd;
+- b. de rechter een last als bedoeld in artikel 14g, eerste lid, heeft gegeven.
 
 **4.** Voor de toepassing van het eerste en het tweede lid wordt de tijd die door de veroordeelde voor de tenuitvoerlegging van de uitspraak in verzekering, in voorlopige hechtenis of in detentie in het buitenland ingevolge een Nederlands verzoek om uitlevering is doorgebracht onder de termijn begrepen, tenzij die tijd, met toepassing van artikel 68, eerste lid, laatste volzin, van het Wetboek van Strafvordering, reeds in mindering is gebracht op een andere straf die de veroordeelde heeft ondergaan.
 

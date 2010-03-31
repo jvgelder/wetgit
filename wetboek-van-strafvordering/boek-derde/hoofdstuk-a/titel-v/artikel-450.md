@@ -7,7 +7,7 @@
 
 **2.** Indien de overeenkomstig het eerste lid gemachtigde hoger beroep tegen de einduitspraak instelt, brengt de machtiging tevens mede dat de gemachtigde de oproeping van de verdachte voor de terechtzitting in hoger beroep in ontvangst neemt.
 
-**3.** Aan een schriftelijke bijzondere volmacht, verleend aan een medewerker ter griffie, tot het voor de verdachte aanwenden van het rechtsmiddel wordt slechts gevolg gegeven indien de verdachte daarbij instemt met het door deze medewerker ter griffie van het gerecht waar het rechtsmiddel wordt ingesteld voor de verdachte aanstonds in ontvangst nemen van de uitreiking van de oproeping. De verdachte geeft een adres op voor de ontvangst van een afschrift van de dagvaarding.
+**3.** Aan een schriftelijke bijzondere volmacht, verleend aan een medewerker ter griffie, tot het voor de verdachte aanwenden van het rechtsmiddel wordt slechts gevolg gegeven indien de verdachte daarbij instemt met het door deze medewerker ter griffie van het gerecht waar het rechtsmiddel wordt ingesteld voor de verdachte aanstonds in ontvangst nemen van de oproeping. De verdachte geeft een adres op voor de ontvangst van een afschrift van de dagvaarding.
 
 **4.** De uitreiking van de oproeping aan de gemachtigde geldt als een uitreiking in persoon aan de verdachte. Een afschrift van de dagvaarding wordt als gewone brief over de post aan het door of namens de verdachte daartoe opgegeven adres toegezonden.
 
