@@ -1,6 +1,6 @@
 # Artikel 575
 
-**1.** Op voorwerpen van de veroordeelde die niet op grond van artikel 94a in beslag zijn genomen geschiedt verhaal krachtens een dwangbevel, medebrengende het recht om die goederen zonder vonnis aan te tasten.
+**1.** Op voorwerpen van de veroordeelde die niet op grond van artikel 94a in beslag zijn genomen geschiedt verhaal krachtens een dwangbevel, medebrengende het recht om die goederen zonder vonnis aan te tasten. Verhaal kan mede worden genomen op voorwerpen als bedoeld in artikel 94a, derde en vierde lid, die niet reeds voor het onherroepelijk worden van het vonnis of arrest in beslag zijn genomen.
 
 **2.** Het dwangbevel wordt in naam des Konings uitgevaardigd door het openbaar ministerie, dat met de tenuitvoerlegging van het vonnis, het arrest of de strafbeschikking is belast. Het wordt ten uitvoer gelegd als een vonnis van de burgerlijke rechter.
 
