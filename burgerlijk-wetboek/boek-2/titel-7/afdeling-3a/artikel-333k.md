@@ -4,7 +4,7 @@
 
 **2.** Indien
 
-- a. bij ten minste een van de fuserende vennootschappen in de zes maanden voorafgaande aan datum van neerlegging van het fusievoorstel bedoeld in artikel 314 gemiddeld meer dan vijfhonderd werknemers werkzaam zijn en op deze fuserende vennootschap regelingen met betrekking tot medezeggenschap van toepassing zijn, of
+- a. bij ten minste een van de fuserende vennootschappen in de zes maanden voorafgaande aan datum van neerlegging of openbaarmaking van het fusievoorstel bedoeld in artikel 314 gemiddeld meer dan vijfhonderd werknemers werkzaam zijn en op deze fuserende vennootschap regelingen met betrekking tot medezeggenschap van toepassing zijn, of
 - b. regelingen met betrekking tot medezeggenschap op een van de fuserende vennootschappen van toepassing zijn en de verkrijgende vennootschap niet voldoet aan de bepalingen van artikel 157, 158 tot en met 164 of 158 tot en met 161 en 164 dan wel 267, 268 tot en met 274 of 268 tot en met 271 en 274,
 
 zijn de artikelen 12 leden twee tot en met vier van Verordening (EG) nr. 2157/2001 van de Raad van de Europese Unie van 8 oktober 2001 betreffende het statuut van de Europese vennootschap (SE) en 1:4 tot en met 1:12, 1:14 lid 1, 2, 3 onderdeel a en 4, 1:16, 1:17, 1:18 lid 1 onderdelen a, h, i en j, lid 3 en 6, 1:20, 1:21 lid 2 onderdeel a, met dien verstande dat het in dat onderdeel genoemde percentage van 25 wordt vervangen door 33⅓, lid 4 en 5, 1:26 lid 3 en 1:31 lid 2 van de Wet rol werknemers bij Europese rechtspersonen alsmede de artikelen 670 lid 4 en 11 en 670a lid 1 onderdeel a van Boek 7 van het Burgerlijk Wetboek van overeenkomstige toepassing.
