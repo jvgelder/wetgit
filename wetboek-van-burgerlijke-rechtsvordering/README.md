@@ -147,6 +147,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel 14 Van rechtspleging in zaken betreffende de verbindendverklaring van overeenkomsten strekkende tot collectieve schadeafwikkeling](boek-derde/titel-14/)
 - [Titel 15 Van rechtspleging in zaken betreffende rechten van intellectuele eigendom](boek-derde/titel-15/)
 - [Titel 16 Van rechtspleging in pachtzaken](boek-derde/titel-16/)
+- [Titel 17 Van rechtspleging in deelgeschillen betreffende letsel- en overlijdensschade](boek-derde/titel-17/)
 - [Eerste titel Arbitrage in Nederland](boek-vierde/titel-eerste/)
   - [Eerste afdeling De overeenkomst tot arbitrage en de benoeming tot arbiter](boek-vierde/titel-eerste/afdeling-eerste/)
   - [Tweede afdeling Het arbitraal geding](boek-vierde/titel-eerste/afdeling-tweede/)
