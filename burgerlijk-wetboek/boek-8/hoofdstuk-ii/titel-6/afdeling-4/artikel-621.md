@@ -7,3 +7,5 @@
 **3.** Deze afdeling is niet van toepassing op schade veroorzaakt wanneer het schip uitsluitend wordt gebruikt in een niet voor publiek toegankelijk gebied en zulk gebruik een onderdeel vormt van een in dat gebied plaatsvindende bedrijfsuitoefening.
 
 **4.** Op zich overeenkomstig het tweede lid aan boord bevindende stoffen als bedoeld in artikel 175 van Boek 6 is dat artikel niet van toepassing, tenzij zich het geval van het derde lid voordoet.
+
+**5.** Deze afdeling is niet van toepassing op schade door verontreiniging door bunkerolie zoals bedoeld in afdeling 5 van deze titel.
