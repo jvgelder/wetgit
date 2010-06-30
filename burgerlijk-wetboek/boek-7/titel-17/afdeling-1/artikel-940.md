@@ -9,3 +9,7 @@
 **4.** Indien de verzekeraar de voorwaarden van de overeenkomst ten nadele van de verzekeringnemer of de tot uitkering gerechtigde wijzigt, is de verzekeringnemer gerechtigd de overeenkomst op te zeggen tegen de dag waarop de wijziging ingaat, en in ieder geval gedurende één maand nadat de wijziging hem is meegedeeld.
 
 **5.** De verzekeraar kan een persoonsverzekering niet beëindigen of wijzigen op grond van verzwaring van het gezondheidsrisico, voor zover dat is gelegen in de persoon van degeen, die de verzekering betreft.
+
+**6.** De verzekeringnemer kan de overeenkomst steeds langs elektronische weg opzeggen. Bij algemene maatregel van bestuur kunnen regels worden gesteld ten aanzien van de verzending van opzeggingen langs elektronische weg.
+
+**7.** De voordracht voor een krachtens het zesde lid vast te stellen algemene maatregel van bestuur wordt niet eerder gedaan dan vier weken nadat het ontwerp aan de beide kamers der Staten-Generaal is overgelegd.
