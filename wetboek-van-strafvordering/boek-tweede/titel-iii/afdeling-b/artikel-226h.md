@@ -1,6 +1,6 @@
 # Artikel 226h
 
-**1.** De getuige die met de officier van justitie overlegt over het maken van een afspraak op de voet van artikel 226g, kan zich laten bijstaan door een advocaat. Aan de getuige die nog geen rechtsbijstand heeft, wordt een advocaat toegevoegd. De toevoeging geschiedt op last van de rechter-commissaris door het bureau rechtsbijstandvoorziening.
+**1.** De getuige die met de officier van justitie overlegt over het maken van een afspraak op de voet van artikel 226g, kan zich laten bijstaan door een advocaat. Aan de getuige die nog geen rechtsbijstand heeft, wordt een advocaat toegevoegd. De toevoeging geschiedt op last van de rechter-commissaris door het bestuur van de raad voor rechtsbijstand.
 
 **2.** De rechter-commissaris hoort de getuige, bedoeld in artikel 226g, eerste lid, over de voorgenomen afspraak.
 

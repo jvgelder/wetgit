@@ -127,7 +127,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel IIA Berechting van verdachten bij wie een gebrekkige ontwikkeling of ziekelijke stoornis van de geestvermogens wordt vermoed](boek-vierde/titel-iia/)
 - [Titel IIB Rechtsplegingen in verband met de terbeschikkingstelling en de plaatsing in een psychiatrisch ziekenhuis](boek-vierde/titel-iib/)
   - [Eerste afdeling Inleidende bepalingen](boek-vierde/titel-iib/afdeling-eerste/)
-  - [Tweede afdeling Toepassing van de artikelen 38b, 38c, 38i of 38k van het Wetboek van Strafrecht](boek-vierde/titel-iib/afdeling-tweede/)
+  - [Tweede afdeling Toepassing van de artikelen 38b, 38c, 38i, 38k of 38la, zesde lid, van het Wetboek van Strafrecht](boek-vierde/titel-iib/afdeling-tweede/)
   - [Derde afdeling Verlenging van de terbeschikkingstelling](boek-vierde/titel-iib/afdeling-derde/)
   - [Vierde afdeling Beroep](boek-vierde/titel-iib/afdeling-vierde/)
 - [TITEL IIC Rechtsplegingen in verband met de plaatsing in een inrichting voor stelselmatige daders](boek-vierde/titel-iic/)
