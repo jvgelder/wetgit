@@ -1,6 +1,6 @@
 # Artikel 509n
 
-**1.** Indien bevel wordt gegeven dat de ter beschikking gestelde alsnog van overheidswege wordt verpleegd, dan wel de voorwaardelijke beëindiging van de verpleging van overheidswege wordt opgeheven met last tot hervatting van de verpleging, geeft de beslissing de bijzondere redenen aan die hiertoe hebben geleid.
+**1.** Indien bevel wordt gegeven dat de ter beschikking gestelde alsnog van overheidswege wordt verpleegd, de voorwaardelijke beëindiging van de verpleging van overheidswege wordt opgeheven met last tot hervatting van de verpleging, dan wel de verpleging van overheidswege op grond van artikel 38la, zesde lid, van het Wetboek van Strafrecht wordt hervat, geeft de beslissing de bijzondere redenen aan die hiertoe hebben geleid.
 
 **2.** De beslissing op de vordering of het verzoek tot toepassing van artikel 38b, dan wel artikel 38i van het Wetboek van Strafrecht is niet aan enig gewoon rechtsmiddel onderworpen.
 

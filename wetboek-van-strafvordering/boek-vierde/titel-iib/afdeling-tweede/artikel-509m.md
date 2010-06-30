@@ -4,4 +4,4 @@
 
 **2.** Het openbaar ministerie en de ter beschikking gestelde zijn bevoegd, hangende het onderzoek, wijziging te brengen in de vordering of de conclusie, onderscheidenlijk het verzoek.
 
-**3.** Indien de vordering van het openbaar ministerie betrekking heeft op de toepassing van artikel 38c of 38k van het Wetboek van Strafrecht en deze is ingediend binnen vier maanden voor het tijdstip waarop de terbeschikkingstelling door tijdsverloop zal eindigen, kan het openbaar ministerie tevens een vordering tot verlenging van de terbeschikkingstelling indienen. De derde afdeling van deze Titel is alsdan van overeenkomstige toepassing.
+**3.** Indien de vordering van het openbaar ministerie betrekking heeft op de toepassing van artikel 38c, 38k of 38la, van het Wetboek van Strafrecht en deze is ingediend binnen vier maanden voor het tijdstip waarop de terbeschikkingstelling door tijdsverloop zal eindigen, kan het openbaar ministerie tevens een vordering tot verlenging van de terbeschikkingstelling indienen. De derde afdeling van deze Titel is alsdan van overeenkomstige toepassing.
