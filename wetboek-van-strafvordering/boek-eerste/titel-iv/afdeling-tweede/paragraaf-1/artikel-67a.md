@@ -18,3 +18,5 @@ waardoor de veiligheid van de staat of de gezondheid of veiligheid van personen 
 - 4°. indien de voorlopige hechtenis in redelijkheid noodzakelijk is voor het, anders dan door verklaringen van de verdachte, aan de dag brengen van de waarheid.
 
 **3.** Een bevel tot voorlopige hechtenis blijft achterwege, wanneer ernstig rekening moet worden gehouden met de mogelijkheid dat aan de verdachte in geval van veroordeling geen onvoorwaardelijke vrijheidsstraf of tot vrijheidsbeneming strekkende maatregel zal worden opgelegd, dan wel dat hij bij tenuitvoerlegging van het bevel langere tijd van zijn vrijheid beroofd zou blijven dan de duur van de straf of maatregel.
+
+**4.** Onder onherroepelijke veroordeling als bedoeld in het tweede lid, onder 3°, wordt mede verstaan een onherroepelijke veroordeling door een strafrechter in een andere lidstaat van de Europese Unie wegens soortgelijke feiten.

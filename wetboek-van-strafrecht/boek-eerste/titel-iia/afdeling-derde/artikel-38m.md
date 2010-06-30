@@ -14,4 +14,6 @@
 
 **5.** Het vierde lid blijft buiten toepassing indien de verdachte weigert medewerking te verlenen aan het onderzoek dat ten behoeve van het advies moet worden verricht. Voor zover mogelijk wordt over de reden van de weigering rapport opgemaakt. De rechter doet zich zo veel mogelijk een ander advies of rapport dat hem over de wenselijkheid of noodzakelijkheid van de maatregel kan voorlichten en aan de totstandkoming waarvan de verdachte wel bereid is om medewerking te verlenen, overleggen.
 
-**6.** Bij het opleggen van de maatregel neemt de rechter de inhoud van de overige adviezen en rapporten die over de verdachte zijn uitgebracht, alsmede de veelheid van misdrijven waarvoor deze eerder is veroordeeld in aanmerking.
+**6.** Bij het opleggen van de maatregel neemt de rechter de inhoud van de overige adviezen en rapporten die over de verdachte zijn uitgebracht, alsmede de veelvuldigheid van voorafgegane veroordelingen wegens misdrijf in aanmerking.
+
+**7.** Onder een veroordeling als bedoeld in het eerste lid, onder 2°, wordt mede verstaan een onherroepelijke veroordeling door een strafrechter in een andere lidstaat van de Europese Unie wegens soortgelijke feiten.
