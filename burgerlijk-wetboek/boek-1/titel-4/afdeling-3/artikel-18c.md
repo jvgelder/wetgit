@@ -1,6 +1,6 @@
 # Artikel 18c
 
-**1.** Blijft een partij bij een akte van de burgerlijke stand of een belanghebbende partij in gebreke de in artikel 18, tweede lid, bedoelde bescheiden over te leggen, of acht de ambtenaar van de burgerlijke stand de overgelegde bescheiden ongenoegzaam, dan weigert deze tot het opmaken van de akte over te gaan.
+**1.** Blijft een partij bij een akte van de burgerlijke stand of een belanghebbende partij in gebreke de in «artikel 18, derde lid» en in artikel 18c, derde lid, wordt «de korpschef» vervangen door: de Immigratie- en Naturalisatiedienst, bedoelde bescheiden over te leggen, of acht de ambtenaar van de burgerlijke stand de overgelegde bescheiden ongenoegzaam, dan weigert deze tot het opmaken van de akte over te gaan.
 
 **2.** De ambtenaar van de burgerlijke stand weigert eveneens tot het opmaken van de akte over te gaan, indien hij van oordeel is dat de Nederlandse openbare orde zich hiertegen verzet.
 
