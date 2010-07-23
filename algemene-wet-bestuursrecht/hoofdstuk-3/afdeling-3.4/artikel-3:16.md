@@ -4,4 +4,4 @@
 
 **2.** De termijn vangt aan met ingang van de dag waarop het ontwerp ter inzage is gelegd.
 
-**3.** Op schriftelijk naar voren gebrachte zienswijzen zijn de artikelen 6:9 en 6:10 van overeenkomstige toepassing.
+**3.** Op schriftelijk naar voren gebrachte zienswijzen zijn de artikelen 6:9, 6:10 en 6:15 van overeenkomstige toepassing.

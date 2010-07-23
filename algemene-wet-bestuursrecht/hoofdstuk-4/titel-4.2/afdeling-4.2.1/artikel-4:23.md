@@ -7,7 +7,7 @@
 **3.** Het eerste lid is niet van toepassing:
 
 - a. in afwachting van de totstandkoming van een wettelijk voorschrift gedurende ten hoogste een jaar of totdat een binnen dat jaar bij de Staten-Generaal ingediend wetsvoorstel is verworpen of tot wet is verheven en in werking is getreden;
-- b. indien de subsidie rechtstreeks op grond van een door de Raad van de Europese Unie, het Europees Parlement en de Raad gezamenlijk of de Commissie van de Europese Gemeenschappen vastgesteld programma wordt verstrekt;
+- b. indien de subsidie rechtstreeks op grond van een door de Raad van de Europese Unie, het Europees Parlement en de Raad gezamenlijk of de Europese Commissie vastgesteld programma wordt verstrekt;
 - c. indien de begroting de subsidie-ontvanger en het bedrag waarop de subsidie ten hoogste kan worden vastgesteld, vermeldt, of
 - d. in incidentele gevallen, mits de subsidie voor ten hoogste vier jaren wordt verstrekt.
 

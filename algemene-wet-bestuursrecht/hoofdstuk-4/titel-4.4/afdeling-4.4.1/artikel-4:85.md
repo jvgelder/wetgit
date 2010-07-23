@@ -7,4 +7,4 @@
 
 **2.** Deze titel is niet van toepassing op verplichtingen tot betaling van een geldsom voor het in behandeling nemen van een aanvraag.
 
-**3.** Deze titel is niet van toepassing op verplichtingen tot betaling die bij uitspraak van de administratieve rechter zijn opgelegd.
+**3.** Deze titel is niet van toepassing op verplichtingen tot betaling die bij uitspraak van de bestuursrechter zijn opgelegd.
