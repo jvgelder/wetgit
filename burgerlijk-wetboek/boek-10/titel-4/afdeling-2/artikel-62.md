@@ -1,0 +1,3 @@
+# Artikel 62
+
+Ongeacht artikel 61 van dit Boek wordt aan een buiten Nederland aangegaan geregistreerd partnerschap erkenning onthouden, indien deze erkenning kennelijk onverenigbaar is met de openbare orde.
