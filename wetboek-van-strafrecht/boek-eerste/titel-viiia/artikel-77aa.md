@@ -2,7 +2,7 @@
 
 **1.** Met het toezicht op de naleving van de voorwaarden is het openbaar ministerie belast.
 
-**2.** De rechter kan aan een stichting als bedoeld in artikel 1, onder f, van de Wet op de jeugdzorg, of, in bijzondere gevallen en na overleg met een dergelijke rechtspersoon, aan een particulier persoon, opdragen aan de veroordeelde ter zake van de naleving der bijzondere voorwaarden hulp en steun te verlenen.
+**2.** De rechter kan aan een stichting als bedoeld in artikel 1, onder f, van de Wet op de jeugdzorg, of, in bijzondere gevallen en na overleg met een dergelijke rechtspersoon, aan een particulier persoon, opdragen aan de veroordeelde ter zake van de naleving der bijzondere voorwaarden hulp en steun te verlenen. Bij het verlenen van hulp en steun bij de naleving van de bijzondere voorwaarden stelt de stichting de identiteit van de veroordeelde vast op de wijze, bedoeld in artikel 27a, eerste lid, eerste volzin, en tweede lid, van het Wetboek van Strafvordering.
 
 **3.** De rechter kan, indien de veroordeelde ingevolge artikel 254 van Boek 1 van het Burgerlijk Wetboek onder toezicht is gesteld, aan een stichting als bedoeld in artikel 1, onder f, van de Wet op de jeugdzorg opdragen aan de veroordeelde ter zake van de naleving der bijzondere voorwaarden hulp en steun te verlenen.
 

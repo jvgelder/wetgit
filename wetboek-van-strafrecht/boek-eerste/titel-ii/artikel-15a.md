@@ -1,6 +1,9 @@
 # Artikel 15a
 
-**1.** De voorwaardelijke invrijheidstelling geschiedt onder de algemene voorwaarde dat de veroordeelde zich voor het einde van de proeftijd niet schuldig maakt aan een strafbaar feit.
+**1.** De voorwaardelijke invrijheidstelling geschiedt onder de algemene voorwaarden dat:
+
+- a. de veroordeelde zich voor het einde van de proeftijd niet schuldig maakt aan een strafbaar feit, en
+- b. de veroordeelde, voor zover aan de voorwaardelijke invrijheidstelling bijzondere voorwaarden als bedoeld in het tweede lid worden gesteld, ten behoeve van het vaststellen van zijn identiteit medewerking verleent aan het nemen van een of meer vingerafdrukken of een identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht ter inzage aanbiedt.
 
 **2.** Aan de voorwaardelijke invrijheidstelling kunnen daarnaast bijzondere voorwaarden betreffende het gedrag van de veroordeelde worden gesteld.
 
