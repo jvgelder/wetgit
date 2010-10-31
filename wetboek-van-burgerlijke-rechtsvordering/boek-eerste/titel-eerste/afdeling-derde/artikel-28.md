@@ -8,7 +8,7 @@
 
 **4.** Van vonnissen, arresten en beschikkingen in zaken die met gesloten deuren zijn behandeld, wordt uitsluitend een geanonimiseerd afschrift of uittreksel verstrekt.
 
-**5.** Een verzoek om afschrift als bedoeld in het tweede lid dient te worden gericht tot de griffier van het gerecht dat de uitspraak heeft gedaan. Deze zal bij inwilliging van het verzoek een «griffierecht» en «artikel 13, derde lid, van de Wet tarieven in burgerlijke zaken» door: artikel 21, tweede lid, van de Wet griffierechten burgerlijke zaken in rekening brengen die wordt vastgesteld overeenkomstig artikel 13, derde lid, van de Wet tarieven in burgerlijke zaken.
+**5.** Een verzoek om afschrift als bedoeld in het tweede lid dient te worden gericht tot de griffier van het gerecht dat de uitspraak heeft gedaan. Deze zal bij inwilliging van het verzoek een griffierecht in rekening brengen die wordt vastgesteld overeenkomstig artikel 21, tweede lid, van de Wet griffierechten burgerlijke zaken.
 
 **6.** Gedurende twee weken na de dagtekening van een gehele of gedeeltelijke weigering om aan een verzoek om afschrift te voldoen, kan verzoeker daartegen schriftelijk in verzet komen bij de voorzieningenrechter.
 
