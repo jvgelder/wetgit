@@ -1,0 +1,3 @@
+# Artikel 71
+
+Het jaarlijks kostenpercentage wordt door de kredietgever berekend overeenkomstig artikel 19 van de Richtlijn.
