@@ -34,6 +34,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
     - [Afdeling 2 Hulpverlening](hoofdstuk-ii/titel-6/afdeling-2/)
     - [Afdeling 3 Avarij-grosse](hoofdstuk-ii/titel-6/afdeling-3/)
     - [Afdeling 4 Gevaarlijke stoffen aan boord van een zeeschip](hoofdstuk-ii/titel-6/afdeling-4/)
+    - [Afdeling 5 Aansprakelijkheid voor schade door verontreiniging door bunkerolie](hoofdstuk-ii/titel-6/afdeling-5/)
   - [Titel 7 Beperking van aansprakelijkheid voor maritieme vorderingen](hoofdstuk-ii/titel-7/)
 - [III Binnenvaartrecht](hoofdstuk-iii/)
   - [Titel 8 Het binnenschip en de zaken aan boord daarvan](hoofdstuk-iii/titel-8/)

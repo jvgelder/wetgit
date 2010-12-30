@@ -2,11 +2,11 @@
 
 **1.** De zeewerkgever is verplicht te zorgen voor voeding en verblijven van de schepeling aan boord, alsmede voor een kombuis en andere ruimten voor de voeding, een en ander op zodanige wijze dat een behoorlijke voorziening verzekerd is.
 
-**2.** Voor een schip, waarvan de verblijven, de kombuis en andere ruimten voor de voeding voldoen aan de in het zesde lid bedoelde voorschriften, wordt door de inspecteur-generaal van de Inspectie Verkeer en Waterstaat een certificaat voor de verblijven uitgereikt.
+**2.** Voor een schip, waarvan de verblijven, de kombuis en andere ruimten voor de voeding voldoen aan de in het zesde lid bedoelde voorschriften, wordt door Onze Minister van Verkeer en Waterstaat een certificaat voor de verblijven uitgereikt.
 
-**3.** Wanneer de inrichting van de verblijven, van de kombuis en van de andere ruimten voor de voeding niet meer voldoet aan de in het zesde lid bedoelde voorschriften, wordt het certificaat door de inspecteur-generaal van de Inspectie Verkeer en Waterstaat ingetrokken.
+**3.** Wanneer de inrichting van de verblijven, van de kombuis en van de andere ruimten voor de voeding niet meer voldoet aan de in het zesde lid bedoelde voorschriften, wordt het certificaat door Onze Minister van Verkeer en Waterstaat ingetrokken.
 
-**4.** Tegen besluiten van het hoofd van de Scheepvaartinspectie op grond van het tweede en derde lid kan iedere belanghebbende beroep instellen bij de Minister van Verkeer en Waterstaat.
+**4.** Vervallen.
 
 **5.** De kapitein mag met zijn schip geen reis ondernemen, zonder dat voor het schip een geldig certificaat voor de verblijven bestaat.
 
