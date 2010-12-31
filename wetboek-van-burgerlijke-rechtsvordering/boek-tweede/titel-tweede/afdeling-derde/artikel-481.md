@@ -5,3 +5,5 @@
 **2.** Bij het verzoekschrift is gevoegd een staat van alle in artikel 480 bedoelde belanghebbenden met vermelding van hun woonplaatsen, op te maken door de deurwaarder.
 
 **3.** Tegen een benoeming krachtens het eerste lid is geen hogere voorziening toegelaten.
+
+**4.** Artikel 282a is van toepassing.

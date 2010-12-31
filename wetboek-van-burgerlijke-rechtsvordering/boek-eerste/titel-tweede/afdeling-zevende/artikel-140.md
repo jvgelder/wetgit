@@ -1,6 +1,6 @@
 # Artikel 140
 
-**1.** Zijn er meer gedaagden en is ten minste een van hen in het geding verschenen, dan wordt, indien ten aanzien van de niet verschenen gedaagden de voorgeschreven formaliteiten en termijnen in acht zijn genomen, tegen dezen verstek verleend en tussen de eiser en de verschenen gedaagden voortgeprocedeerd.
+**1.** Zijn er meer gedaagden en is ten minste een van hen in het geding verschenen, dan wordt, indien ten aanzien van de overige gedaagden de voorgeschreven formaliteiten en termijnen in acht zijn genomen, tegen dezen verstek verleend en tussen de eiser en de verschenen gedaagden voortgeprocedeerd.
 
 **2.** Tussen alle partijen wordt één vonnis gewezen, dat als een vonnis op tegenspraak wordt beschouwd.
 

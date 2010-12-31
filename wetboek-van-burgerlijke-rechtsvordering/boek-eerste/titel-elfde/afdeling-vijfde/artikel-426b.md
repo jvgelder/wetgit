@@ -8,4 +8,4 @@
 
 **4.** De Hoge Raad kan in een bepaald geval een andere termijn vaststellen.
 
-**5.** De griffier vermeldt bij de toezending de termijn, binnen welke het verweerschrift moet worden ingediend.
+**5.** De griffier vermeldt bij de toezending de termijn, binnen welke het verweerschrift moet worden ingediend. Artikel 276, tweede lid, is van overeenkomstige toepassing.
