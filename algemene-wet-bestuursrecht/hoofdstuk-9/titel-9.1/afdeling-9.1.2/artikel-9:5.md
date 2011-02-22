@@ -1,3 +1,3 @@
 # Artikel 9:5
 
-Zodra het bestuursorgaan naar tevredenheid van de klager aan diens klacht tegemoet is gekomen, vervalt de verplichting tot het verder toepassen van dit hoofdstuk.
+Zodra het bestuursorgaan naar tevredenheid van de klager aan diens klacht tegemoet is gekomen, vervalt de verplichting tot het verder toepassen van deze titel.
