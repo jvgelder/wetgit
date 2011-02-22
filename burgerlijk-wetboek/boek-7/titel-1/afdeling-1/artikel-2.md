@@ -8,5 +8,4 @@
 
 **4.** Van het in de leden 1–3 bepaalde kan niet ten nadele van de koper worden afgeweken, behoudens bij een standaardregeling als bedoeld in artikel 214 van Boek 6.
 
-**5.** Zij zijn evenmin van toepassing, wanneer de overeenkomst tevens voldoet aan de omschrijving van een overeenkomst als bedoeld in artikel 50a, onderdelen c of f.
-
+**5.** De leden 1–4 zijn niet van toepassing op huurkoop en koop op een openbare veiling ten overstaan van een notaris. Zij zijn evenmin van toepassing, wanneer de overeenkomst tevens voldoet aan de omschrijving van een overeenkomst als bedoeld in artikel 50a, onderdelen c of f.
