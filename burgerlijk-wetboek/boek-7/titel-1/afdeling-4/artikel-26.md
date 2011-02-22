@@ -10,4 +10,4 @@
 
 **5.** Lid 4 is van overeenkomstige toepassing op de koop van deelnemings- of lidmaatschapsrechten die recht geven op het gebruik van een tot bewoning bestemde onroerende zaak of bestanddeel daarvan.
 
-**6.** De leden 4–5 zijn niet van toepassing op een koop als bedoeld in artikel 48a onder a.
+**6.** De tweede volzin van lid 2 en de leden 4–5 zijn niet van toepassing, wanneer de overeenkomst tevens voldoet aan de omschrijving van een overeenkomst als bedoeld in artikel 50a, onderdelen c, d of f.
