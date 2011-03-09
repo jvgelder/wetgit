@@ -1,0 +1,3 @@
+# Artikel 262a
+
+Geschillen die de uitvoering van de ondertoezichtstelling betreffen, die omtrent gedragingen als bedoeld in artikel 67, eerste lid, onder b, van de Wet op de jeugdzorg, uitgezonderd, kunnen aan de kinderrechter worden voorgelegd. De kinderrechter neemt op verzoek van een met het gezag belaste ouder, de minderjarige van twaalf jaar of ouder, de stichting, degene die de minderjarige als behorende tot zijn gezin verzorgt en opvoedt, of de zorgaanbieder of de aanbieder van de zorg, bedoeld in artikel 1 van de Wet op de jeugdzorg, waar de minderjarige is geplaatst, een zodanige beslissing als hem in het belang van de minderjarige wenselijk voorkomt. Hij beproeft alvorens te beslissen een vergelijk tussen de betrokkenen.
