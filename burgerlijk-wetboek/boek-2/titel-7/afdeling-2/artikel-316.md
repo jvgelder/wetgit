@@ -2,7 +2,7 @@
 
 **1.** Ten minste een van de te fuseren rechtspersonen moet, op straffe van gegrondverklaring van een verzet als bedoeld in het volgende lid, voor iedere schuldeiser van deze rechtspersonen die dit verlangt zekerheid stellen of hem een andere waarborg geven voor de voldoening van zijn vordering. Dit geldt niet, indien de schuldeiser voldoende waarborgen heeft of de vermogenstoestand van de verkrijgende rechtspersoon na de fusie niet minder waarborg zal bieden dat de vordering zal worden voldaan, dan er voordien is.
 
-**2.** Tot een maand nadat alle te fuseren rechtspersonen de nederlegging van het voorstel tot fusie hebben aangekondigd kan iedere schuldeiser door een verzoekschrift aan de rechtbank tegen het voorstel tot fusie in verzet komen met vermelding van de waarborg die wordt verlangd.
+**2.** Tot een maand nadat alle te fuseren rechtspersonen de nederlegging van het voorstel tot fusie hebben aangekondigd kan iedere schuldeiser door een verzoekschrift aan de rechtbank tegen het voorstel tot fusie in verzet komen met vermelding van de waarborg die wordt verlangd. De rechtbank wijst het verzoek af, indien de verzoeker niet aannemelijk heeft gemaakt dat de vermogenstoestand van de verkrijgende rechtspersoon na de fusie minder waarborg zal bieden dat de vordering zal worden voldaan, en dat van de rechtspersoon niet voldoende waarborgen zijn verkregen.
 
 **3.** Voordat de rechter beslist, kan hij de rechtspersonen in de gelegenheid stellen binnen een door hem gestelde termijn een door hem omschreven waarborg te geven.
 
