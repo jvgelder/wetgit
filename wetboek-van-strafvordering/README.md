@@ -154,6 +154,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
     - [§ 1a Overdracht van strafvervolging door de officier van justitie](boek-vierde/titel-x/afdeling-derde/paragraaf-1a/)
     - [§ 2 Overname van strafvervolging door Onze Minister van Justitie](boek-vierde/titel-x/afdeling-derde/paragraaf-2/)
     - [§ 2a Overname van strafvervolging door de officier van justitie](boek-vierde/titel-x/afdeling-derde/paragraaf-2a/)
+    - [§ 2b Overname van strafvervolging van een internationaal gerecht](boek-vierde/titel-x/afdeling-derde/paragraaf-2b/)
 - [Titel XI Wederzijdse erkenning en tenuitvoerlegging van strafvorderlijke bevelen](boek-vierde/titel-xi/)
   - [Eerste afdeling Erkenning en tenuitvoerlegging van buitenlandse strafvorderlijke bevelen](boek-vierde/titel-xi/afdeling-eerste/)
   - [Tweede afdeling Erkenning en tenuitvoerlegging van Nederlandse strafvorderlijke bevelen](boek-vierde/titel-xi/afdeling-tweede/)

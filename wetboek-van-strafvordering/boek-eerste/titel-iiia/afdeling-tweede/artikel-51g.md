@@ -1,6 +1,6 @@
 # Artikel 51g
 
-**1.** Bij de mededeling op grond van artikel 51a, derde lid, dat vervolging tegen een verdachte wordt ingesteld, zendt de officier van justitie een formulier voor voeging toe. Voor de aanvang van de terechtzitting geschiedt de voeging door een opgave van de inhoud van de vordering en van de gronden waarop deze berust, bij de officier van justitie die met de vervolging van het strafbare feit is belast. Deze opgave vindt plaats door middel van een door Onze Minister van Justitie vastgesteld formulier en bevat de naam, voornamen, geboortedatum en woon- en verblijfplaats van de benadeelde partij.
+**1.** Bij de mededeling op grond van artikel 51a, derde lid, dat vervolging tegen een verdachte wordt ingesteld, zendt de officier van justitie een formulier voor voeging toe. Voor de aanvang van de terechtzitting geschiedt de voeging door een opgave van de inhoud van de vordering en van de gronden waarop deze berust, bij de officier van justitie die met de vervolging van het strafbare feit is belast. Deze opgave vindt plaats door middel van een door Onze Minister van Veiligheid en Justitie vastgesteld formulier.
 
 **2.** De officier van justitie doet van de voeging zo spoedig mogelijk schriftelijk mededeling aan de verdachte en, in het in het vierde lid bedoelde geval, aan diens ouders of voogd.
 
