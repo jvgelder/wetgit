@@ -13,7 +13,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 1 De ambtenaar van de burgerlijke stand](titel-4/afdeling-1/)
   - [Afdeling 2 De registers van de burgerlijke stand en de bewaring daarvan](titel-4/afdeling-2/)
   - [Afdeling 3 Akten van de burgerlijke stand en partijen bij deze akten](titel-4/afdeling-3/)
-  - [Afdeling 4 De akten van geboorte en van overlijden](titel-4/afdeling-4/)
+  - [Afdeling 4 De akten van geboorte, van overlijden en de akten houdende attestaties de vita](titel-4/afdeling-4/)
   - [Afdeling 5 Latere vermeldingen](titel-4/afdeling-5/)
   - [Afdeling 6 Akten van inschrijving van bepaalde rechterlijke uitspraken](titel-4/afdeling-6/)
   - [Afdeling 7 De bewijskracht van akten van de burgerlijke stand alsmede van afschriften en uittreksels](titel-4/afdeling-7/)
