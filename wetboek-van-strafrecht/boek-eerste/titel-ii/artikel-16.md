@@ -1,3 +1,3 @@
 # Artikel 16
 
-Voorschriften tot nadere regeling van het verlenen van hulp en steun aan veroordeelden worden vastgesteld bij of krachtens algemene maatregel van bestuur.
+Voorschriften tot nadere regeling van de werkzaamheden van reclasseringsinstellingen met betrekking tot de naleving van bij of krachtens de wet aan verdachten of veroordeelden opgelegde voorwaarden worden vastgesteld bij of krachtens algemene maatregel van bestuur.

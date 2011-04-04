@@ -5,5 +5,3 @@
 **2.** Bij of krachtens algemene maatregel van bestuur kunnen regels worden gesteld omtrent de eisen waaraan een door de rechter aan te wijzen inrichting moet voldoen.
 
 **3.** Het openbaar ministerie houdt, volgens regels te stellen bij algemene maatregel van bestuur, toezicht op de naleving van de gestelde voorwaarden.
-
-**4.** De in artikel 38, eerste lid, bedoelde voorwaarden mogen de vrijheid de godsdienst of levensovertuiging te belijden en de staatkundige vrijheid niet beperken.

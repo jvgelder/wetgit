@@ -15,6 +15,4 @@
 
 **6.** Bij of krachtens algemene maatregel van bestuur kunnen regels worden gesteld omtrent de eisen waaraan een inrichting en een behandeling als bedoeld in het vijfde lid moeten voldoen.
 
-**7.** De in het vierde lid gestelde voorwaarden mogen de vrijheid van de veroordeelde zijn godsdienst of levensovertuiging te belijden en de staatkundige vrijheid niet beperken.
-
-**8.** Het openbaar ministerie houdt toezicht op de naleving van de gestelde voorwaarden.
+**7.** Het openbaar ministerie houdt toezicht op de naleving van de gestelde voorwaarden.

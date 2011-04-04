@@ -12,7 +12,7 @@
   - 2°. verbeurdverklaring;
   - 3°. openbaarmaking van de rechterlijke uitspraak.
 
-**2.** Ten aanzien van misdrijven die worden bedreigd met een vrijheidsstraf of een geldboete of ten aanzien van overtredingen die worden bedreigd met een vrijheidsstraf kan, behoudens in bij de wet bepaalde gevallen, in plaats daarvan een taakstraf worden opgelegd. Een taakstraf bestaat uit een werkstraf, zijnde het verrichten van onbetaalde arbeid, of een leerstraf, zijnde het volgen van een leerproject, of een combinatie van beide.
+**2.** Ten aanzien van misdrijven die worden bedreigd met een vrijheidsstraf of een geldboete of ten aanzien van overtredingen die worden bedreigd met een vrijheidsstraf kan, behoudens in bij de wet bepaalde gevallen, in plaats daarvan een taakstraf worden opgelegd.
 
 **3.** In het geval gevangenisstraf, hechtenis, vervangende hechtenis daaronder niet begrepen, of een taakstraf wordt opgelegd, kan tevens een geldboete worden opgelegd.
 
