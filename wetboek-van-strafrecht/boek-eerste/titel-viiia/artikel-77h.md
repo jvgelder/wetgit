@@ -22,4 +22,5 @@
 - b. maatregel betreffende het gedrag van de jeugdige;
 - c. onttrekking aan het verkeer;
 - d. ontneming van wederrechtelijk verkregen voordeel;
-- e. schadevergoeding.
+- e. schadevergoeding;
+- f. vrijheidsbeperkende maatregel.
