@@ -11,6 +11,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel 3 Coöperaties en onderlinge waarborgmaatschappijen](titel-3/)
   - [Afdeling 1 Algemene bepalingen](titel-3/afdeling-1/)
   - [Afdeling 2 De raad van commissarissen bij de grote coöperatie en bij de grote onderlinge waarborgmaatschappij](titel-3/afdeling-2/)
+  - [Afdeling 3 Het beroep](titel-3/afdeling-3/)
 - [Titel 4 Naamloze vennootschappen](titel-4/)
   - [Afdeling 1 Algemene bepalingen](titel-4/afdeling-1/)
   - [Afdeling 2 De aandelen](titel-4/afdeling-2/)
