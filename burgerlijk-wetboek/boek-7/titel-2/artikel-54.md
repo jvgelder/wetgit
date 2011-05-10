@@ -3,7 +3,8 @@
 **1.** Tenzij anders is bedongen in een financiëlezekerheidsovereenkomst tot de vestiging van een pandrecht, is de zekerheidsnemer, wanneer aan de voorwaarden van een executiegrond wordt voldaan, bevoegd:
 
 - a. effecten waarop het pandrecht rust te verkopen en het hem verschuldigde op de opbrengst te verhalen onderscheidenlijk deze effecten zich toe te eigenen en de waarde van de effecten te verrekenen met het hem verschuldigde;
-- b. geld waarop het pandrecht rust te verrekenen met het hem verschuldigde.
+- b. geld waarop het pandrecht rust te verrekenen met het hem verschuldigde;
+- c. de kredietvordering waarop het pandrecht rust over te dragen en de opbrengst te verrekenen met het hem verschuldigde.
 
 **2.** De verkoop van effecten geschiedt op een markt door tussenkomst van een tussenpersoon in het vak of ter beurze door die van een bevoegde tussenpersoon overeenkomstig de regels en gebruiken die aldaar voor een gewone verkoop gelden.
 
