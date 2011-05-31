@@ -1,0 +1,3 @@
+# Artikel 721
+
+Indien een proeftijd is overeengekomen, kan hierop geen beroep worden gedaan zolang de dienst aan boord niet is geëindigd.
