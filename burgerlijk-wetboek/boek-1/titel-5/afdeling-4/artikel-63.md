@@ -1,7 +1,5 @@
 # Artikel 63
 
-Een huwelijk wordt in tegenwoordigheid van ten minste twee en ten hoogste vier meerderjarige getuigen in het openbaar in het gemeentehuis voltrokken ten overstaan van de ambtenaar van de burgerlijke stand van:
+**1.** Een huwelijk wordt in het openbaar in het gemeentehuis voltrokken ten overstaan van de ambtenaar van de burgerlijke stand van de door de aanstaande echtgenoten aangewezen gemeente in tegenwoordigheid van ten minste twee en ten hoogste vier meerderjarige getuigen.
 
-- a. de woonplaats van één der partijen ten tijde van de datum van de akte van huwelijksaangifte, of
-- b. 's-Gravenhage, in het geval bedoeld in artikel 43, eerste lid, tweede zin, van dit boek, of
-- c. de bij de huwelijksaangifte aangewezen gemeente.
+**2.** In het geval dat de melding van een voornemen om in het huwelijk te treden op elektronische wijze heeft plaatsgevonden, dienen de aanstaande echtgenoten uiterlijk ter gelegenheid van de huwelijksvoltrekking hun identiteit aan te tonen door overlegging van een document als bedoeld in artikel 1 van de Wet op de identificatieplicht.
