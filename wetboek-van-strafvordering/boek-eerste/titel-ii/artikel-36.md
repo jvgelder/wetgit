@@ -1,6 +1,6 @@
 # Artikel 36
 
-**1.** Wordt eene vervolging niet voortgezet, dan kan het gerecht in feitelijken aanleg, voor hetwelk de zaak het laatst werd vervolgd, op het verzoek van den verdachte of op voordracht van de rechter-commissaris op de voet van artikel 180, verklaren dat de zaak geëindigd is.
+**1.** Wordt eene vervolging niet voortgezet, dan kan het gerecht in feitelijken aanleg, voor hetwelk de zaak het laatst werd vervolgd, op het verzoek van den verdachte of op voordracht van de rechter-commissaris op de voet van artikel 180 of op voordracht van de rechter-commissaris op de voet van artikel 180, verklaren dat de zaak geëindigd is.
 
 **2.** Het gerecht is bevoegd, de beslissing op het verzoek telkens gedurende een bepaalden tijd aan te houden, indien het openbaar ministerie aannemelijk maakt dat alsnog verdere vervolging zal plaats vinden.
 
