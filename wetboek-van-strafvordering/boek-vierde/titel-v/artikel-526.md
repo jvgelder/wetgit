@@ -6,6 +6,6 @@
 
 **3.** Door de bij het voorgaande lid bedoelde kennisgeving wordt de vervolging geschorst. Niettemin kunnen spoedeischende maatregelen bij of door de gerechten tusschen welke het geschil bestaat, worden genomen. Ieder der rechters tusschen wie het geschil bestaat, is bevoegd tot het nemen van alle maatregelen die met betrekking tot de voorloopige hechtenis kunnen worden genomen.
 
-**4.** De tot kennisneming van het geschil bevoegde rechter kan bevelen dat een aanhangig gerechtelijk vooronderzoek zal worden voortgezet.
+**4.** De tot kennisneming van het geschil bevoegde rechter kan bevelen dat het onderzoek dat de rechter-commissaris verricht uit hoofde van de artikelen 181 tot en met 183 zal worden voortgezet.
 
 **5.** De schorsing der vervolging eindigt, zoodra de beschikking over het geschil onherroepelijk is geworden.

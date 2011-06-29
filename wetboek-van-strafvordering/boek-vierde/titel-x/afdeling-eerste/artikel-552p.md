@@ -2,7 +2,7 @@
 
 **1.** De rechter-commissaris doet het verzoek, na bijvoeging van de processen-verbaal van de door hem afgenomen verhoren en van die van zijn verdere verrichtingen, zo spoedig mogelijk teruggaan naar de officier van justitie.
 
-**2.** De door de rechter-commissaris in beslag genomen stukken van overtuiging en onder hem berustende gegevensdragers waarop gegevens zijn opgenomen die zijn vergaard met gebruikmaking van enige strafvorderlijke bevoegdheid worden ter beschikking van de officier van justitie gesteld, voor zover de rechtbank, met inachtneming van het toepasselijke verdrag, daartoe verlof verleent.
+**2.** De officier van justitie kan inbeslaggenomen stukken van overtuiging en onder hem berustende gegevensdragers waarop gegevens zijn opgenomen die zijn vergaard met gebruikmaking van enige strafvorderlijke bevoegdheid, afgeven aan de buitenlandse autoriteiten voor zover de rechtbank, met inachtneming van het toepasselijke verdrag, daartoe verlof verleent.
 
 **3.** Tenzij aannemelijk is dat de rechthebbenden op de in beslag genomen stukken van overtuiging niet in Nederland verblijf houden, wordt het krachtens het vorige lid vereiste verlof slechts verleend onder het voorbehoud, dat bij de afgifte aan de buitenlandse autoriteiten wordt bedongen, dat de stukken zullen worden teruggezonden zodra daarvan het voor de strafvordering nodige gebruik is gemaakt.
 

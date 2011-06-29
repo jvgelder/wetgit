@@ -2,4 +2,4 @@
 
 **1.** De termijn van dagvaarding is ten minste drie dagen.
 
-**2.** Ingeval de termijn van dagvaarding korter is dan acht dagen moet het bezwaarschrift, bedoeld in artikel 250, eerste lid, of artikel 262, eerste lid, worden ingediend voor het tijdstip van de terechtzitting dat in de dagvaarding staat vermeld.
+**2.** Ingeval de termijn van dagvaarding korter is dan acht dagen moet het bezwaarschrift, bedoeld in artikel 262, eerste lid, worden ingediend voor het tijdstip van de terechtzitting dat in de dagvaarding staat vermeld.
