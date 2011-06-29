@@ -4,7 +4,7 @@
 
 **2.** Hangende de beslissing van de rechtbank wordt de veroordeelde niet voorwaardelijk in vrijheid gesteld.
 
-**3.** Indien niet blijkt dat de veroordeelde een raadsman heeft, geeft de voorzitter op verzoek van de veroordeelde aan het bestuur van de raad voor rechtsbijstand last tot toevoeging van een raadsman. De veroordeelde en zijn raadsman kunnen voor de aanvang van het onderzoek van de stukken kennis nemen. Artikel 34 van het Wetboek van Strafvordering is van overeenkomstige toepassing.
+**3.** Indien niet blijkt dat de veroordeelde een raadsman heeft, geeft de voorzitter op verzoek van de veroordeelde aan het bestuur van de raad voor rechtsbijstand last tot toevoeging van een raadsman. De veroordeelde en zijn raadsman kunnen voor de aanvang van het onderzoek van de stukken kennis nemen. Artikel 32 van het Wetboek van Strafvordering is van overeenkomstige toepassing.
 
 **4.** Zowel het openbaar ministerie als de veroordeelde is bevoegd getuigen en deskundigen te doen dagvaarden of schriftelijk te doen oproepen om bij het onderzoek tegenwoordig te zijn. De artikelen 260 en 263 van het Wetboek van Strafvordering zijn van overeenkomstige toepassing.
 

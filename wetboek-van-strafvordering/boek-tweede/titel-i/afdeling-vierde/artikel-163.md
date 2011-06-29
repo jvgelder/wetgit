@@ -12,4 +12,4 @@
 
 **6.** Tot het ontvangen van de aangiften bedoeld in de artikelen 160 en 161, zijn de opsporingsambtenaren, en tot het ontvangen van de aangiften bedoeld in artikel 162, de daarbij genoemde ambtenaren verplicht.
 
-**7.** Artikel 155 is van toepassing.
+**7.** Artikel 156 is van toepassing.
