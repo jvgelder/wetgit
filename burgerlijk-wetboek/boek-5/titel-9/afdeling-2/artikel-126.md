@@ -5,3 +5,5 @@
 **2.** De vereniging kan binnen de grenzen van haar bevoegdheid de gezamenlijke appartementseigenaars in en buiten rechte vertegenwoordigen.
 
 **3.** De vereniging ziet toe op de nakoming van de verplichtingen die voor de appartementseigenaars uit het bij of krachtens de wet en het reglement bepaalde jegens elkander voortvloeien en kan te dien einde in rechte tegen hen optreden. Onder appartementseigenaars wordt hier begrepen hij die een gebruiksrecht aan een appartementseigenaar ontleent.
+
+**4.** Zolang tweederde deel van de appartementsrechten niet is overgedragen onmiddellijk na oprichting van de vereniging van eigenaars, gaat de vereniging van eigenaars geen overeenkomsten voor onderhoud aan met een langere looptijd dan een jaar.
