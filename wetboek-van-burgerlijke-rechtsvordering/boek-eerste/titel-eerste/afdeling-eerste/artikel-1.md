@@ -1,3 +1,3 @@
 # Artikel 1
 
-Onverminderd het omtrent rechtsmacht in verdragen en EG-verordeningen bepaalde wordt de rechtsmacht van de Nederlandse rechter beheerst door de volgende bepalingen.
+Onverminderd het omtrent rechtsmacht in verdragen en EG-verordeningen bepaalde en onverminderd artikel 13a van de Wet algemene bepalingen wordt de rechtsmacht van de Nederlandse rechter beheerst door de volgende bepalingen.
