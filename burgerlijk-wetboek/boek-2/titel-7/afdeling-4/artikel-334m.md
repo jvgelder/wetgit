@@ -2,7 +2,7 @@
 
 **1.** Het besluit tot splitsing wordt genomen door de algemene vergadering; in een stichting wordt het besluit genomen door degene die de statuten mag wijzigen of, als geen ander dat mag, door het bestuur. Het besluit mag niet afwijken van het voorstel tot splitsing.
 
-**2.** Een besluit tot splitsing kan eerst worden genomen na verloop van een maand na de dag waarop alle partijen bij de splitsing de nederlegging van het voorstel tot splitsing hebben aangekondigd.
+**2.** Een besluit tot splitsing kan eerst worden genomen na verloop van een maand na de dag waarop alle partijen bij de splitsing de nederlegging of openbaarmaking van het voorstel tot splitsing hebben aangekondigd.
 
 **3.** Een besluit tot splitsing wordt genomen op dezelfde wijze als een besluit tot wijziging van de statuten. Vereisen de statuten hiervoor goedkeuring, dan geldt dit ook voor het besluit tot splitsing. Vereisen de statuten voor de wijziging van afzonderlijke bepalingen verschillende meerderheden, dan is voor een besluit tot splitsing de grootste daarvan vereist, en sluiten de statuten wijziging van bepalingen uit, dan zijn de stemmen van alle stemgerechtigde leden of aandeelhouders vereist; een en ander tenzij die bepalingen na de splitsing onverminderd zullen gelden.
 

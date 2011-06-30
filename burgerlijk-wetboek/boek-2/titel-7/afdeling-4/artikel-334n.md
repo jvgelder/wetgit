@@ -1,6 +1,6 @@
 # Artikel 334n
 
-**1.** De splitsing geschiedt bij notariële akte en wordt van kracht met ingang van de dag na die waarop de akte is verleden. De akte mag slechts worden verleden binnen zes maanden na de aankondiging van de nederlegging van het voorstel tot splitsing of, indien dit als gevolg van gedaan verzet niet mag, binnen een maand na intrekking of nadat de opheffing van het verzet uitvoerbaar is geworden.
+**1.** De splitsing geschiedt bij notariële akte en wordt van kracht met ingang van de dag na die waarop de akte is verleden. De akte mag slechts worden verleden binnen zes maanden na de aankondiging van de nederlegging of openbaarmaking van het voorstel tot splitsing of, indien dit als gevolg van gedaan verzet niet mag, binnen een maand na intrekking of nadat de opheffing van het verzet uitvoerbaar is geworden.
 
 **2.** Aan de voet van de akte verklaart de notaris dat hem is gebleken dat de vormvoorschriften in acht zijn genomen voor alle besluiten die deze en de volgende afdeling en de statuten voor het tot stand komen van de splitsing vereisen en dat voor het overige de daarvoor in deze en de volgende afdeling en in de statuten gegeven voorschriften zijn nageleefd. Aan de akte wordt de in artikel 334f lid 2 onder d bedoelde beschrijving gehecht.
 
