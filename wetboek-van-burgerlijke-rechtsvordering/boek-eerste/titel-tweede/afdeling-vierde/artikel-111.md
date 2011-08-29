@@ -2,7 +2,7 @@
 
 **1.** Dagvaarding geschiedt bij exploot.
 
-**2.** Naast de gegevens bedoeld in artikel 45, tweede lid, vermeldt het exploot van dagvaarding:
+**2.** Naast de gegevens bedoeld in artikel 45, derde lid, vermeldt het exploot van dagvaarding:
 
 - a. de door eiser gekozen woonplaats in Nederland;
 - b. in zaken waarin partijen in persoon kunnen procederen, indien de eiser bij gemachtigde procedeert, de naam en het adres van de gemachtigde;
