@@ -6,4 +6,4 @@
 
 **3.** De officier van justitie bij het functioneel parket is belast met de vervolging van strafbare feiten waarvan de opsporing ingevolge artikel 3 van de Wet op de bijzondere opsporingsdiensten tot de taken van een bijzondere opsporingsdienst behoort.
 
-**4.** De advocaat-generaal bij het ressortsparket is belast met de vervolging van de strafbare feiten waarvan het gerechtshof in het ressort kennis neemt.
+**4.** De advocaat-generaal bij het ressortsparket is belast met de vervolging van de strafbare feiten waarvan het gerechtshof kennis neemt.

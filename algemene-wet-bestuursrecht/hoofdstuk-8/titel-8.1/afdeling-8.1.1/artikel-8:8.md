@@ -1,6 +1,6 @@
 # Artikel 8:8
 
-**1.** Indien tegen hetzelfde besluit bij meer dan één bevoegde rechtbank beroep is ingesteld, worden de zaken verder behandeld door de bevoegde rechtbank waarbij als eerste beroep is ingesteld. Indien gelijktijdig bij meer dan één bevoegde rechtbank als eerste beroep is ingesteld, worden de zaken verder behandeld door de bevoegde rechtbank die als eerste wordt genoemd in de Wet op de rechterlijke indeling.
+**1.** Indien tegen hetzelfde besluit bij meer dan één bevoegde rechtbank beroep is ingesteld, worden de zaken verder behandeld door de bevoegde rechtbank waarbij als eerste beroep is ingesteld. Indien gelijktijdig bij meer dan één bevoegde rechtbank als eerste beroep is ingesteld, worden de zaken verder behandeld door de bevoegde rechtbank die als eerste wordt genoemd in artikel 1 van de Wet op de rechterlijke indeling.
 
 **2.** De andere rechtbank verwijst onderscheidenlijk de andere rechtbanken verwijzen de daar aanhangig gemaakte zaak of zaken naar de rechtbank die de zaken verder behandelt. De op de zaak of zaken betrekking hebbende stukken worden toegezonden aan de rechtbank die de zaken verder behandelt.
 

@@ -1,6 +1,6 @@
 # Artikel 1046
 
-**1.** Indien voor een scheidsgerecht in Nederland een arbitraal geding aanhangig is, waarvan het onderwerp samenhangt met dat van een bij een ander scheidsgerecht in Nederland aanhangig geding, kan de meest gerede partij de voorzieningenrechter van de rechtbank te Amsterdam verzoeken, de samenvoeging van de gedingen te gelasten, tenzij de partijen anders zijn overeengekomen.
+**1.** Indien voor een scheidsgerecht in Nederland een arbitraal geding aanhangig is, waarvan het onderwerp samenhangt met dat van een bij een ander scheidsgerecht in Nederland aanhangig geding, kan de meest gerede partij de voorzieningenrechter van de rechtbank Amsterdam verzoeken, de samenvoeging van de gedingen te gelasten, tenzij de partijen anders zijn overeengekomen.
 
 **2.** De voorzieningenrechter kan, nadat hij alle partijen en de arbiters in de gelegenheid heeft gesteld, hun mening kenbaar te maken, het verzoek geheel of gedeeltelijk toewijzen dan wel afwijzen. Zijn beslissing wordt aan alle partijen en de betrokken scheidsgerechten schriftelijk medegedeeld.
 
