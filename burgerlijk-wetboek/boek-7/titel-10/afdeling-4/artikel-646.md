@@ -8,7 +8,11 @@
 
 **4.** Van lid 1 mag worden afgeweken indien het bedingen betreft die vrouwelijke werknemers in een bevoorrechte positie beogen te plaatsen ten einde nadelen op te heffen of te verminderen en het onderscheid in een redelijke verhouding staat tot het beoogde doel.
 
-**5.** In dit artikel wordt onder onderscheid verstaan direct en indirect onderscheid alsmede de opdracht tot het maken van onderscheid. Onder direct onderscheid wordt verstaan onderscheid tussen mannen en vrouwen. Onder direct onderscheid wordt mede verstaan onderscheid op grond van zwangerschap, bevalling en moederschap. Onder indirect onderscheid wordt verstaan onderscheid op grond van andere hoedanigheden dan het geslacht, bijvoorbeeld echtelijke staat of gezinsomstandigheden, dat onderscheid op grond van geslacht tot gevolg heeft.
+**5.** In dit artikel wordt verstaan onder:
+
+- a. onderscheid: direct en indirect onderscheid, alsmede de opdracht daartoe;
+- b. direct onderscheid: indien een persoon op grond van geslacht op een andere wijze wordt behandeld dan een ander in een vergelijkbare situatie wordt, is of zou worden behandeld, met dien verstande dat onder direct onderscheid mede wordt verstaan onderscheid op grond van zwangerschap, bevalling en moederschap;
+- c. indirect onderscheid: indien een ogenschijnlijk neutrale bepaling, maatstaf of handelwijze personen van een bepaald geslacht in vergelijking met andere personen bijzonder treft.
 
 **6.** Het in dit artikel neergelegde verbod van direct onderscheid houdt mede in een verbod op intimidatie en een verbod op seksuele intimidatie.
 
