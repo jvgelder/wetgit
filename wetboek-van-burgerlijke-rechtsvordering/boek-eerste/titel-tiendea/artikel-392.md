@@ -5,7 +5,7 @@
 - a. voor een veelheid aan vorderingsrechten die gegrond zijn op dezelfde of soortgelijke feiten en uit dezelfde of soortgelijke samenhangende oorzaken voortkomen, of
 - b. voor de beslechting of beëindiging van talrijke andere uit soortgelijke feiten voortvloeiende geschillen, waarin dezelfde vraag zich voordoet.
 
-De bevoegdheid, bedoeld in de vorige volzin, komt niet toe aan een enkelvoudige kamer en aan de rechter bij wie een verzoek, bedoeld in artikel 907, eerste lid, van Boek 7 van het Burgerlijk Wetboek, in behandeling is.
+De bevoegdheid, bedoeld in de vorige volzin, komt niet toe aan de rechter bij wie een verzoek, bedoeld in artikel 907, eerste lid, van Boek 7 van het Burgerlijk Wetboek, in behandeling is.
 
 **2.** Alvorens de vraag te stellen, stelt de rechter partijen in de gelegenheid zich uit te laten over het voornemen om een vraag te stellen, alsmede over de inhoud van de te stellen vraag.
 
