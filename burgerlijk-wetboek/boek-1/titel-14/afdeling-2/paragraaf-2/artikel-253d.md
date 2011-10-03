@@ -1,6 +1,6 @@
 # Artikel 253d
 
-**1.** Indien de voorziening in het gezag over een kind als bedoeld in artikel 253b, eerste lid, van dit boek komt te ontbreken, kunnen zowel zijn moeder als zijn vader dan wel beiden voor zover zij tot het gezag bevoegd zijn - de rechtbank verzoeken met het gezag onderscheidenlijk gezamenlijk gezag te worden belast.
+**1.** Indien de voorziening in het gezag over een kind, bedoeld in artikel 253b, eerste lid, komt te ontbreken, kunnen beide ouders voor zover zij tot het gezag bevoegd zijn – de rechtbank verzoeken met het gezag onderscheidenlijk gezamenlijk gezag te worden belast.
 
 **2.** Het in het eerste lid bedoelde verzoek wordt slechts afgewezen, indien gegronde vrees bestaat dat bij inwilliging de belangen van het kind zouden worden verwaarloosd.
 
