@@ -69,6 +69,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Tiende titel Herroeping](boek-eerste/titel-tiende/)
   - [Eerste afdeling Herroeping van vonnissen](boek-eerste/titel-tiende/afdeling-eerste/)
   - [Tweede afdeling Herroeping van beschikkingen](boek-eerste/titel-tiende/afdeling-tweede/)
+- [Tiende A titel Prejudiciële vragen aan de Hoge Raad](boek-eerste/titel-tiendea/)
 - [Elfde titel Cassatie](boek-eerste/titel-elfde/)
   - [Eerste afdeling Van de zaken aan cassatie onderworpen](boek-eerste/titel-elfde/afdeling-eerste/)
   - [Tweede afdeling Van de termijn van beroep en van deszelfs schorsende kracht](boek-eerste/titel-elfde/afdeling-tweede/)

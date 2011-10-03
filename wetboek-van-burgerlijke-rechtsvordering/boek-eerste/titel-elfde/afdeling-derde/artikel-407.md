@@ -6,4 +6,4 @@
 
 **3.** De eiser is gehouden in het exploit van dagvaarding een advocaat bij de Hoge Raad aan te wijzen, die hem in het geding zal vertegenwoordigen, op straffe van nietigheid.
 
-**4.** Hij wordt geacht woonplaats te hebben gekozen bij die advocaat, tenzij het exploit een andere binnen de gemeente 's-Gravenhage gekozen woonplaats uitdrukt.
+**4.** Hij wordt geacht woonplaats te hebben gekozen bij die advocaat, tenzij het exploit een andere gekozen woonplaats in Nederland uitdrukt.
