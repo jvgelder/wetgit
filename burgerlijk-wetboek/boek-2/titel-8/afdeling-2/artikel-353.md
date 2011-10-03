@@ -6,4 +6,4 @@
 
 **3.** Het is aan anderen dan de rechtspersoon verboden mededelingen aan derden te doen uit het verslag, voor zover dat niet voor een ieder ter inzage ligt, tenzij zij daartoe op hun verzoek door de voorzitter van de ondernemingskamer zijn gemachtigd. Een vereniging van werknemers is echter zonder een zodanige machtiging bevoegd tot het verstrekken van mededelingen uit het verslag aan de ondernemingsraad, die aan een door de rechtspersoon gedreven onderneming is verbonden.
 
-**4.** Ten spoedigste na de nederlegging geeft de griffier daarvan kennis aan de verzoeker of verzoekers en aan de rechtspersoon; indien de ondernemingskamer dit beveelt, draagt hij voorts zorg voor de bekendmaking van de nederlegging en van de in het tweede lid bedoelde beschikking in de *Nederlandse Staatscourant*.
+**4.** Ten spoedigste na de nederlegging geeft de griffier daarvan kennis aan de verzoeker of verzoekers en aan de rechtspersoon; indien de ondernemingskamer dit beveelt, draagt hij voorts zorg voor de bekendmaking van de nederlegging en van de in het tweede lid bedoelde beschikking in de *Staatscourant*.

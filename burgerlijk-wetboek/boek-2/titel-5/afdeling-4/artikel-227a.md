@@ -6,6 +6,6 @@
 
 **3.** Bij of krachtens de statuten kunnen voorwaarden worden gesteld aan het gebruik van het elektronisch communicatiemiddel. Indien deze voorwaarden krachtens de statuten worden gesteld, worden deze bij de oproeping bekend gemaakt.
 
-**4.** Lid 1 tot en met 3 zijn van overeenkomstige toepassing op de rechten van een met medewerking van de vennootschap uitgegeven certificaat van een aandeel.
+**4.** De leden 1 tot en met 3 zijn van overeenkomstige toepassing op de rechten van anderen aan wie het vergaderrecht toekomt.
 
 **5.** Aan de eis van schriftelijkheid van de volmacht wordt voldaan indien de volmacht elektronisch is vastgelegd.

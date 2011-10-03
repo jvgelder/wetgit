@@ -8,8 +8,10 @@
 
 **4.** Besluiten waarbij de jaarrekening wordt vastgesteld, worden in de statuten niet onderworpen aan de goedkeuring van een orgaan van de vennootschap of van derden.
 
-**5.** De statuten bevatten geen bepalingen die toelaten dat voorschriften of bindende voorstellen voor de jaarrekening of enige post daarvan worden gegeven.
+**5.** Indien alle aandeelhouders tevens bestuurder van de vennootschap zijn, geldt ondertekening van de jaarrekening door alle bestuurders en commissarissen tevens als vaststelling in de zin van lid 3, mits alle overige vergadergerechtigden in de gelegenheid zijn gesteld om kennis te nemen van de opgemaakte jaarrekening en met deze wijze van vaststelling hebben ingestemd zoals bedoeld in artikel 238 lid 1. In afwijking van lid 3 strekt deze vaststelling tevens tot kwijting aan de bestuurders en commissarissen. De statuten kunnen de in de eerste zin bedoelde wijze van vaststelling van de jaarrekening uitsluiten.
 
-**6.** De statuten kunnen bepalen dat een ander orgaan van de vennootschap dan de algemene vergadering de bevoegdheid heeft te bepalen welk deel van het resultaat van het boekjaar wordt gereserveerd of hoe het verlies wordt verwerkt.
+**6.** De statuten bevatten geen bepalingen die toelaten dat voorschriften of bindende voorstellen voor de jaarrekening of enige post daarvan worden gegeven.
 
-**7.** Onze Minister van Economische Zaken kan desverzocht om gewichtige redenen ontheffing verlenen van de verplichting tot het opmaken, het overleggen en het vaststellen van de jaarrekening.
+**7.** De statuten kunnen bepalen dat een ander orgaan van de vennootschap dan de algemene vergadering de bevoegdheid heeft te bepalen welk deel van het resultaat van het boekjaar wordt gereserveerd of hoe het verlies wordt verwerkt.
+
+**8.** Onze Minister van Economische Zaken kan desverzocht om gewichtige redenen ontheffing verlenen van de verplichting tot het opmaken, het overleggen en het vaststellen van de jaarrekening.

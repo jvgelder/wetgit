@@ -1,6 +1,6 @@
 # Artikel 404
 
-**1.** Behoudens de artikelen 204*a* lid 4 en 204*c* lid 7 kan een in artikel 403 bedoelde aansprakelijkstelling worden ingetrokken door nederlegging van een daartoe strekkende verklaring ten kantore van het handelsregister.
+**1.** Een in artikel 403 bedoelde aansprakelijkstelling kan worden ingetrokken door nederlegging van een daartoe strekkende verklaring ten kantore van het handelsregister.
 
 **2.** Niettemin blijft de aansprakelijkheid bestaan voor schulden die voortvloeien uit rechtshandelingen welke zijn verricht voordat jegens de schuldeiser een beroep op de intrekking kan worden gedaan.
 
