@@ -6,6 +6,6 @@
 
 **3.** De opzegging, bedoeld in de eerste zin van lid 1, maakt de werkgever niet schadeplichtig.
 
-**4.** De Commissie gelijke behandeling, genoemd in artikel 11 van de Algemene wet gelijke behandeling, kan onderzoeken of een onderscheid is of wordt gemaakt als bedoeld in het eerste lid. De artikelen 12, 13, 14, 15, 20, tweede lid, en 33 van de Algemene wet gelijke behandeling zijn van overeenkomstige toepassing.
+**4.** De Commissie gelijke behandeling, genoemd in artikel 11 van de Algemene wet gelijke behandeling, kan onderzoeken of een onderscheid is of wordt gemaakt als bedoeld in het eerste lid. De artikelen 12, 13, 14, en 15 van de Algemene wet gelijke behandeling zijn van overeenkomstige toepassing.
 
 **5.** De werkgever mag de werknemer niet benadelen wegens de omstandigheid dat de werknemer in of buiten rechte een beroep heeft gedaan op het bepaalde in lid 1 of terzake bijstand heeft verleend.
