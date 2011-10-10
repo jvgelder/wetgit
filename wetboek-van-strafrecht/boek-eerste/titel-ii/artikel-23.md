@@ -8,17 +8,17 @@
 
 **4.** Er zijn zes categorieën:
 
-de eerste categorie, € 335 Per 1 januari 2010: € 380.;
+de eerste categorie, € 335 Per 1 januari 2012: € 390.;
 
-de tweede categorie, € 3 350 Per 1 januari 2010: € 3 800.;
+de tweede categorie, € 3 350 Per 1 januari 2012: € 3 900.;
 
-de derde categorie, € 6 700 Per 1 januari 2010: € 7 600.;
+de derde categorie, € 6 700 Per 1 januari 2012: € 7 800.;
 
-de vierde categorie, € 16 750 Per 1 januari 2010: € 19 000.;
+de vierde categorie, € 16 750 Per 1 januari 2012: € 19 500.;
 
-de vijfde categorie, € 67 000 Per 1 januari 2010: € 76 000.;
+de vijfde categorie, € 67 000 Per 1 januari 2012: € 78 000.;
 
-de zesde categorie, € 670 000 Per 1 januari 2010: € 760 000..
+de zesde categorie, € 670 000 Per 1 januari 2012: € 780 000..
 
 **5.** Voor een overtreding, onderscheidenlijk een misdrijf, waarop geen geldboete is gesteld, kan een geldboete worden opgelegd tot ten hoogste het bedrag van de eerste, onderscheidenlijk de derde categorie.
 
