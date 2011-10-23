@@ -8,4 +8,4 @@
 
 **4.** De beschikking kan te allen tijde worden gewijzigd of ingetrokken door de rechter voor wie het verzoek tot ondercuratelestelling aanhangig is of laatstelijk aanhangig was.
 
-**5.** De bewindvoerder komt als beloning toe vijf ten honderd van de netto-opbrengst der door hem beheerde goederen, tenzij de kantonrechter daarvoor om bijzondere redenen een ander bedrag vaststelt.
+**5.** De bewindvoerder heeft aanspraak op beloning overeenkomstig de regels die daaromtrent bij regeling van Onze Minister van Veiligheid en Justitie zijn vastgesteld.
