@@ -1,13 +1,11 @@
 # Artikel 378
 
-**1.** Een meerderjarige kan door de kantonrechter onder curatele worden gesteld:
+**1.** Een meerderjarige kan door de kantonrechter onder curatele worden gesteld, wanneer hij tijdelijk of duurzaam zijn belangen niet behoorlijk waarneemt of zijn veiligheid of die van anderen in gevaar brengt, als gevolg van
 
-- a. wegens een geestelijke stoornis, waardoor de gestoorde, al dan niet met tussenpozen, niet in staat is of bemoeilijkt wordt zijn belangen behoorlijk waar te nemen;
-- b. wegens verkwisting;
-- c. wegens gewoonte van drankmisbruik, waardoor hij:
-  - 1°. zijn belangen niet behoorlijk waarneemt;
-  - 2°. in het openbaar herhaaldelijk aanstoot geeft; of
-  - 3°. eigen veiligheid of die van anderen in gevaar brengt.
+- a. zijn lichamelijke of geestelijke toestand, dan wel
+- b. gewoonte van drank- of drugsmisbruik,
+
+en een voldoende behartiging van die belangen niet met een meer passende en minder verstrekkende voorziening kan worden bewerkstelligd.
 
 **2.** Indien te verwachten is dat ten aanzien van een minderjarige op het tijdstip waarop hij meerderjarig zal worden, van een der in het vorige lid genoemde gronden voor curatele sprake zal zijn, kan de curatele reeds voor de meerderjarigheid worden uitgesproken.
 
