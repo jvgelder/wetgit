@@ -9,7 +9,7 @@
 **4.** Van het bepaalde in het eerste en derde lid kan worden afgeweken:
 
 - a. indien de rechter bij de beschikking waarbij de uitoefening van het gezag over het kind aan een van de ouders wordt opgedragen op eensluidend verzoek van de ouders of op verzoek van één van hen, mits de ander zich daartegen niet verzet, heeft bepaald dat de ouder die niet het gezag over het kind zal uitoefenen, het bewind over het vermogen van het kind zal voeren;
-- b. ingevolge artikel 276, tweede lid, van dit boek, bij ontheffing of ontzetting van het gezag;
+- b. ingevolge artikel 276, tweede lid, van dit boek, bij beëindiging van het gezag;
 - c. indien hij die een minderjarige goederen schenkt of vermaakt, bij de gift, onderscheidenlijk bij de uiterste wilsbeschikking, heeft bepaald dat een ander het bewind over die goederen zal voeren.
 
 **5.** In het laatstbedoelde geval zijn de ouders, of - indien een ouder het gezag alleen uitoefent - die ouder, bevoegd van de bewindvoerder rekening en verantwoording te vragen.
