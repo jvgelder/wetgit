@@ -87,6 +87,8 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 9 Einde van de arbeidsovereenkomst](titel-10/afdeling-9/)
   - [Afdeling 10 Bijzondere bepalingen voor handelsvertegenwoordigers](titel-10/afdeling-10/)
   - [Afdeling 11 Bijzondere bepalingen ter zake van de uitzendovereenkomst](titel-10/afdeling-11/)
+  - [Afdeling 12 Bijzondere bepalingen terzake van de zee-arbeidsovereenkomst](titel-10/afdeling-12/)
+  - [Afdeling 12A De zeevarende in de visserij](titel-10/afdeling-12a/)
 - [Titel 12 Aanneming van werk](titel-12/)
   - [Afdeling 1 Aanneming van werk in het algemeen](titel-12/afdeling-1/)
   - [Afdeling 2 Bijzondere bepalingen voor de bouw van een woning in opdracht van een natuurlijk persoon die niet handelt in de uitoefening van een beroep of bedrijf](titel-12/afdeling-2/)
