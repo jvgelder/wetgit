@@ -1,5 +1,5 @@
 # Artikel 388
 
-**1.** De vereisten, waaraan het formulier van de oproeping van de verdachte om ter terechtzitting te verschijnen moet voldoen, worden vastgesteld door Onze Minister van Justitie.
+**1.** De vereisten, waaraan het formulier van de oproeping van de verdachte om ter terechtzitting te verschijnen moet voldoen, worden vastgesteld door Onze Minister van Veiligheid en Justitie.
 
-**2.** De Minister van Justitie is bevoegd nadere voorschriften te geven ter uitvoering van de artikelen 384–387.
+**2.** Onze Minister van Veiligheid en Justitie is bevoegd nadere voorschriften te geven ter uitvoering van de artikelen 384–387.

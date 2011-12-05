@@ -1,6 +1,6 @@
 # Artikel 552bb
 
-**1.** Zo spoedig mogelijk na de ontvangst van het advies van de officier van justitie neemt de Minister van Justitie een beslissing, waarbij het verzoek tot strafvervolging wordt ingewilligd dan wel afgewezen.
+**1.** Zo spoedig mogelijk na de ontvangst van het advies van de officier van justitie neemt Onze Minister van Veiligheid en Justitie een beslissing, waarbij het verzoek tot strafvervolging wordt ingewilligd dan wel afgewezen.
 
 **2.** De Minister wijst een verzoek in elk geval af, indien een van de in artikel 552y genoemde gronden blijkt te bestaan.
 

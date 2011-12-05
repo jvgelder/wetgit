@@ -8,4 +8,4 @@
 
 **4.** Van een en ander wordt een proces-verbaal opgemaakt, dat bij de processtukken wordt gevoegd.
 
-**5.** Met de dienst der gerechten zijn belast ambtenaren, aangesteld voor de uitvoering van de politietaak, dan wel andere ambtenaren of functionarissen, voor zover die ambtenaren of functionarissen door Onze Minister van Justitie zijn aangewezen. Deze ambtenaren of functionarissen nemen de aanwijzingen in acht van de voorzitter van het college, de rechter of de ambtenaar, bedoeld in het eerste lid.
+**5.** Met de dienst der gerechten zijn belast ambtenaren van politie, aangesteld voor de uitvoering van de politietaak, dan wel andere ambtenaren of functionarissen, voor zover die ambtenaren of functionarissen door Onze Minister van Veiligheid en Justitie zijn aangewezen. Deze ambtenaren of functionarissen nemen de aanwijzingen in acht van de voorzitter van het college, de rechter of de ambtenaar, bedoeld in het eerste lid.

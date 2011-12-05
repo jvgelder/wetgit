@@ -2,4 +2,4 @@
 
 **1.** De uitreiking van het gerechtelijk schrijven als bedoeld in artikel 585, tweede lid, geschiedt door de post.
 
-**2.** De uitreiking kan in spoedeisende gevallen of, indien dit om enige andere reden wenselijk is, door het openbaar ministerie worden opgedragen aan een ambtenaar, aangesteld voor de uitvoering van de politietaak, dan wel een andere ambtenaar of functionaris, voor zover die ambtenaar of functionaris door Onze Minister van Justitie daartoe is aangewezen.
+**2.** De uitreiking kan in spoedeisende gevallen of, indien dit om enige andere reden wenselijk is, door het openbaar ministerie worden opgedragen aan een ambtenaar van politie, aangesteld voor de uitvoering van de politietaak, dan wel een andere ambtenaar of functionaris, voor zover die ambtenaar of functionaris door Onze Minister van Veiligheid en Justitie daartoe is aangewezen.
