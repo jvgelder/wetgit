@@ -16,4 +16,4 @@
 
 **5.** De toepassing van lid 1 onderscheidenlijk lid 2 wordt gemeld aan de Stichting Autoriteit Financiële Markten. Melding vindt ook plaats aan de toezichthoudende instantie van andere lidstaten van de Europese Unie waar de aandelen zijn toegelaten tot de handel op een gereglementeerde markt of waar de toelating is aangevraagd.
 
-**6.** De ondernemingskamer van het gerechtshof te Amsterdam neemt kennis van alle rechtsvorderingen betreffende de toepassing van de leden 1 tot en met 4, ingediend door een aandeelhouder, een houder van certificaten van aandelen die met medewerking van de vennootschap zijn uitgegeven, een bestuurder of een commissaris.
+**6.** De ondernemingskamer van het gerechtshof Amsterdam neemt kennis van alle rechtsvorderingen betreffende de toepassing van de leden 1 tot en met 4, ingediend door een aandeelhouder, een houder van certificaten van aandelen die met medewerking van de vennootschap zijn uitgegeven, een bestuurder of een commissaris.

@@ -18,7 +18,7 @@
 
 **7.** Het bezwaar wordt aan de raad van commissarissen onder opgave van redenen medegedeeld.
 
-**8.** Niettegenstaande het bezwaar van de ondernemingsraad kan de voorgedragen candidaat worden benoemd, indien de ondernemingskamer van het gerechtshof te Amsterdam het bezwaar ongegrond verklaart op verzoek van een daartoe door de raad van commissarissen aangewezen vertegenwoordiger. Op diens verzoek benoemt de ondernemingskamer de voorgedragen candidaat, indien de algemene vergadering bezwaar heeft gemaakt of hem niet in haar daartoe bijeengeroepen vergadering heeft benoemd, tenzij de ondernemingskamer een bezwaar van de algemene vergadering gegrond acht.
+**8.** Niettegenstaande het bezwaar van de ondernemingsraad kan de voorgedragen candidaat worden benoemd, indien de ondernemingskamer van het gerechtshof Amsterdam het bezwaar ongegrond verklaart op verzoek van een daartoe door de raad van commissarissen aangewezen vertegenwoordiger. Op diens verzoek benoemt de ondernemingskamer de voorgedragen candidaat, indien de algemene vergadering bezwaar heeft gemaakt of hem niet in haar daartoe bijeengeroepen vergadering heeft benoemd, tenzij de ondernemingskamer een bezwaar van de algemene vergadering gegrond acht.
 
 **9.** Verweer kan worden gevoerd door een vertegenwoordiger, daartoe aangewezen door de ledenvergadering of door de ondernemingsraad die het in lid 6 bedoelde bezwaar heeft gemaakt.
 

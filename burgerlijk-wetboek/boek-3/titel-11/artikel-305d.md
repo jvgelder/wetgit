@@ -1,6 +1,6 @@
 # Artikel 305d
 
-**1.** Het gerechtshof te ’s-Gravenhage kan op verzoek van:
+**1.** Het gerechtshof Den Haag kan op verzoek van:
 
 - a. de Consumentenautoriteit;
 - b. de Stichting Autoriteit Financiële Markten, of
@@ -16,4 +16,4 @@ bevelen dat degene die een overtreding als bedoeld in artikel 1.1 onder k van de
 
 **5.** Het gerechtshof behandelt het verzoek onverwijld.
 
-**6.** Geschillen ter zake van de tenuitvoerlegging van de in de leden 1, 2 en 3 bedoelde veroordelingen, alsmede van de veroordeling tot betaling van een dwangsom, zo deze is opgelegd, worden bij uitsluiting door het gerechtshof te ’s-Gravenhage beslist.
+**6.** Geschillen ter zake van de tenuitvoerlegging van de in de leden 1, 2 en 3 bedoelde veroordelingen, alsmede van de veroordeling tot betaling van een dwangsom, zo deze is opgelegd, worden bij uitsluiting door het gerechtshof Den Haag beslist.

@@ -8,4 +8,4 @@
 
 **4.** De rechtbank hoort de schuldeisers onderscheidenlijk de wederpartijen die zijn verschenen.
 
-**5.** Hoger beroep moet binnen drie weken na de dagtekening van de eindbeschikking worden ingesteld bij de ondernemingskamer van het gerechtshof te Amsterdam. De voorgaande leden vinden in hoger beroep overeenkomstige toepassing.
+**5.** Hoger beroep moet binnen drie weken na de dagtekening van de eindbeschikking worden ingesteld bij de ondernemingskamer van het gerechtshof Amsterdam. De voorgaande leden vinden in hoger beroep overeenkomstige toepassing.

@@ -4,7 +4,7 @@
 
 **2.** De accountant moet tevens een verslag opstellen, waarin hij zijn oordeel geeft over de mededelingen, bedoeld in artikel 327.
 
-**3.** Indien twee of meer van de fuserende vennootschappen naamloze vennootschappen zijn, wordt slechts de zelfde persoon als accountant aangewezen, indien de voorzitter van de ondernemingskamer van het gerechtshof te Amsterdam de aanwijzing op hun eenparige verzoek heeft goedgekeurd.
+**3.** Indien twee of meer van de fuserende vennootschappen naamloze vennootschappen zijn, wordt slechts de zelfde persoon als accountant aangewezen, indien de voorzitter van de ondernemingskamer van het gerechtshof Amsterdam de aanwijzing op hun eenparige verzoek heeft goedgekeurd.
 
 **4.** De accountants zijn bij alle fuserende vennootschappen gelijkelijk tot onderzoek bevoegd.
 

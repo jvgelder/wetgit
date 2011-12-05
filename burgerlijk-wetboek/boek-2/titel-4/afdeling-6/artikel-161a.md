@@ -4,6 +4,6 @@
 
 **2.** Een besluit als bedoeld in lid 1 wordt niet genomen dan nadat het bestuur de ondernemingsraad van het voorstel voor het besluit en de gronden daartoe in kennis heeft gesteld. De kennisgeving geschiedt ten minste 30 dagen voor de algemene vergadering waarin het voorstel wordt behandeld. Indien de ondernemingsraad een standpunt over het voorstel bepaalt, stelt het bestuur de raad van commissarissen en de algemene vergadering van dit standpunt op de hoogte. De ondernemingsraad kan zijn standpunt in de algemene vergadering doen toelichten.
 
-**3.** Het besluit bedoeld in lid 1 heeft het onmiddellijk ontslag van de leden van de raad van commissarissen tot gevolg. Alsdan verzoekt het bestuur onverwijld aan de ondernemingskamer van het gerechtshof te Amsterdam tijdelijk een of meer commissarissen aan te stellen. De ondernemingskamer regelt de gevolgen van de aanstelling.
+**3.** Het besluit bedoeld in lid 1 heeft het onmiddellijk ontslag van de leden van de raad van commissarissen tot gevolg. Alsdan verzoekt het bestuur onverwijld aan de ondernemingskamer van het gerechtshof Amsterdam tijdelijk een of meer commissarissen aan te stellen. De ondernemingskamer regelt de gevolgen van de aanstelling.
 
 **4.** De raad van commissarissen bevordert dat binnen een door de ondernemingskamer vastgestelde termijn een nieuwe raad wordt samengesteld met inachtneming van artikel 158.
