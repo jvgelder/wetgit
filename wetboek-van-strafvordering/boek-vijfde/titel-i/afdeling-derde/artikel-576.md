@@ -3,10 +3,10 @@
 **1.** Verhaal kan zonder dwangbevel worden genomen op:
 
 - a. inkomsten in geld uit arbeid van de veroordeelde;
-- b. pensioenen, wachtgelden en andere periodieke uitkeringen waarop de veroordeelde aanspraak heeft;
+- b. pensioenen, wachtgelden en andere uitkeringen waarop de veroordeelde aanspraak heeft;
 - c. het tegoed van een rekening bij een bank als bedoeld in artikel 1:1 van de Wet op het financieel toezicht waarover de veroordeelde ten eigen bate vermag te beschikken.
 
-**2.** Verhaal met toepassing van het vorige lid geschiedt door middel van een schriftelijke kennisgeving van het openbaar ministerie dat met de tenuitvoerlegging van het vonnis, het arrest of de strafbeschikking is belast. De kennisgeving bevat een voor de uitoefening van het verhaal voldoende aanduiding van de persoon van de veroordeelde, en vermeldt welk bedrag uit hoofde van de veroordeling nog verschuldigd is, bij welke rechterlijke uitspraak of strafbeschikking de geldboete is opgelegd, alsmede de plaats waar de betaling moet geschieden. Zij wordt betekend aan de veroordeelde en aan degene onder wie het verhaal wordt genomen.
+**2.** Verhaal met toepassing van het vorige lid geschiedt door middel van een schriftelijke kennisgeving van het openbaar ministerie dat met de tenuitvoerlegging van het vonnis, het arrest of de strafbeschikking is belast. De kennisgeving bevat een voor de uitoefening van het verhaal voldoende aanduiding van de persoon van de veroordeelde, en vermeldt welk bedrag uit hoofde van de veroordeling nog verschuldigd is, bij welke rechterlijke uitspraak of strafbeschikking de geldboete is opgelegd, alsmede de plaats waar de betaling moet geschieden. Zij wordt verstrekt aan degene onder wie het verhaal wordt genomen en betekend aan de veroordeelde.
 
 **3.** Door de betekening van de kennisgeving is degene onder wie het verhaal wordt genomen, verplicht tot betaling aan de Staat van het in de kennisgeving bedoelde bedrag voor zover de veroordeelde op hem een opeisbare vordering heeft of verkrijgt. Het openbaar ministerie bepaalt de termijn waarbinnen de betaling moet geschieden. De verplichting tot betaling vervalt zodra het uit hoofde van de veroordeling verschuldigde bedrag is betaald of verhaald en uiterlijk wanneer twee jaren na de dag van betekening zijn verstreken.
 
@@ -16,6 +16,4 @@
 
 **6.** Iedere belanghebbende kan zich binnen zeven dagen na de betekening van de in het tweede lid van dit artikel bedoelde kennisgeving bij met redenen omkleed bezwaarschrift verzetten tegen het verhaal. Artikel 575, derde lid, is op dit verzet van toepassing.
 
-**7.** Een ieder, behoudens de veroordeelde, is verplicht desgevorderd aan het openbaar ministerie, dat met de tenuitvoerlegging van het vonnis, het arrest of de strafbeschikking is belast, de inlichtingen te verstrekken welke naar het redelijk oordeel van het openbaar ministerie noodzakelijk zijn ten behoeve van de toepassing van het eerste lid van dit artikel. De artikelen 217 en 218 zijn van overeenkomstige toepassing.
-
-**8.** De kosten van het verhaal krachtens dit artikel worden op gelijke voet als de geldboete, onderscheidenlijk de maatregel van artikel 36f van het Wetboek van Strafrecht, verhaald op de veroordeelde. Onder de kosten van verhaal zijn begrepen de invorderingskosten.
+**7.** De kosten van het verhaal krachtens dit artikel worden op gelijke voet als de geldboete, onderscheidenlijk de maatregel van artikel 36f van het Wetboek van Strafrecht, verhaald op de veroordeelde. Onder de kosten van verhaal zijn begrepen de invorderingskosten.

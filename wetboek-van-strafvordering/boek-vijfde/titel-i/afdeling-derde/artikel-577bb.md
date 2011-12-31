@@ -8,7 +8,7 @@
 - d. een persoon stelselmatig te volgen of stelselmatig de aanwezigheid of het gedrag van een persoon waar te nemen;
 - e. zonder toestemming van de rechthebbende een besloten plaats, niet zijnde een woning, te betreden dan wel een technisch hulpmiddel aan te wenden teneinde die plaats op te nemen, aldaar sporen veilig te stellen of aldaar een technisch hulpmiddel te plaatsen teneinde de aanwezigheid of verplaatsing van een goed vast te kunnen stellen.
 
-**2.** Op de vordering bedoeld in het eerste lid, onderdeel a, is artikel 126a, tweede, derde en vijfde lid van overeenkomstige toepassing.
+**2.** Op de vordering bedoeld in het eerste lid, onderdeel a, is artikel 126a, derde en vijfde lid van overeenkomstige toepassing.
 
 **3.** Op de vordering bedoeld in het eerste lid, onderdeel b, is artikel 126nc, derde tot en met vijfde en zevende lid, van overeenkomstige toepassing.
 
