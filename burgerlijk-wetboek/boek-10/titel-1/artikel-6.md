@@ -1,0 +1,3 @@
+# Artikel 6
+
+Vreemd recht wordt niet toegepast, voor zover de toepassing ervan kennelijk onverenigbaar is met de openbare orde.

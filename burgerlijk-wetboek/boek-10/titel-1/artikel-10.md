@@ -1,0 +1,3 @@
+# Artikel 10
+
+Voor zover een rechtskeuze is toegelaten, dient deze uitdrukkelijk te zijn gedaan of anderszins voldoende duidelijk te blijken.

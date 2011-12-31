@@ -1,0 +1,3 @@
+# Artikel 2
+
+De regels van internationaal privaatrecht en het door die regels aangewezen recht worden ambtshalve toegepast.

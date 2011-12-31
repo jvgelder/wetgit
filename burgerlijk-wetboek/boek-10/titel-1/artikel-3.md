@@ -1,0 +1,3 @@
+# Artikel 3
+
+Op de wijze van procederen ten overstaan van de Nederlandse rechter is het Nederlandse recht van toepassing.

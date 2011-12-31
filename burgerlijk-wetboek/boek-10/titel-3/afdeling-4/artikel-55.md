@@ -1,0 +1,3 @@
+# Artikel 55
+
+Ontbinding van het huwelijk en scheiding van tafel en bed kunnen in Nederland uitsluitend worden uitgesproken door de Nederlandse rechter.
