@@ -8,4 +8,4 @@
 
 **4.** Een stichting als bedoeld in artikel 360 lid 3 mag ten laste van de door de wet voorgeschreven reserves een tekort slechts delgen voor zover de wet dat toestaat.
 
-**5.** Onze Minister van Economische Zaken kan desverzocht om gewichtige redenen ontheffing verlenen van de verplichting tot het opmaken, het overleggen en het vaststellen van de jaarrekening.
+**5.** Onze Minister van Economische Zaken kan desverzocht om gewichtige redenen ontheffing verlenen van de verplichting tot het opmaken, het overleggen en het vaststellen van de jaarrekening. Afdeling 4.1.3.3 van de Algemene wet bestuursrecht is van toepassing op deze verzoeken tot ontheffing.
