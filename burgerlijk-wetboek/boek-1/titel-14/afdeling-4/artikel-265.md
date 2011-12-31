@@ -6,4 +6,4 @@
 
 **3.** Het plan en het verslag, bedoeld in het tweede lid, worden eveneens gezonden aan de raad voor de kinderbescherming.
 
-**4.** De verzoeken die de stichting, bedoeld in artikel 1, onder f, van de Wet op de jeugdzorg ter uitvoering van haar taak tot de rechter richt, kunnen worden ingediend zonder procureur en worden kosteloos behandeld; de grossen, afschriften en uittreksels, die zij tot dat doel aanvraagt, worden haar door de griffiers vrij van alle kosten uitgereikt.
+**4.** De verzoeken die de stichting, bedoeld in artikel 1, onder f, van de Wet op de jeugdzorg ter uitvoering van haar taak tot de rechter richt, kunnen worden ingediend zonder advocaat en worden kosteloos behandeld; de grossen, afschriften en uittreksels, die zij tot dat doel aanvraagt, worden haar door de griffiers vrij van alle kosten uitgereikt.

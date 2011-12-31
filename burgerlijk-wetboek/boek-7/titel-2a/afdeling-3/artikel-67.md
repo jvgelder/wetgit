@@ -1,6 +1,6 @@
 # Artikel 67
 
-**1.** Indien de consument een overeenkomst voor de levering van een goed of het verrichten van een dienst heeft ontbonden overeenkomstig artikel 46d lid 1 of 48c lid 2 dan wel artikel 25 van de Colportagewet, is hij evenmin langer gebonden aan de daarmee gelieerde kredietovereenkomst.
+**1.** Indien de consument een overeenkomst voor de levering van een goed of het verrichten van een dienst heeft ontbonden overeenkomstig artikel 46d lid 1 of 50d lid 1, artikel 4:28 lid 1 van de Wet op het financieel toezicht dan wel artikel 25 van de Colportagewet, is hij evenmin langer gebonden aan de daarmee gelieerde kredietovereenkomst.
 
 **2.** Indien onder de gelieerde kredietovereenkomsten vallende goederen niet of slechts gedeeltelijk geleverd worden of niet beantwoorden aan de voorwaarden van de overeenkomst voor de levering van de goederen en de consument zijn rechten ter zake daarvan jegens de leverancier heeft ingeroepen, maar er niet in is geslaagd te verkrijgen waarop hij volgens de genoemde overeenkomst recht heeft, is de consument gerechtigd zijn rechten jegens de kredietgever geldend te maken.
 
