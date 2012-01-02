@@ -1,11 +1,11 @@
 # Artikel 14g
 
-**1.** Indien enige gestelde voorwaarde niet wordt nageleefd kan de rechter, indien hij daartoe termen vindt, na ontvangst van een vordering van het openbaar ministerie en onverminderd het bepaalde in artikel 14*f*,
+**1.** Indien enige gestelde voorwaarde niet wordt nageleefd kan de rechter, indien hij daartoe termen vindt, na ontvangst van een vordering van het openbaar ministerie en onverminderd het bepaalde in artikel 14f,
 
 - 1°. gelasten dat de niet ten uitvoergelegde straf alsnog zal worden tenuitvoergelegd;
 - 2°. al of niet onder instandhouding of wijziging van de voorwaarden gelasten dat een gedeelte van de niet tenuitvoergelegde straf alsnog zal worden tenuitvoergelegd.
 
-**2.** In plaats van een last tot tenuitvoerlegging van een vrijheidsstraf te geven kan de rechter een taakstraf als bedoeld in artikel 9, eerste lid, onderdeel a, onder 3°, gelasten. De artikelen 22c tot en met 22k zijn van overeenkomstige toepassing.
+**2.** In plaats van een last tot tenuitvoerlegging van een vrijheidsstraf te geven kan de rechter een taakstraf als bedoeld in artikel 9, eerste lid, onderdeel a, onder 3°, gelasten. De artikelen 22b tot en met 22k zijn van overeenkomstige toepassing.
 
 **3.** Tot behandeling van de vordering is bevoegd de rechter die de straf heeft opgelegd. Indien de veroordeelde wordt vervolgd wegens een strafbaar feit, begaan voor het einde van de proeftijd, is tot behandeling van de vordering bevoegd:
 
