@@ -2,7 +2,7 @@
 
 **1.** Men kan goederen onder algemene en onder bijzondere titel verkrijgen.
 
-**2.** Men verkrijgt goederen onder algemene titel door erfopvolging, door boedelmenging, door fusie als bedoeld in artikel 309 van Boek 2 en door splitsing als bedoeld in artikel 334a van Boek 2.
+**2.** Men verkrijgt goederen onder algemene titel door erfopvolging, door boedelmenging, door fusie als bedoeld in artikel 309 van Boek 2, door splitsing als bedoeld in artikel 334a van Boek 2 en door de goedkeuring van een overdrachtsplan als bedoeld in de artikelen 3:159l, 3:159p en 3:159s van de Wet op het financieel toezicht.
 
 **3.** Men verkrijgt goederen onder bijzondere titel door overdracht, door verjaring en door onteigening, en voorts op de overige in de wet voor iedere soort aangegeven wijzen van rechtsverkrijging.
 
