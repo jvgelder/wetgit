@@ -2,7 +2,7 @@
 
 **1.** Het gerechtshof Den Haag kan op verzoek van:
 
-- a. de Consumentenautoriteit;
+- a. de Autoriteit Consument en Markt;
 - b. de Stichting Autoriteit Financiële Markten, of
 - c. een stichting of vereniging met volledige rechtsbevoegdheid, die krachtens haar statuten tot taak heeft de bescherming van gelijksoortige belangen van andere personen,
 
