@@ -3,7 +3,7 @@
 **1.** Het openbaar ministerie verleent zo nodig zijn medewerking:
 
 - a. tot de voorgeleiding van een minderjarige voor de rechter ingevolge artikel 809 van dit Wetboek;
-- b. tot de overbrenging van een minderjarige in verband met een uithuisplaatsing ingevolge de artikelen 261, en 326 van Boek 1 van het Burgerlijk Wetboek;
+- b. tot de overbrenging van een minderjarige in verband met een uithuisplaatsing ingevolge de artikelen 265b en 326 van Boek 1 van het Burgerlijk Wetboek;
 - c. tot de afgifte van minderjarigen, als bedoeld in artikel 812;
 - d. tot de tenuitvoerlegging der beschikkingen, bedoeld in artikel 278, tweede lid, van Boek 1 van het Burgerlijk Wetboek.
 
