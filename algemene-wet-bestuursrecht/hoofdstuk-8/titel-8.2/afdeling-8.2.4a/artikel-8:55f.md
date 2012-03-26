@@ -1,5 +1,5 @@
 # Artikel 8:55f
 
-**1.** Tegen het niet tijdig bekendmaken van een beschikking van rechtswege kan de belanghebbende beroep bij de rechtbank instellen.
+**1.** Tegen het niet tijdig bekendmaken van een beschikking van rechtswege kan de belanghebbende beroep bij de bestuursrechter instellen.
 
 **2.** Deze afdeling is van overeenkomstige toepassing.

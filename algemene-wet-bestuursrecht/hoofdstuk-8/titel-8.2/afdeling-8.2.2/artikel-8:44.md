@@ -4,4 +4,4 @@
 
 **2.** Van het geven van inlichtingen wordt door de griffier een proces-verbaal opgemaakt.
 
-**3.** Het wordt door de voorzitter van de meervoudige kamer en de griffier ondertekend. Bij verhindering van de voorzitter of de griffier wordt dit in het proces-verbaal vermeld.
+**3.** Het wordt door de voorzitter en de griffier ondertekend. Bij verhindering van de voorzitter of de griffier wordt dit in het proces-verbaal vermeld.

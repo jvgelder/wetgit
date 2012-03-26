@@ -1,6 +1,6 @@
 # Artikel 8:39
 
-**1.** De griffier zendt de op de zaak betrekking hebbende stukken zo spoedig mogelijk aan partijen, voor zover de rechtbank niet op grond van de artikelen 8:29 of 8:32 anders heeft beslist.
+**1.** De griffier zendt de op de zaak betrekking hebbende stukken zo spoedig mogelijk aan partijen, voor zover de bestuursrechter niet op grond van de artikelen 8:29 of 8:32 anders heeft beslist.
 
 **2.** De griffier kan de toezending van zeer omvangrijke stukken of van stukken die bezwaarlijk kunnen worden vermenigvuldigd, achterwege laten. Hij stelt partijen daarvan in kennis en vermeldt daarbij dat deze stukken gedurende een door hem te bepalen termijn van ten minste een week ter griffie ter inzage worden gelegd.
 

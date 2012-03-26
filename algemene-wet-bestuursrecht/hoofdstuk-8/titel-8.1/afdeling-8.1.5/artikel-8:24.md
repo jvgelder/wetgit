@@ -2,6 +2,6 @@
 
 **1.** Partijen kunnen zich laten bijstaan of door een gemachtigde laten vertegenwoordigen.
 
-**2.** De rechtbank kan van een gemachtigde een schriftelijke machtiging verlangen.
+**2.** De bestuursrechter kan van een gemachtigde een schriftelijke machtiging verlangen.
 
 **3.** Het tweede lid is niet van toepassing ten aanzien van advocaten.
