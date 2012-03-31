@@ -8,4 +8,4 @@
 - b. een gevangenisstraf die door het Internationaal Strafhof is opgelegd wegens een misdrijf gericht tegen de rechtspleging van het Strafhof en waarvan de tenuitvoerlegging in Nederland geschiedt overeenkomstig artikel 67 of 68 van de Uitvoeringswet Internationaal Strafhof;
 - c. sancties opgelegd in een andere lidstaat van de Europese Unie en in Nederland ten uitvoer te leggen met toepassing van de Wet wederzijdse erkenning en tenuitvoerlegging strafrechtelijke sancties 2008.
 
-**3.** Ter zake van door de Nederlandse rechter onherroepelijk opgelegde maatregelen van terbeschikkingstelling met verpleging van overheidswege, plaatsing in een inrichting voor stelselmatige daders, onttrekking aan het verkeer en ontneming van het wederrechtelijk verkregen voordeel kan gratie worden verzocht en verleend.
+**3.** Ter zake van door de Nederlandse rechter onherroepelijk opgelegde maatregelen van terbeschikkingstelling met verpleging van overheidswege, plaatsing in een inrichting voor stelselmatige daders, oplegging vrijheidsbeperkende maatregel, onttrekking aan het verkeer en ontneming van het wederrechtelijk verkregen voordeel kan gratie worden verzocht en verleend.
