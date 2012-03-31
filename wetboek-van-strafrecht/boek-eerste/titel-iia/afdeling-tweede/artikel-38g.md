@@ -4,6 +4,4 @@
 
 **2.** Indien de rechter de verpleging van overheidswege op grond van het eerste lid beëindigt, stelt hij ter bescherming van de veiligheid van anderen dan wel de algemene veiligheid van personen en goederen voorwaarden betreffende het gedrag van de ter beschikking gestelde. De artikelen 38, eerste lid, laatste volzin, tweede en vierde lid, en 38a zijn van overeenkomstige toepassing.
 
-**3.** De in het tweede lid, bedoelde voorwaarden mogen de vrijheid de godsdienst of levensovertuiging te belijden en de staatkundige vrijheid niet beperken.
-
-**4.** Bij algemene maatregel van bestuur kunnen nadere regels worden gesteld over de procedure van de voorwaardelijke beëindiging van het bevel tot verpleging.
+**3.** Bij algemene maatregel van bestuur kunnen nadere regels worden gesteld over de procedure van de voorwaardelijke beëindiging van het bevel tot verpleging.

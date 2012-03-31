@@ -4,4 +4,4 @@
 
 **2.** De rechter beslist slechts tot een andere invulling van de maatregel, nadat hij zich een met redenen omkleed, gedagtekend en ondertekend advies heeft doen overleggen van de raad voor de kinderbescherming.
 
-**3.** Artikel 77w, tweede lid, eerste volzin, derde tot en met vijfde, zevende en achtste lid, is van overeenkomstige toepassing op de beslissing tot wijziging van de maatregel.
+**3.** Artikel 77w, tweede lid, eerste volzin, derde, vierde, zesde en zevende lid, is van overeenkomstige toepassing op de beslissing tot wijziging van de maatregel.
