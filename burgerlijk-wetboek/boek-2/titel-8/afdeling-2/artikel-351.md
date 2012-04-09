@@ -5,3 +5,7 @@
 **2.** De ondernemingskamer kan, indien dit voor de juiste vervulling van hun taak nodig is, de door haar benoemde personen op hun verzoek machtigen tot het raadplegen van de boeken, bescheiden en andere gegevensdragers en het zich doen tonen van de bezittingen van een rechtspersoon die nauw verbonden is met de rechtspersoon ten aanzien waarvan het onderzoek plaatsvindt. De bepalingen van de derde en de vierde volzin van het lid 1 zijn van overeenkomstige toepassing.
 
 **3.** Het is de met het onderzoek belaste personen verboden, hetgeen hun bij hun onderzoek blijkt, verder bekend te maken dan hun opdracht met zich brengt.
+
+**4.** De met het onderzoek belaste personen stellen een verslag op van hun bevindingen. Zij stellen degenen die in het verslag worden genoemd in de gelegenheid om opmerkingen te maken ten aanzien van wezenlijke bevindingen die op henzelf betrekking hebben. Het is een ieder verboden om mededelingen te doen uit de inhoud van het concept verslag of delen daarvan die hem ter voldoening aan het bepaalde in de vorige volzin zijn voorgelegd.
+
+**5.** De met het onderzoek belaste personen zijn niet aansprakelijk voor schade die het gevolg is van het verslag van de uitkomst van het onderzoek, tenzij zij met betrekking tot hun in het verslag neergelegde bevindingen of met betrekking tot het onderzoek opzettelijk onbehoorlijk hebben gehandeld dan wel met kennelijk grove miskenning van hetgeen een behoorlijke taakvervulling meebrengt.
