@@ -2,7 +2,7 @@
 
 **1.** De officier is bevoegd getuigen, slachtoffers of hun nabestaanden, deskundigen en tolken ter terechtzitting schriftelijk te doen oproepen.
 
-**2.** Indien het slachtoffer of een nabestaande als bedoeld in artikel 51e, tweede lid, schriftelijk verzoekt om oproeping voor de uitoefening van het spreekrecht bedoeld in artikel 51e, geeft de officier van justitie daaraan gehoor.
+**2.** Indien de personen als bedoeld in artikel 51e, eerste lid, eerste volzin of een nabestaande als bedoeld in artikel 51e, derde en vierde lid, en degenen die te kennen hebben gegeven gebruik te willen maken van het spreekrecht op grond van artikel 51e, zesde en zevende lid, schriftelijk verzoeken om oproeping voor de uitoefening van het spreekrecht, geeft de officier van justitie daaraan gehoor.
 
 **3.** Bij de dagvaarding van de verdachte wordt opgave gedaan van de naam, het beroep en de woon- of verblijfplaats, of bij onbekendheid daarvan de aanduiding van de getuigen en deskundigen die door de officier van justitie zijn opgeroepen. Ook van de oproeping van het slachtoffer of een nabestaande voor de uitoefening van het spreekrecht, van de benadeelde partij voor zover dit nog niet op de voet van artikel 51g, tweede lid, is geschied en van een tolk wordt opgave gedaan.
 

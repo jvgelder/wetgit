@@ -8,4 +8,4 @@
 
 **4.** Tot bijwoning van de niet openbare terechtzitting kan de voorzitter bijzondere toegang verlenen.
 
-**5.** Tot bijwoning van een openbare terechtzitting worden, tenzij in bijzondere gevallen ter beoordeling van de voorzitter, als toehoorders niet toegelaten personen die de leeftijd van achttien jaar nog niet hebben bereikt.
+**5.** Tot bijwoning van een openbare terechtzitting worden, tenzij in bijzondere gevallen ter beoordeling van de voorzitter, als toehoorders niet toegelaten personen die de leeftijd van twaalf jaar nog niet hebben bereikt. De voorzitter heeft de bevoegdheid om toehoorders niet toe te laten, indien deze de leeftijd van achttien jaar nog niet hebben bereikt, met uitzondering van slachtoffers van twaalf tot achttien jaar van het tenlastegelegde feit als bedoeld in artikel 51e, eerste lid, die de terechtzitting wensen bij te wonen.
