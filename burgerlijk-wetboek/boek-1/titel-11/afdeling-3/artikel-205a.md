@@ -6,4 +6,4 @@
 - b. door de erkenner, indien zij door bedreiging, dwaling, bedrog of, tijdens haar minderjarigheid, door misbruik van omstandigheden daartoe is bewogen;
 - c. door de andere moeder, indien zij door bedreiging, dwaling, bedrog of, tijdens haar minderjarigheid, door misbruik van omstandigheden bewogen is toestemming tot de erkenning te geven.
 
-**2.** Op de vernietiging van de erkenning is artikel 205, tweede tot en met het vijfde lid, van overeenkomstige toepassing.
+**2.** Op de vernietiging van de erkenning is artikel 205, tweede tot en met vijfde lid, van overeenkomstige toepassing.
