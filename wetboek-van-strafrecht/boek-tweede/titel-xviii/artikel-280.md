@@ -5,7 +5,7 @@
 **2.** Het voorgaande is niet van toepassing op
 
 - a. hem die de raad voor de kinderbescherming onverwijld de verblijfplaats van de minderjarige meedeelt; of
-- b. de zorgaanbieder, bedoeld in artikel 1, onder g, van de Wet op de jeugdzorg, die op grond van artikel 41 van die wet van de provincie subsidie ontvangt en handelt overeenkomstig de krachtens artikel 3, vijfde lid gestelde regels;
+- b. de zorgaanbieder, bedoeld in artikel 1 van de Wet op de jeugdzorg, die op grond van artikel 41 van die wet van de provincie subsidie ontvangt en handelt overeenkomstig de krachtens artikel 3, vijfde lid gestelde regels;
 - c. hem die handelt in het kader van zorgvuldige hulpverlening aan de minderjarige.
 
 **3.** Van zorgvuldige hulpverlening vormen de onverwijlde melding dat hulp wordt verleend alsmede de onverwijlde bekendmaking van de identiteit van de hulpverlener en zijn plaats van verblijf of vestiging aan degene die het gezag over de minderjarige uitoefent, bestanddelen.

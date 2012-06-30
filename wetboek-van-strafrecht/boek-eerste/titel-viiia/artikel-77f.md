@@ -1,6 +1,6 @@
 # Artikel 77f
 
-**1.** In een strafbeschikking kan de officier van justitie tevens de aanwijzing geven dat de verdachte zich zal richten naar de aanwijzingen van een stichting als bedoeld in artikel 1, onderdeel f, van de Wet op de jeugdzorg, voor een daarbij te bepalen termijn van ten hoogste zes maanden.
+**1.** In een strafbeschikking kan de officier van justitie tevens de aanwijzing geven dat de verdachte zich zal richten naar de aanwijzingen van een stichting als bedoeld in artikel 1 van de Wet op de jeugdzorg, voor een daarbij te bepalen termijn van ten hoogste zes maanden.
 
 **2.** In afwijking van artikel 257a, tweede lid, onderdeel a, van het Wetboek van Strafvordering kan de officier van justitie in een strafbeschikking een taakstraf opleggen voor ten hoogste zestig uren, te verrichten binnen een termijn van ten hoogste drie maanden. Artikel 77m, negende lid, is van overeenkomstige toepassing.
 
