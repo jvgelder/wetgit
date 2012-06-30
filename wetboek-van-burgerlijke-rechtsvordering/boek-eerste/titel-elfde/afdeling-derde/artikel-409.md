@@ -4,4 +4,4 @@
 
 **2.** Van deze verklaring geschiedt aantekening in het zittingblad.
 
-**3.** De verweerder wordt geacht woonplaats te hebben gekozen bij zijn advocaat. Hij kan echter ook een andere woonplaats mits binnen de gemeente 's-Gravenhage, in het zittingblad opgeven.
+**3.** De verweerder wordt geacht woonplaats te hebben gekozen bij zijn advocaat. Hij kan echter ook een andere woonplaats in Nederland in het zittingblad opgeven.
