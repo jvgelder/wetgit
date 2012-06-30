@@ -3,10 +3,9 @@
 **1.** Indien de maatregel voorwaardelijk eindigt als bedoeld in artikel 77s, zesde lid en artikel 77t, tweede lid, geschiedt dit onder de algemene voorwaarde dat:
 
 - a. de jeugdige zich ten tijde van de voorwaardelijke beëindiging niet schuldig maakt aan een strafbaar feit;
-- b. de jeugdige zich zal gedragen naar de aanwijzingen van een stichting als bedoeld in artikel 1, onder f, van de Wet op de jeugdzorg dan wel, indien de veroordeelde de leeftijd van achttien jaar reeds heeft bereikt, een krachtens algemene maatregel van bestuur aangewezen reclasseringsinstelling of bijzondere reclasseringsambtenaar, ook indien deze aanwijzingen een vorm van intensieve begeleiding inhouden;
+- b. de jeugdige zich zal gedragen naar de aanwijzingen van een stichting als bedoeld in artikel 1, eerste lid, van de Wet op de jeugdzorg dan wel, indien de veroordeelde de leeftijd van achttien jaar reeds heeft bereikt, een krachtens algemene maatregel van bestuur aangewezen reclasseringsinstelling of bijzondere reclasseringsambtenaar, ook indien deze aanwijzingen een vorm van intensieve begeleiding inhouden;
 - c. de jeugdige zich niet onttrekt aan het toezicht op de naleving van de voorwaarden.
 
 **2.** Met het toezicht op de naleving van de voorwaarden is het openbaar ministerie belast. Over de wijze waarop de veroordeelde aan de voorwaarden voldoet, wordt het openbaar ministerie door de stichting, de reclasseringsinstelling of reclasseringsambtenaar als bedoeld in het eerste lid, onderdeel b, ingelicht.
 
 **3.** Een jaar nadat de maatregel voorwaardelijk is geëindigd als bedoeld in artikel 77s, zesde lid, en artikel 77t, tweede lid, eindigt de maatregel van rechtswege onvoorwaardelijk, tenzij de voorwaardelijke beëindiging wordt verlengd op de wijze als bedoeld in artikel 77tb. In de gevallen waarin de voorwaardelijke beëindiging is verlengd, eindigt de maatregel onvoorwaardelijk nadat de maximale duur van de voorwaardelijke beëindiging is bereikt.
-
