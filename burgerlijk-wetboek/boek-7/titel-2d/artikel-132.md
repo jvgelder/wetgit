@@ -1,0 +1,3 @@
+# Artikel 132
+
+Deze titel is slechts van toepassing, indien de pandbelener een natuurlijke persoon is die niet handelt in de uitoefening van een beroep of bedrijf.
