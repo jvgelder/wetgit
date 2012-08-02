@@ -1,8 +1,8 @@
 # Artikel 16
 
-**1.** In elke gemeente zijn twee, of, naar goedvinden van burgemeester en wethouders, meer ambtenaren van de burgerlijke stand. Daarenboven kunnen een of meer ambtenaren van de burgerlijke stand worden belast met het verrichten van bepaalde taken. Deze dragen de titel van buitengewoon ambtenaar van de burgerlijke stand.
+**1.** In elke gemeente zijn twee, of, naar goedvinden van burgemeester en wethouders, meer ambtenaren van de burgerlijke stand. Daarenboven kunnen een of meer ambtenaren van de burgerlijke stand worden belast met het verrichten van bepaalde taken. Deze dragen de titel van buitengewoon ambtenaar van de burgerlijke stand. Een ambtenaar van de burgerlijke stand, die niet voldoet aan het in het tweede lid bedoelde benoembaarheidsvereiste, wordt niet in aanmerking genomen voor de berekening van het in de eerste zin genoemde aantal.
 
-**2.** De in het eerste lid bedoelde ambtenaren worden door burgemeester en wethouders benoemd, geschorst of ontslagen. Een benoeming kan voor een bepaalde tijdsduur geschieden.
+**2.** De in het eerste lid bedoelde ambtenaren worden door burgemeester en wethouders benoemd, geschorst of ontslagen. Een benoeming kan voor een bepaalde tijdsduur geschieden. Als ambtenaar of buitengewoon ambtenaar van de burgerlijke stand is slechts benoembaar de persoon die in de uitoefening van zijn ambt geen onderscheid maakt als bedoeld in artikel 1 van de Algemene wet gelijke behandeling, tenzij het onderscheid is gebaseerd op een wettelijk voorschrift.
 
 **3.** Ambtenaar van de burgerlijke stand van een gemeente kan slechts zijn een ambtenaar in dienst van die gemeente of een andere gemeente. Buitengewoon ambtenaar van de burgerlijke stand kan mede zijn een persoon die geen ambtenaar in gemeentelijke dienst is.
 
