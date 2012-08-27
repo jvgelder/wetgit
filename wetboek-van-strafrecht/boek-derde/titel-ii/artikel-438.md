@@ -2,7 +2,7 @@
 
 **1.** Hij die er zijn beroep van maakt aan personen nachtverblijf te verschaffen wordt gestraft met hechtenis van ten hoogste een maand of geldboete van de tweede categorie indien hij:
 
-- 1e. nalaat zich onverwijld bij aankomst van de persoon die in de door hem gehouden inrichting de nacht zal doorbrengen een geldig reisdocument of identiteitsbewijs te doen overleggen;
+- 1e. nalaat zich onverwijld bij aankomst van de persoon die in de door hem gehouden inrichting de nacht zal doorbrengen een geldig reisdocument of een identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht te doen overleggen;
 - 2e. geen doorlopend register houdt of nalaat daarin onverwijld bij de aankomst van die persoon zijn naam, woonplaats en dag van aankomst aan te tekenen of te doen aantekenen alsmede zelf daarin aantekening te houden of te doen houden van de aard van het overgelegde document, en, bij het vertrek, de dag van het vertrek;
 - 3e. nalaat dat register op aanvraag te vertonen aan de burgemeester dan wel aan de door deze aangewezen ambtenaar.
 
