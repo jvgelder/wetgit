@@ -4,4 +4,4 @@
 
 **2.** Aan een daartoe strekkend verzoek van den verdachte wordt gevolg gegeven, tenzij het belang van het onderzoek dit verbiedt.
 
-**3.** Artikel 23, vierde lid, is van toepassing.
+**3.** Artikel 23, vijfde lid, is van toepassing.
