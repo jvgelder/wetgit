@@ -12,7 +12,7 @@
 
 **4.** In de winst- en verliesrekening worden de posten genoemd in artikel 377 lid 3 onder a-d en g, onderscheidenlijk lid 4 onder a-c en f, samengetrokken tot een post bruto-bedrijfsresultaat; de rechtspersoon vermeldt in een verhoudingscijfer in welke mate de netto-omzet ten opzichte van die van het vorige jaar is gestegen of gedaald.
 
-**5.** Het in artikel 378 lid 1 genoemde overzicht wordt slechts gegeven voor de herwaarderingsreserve, behoudens de tweede zin van artikel 378 lid 3; opgegeven worden het aantal geplaatste aandelen en het bedrag per soort, aantal en bedrag van de in het boekjaar uitgegeven aandelen en van de aandelen en certificaten daarvan die de rechtspersoon of een dochtermaatschappij voor eigen rekening houdt. De artikelen 380, 381 leden 2 en 3, 381b, aanhef en onder a, en 383 lid 1 zijn niet van toepassing.
+**5.** Het in artikel 378 lid 1 genoemde overzicht wordt slechts gegeven voor de herwaarderingsreserve, behoudens de tweede zin van artikel 378 lid 3; opgegeven worden het aantal geplaatste aandelen en het bedrag per soort, aantal en bedrag van de in het boekjaar uitgegeven aandelen en van de aandelen en certificaten daarvan die de rechtspersoon of een dochtermaatschappij voor eigen rekening houdt. De artikelen 380, 381 leden 2 en 3, 381b, aanhef en onder a, 382a en 383 lid 1 zijn niet van toepassing.
 
 **6.** In afwijking van afdeling 6 van deze titel komen voor de waardering van de activa en passiva en voor de bepaling van het resultaat ook in aanmerking de grondslagen voor de bepaling van de belastbare winst, bedoeld in hoofdstuk II van de Wet op de vennootschapsbelasting 1969, mits de rechtspersoon daarbij alle voor hem van toepassing zijnde fiscale grondslagen toepast. Indien de rechtspersoon deze grondslagen toepast, maakt zij daarvan melding in de toelichting. Bij algemene maatregel van bestuur kunnen nadere regels worden gesteld omtrent het gebruik van deze grondslagen en de toelichting die daarbij gegeven wordt.
 
@@ -22,5 +22,5 @@
 
 **9.** Indien de rechtspersoon geen winst beoogt, behoeft hij artikel 394 niet toe te passen, mits hij
 
-- a. de in lid 8 bedoelde stukken aan schuldeisers en houders van aandelen in zijn kapitaal of van certificaten daarvan op hun verzoek onmiddellijk kosteloos toezendt of ten kantore van de rechtspersoon ter inzage geeft; en
+- a. de in lid 8 bedoelde stukken aan schuldeisers en houders van aandelen in zijn kapitaal of certificaten daarvan of anderen aan wie het vergaderrecht toekomt op hun verzoek onmiddellijk kosteloos toezendt of ten kantore van de rechtspersoon ter inzage geeft; en
 - b. ten kantore van het handelsregister een verklaring van een accountant heeft neergelegd, inhoudende dat de rechtspersoon in het boekjaar geen werkzaamheden heeft verricht buiten de doelomschrijving en dat dit artikel op hem van toepassing is.

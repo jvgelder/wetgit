@@ -7,8 +7,8 @@
 - c. een opgave van de bestemming van de winst of de verwerking van het verlies, of, zolang deze niet vaststaat, het voorstel daartoe;
 - d. een weergave van de statutaire regeling omtrent de bijdrage in een tekort van een coöperatie of onderlinge waarborgmaatschappij, voor zover deze van de wettelijke bepalingen afwijkt;
 - e. een lijst van namen van degenen aan wie een bijzonder statutair recht inzake de zeggenschap in de rechtspersoon toekomt, met een omschrijving van de aard van dat recht, tenzij omtrent deze gegevens mededeling is gedaan in het jaarverslag op grond van artikel 391 lid 5;
-- f. een opgave van het aantal winstbewijzen en soortgelijke rechten met vermelding van de bevoegdheden die zij geven;
-- g. een opgave van de gebeurtenissen na de balansdatum met belangrijke financiële gevolgen voor de rechtspersoon en de in zijn geconsolideerde jaarrekening betrokken maatschappijen tezamen, onder mededeling van de omvang van die gevolgen.
+- f. een opgave van het aantal winstbewijzen en soortgelijke rechten, het aantal stemrechtloze aandelen en het aantal aandelen dat geen of slechts een beperkt recht geeft tot deling in de winst of reserves van de vennootschap, met vermelding van de bevoegdheden die zij geven;
+- g. een opgave van de gebeurtenissen na de balansdatum met belangrijke financiële gevolgen voor de rechtspersoon en de in zijn geconsolideerde jaarrekening betrokken maatschappijen tezamen, onder mededeling van de omvang van die gevolgen;
 - h. opgave van het bestaan van nevenvestigingen en van de landen waar nevenvestigingen zijn, alsmede van hun handelsnaam indien deze afwijkt van die van de rechtspersoon.
 
 **2.** De gegevens mogen niet in strijd zijn met de jaarrekening en met het jaarverslag.

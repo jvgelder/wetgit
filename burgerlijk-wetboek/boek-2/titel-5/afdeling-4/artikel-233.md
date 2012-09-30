@@ -6,4 +6,4 @@
 
 **3.** De aandeelhouders moeten in de gelegenheid worden gesteld van de dag der nederlegging tot die der algemene vergadering een afschrift van het voorstel, gelijk bij het vorige lid bedoeld, te verkrijgen. Deze afschriften worden kosteloos verstrekt.
 
-**4.** Hetgeen in dit artikel met betrekking tot aandeelhouders is bepaald, is van overeenkomstige toepassing op houders van met medewerking der vennootschap uitgegeven certificaten op naam van aandelen.
+**4.** Hetgeen in dit artikel met betrekking tot aandeelhouders is bepaald, is van overeenkomstige toepassing op anderen aan wie het vergaderrecht toekomt.
