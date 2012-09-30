@@ -1,3 +1,3 @@
 # Artikel 190
 
-Aandelen zijn de gedeelten, waarin het maatschappelijk kapitaal bij de statuten is verdeeld.
+Rechten die stemrecht noch aanspraak op uitkering van winst of reserves omvatten, worden niet als aandeel aangemerkt.

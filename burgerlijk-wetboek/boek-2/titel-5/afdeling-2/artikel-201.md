@@ -4,4 +4,4 @@
 
 **2.** De vennootschap moet de aandeelhouders onderscheidenlijk certificaathouders die zich in gelijke omstandigheden bevinden, op de zelfde wijze behandelen.
 
-**3.** De statuten kunnen bepalen dat aan aandelen van een bepaalde soort bijzondere rechten als in de statuten omschreven inzake de zeggenschap in de vennootschap zijn verbonden.
+**3.** De statuten kunnen bepalen dat aan aandelen van een bepaalde soort of aanduiding bijzondere rechten als in de statuten omschreven inzake de zeggenschap in de vennootschap zijn verbonden.

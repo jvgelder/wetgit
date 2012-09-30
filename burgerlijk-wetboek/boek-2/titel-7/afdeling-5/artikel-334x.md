@@ -4,6 +4,6 @@
 
 **2.** Indien krachtens de ruilverhouding van de aandelen recht bestaat op geld of schuldvorderingen, mag het gezamenlijke bedrag daarvan een tiende van het nominale bedrag van de door de betrokken vennootschap toegekende aandelen niet te boven gaan.
 
-**3.** Bij de akte van splitsing kan een verkrijgende vennootschap aandelen in haar kapitaal die zij zelf houdt of krachtens de akte van splitsing verkrijgt, intrekken tot ten hoogste het bedrag van de aandelen die zij toekent aan haar nieuwe aandeelhouders. De artikelen 99, 100, 208 en 209 gelden niet voor dit geval.
+**3.** Bij de akte van splitsing kan een verkrijgende vennootschap aandelen in haar kapitaal die zij zelf houdt of krachtens de akte van splitsing verkrijgt, intrekken tot ten hoogste het bedrag van de aandelen die zij toekent aan haar nieuwe aandeelhouders. De artikelen 99, 100, 208 en 216 gelden niet voor dit geval.
 
 **4.** Aandelen in het kapitaal van de splitsende vennootschap die worden gehouden door of voor rekening van een verkrijgende rechtspersoon of door of voor rekening van de splitsende vennootschap vervallen, indien de splitsende vennootschap bij de splitsing ophoudt te bestaan.
