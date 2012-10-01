@@ -13,8 +13,7 @@
 - i. de lasten in verband met beleggingen;
 - j. het niet-gerealiseerde verlies van beleggingen, op de wijze, bedoeld in lid 4;
 - k. de overige lasten;
-- l. de aan de niet-technische rekening toe te rekenen opbrengsten uit beleggingen;
-- m. de toe- of afneming van de egalisatievoorziening.
+- l. de aan de niet-technische rekening toe te rekenen opbrengsten uit beleggingen.
 
 **2.** Tenzij aan het schadeverzekeringsbedrijf beleggingen rechtstreeks kunnen worden toegewezen, worden in de technische rekening schadeverzekering de posten *b* en *c* van lid 1 vervangen door een post die de aan het schadeverzekeringsbedrijf toegerekende opbrengsten van beleggingen omvat, en vervallen de posten *i, j* en *l* van lid 1. Post *m* wordt slechts in de technische rekening schadeverzekering opgenomen.
 

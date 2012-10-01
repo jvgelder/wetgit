@@ -7,8 +7,7 @@
 - c. de voorziening voor te betalen schaden of voor te betalen uitkeringen;
 - d. de voorziening voor winstdeling en kortingen;
 - e. de voorziening voor latente winstdelingsverplichtingen;
-- f. de egalisatievoorziening, voor zover egalisatie van winsten en verliezen bij of krachtens de wet is toegestaan;
-- g. de overige technische voorzieningen.
+- f. de overige technische voorzieningen.
 
 **2.** Artikel 374 is van toepassing op de verzekeringstechnische voorzieningen, voor zover de aard van de technische voorzieningen zich daartegen niet verzet.
 
