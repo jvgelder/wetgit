@@ -4,6 +4,6 @@
 
 **2.** De advocaten, die voor partijen optreden, verklaren dit bij het uitroepen ter terechtzitting.
 
-**3.** Verschijnt de schuldeiser, wiens vordering is tegengesproken, op de bepaalde terechtzitting niet of heeft hij het griffierecht niet tijdig voldaan, dan wordt hij geacht de aanmelding van zijn vordering te hebben ingetrokken; verschijnt hij die de tegenspraak doet niet of heeft hij het griffierecht niet tijdig voldaan, dan wordt hij geacht zijn tegenspraak te hebben laten varen. Artikel 127a, derde en vierde lid, zijn van overeenkomstige toepassing.
+**3.** Verschijnt de schuldeiser, wiens vordering is tegengesproken, op de bepaalde terechtzitting niet of heeft hij het griffierecht niet tijdig voldaan, dan wordt hij geacht de aanmelding van zijn vordering te hebben ingetrokken; verschijnt hij die de tegenspraak doet niet of heeft hij het griffierecht niet tijdig voldaan, dan wordt hij geacht zijn tegenspraak te hebben laten varen. Indien het griffierecht niet tijdig is voldaan, stelt de rechter-commissaris de desbetreffende partij eerst in de gelegenheid zich uit te laten over het niet tijdig voldoen van het verschuldigde griffierecht. Artikel 127a, derde en vierde lid, zijn van overeenkomstige toepassing.
 
 **4.** Belanghebbenden die geen tegenspraak hebben gedaan, kunnen in het geding niet tussenkomen of zich voegen.
