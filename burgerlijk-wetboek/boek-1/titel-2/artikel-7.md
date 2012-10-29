@@ -6,7 +6,7 @@
 
 **3.** Een wijziging of vaststelling van de geslachtsnaam door de Koning heeft geen invloed op de geslachtsnaam van de kinderen van de betrokken persoon die voor de datum van het besluit meerderjarig zijn geworden of die niet onder zijn gezag staan.
 
-**4.** Een wijziging of vaststelling van de geslachtsnaam door de Koning blijft in stand niettegenstaande een latere erkenning of gerechtelijke vaststelling van het vaderschap.
+**4.** Een wijziging of vaststelling van de geslachtsnaam door de Koning blijft in stand niettegenstaande een latere erkenning of een gerechtelijke vaststelling van het ouderschap.
 
 **5.** Bij algemene maatregel van bestuur worden regelen gesteld betreffende de gronden waarop de geslachtsnaamswijziging kan worden verleend, de wijze van indiening en behandeling van verzoeken als in het eerste en het tweede lid bedoeld en betreffende het voor wijziging van de geslachtsnaam verschuldigde recht.
 
