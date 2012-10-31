@@ -15,3 +15,5 @@
 **5.** Indien de veroordeelde meer dan één vrijheidsstraf heeft te ondergaan, worden deze zo enigszins mogelijk aaneensluitend ten uitvoer gelegd. In dat geval worden geheel onvoorwaardelijk ten uitvoer te leggen vrijheidsstraffen gezamenlijk, met uitzondering van vervangende hechtenis, als één vrijheidsstraf aangemerkt, waarop dit artikel en de artikelen 15a tot en met 15l van toepassing zijn.
 
 **6.** De artikelen 570 en 570a van het Wetboek van Strafvordering zijn van toepassing.
+
+**7.** In afwijking van het eerste en het tweede lid, kan Onze Minister van Veiligheid en Justitie bepalen dat de voorwaardelijke invrijheidstelling op een eerder tijdstip plaatsvindt in het geval van de tenuitvoerlegging van een in het buitenland opgelegde vrijheidsstraf in Nederland, indien de veroordeelde op dat eerdere tijdstip voorwaardelijk in vrijheid zou zijn gesteld, als de tenuitvoerlegging niet aan Nederland zou zijn overgedragen.
