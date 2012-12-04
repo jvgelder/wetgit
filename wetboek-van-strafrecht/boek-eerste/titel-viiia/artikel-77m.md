@@ -4,11 +4,11 @@
 
 **2.** De duur van de door de rechter opgelegde onbetaalde arbeid of van de arbeid tot herstel van de door het strafbare feit aangerichte schade, is ten hoogste tweehonderd uren.
 
-**3.** De termijn waarbinnen de arbeid moet zijn verricht bedraagt ten hoogste zes maanden indien niet meer dan honderd uren is opgelegd en overigens ten hoogste een jaar. Het openbaar ministerie kan evenwel bij toepassing van artikel 77o, tweede lid, de duur verlengen.
+**3.** De termijn waarbinnen de arbeid moet zijn verricht bedraagt ten hoogste zes maanden indien niet meer dan honderd uren is opgelegd en overigens ten hoogste een jaar. Het openbaar ministerie kan evenwel bij toepassing van artikel 77o, derde lid, de duur verlengen.
 
 **4.** De duur van een leerproject is ten hoogste tweehonderd uren.
 
-**5.** De termijn waarbinnen een leerproject plaatsvindt bedraagt ten hoogste zes maanden.
+**5.** De termijn waarbinnen een leerproject plaatsvindt bedraagt ten hoogste zes maanden indien niet meer dan honderd uren is opgelegd en overigens ten hoogste een jaar. Het openbaar ministerie kan bij toepassing van artikel 77o, derde lid, de duur verlengen.
 
 **6.** Indien meer dan één taakstraf wordt opgelegd, bedraagt het totaal aantal uren niet meer dan tweehonderdenveertig.
 
