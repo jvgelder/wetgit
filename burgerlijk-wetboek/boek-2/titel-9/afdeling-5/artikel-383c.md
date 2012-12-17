@@ -18,3 +18,5 @@ Indien de vennootschap een bezoldiging in de vorm van bonus heeft betaald die ge
 **4.** De vennootschap doet opgave van het bedrag van de bezoldiging van iedere gewezen commissaris, voor zover dit bedrag in het boekjaar ten laste van de vennootschap is gekomen.
 
 **5.** Indien de vennootschap dochtermaatschappijen heeft of de financiële gegevens van andere maatschappijen consolideert, worden de bedragen die in het boekjaar te hunnen laste zijn gekomen, in de opgaven begrepen, toegerekend naar de betreffende categorie van bezoldiging bedoeld in de leden 1 tot en met 4.
+
+**6.** De vennootschap doet opgave van het bedrag van de aanpassing dan wel terugvordering van de bezoldiging als bedoeld in artikel 135 lid 6 tot en met 8.
