@@ -5,7 +5,7 @@
 - a. aanstonds onvoorwaardelijk van vervolging afziet of
 - b. de zaak voor de kantonrechter vervolgt.
 
-**2.** Indien de verdachte zich in voorlopige hechtenis bevindt of ingevolge artikel 196 in een inrichting is opgenomen, geeft de officier van justitie onverwijld bericht aan de raad.
+**2.** Indien de verdachte zich in voorlopige hechtenis bevindt of ingevolge artikel 196 in een instelling is opgenomen, geeft de officier van justitie onverwijld bericht aan de raad.
 
 **3.** De raad kan de officier van justitie ook uit eigen beweging adviseren.
 
