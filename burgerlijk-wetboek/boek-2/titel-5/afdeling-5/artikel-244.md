@@ -1,6 +1,6 @@
 # Artikel 244
 
-**1.** Iedere bestuurder kan te allen tijde worden geschorst en ontslagen door het orgaan dat bevoegd is tot benoeming. De statuten kunnen bepalen dat een bestuurder eveneens kan worden ontslagen door een ander orgaan, tenzij de benoeming overeenkomstig artikel 272 door de raad van commissarissen geschiedt.
+**1.** Iedere bestuurder kan te allen tijde worden geschorst en ontslagen door het orgaan dat bevoegd is tot benoeming. De statuten kunnen bepalen dat een bestuurder eveneens kan worden ontslagen door een ander orgaan, tenzij de benoeming overeenkomstig artikel 272 door de raad van commissarissen geschiedt. Is uitvoering gegeven aan artikel 239a, dan is het bestuur te allen tijde bevoegd tot schorsing van een uitvoerend bestuurder.
 
 **2.** Indien in de statuten is bepaald dat het besluit tot schorsing of ontslag slechts mag worden genomen met een versterkte meerderheid in een algemene vergadering, waarin een bepaald gedeelte van het kapitaal is vertegenwoordigd, mag deze versterkte meerderheid twee derden der uitgebrachte stemmen, welke twee derden meer dan de helft van het geplaatste kapitaal vertegenwoordigen, niet te boven gaan.
 
