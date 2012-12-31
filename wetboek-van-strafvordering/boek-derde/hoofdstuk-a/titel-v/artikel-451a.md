@@ -4,6 +4,6 @@
 
 **2.** Het hoofd van het gesticht doet deze verklaring onverwijld inschrijven in een daarvoor bestemd register en zendt haar vervolgens toe aan de griffie van het gerecht door of bij hetwelk de beslissing is gegeven onder kennisgeving van de datum van inschrijving in het register. Als dag waarop het rechtsmiddel is aangewend, geldt de dag van inschrijving van de verklaring in het register.
 
-**3.** De Minister van Justitie bepaalt het model van het register en kan omtrent het bijhouden daarvan nadere regels geven. Het register kan door de belanghebbenden worden ingezien.
+**3.** Onze Minister van Veiligheid en Justitie bepaalt het model van het register en kan omtrent het bijhouden daarvan nadere regels geven. Het register kan door de belanghebbenden worden ingezien.
 
 **4.** De verklaring wordt na ontvangst op de griffie bij de processtukken gevoegd. Van het aanwenden van het rechtsmiddel wordt dadelijk aantekening gedaan in het op de griffie berustend register, bedoeld in artikel 451, vijfde lid.

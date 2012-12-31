@@ -7,4 +7,4 @@
 - c. tot de afgifte van minderjarigen, als bedoeld in artikel 812;
 - d. tot de tenuitvoerlegging der beschikkingen, bedoeld in artikel 278, tweede lid, van Boek 1 van het Burgerlijk Wetboek.
 
-**2.** De ambtenaar, aangesteld voor de uitvoering van de politietaak, die door het openbaar ministerie is aangewezen om de in lid 1 bedoelde medewerking te verlenen, heeft toegang tot elke plaats, voor zover dat redelijkerwijs voor de vervulling van zijn taak nodig is.
+**2.** De ambtenaar van politie, aangesteld voor de uitvoering van de politietaak, die door het openbaar ministerie is aangewezen om de in lid 1 bedoelde medewerking te verlenen, heeft toegang tot elke plaats, voor zover dat redelijkerwijs voor de vervulling van zijn taak nodig is.

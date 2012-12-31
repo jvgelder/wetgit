@@ -1,8 +1,8 @@
 # Artikel 552t
 
-**1.** Indien de officier van justitie het in het belang van een goede rechtsbedeling gewenst acht, dat een vreemde staat een strafvervolging instelt tegen een verdachte terzake van een feit met de opsporing waarvan hij is belast, doet hij, onder overlegging - zo mogelijk - van het strafdossier, aan de Minister van Justitie een met redenen omkleed voorstel tot het uitlokken van een strafvervolging in die staat.
+**1.** Indien de officier van justitie het in het belang van een goede rechtsbedeling gewenst acht, dat een vreemde staat een strafvervolging instelt tegen een verdachte terzake van een feit met de opsporing waarvan hij is belast, doet hij, onder overlegging - zo mogelijk - van het strafdossier, aan Onze Minister van Veiligheid en Justitie een met redenen omkleed voorstel tot het uitlokken van een strafvervolging in die staat.
 
-**2.** Indien een gerechtelijk vooronderzoek heeft plaatsgehad of indien voorlopige hechtenis is toegepast en de officier van justitie een voorstel doet ingevolge het eerste lid, doet hij de verdachte die zich in Nederland bevindt of die een bekende woon- of verblijfplaats buiten Nederland heeft, kennis geven dat hij de vervolging ter zake van het feit waarop dat vooronderzoek betrekking had of waarvoor de voorlopige hechtenis is toegepast voor overdracht aan een vreemde staat heeft voorgedragen. Deze kennisgeving wordt aan de verdachte betekend.
+**2.** Indien voorlopige hechtenis is toegepast en de officier van justitie een voorstel doet ingevolge het eerste lid, doet hij de verdachte die zich in Nederland bevindt of die een bekende woon- of verblijfplaats buiten Nederland heeft, kennis geven dat hij de vervolging waarop het opsporingsonderzoek betrekking had voor overdracht aan een vreemde staat heeft voorgedragen. Deze kennisgeving wordt aan de verdachte betekend.
 
 **3.** In geval van een kennisgeving als bedoeld in het vorige lid blijft een kennisgeving van niet verdere vervolging achterwege.
 

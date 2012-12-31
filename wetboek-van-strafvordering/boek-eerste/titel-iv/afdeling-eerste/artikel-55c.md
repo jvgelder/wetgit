@@ -1,6 +1,6 @@
 # Artikel 55c
 
-**1.** De ambtenaren, bedoeld in artikel 141, en de ambtenaren van politie, bedoeld in artikel 3, eerste lid, onder b, van de Politiewet 1993, die tevens buitengewoon opsporingsambtenaar als bedoeld in artikel 142 zijn, stellen de identiteit van de aangehouden verdachte vast op de wijze, bedoeld in artikel 27a, eerste lid, eerste en tweede volzin.
+**1.** De ambtenaren, bedoeld in artikel 141, en de ambtenaren van politie, bedoeld in artikel 2, onder b, van de Politiewet 2012, die tevens buitengewoon opsporingsambtenaar als bedoeld in artikel 142 zijn, stellen de identiteit van de aangehouden verdachte vast op de wijze, bedoeld in artikel 27a, eerste lid, eerste en tweede volzin.
 
 **2.** De ambtenaren, bedoeld in het eerste lid, nemen met het oog op het vaststellen van de identiteit van een verdachte die is aangehouden wegens een misdrijf als omschreven in artikel 67, eerste lid, of die wordt verhoord wegens een misdrijf als omschreven in artikel 67, eerste lid, zonder dat hij is aangehouden, een of meer foto’s en vingerafdrukken. De vingerafdrukken worden vergeleken met de van verdachten overeenkomstig dit wetboek verwerkte vingerafdrukken en, indien vermoed wordt dat de verdachte een vreemdeling is, met de overeenkomstig de Vreemdelingenwet 2000 verwerkte vingerafdrukken.
 

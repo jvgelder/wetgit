@@ -4,7 +4,7 @@
 
 **2.** De enkelvoudige kamer geeft na sluiting van het onderzoek op de terechtzitting hetzij onmiddellijk hetzij diezelfde dag op een door haar bij de sluiting van het onderzoek te bepalen uur mondeling arrest.
 
-**3.** Het arrest wordt in het proces-verbaal van de terechtzitting aangetekend op de wijze door de Minister van Justitie te bepalen:
+**3.** Het arrest wordt in het proces-verbaal van de terechtzitting aangetekend op de wijze door Onze Minister van Veiligheid en Justitie te bepalen:
 
 - a. indien de enkelvoudige kamer dit ambtshalve, op vordering van de advocaat-generaal of op verzoek van de verdachte of zijn raadsman, bij de uitspraak bepaalt;
 - b. indien het openbaar ministerie, de verdachte of zijn raadsman, dan wel de benadeelde partij uiterlijk drie maanden na de uitspraak daartoe een vordering indient of het verzoek doet;

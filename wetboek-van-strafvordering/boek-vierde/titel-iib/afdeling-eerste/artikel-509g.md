@@ -1,6 +1,6 @@
 # Artikel 509g
 
-**1.** Indien de rechter toepassing van artikel 37, 37b of 38c van het Wetboek van Strafrecht overweegt, kan hij bij een met redenen omklede beslissing bevel geven dat de betrokkene ter observatie zal worden overgebracht naar een in het bevel aan te wijzen psychiatrisch ziekenhuis of een inrichting tot klinische observatie bestemd, door de Minister van Justitie overeenkomstig artikel 198, derde lid, aangewezen.
+**1.** Indien de rechter toepassing van artikel 37, 37b of 38c van het Wetboek van Strafrecht overweegt, kan hij bij een met redenen omklede beslissing bevel geven dat de betrokkene ter observatie zal worden overgebracht naar een in het bevel aan te wijzen psychiatrisch ziekenhuis of een inrichting tot klinische observatie bestemd, door Onze Minister van Veiligheid en Justitie overeenkomstig artikel 198, derde lid, aangewezen.
 
 **2.** Het bevel wordt niet gegeven dan nadat het oordeel van een of meer deskundigen is ingewonnen en het openbaar ministerie, de betrokkene en zijn raadsman zijn gehoord.
 

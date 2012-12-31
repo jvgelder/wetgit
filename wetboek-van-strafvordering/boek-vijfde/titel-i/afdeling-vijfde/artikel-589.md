@@ -13,4 +13,4 @@
 
 **3.** De akte wordt door hen die met de uitreiking zijn belast, ieder voor zover het zijn bevindingen en handelingen betreft, ter plaatse van die bevindingen en handelingen naar waarheid opgemaakt en terstond ondertekend.
 
-**4.** Het model van de akte wordt vastgesteld door de Minister van Justitie. Deze kan nadere voorschriften geven in het belang van een goede uitvoering van dit artikel. Deze voorschriften worden in de *Staatscourant* bekend gemaakt.
+**4.** Het model van de akte wordt vastgesteld door Onze Minister van Veiligheid en Justitie. Deze kan nadere voorschriften geven in het belang van een goede uitvoering van dit artikel. Deze voorschriften worden in de *Staatscourant* bekend gemaakt.

@@ -4,4 +4,4 @@
 
 **2.** Een dubbel der uitnoodiging wordt bij de processtukken gevoegd.
 
-**3.** Indien het openbaar ministerie de oproeping van den verdachte intrekt of oordeelt, dat de zaak op eene latere terechtzitting moet worden aangebracht, geeft het onverwijld, op de wijze door het openbaar ministerie te bepalen, aan de ingevolge dit artikel uitgenoodigde getuigen kennis, dat hunne uitnoodiging wordt ingetrokken. Het formulier der uitnoodigingen, in dit artikel bedoeld, wordt vastgesteld door den Minister van Justitie. Deze is bevoegd nadere voorschriften te geven ter uitvoering van dit artikel.
+**3.** Indien het openbaar ministerie de oproeping van den verdachte intrekt of oordeelt, dat de zaak op eene latere terechtzitting moet worden aangebracht, geeft het onverwijld, op de wijze door het openbaar ministerie te bepalen, aan de ingevolge dit artikel uitgenoodigde getuigen kennis, dat hunne uitnoodiging wordt ingetrokken. Het formulier der uitnoodigingen, in dit artikel bedoeld, wordt vastgesteld door Onze Minister van Veiligheid en Justitie. Deze is bevoegd nadere voorschriften te geven ter uitvoering van dit artikel.

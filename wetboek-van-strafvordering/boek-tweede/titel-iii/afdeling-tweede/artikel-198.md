@@ -4,4 +4,4 @@
 
 **2.** De rechter-commissaris kan, hetzij ambtshalve, hetzij op de vordering van den officier van justitie of op het verzoek van den verdachte, te allen tijde bevelen dat het verblijf in de inrichting een einde zal nemen.
 
-**3.** De Minister van Justitie wijst de inrichtingen aan naar welke verdachten krachtens een bevel bedoeld bij artikel 197 kunnen worden overgebracht.
+**3.** Onze Minister van Veiligheid en Justitie wijst de inrichtingen aan naar welke verdachten krachtens een bevel bedoeld bij artikel 197 kunnen worden overgebracht.
