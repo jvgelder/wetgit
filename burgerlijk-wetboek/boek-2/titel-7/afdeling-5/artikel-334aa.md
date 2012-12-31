@@ -6,7 +6,7 @@
 
 **3.** De accountant moet tevens een verslag opstellen, waarin hij zijn oordeel geeft over de mededelingen, bedoeld in artikel 334z.
 
-**4.** Indien twee of meer van de partijen bij de splitsing naamloze vennootschappen zijn, wordt slechts dezelfde persoon als accountant aangewezen, indien de voorzitter van de ondernemingskamer van het gerechtshof te Amsterdam de aanwijzing op hun eenparig verzoek heeft goedgekeurd.
+**4.** Indien twee of meer van de partijen bij de splitsing naamloze vennootschappen zijn, wordt slechts dezelfde persoon als accountant aangewezen, indien de voorzitter van de ondernemingskamer van het gerechtshof Amsterdam de aanwijzing op hun eenparig verzoek heeft goedgekeurd.
 
 **5.** De accountants zijn bij alle partijen bij de splitsing gelijkelijk tot onderzoek bevoegd.
 

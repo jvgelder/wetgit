@@ -10,7 +10,7 @@
 
 **2.** Aan het verzoekschrift wordt de overeenkomst als bijlage toegevoegd.
 
-**3.** Het gerechtshof te Amsterdam is bij uitsluiting bevoegd tot kennisneming van een verzoek in eerste aanleg als in dit artikel bedoeld.
+**3.** Het gerechtshof Amsterdam is bij uitsluiting bevoegd tot kennisneming van een verzoek in eerste aanleg als in dit artikel bedoeld.
 
 **4.** In afwijking van artikel 282, tweede lid, behoeft geen afschrift van een verweerschrift en de overlegde bescheiden verzonden te worden aan de personen ten behoeve van wie de overeenkomst is gesloten.
 

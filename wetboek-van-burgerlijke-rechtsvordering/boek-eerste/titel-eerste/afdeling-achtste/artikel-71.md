@@ -1,8 +1,8 @@
 # Artikel 71
 
-**1.** Moet een zaak, in behandeling bij de kantonrechter, verder worden behandeld en beslist door een kamer die niet tot de sector kanton behoort, dan wordt de zaak daartoe op verlangen van een der partijen of ambtshalve naar een zodanige kamer verwezen.
+**1.** Moet een zaak, in behandeling bij de kantonrechter, verder worden behandeld en beslist door een kamer voor andere zaken dan kantonzaken, dan wordt de zaak daartoe op verlangen van een der partijen of ambtshalve naar een zodanige kamer verwezen.
 
-**2.** Moet een zaak, in behandeling bij een kamer die niet tot de sector kanton behoort, verder worden behandeld en beslist door de kantonrechter, dan wordt de zaak daartoe op verlangen van een der partijen of ambtshalve verwezen naar een kamer die tot de sector kanton behoort.
+**2.** Moet een zaak, in behandeling bij een kamer voor andere zaken dan kantonzaken, verder worden behandeld en beslist door de kantonrechter, dan wordt de zaak daartoe op verlangen van een der partijen of ambtshalve verwezen naar een kamer voor kantonzaken.
 
 **3.** De vraag of verwijzing nodig is beoordeelt de rechter, voor zover daarvoor het onderwerp van het geschil bepalend is, aan de hand van zijn voorlopig oordeel over het onderwerp van het geschil.
 

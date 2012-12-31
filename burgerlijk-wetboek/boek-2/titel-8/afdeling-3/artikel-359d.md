@@ -6,7 +6,7 @@
 
 **3.** De vordering moet binnen drie maanden na afloop van de termijn voor aanvaarding van het bod worden ingesteld.
 
-**4.** Over de vordering oordeelt in eerste aanleg de ondernemingskamer van het gerechtshof te Amsterdam. Van de uitspraak staat uitsluitend beroep in cassatie open.
+**4.** Over de vordering oordeelt in eerste aanleg de ondernemingskamer van het gerechtshof Amsterdam. Van de uitspraak staat uitsluitend beroep in cassatie open.
 
 **5.** Indien tegen een of meer gedaagden verstek is verleend, moet de rechter ambtshalve onderzoeken of de gedaagden de vereisten van lid 1 onderscheidenlijk lid 2 vervullen.
 

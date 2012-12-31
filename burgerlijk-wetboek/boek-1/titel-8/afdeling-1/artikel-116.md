@@ -1,6 +1,6 @@
 # Artikel 116
 
-**1.** Bepalingen in huwelijkse voorwaarden kunnen aan derden die daarvan onkundig waren, slechts worden tegengeworpen, indien die bepalingen ingeschreven waren in het openbaar huwelijksgoederenregister, gehouden ter griffie der rechtbank binnen welker rechtsgebied het huwelijk is voltrokken, of, indien het huwelijk buiten Nederland is aangegaan, ter griffie van de rechtbank te 's-Gravenhage.
+**1.** Bepalingen in huwelijkse voorwaarden kunnen aan derden die daarvan onkundig waren, slechts worden tegengeworpen, indien die bepalingen ingeschreven waren in het openbaar huwelijksgoederenregister, gehouden ter griffie der rechtbank binnen welker rechtsgebied het huwelijk is voltrokken, of, indien het huwelijk buiten Nederland is aangegaan, ter griffie van de rechtbank Den Haag.
 
 **2.** De wijze van inrichting en raadpleging van het register wordt nader bij algemene maatregel van bestuur geregeld.
 

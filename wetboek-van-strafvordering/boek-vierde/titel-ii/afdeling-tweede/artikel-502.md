@@ -1,6 +1,6 @@
 # Artikel 502
 
-**1.** Tegen een beslissing als bedoeld in artikel 77t van het Wetboek van Strafrecht kunnen zowel het openbaar ministerie als de veroordeelde in hoger beroep komen bij het gerechtshof te Arnhem. De artikelen 509q en 509v tot en met 509x zijn van overeenkomstige toepassing.
+**1.** Tegen een beslissing als bedoeld in artikel 77t van het Wetboek van Strafrecht kunnen zowel het openbaar ministerie als de veroordeelde in hoger beroep komen bij het gerechtshof Arnhem-Leeuwarden. De artikelen 509q en 509v tot en met 509x zijn van overeenkomstige toepassing.
 
 **2.** Tegen een beslissing als bedoeld in artikel 77tb en 77wd van het Wetboek van Strafrecht kunnen zowel het openbaar ministerie als de veroordeelde binnen veertien dagen na dagtekening van de beslissing in hoger beroep komen bij het gerechtshof in het ressort van het gerecht waar de beslissing is genomen.
 

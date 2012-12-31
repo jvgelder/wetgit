@@ -1,3 +1,3 @@
 # Artikel 5
 
-Indien de voorgaande artikelen niet een bevoegde rechter aanwijzen, is de rechtbank te Amsterdam bevoegd.
+Indien de voorgaande artikelen niet een bevoegde rechter aanwijzen, is de rechtbank Amsterdam bevoegd.
