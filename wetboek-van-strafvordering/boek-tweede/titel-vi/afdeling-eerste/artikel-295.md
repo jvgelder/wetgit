@@ -6,6 +6,6 @@
 
 **3.** De verklaring van de getuige wordt hem voorgelezen; daarna wordt hem gevraagd of hij bij zijn verklaring volhardt en zo ja, of hij deze wil ondertekenen. Bij gebreke van ondertekening vermeldt het proces-verbaal de weigering of de reden van verhindering.
 
-**4.** De rechtbank kan het instellen van een gerechtelijk vooronderzoek bevelen.
+**4.** De rechtbank kan tevens bevelen dat door de officier van justitie de vordering zal worden gedaan als bedoeld in artikel 181, teneinde de rechter-commissaris bepaalde onderzoekshandelingen te laten verrichten.
 
 **5.** Het proces-verbaal wordt door de rechtbank in handen gesteld van de officier van justitie.

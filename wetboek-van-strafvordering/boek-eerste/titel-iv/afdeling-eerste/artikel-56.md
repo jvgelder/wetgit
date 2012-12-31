@@ -7,5 +7,3 @@
 **3.** De in het eerste en tweede lid bedoelde onderzoeken worden op een besloten plaats en voor zover mogelijk door personen van hetzelfde geslacht als de verdachte verricht.
 
 **4.** De overige opsporingsambtenaren zijn bevoegd den aangehoudene tegen wien ernstige bezwaren bestaan, aan zijne kleeding te onderzoeken.
-
-**5.** Tijdens het gerechtelijk vooronderzoek geldt bovendien de bepaling van artikel 195.

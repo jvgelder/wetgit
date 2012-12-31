@@ -1,6 +1,6 @@
 # Artikel 62a
 
-**1.** Maatregelen in het belang van het onderzoek kunnen tijdens het gerechtelijk vooronderzoek door de rechter-commissaris en anders door de officier van justitie worden bevolen.
+**1.** Maatregelen in het belang van het onderzoek kunnen door de officier van justitie worden bevolen.
 
 **2.** De bevoegdheid bedoeld in het eerste lid komt, uitgezonderd de bevoegdheid tot het geven van een bevel tot de maatregel bedoeld in artikel 61a, eerste lid, onder e, gedurende de ophouding voor onderzoek en de inverzekeringstelling indien het optreden van de officier van justitie niet kan worden afgewacht, toe aan de hulpofficier van justitie die de ophouding voor onderzoek dan wel de inverzekeringstelling heeft gelast.
 

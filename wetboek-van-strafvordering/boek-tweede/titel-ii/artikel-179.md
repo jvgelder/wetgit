@@ -1,3 +1,3 @@
 # Artikel 179
 
-Indien gedurende of na het gerechtelijk vooronderzoek de rechter- commissaris onbevoegd blijkt te zijn, blijft niettemin het gevoerde onderzoek van kracht.
+Indien gedurende of na de door hem verrichte onderzoekshandelingen de rechter- commissaris onbevoegd blijkt te zijn, blijft niettemin het gevoerde onderzoek van kracht.

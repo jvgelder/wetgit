@@ -6,4 +6,4 @@
 
 **3.** Ingeval zijn verzoek tot ontslag uit de gijzeling wordt afgewezen, staat den getuige binnen drie dagen na de beteekening der beschikking hooger beroep, en na afwijzing in hooger beroep, binnen gelijken termijn beroep in cassatie open. De artikelen 447-455 zijn van overeenkomstige toepassing.
 
-**4.** In ieder geval gelast de officier van justitie het ontslag uit de gijzeling zodra het gerechtelijk vooronderzoek is gesloten of geëindigd.
+**4.** In ieder geval gelast de officier van justitie het ontslag uit de gijzeling zodra het onderzoek door de rechter-commissaris is beëindigd.

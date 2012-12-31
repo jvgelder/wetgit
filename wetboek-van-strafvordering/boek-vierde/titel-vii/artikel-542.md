@@ -2,7 +2,7 @@
 
 **1.** De officier van justitie is bij het onderzoek door den rechter-commissaris tegenwoordig en doet, na de zaak te hebben voorgedragen, de vorderingen welke hij in verband met de bepalingen van dezen Titel noodig oordeelt.
 
-**2.** De rechter-commissaris onderzoekt aanstonds de zaak. Het onderzoek geldt als een gerechtelijk vooronderzoek en wordt overeenkomstig de bepalingen van de tweede tot en met de vijfde alsmede de achtste afdeeling van den Derden Titel van het Tweede Boek gevoerd.
+**2.** De rechter-commissaris onderzoekt aanstonds de zaak. Het onderzoek wordt overeenkomstig de bepalingen van de tweede tot en met de vijfde en de zevende afdeling van den Derden Titel van het Tweede Boek gevoerd.
 
 **3.** De rechter-commissaris is bevoegd, zoo noodig onder bijvoeging van een bevel tot medebrenging, te gelasten dat door hem aangewezen getuigen, deskundigen en tolken voor hem zullen verschijnen. De oproeping geschiedt overeenkomstig het tweede lid van het voorgaande artikel.
 
