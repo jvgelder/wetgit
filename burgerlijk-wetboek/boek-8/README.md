@@ -38,7 +38,6 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
       - [Paragraaf 1 algemene bepalingen en toepassingsgebied](hoofdstuk-ii/titel-6/afdeling-5/paragraaf-1/)
       - [Paragraaf 2 aansprakelijkheid van de scheepseigenaar](hoofdstuk-ii/titel-6/afdeling-5/paragraaf-2/)
       - [Paragraaf 3 verplichte verzekering](hoofdstuk-ii/titel-6/afdeling-5/paragraaf-3/)
-      - [Paragraaf 4 beroep](hoofdstuk-ii/titel-6/afdeling-5/paragraaf-4/)
   - [Titel 7 Beperking van aansprakelijkheid voor maritieme vorderingen](hoofdstuk-ii/titel-7/)
 - [III Binnenvaartrecht](hoofdstuk-iii/)
   - [Titel 8 Het binnenschip en de zaken aan boord daarvan](hoofdstuk-iii/titel-8/)

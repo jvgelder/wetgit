@@ -1,3 +1,3 @@
 # Artikel 8:59
 
-De rechtbank kan een partij oproepen om in persoon dan wel in persoon of bij gemachtigde te verschijnen, al dan niet voor het geven van inlichtingen.
+De bestuursrechter kan een partij oproepen om in persoon dan wel in persoon of bij gemachtigde te verschijnen, al dan niet voor het geven van inlichtingen.

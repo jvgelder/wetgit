@@ -4,4 +4,4 @@
 
 **2.** Het instellen van administratief beroep geschiedt door het indienen van een beroepschrift bij het beroepsorgaan.
 
-**3.** Het instellen van beroep op een administratieve rechter geschiedt door het indienen van een beroepschrift bij die rechter.
+**3.** Het instellen van beroep bij een bestuursrechter geschiedt door het indienen van een beroepschrift bij die rechter.

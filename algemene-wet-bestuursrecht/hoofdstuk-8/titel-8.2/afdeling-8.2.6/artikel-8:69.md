@@ -1,7 +1,7 @@
 # Artikel 8:69
 
-**1.** De rechtbank doet uitspraak op de grondslag van het beroepschrift, de overgelegde stukken, het verhandelde tijdens het vooronderzoek en het onderzoek ter zitting.
+**1.** De bestuursrechter doet uitspraak op de grondslag van het beroepschrift, de overgelegde stukken, het verhandelde tijdens het vooronderzoek en het onderzoek ter zitting.
 
-**2.** De rechtbank vult ambtshalve de rechtsgronden aan.
+**2.** De bestuursrechter vult ambtshalve de rechtsgronden aan.
 
-**3.** De rechtbank kan ambtshalve de feiten aanvullen.
+**3.** De bestuursrechter kan ambtshalve de feiten aanvullen.

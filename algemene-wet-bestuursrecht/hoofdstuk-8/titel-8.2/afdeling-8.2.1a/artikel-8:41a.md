@@ -1,0 +1,3 @@
+# Artikel 8:41a
+
+De bestuursrechter beslecht het hem voorgelegde geschil zoveel mogelijk definitief.

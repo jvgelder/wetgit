@@ -4,6 +4,4 @@
 
 **2.** Wettelijke rente is niet verschuldigd indien het bedrag ervan bij enige of laatste betaling minder bedraagt dan € 20, dan wel, indien het bestuursorgaan de schuldenaar is, € 10.
 
-**3.** De in het tweede lid bedoelde bedragen kunnen bij algemene maatregel van bestuur worden gewijzigd voor zover de consumentenprijsindex daartoe aanleiding geeft.
-
-**4.** Indien na het intreden van het verzuim de koers van het geld waarin de geldschuld moet worden betaald zich heeft gewijzigd, is artikel 125 van Boek 6 van het Burgerlijk Wetboek van overeenkomstige toepassing.
+**3.** Indien na het intreden van het verzuim de koers van het geld waarin de geldschuld moet worden betaald zich heeft gewijzigd, is artikel 125 van Boek 6 van het Burgerlijk Wetboek van overeenkomstige toepassing.

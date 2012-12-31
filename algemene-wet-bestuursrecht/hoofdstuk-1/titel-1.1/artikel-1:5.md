@@ -4,4 +4,4 @@
 
 **2.** Onder het instellen van administratief beroep wordt verstaan: het gebruik maken van de ingevolge een wettelijk voorschrift bestaande bevoegdheid, voorziening tegen een besluit te vragen bij een ander bestuursorgaan dan hetwelk het besluit heeft genomen.
 
-**3.** Onder het instellen van beroep wordt verstaan: het instellen van administratief beroep, dan wel van beroep bij een administratieve rechter.
+**3.** Onder het instellen van beroep wordt verstaan: het instellen van administratief beroep, dan wel van beroep bij een bestuursrechter.

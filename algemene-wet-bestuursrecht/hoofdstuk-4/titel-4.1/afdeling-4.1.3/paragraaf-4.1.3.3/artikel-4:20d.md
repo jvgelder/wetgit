@@ -4,4 +4,4 @@
 
 **2.** De dwangsom wordt berekend overeenkomstig artikel 4:17, eerste en tweede lid.
 
-**3.** De artikelen 4:17, vierde lid, en zesde lid, onder a en b, 4:18, eerste lid, 4:19 en 4:20 zijn van overeenkomstige toepassing.
+**3.** De artikelen 4:17, vierde lid, en zesde lid, onder a en b, en 4:18 tot en met 4:20 zijn van overeenkomstige toepassing.

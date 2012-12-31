@@ -1,3 +1,3 @@
 # Artikel 8:12
 
-De rechtbank kan aan een rechter-commissaris opdragen het vooronderzoek of een gedeelte daarvan te verrichten.
+De bestuursrechter kan aan een rechter-commissaris opdragen het vooronderzoek of een gedeelte daarvan te verrichten.

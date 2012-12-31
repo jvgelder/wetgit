@@ -1,3 +1,3 @@
 # Artikel 8:49
 
-De rechtbank kan tolken benoemen.
+De bestuursrechter kan tolken benoemen.

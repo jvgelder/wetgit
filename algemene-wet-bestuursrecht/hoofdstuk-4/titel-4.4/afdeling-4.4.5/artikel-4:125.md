@@ -4,7 +4,7 @@
 
 **2.** Het bezwaar, beroep of hoger beroep tegen een bijkomende beschikking heeft mede betrekking op een latere bijkomende beschikking met betrekking tot dezelfde geldschuld, voor zover de belanghebbende deze beschikking betwist.
 
-**3.** De administratieve rechter kan de beslissing op het beroep of hoger beroep inzake de bijkomende beschikking echter verwijzen naar een ander orgaan, indien behandeling door dit orgaan gewenst is.
+**3.** De bestuursrechter kan de beslissing op het beroep of hoger beroep inzake de bijkomende beschikking echter verwijzen naar een ander orgaan, indien behandeling door dit orgaan gewenst is.
 
 **4.** In beroep of hoger beroep legt de belanghebbende zo mogelijk een afschrift over van de bijkomende beschikking die hij betwist.
 
