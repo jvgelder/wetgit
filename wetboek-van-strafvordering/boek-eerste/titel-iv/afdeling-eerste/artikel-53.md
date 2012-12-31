@@ -6,4 +6,4 @@
 
 **3.** Geschiedt de aanhouding door een anderen opsporingsambtenaar, dan draagt deze zorg dat de aangehoudene ten spoedigste voor den officier van justitie of een van diens hulpofficieren wordt geleid.
 
-**4.** Geschiedt de aanhouding door een ander, dan levert deze den aangehoudene onverwijld aan een opsporingsambtenaar over, onder afgifte aan deze van mogelijk in beslag genomen voorwerpen, die dan handelt overeenkomstig de bepalingen van het voorgaande lid en, zo nodig, de artikelen 156 en 157.
+**4.** Geschiedt de aanhouding door een ander, dan levert deze den aangehoudene onverwijld aan een opsporingsambtenaar over, onder afgifte aan deze van mogelijk in beslag genomen voorwerpen, die dan handelt overeenkomstig de bepalingen van het voorgaande lid en, zo nodig, artikel 156.

@@ -8,4 +8,4 @@
 
 **4.** Zowel het openbaar ministerie als de veroordeelde is bevoegd getuigen en deskundigen te doen dagvaarden of schriftelijk te doen oproepen om bij het onderzoek tegenwoordig te zijn. De artikelen 260 en 263 van het Wetboek van Strafvordering vinden overeenkomstige toepassing.
 
-**5.** De veroordeelde en degene die met reclasseringstoezicht is belast kunnen vóór de aanvang van het onderzoek van de stukken kennis nemen. Hetzelfde geldt ten aanzien van de raadsman van de veroordeelde of, indien de zaak bij de kantonrechter wordt behandeld, ten aanzien van een bijzonder daartoe door de veroordeelde gemachtigde. Het bepaalde bij en krachtens artikel 34 van het Wetboek van Strafvordering is van overeenkomstige toepassing.
+**5.** De veroordeelde en degene die met reclasseringstoezicht is belast kunnen vóór de aanvang van het onderzoek van de stukken kennis nemen. Hetzelfde geldt ten aanzien van de raadsman van de veroordeelde of, indien de zaak bij de kantonrechter wordt behandeld, ten aanzien van een bijzonder daartoe door de veroordeelde gemachtigde. Het bepaalde bij en krachtens artikel 32 van het Wetboek van Strafvordering is van overeenkomstige toepassing.
