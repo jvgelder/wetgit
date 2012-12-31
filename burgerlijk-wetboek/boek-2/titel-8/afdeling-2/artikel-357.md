@@ -6,8 +6,10 @@
 
 **3.** Een door de ondernemingskamer getroffen voorziening kan door de rechtspersoon niet ongedaan worden gemaakt; een besluit daartoe is nietig.
 
-**4.** De ondernemingskamer kan aan degenen die zij tijdelijk aanstelt tot bestuurder of commissaris, een beloning ten laste van de rechtspersoon toekennen.
+**4.** De ondernemingskamer kan aan degenen die zij tijdelijk aanstelt tot bestuurder, commissaris of beheerder van aandelen, een beloning ten laste van de rechtspersoon toekennen.
 
 **5.** Zij kan aan hen opdragen haar regelmatig verslag uit te brengen.
 
-**6.** De ondernemingskamer spreekt de ontbinding van de rechtspersoon niet uit, wanneer het belang van de leden of aandeelhouders of van degenen die in dienst van de rechtspersoon zijn, dan wel het openbaar belang zich daartegen verzet.
+**6.** De ondernemingskamer kan bepalen dat de rechtspersoon de redelijke en in redelijkheid gemaakte kosten van verweer van de bestuurder, commissaris of beheerder van aandelen terzake de vaststelling van aansprakelijkheid vanwege onbehoorlijke taakvervulling tijdens de tijdelijke aanstelling, betaalt.
+
+**7.** De ondernemingskamer spreekt de ontbinding van de rechtspersoon niet uit, wanneer het belang van de leden of aandeelhouders of van degenen die in dienst van de rechtspersoon zijn, dan wel het openbaar belang zich daartegen verzet.

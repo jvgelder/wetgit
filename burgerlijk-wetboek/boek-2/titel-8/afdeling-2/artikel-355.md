@@ -6,6 +6,6 @@
 
 **3.** De artikelen 348 en 349a zijn van overeenkomstige toepassing.
 
-**4.** In het geval, bedoeld in artikel 348, neemt de ondernemingskamer geen beslissing, alvorens De Nederlandsche Bank N.V. in de gelegenheid te hebben gesteld over het verzoek te worden gehoord.
+**4.** In het geval, bedoeld in artikel 348, neemt de ondernemingskamer geen beslissing, alvorens De Nederlandsche Bank N.V. onderscheidenlijk de Stichting Autoriteit Financiële Markten in de gelegenheid te hebben gesteld over het verzoek te worden gehoord.
 
 **5.** De ondernemingskamer kan haar beslissing voor een door haar te bepalen termijn aanhouden, indien de rechtspersoon op zich neemt, bepaalde maatregelen te treffen die een einde maken aan het wanbeleid of die de gevolgen welke daaruit zijn voortgevloeid, zoveel mogelijk ongedaan maken of beperken.
