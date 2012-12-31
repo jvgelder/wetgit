@@ -4,3 +4,4 @@
 
 **2.** Indien de bestuursrechter in eerste en hoogste aanleg uitspraak doet, kan het eerste lid slechts worden toegepast indien partijen daarvoor toestemming hebben gegeven.
 
+**3.** Partijen worden in de uitnodiging, bedoeld in artikel 8:83, eerste lid, gewezen op de bevoegdheid, bedoeld in het eerste lid, en indien de bestuursrechter in eerste en hoogste aanleg uitspraak doet, tevens op de voorwaarde, bedoeld in het tweede lid.

@@ -1,6 +1,6 @@
 # Artikel 8:87
 
-**1.** De voorzieningenrechter kan, ook ambtshalve, een voorlopige voorziening opheffen of wijzigen.
+**1.** De voorzieningenrechter kan, ook ambtshalve, een voorlopige voorziening opheffen of wijzigen, ook als zij is getroffen met toepassing van artikel 8:72, vijfde lid.
 
 **2.** De artikelen 8:81, tweede, derde en vierde lid, en 8:82 tot en met 8:86 zijn van overeenkomstige toepassing. Indien voorafgaand aan een mogelijk beroep bij de bestuursrechter bezwaar is gemaakt of administratief beroep is ingesteld, kan een verzoek om opheffing of wijziging eveneens worden gedaan door een belanghebbende die door de voorlopige voorziening rechtstreeks in zijn belang wordt getroffen, door het bestuursorgaan of door het beroepsorgaan.
 

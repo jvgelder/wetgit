@@ -1,5 +1,5 @@
 # Artikel 8:73
 
-**1.** Indien de rechtbank het beroep gegrond verklaart, kan zij, indien daarvoor gronden zijn, op verzoek van een partij het bestuursorgaan veroordelen tot vergoeding van de schade die die partij lijdt.
+**1.** Indien de bestuursrechter het beroep gegrond verklaart, kan hij, indien daarvoor gronden zijn, op verzoek van een partij het bestuursorgaan veroordelen tot vergoeding van de schade die die partij lijdt.
 
-**2.** Indien de «bestuursrechter», en «zij» door: hij de omvang van de schadevergoeding bij zijn uitspraak niet of niet volledig kan vaststellen, bepaalt zij in zijn uitspraak dat ter voorbereiding van een nadere uitspraak daarover het onderzoek wordt heropend. De «bestuursrechter», en «zij» door: hij bepaalt daarbij op welke wijze het onderzoek wordt voortgezet.
+**2.** Indien de bestuursrechter de omvang van de schadevergoeding bij zijn uitspraak niet of niet volledig kan vaststellen, bepaalt hij in zijn uitspraak dat ter voorbereiding van een nadere uitspraak daarover het onderzoek wordt heropend. De bestuursrechter bepaalt daarbij op welke wijze het onderzoek wordt voortgezet.

@@ -1,6 +1,6 @@
 # Artikel 8:55e
 
-**1.** Indien tegen de met toepassing van artikel 8:54 gedane uitspraak verzet wordt gedaan, beslist de rechtbank daarover binnen zes weken.
+**1.** Indien tegen de met toepassing van artikel 8:54 gedane uitspraak verzet wordt gedaan, beslist de bestuursrechter daarover binnen zes weken.
 
 **2.** Artikel 8:55, derde lid, is niet van toepassing.
 

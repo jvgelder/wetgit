@@ -2,4 +2,4 @@
 
 **1.** De bestuursrechter kan tot de sluiting van het onderzoek ter zitting ambtshalve, op verzoek van een partij of op hun eigen verzoek, belanghebbenden in de gelegenheid stellen als partij aan het geding deel te nemen.
 
-**2.** Indien de «bestuursrechter», «zij» door «hij» en «haar» door: hem vermoedt dat er onbekende belanghebbenden zijn, kan zij in de *Staatscourant* doen aankondigen dat een zaak bij haar aanhangig is. Naast de aankondiging in de *Staatscourant* kan ook een ander middel voor de aankondiging worden gebruikt.
+**2.** Indien de bestuursrechter vermoedt dat er onbekende belanghebbenden zijn, kan hij in de *Staatscourant* doen aankondigen dat een zaak bij hem aanhangig is. Naast de aankondiging in de *Staatscourant* kan ook een ander middel voor de aankondiging worden gebruikt.

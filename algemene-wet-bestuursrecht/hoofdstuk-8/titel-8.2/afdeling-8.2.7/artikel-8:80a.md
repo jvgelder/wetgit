@@ -4,4 +4,4 @@
 
 **2.** De tussenuitspraak vermeldt zoveel mogelijk op welke wijze het gebrek kan worden hersteld.
 
-**3.** De artikelen «8:72, vierde lid, tweede volzin, aanhef en onder a» en «en 8:88» door: en 8:119, 8:77, 8:78, 8:79 en 8:88 zijn van overeenkomstige toepassing.
+**3.** De artikelen 8:72, vierde lid, tweede volzin, aanhef en onder a, 8:77, 8:78, 8:79 en 8:119 zijn van overeenkomstige toepassing.

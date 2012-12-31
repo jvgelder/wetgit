@@ -2,4 +2,4 @@
 
 **1.** De bestuursrechter kan het bestuursorgaan in de gelegenheid stellen een gebrek in het bestreden besluit te herstellen of te laten herstellen. De vorige volzin vindt geen toepassing, indien belanghebbenden die niet als partij aan het geding deelnemen daardoor onevenredig kunnen worden benadeeld.
 
-**2.** De «bestuursrechter» en «Zij» door: Hij bepaalt de termijn waarbinnen het bestuursorgaan het gebrek kan herstellen. Zij kan deze termijn verlengen.
+**2.** De bestuursrechter bepaalt de termijn waarbinnen het bestuursorgaan het gebrek kan herstellen. Hij kan deze termijn verlengen.

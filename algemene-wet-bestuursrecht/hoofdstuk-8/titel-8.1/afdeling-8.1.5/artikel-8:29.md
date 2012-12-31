@@ -4,7 +4,7 @@
 
 **2.** Gewichtige redenen zijn voor een bestuursorgaan in ieder geval niet aanwezig, voor zover ingevolge de Wet openbaarheid van bestuur de verplichting zou bestaan een verzoek om informatie, vervat in de over te leggen stukken, in te willigen.
 
-**3.** De rechtbank beslist of de in het eerste lid bedoelde weigering onderscheidenlijk de beperking van de kennisneming gerechtvaardigd is.
+**3.** De bestuursrechter beslist of de in het eerste lid bedoelde weigering onderscheidenlijk de beperking van de kennisneming gerechtvaardigd is.
 
 **4.** Indien de bestuursrechter heeft beslist dat de weigering gerechtvaardigd is, vervalt de verplichting.
 
