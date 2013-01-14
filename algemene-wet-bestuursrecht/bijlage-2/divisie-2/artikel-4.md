@@ -119,6 +119,8 @@ Wet privatisering FVP
 
 Wet uitvoering Internationaal Energieprogramma
 
+Wet verbod pelsdierhouderij
+
 Wet van 22 juni 1994 tot wijziging van het Burgerlijk Wetboek, het Wetboek van Burgerlijke Rechtsvordering, het Wetboek van Koophandel en de Wet nationaliteit zeeschepen in rompbevrachting (wijziging voorwaarden nationaliteitsverlening en registratie zeeschepen) (Stb. 1994, 507) : een verklaring als bedoeld in artikel V, eerste lid
 
 Wet vermindering afdracht loonbelasting en premie voor de volksverzekeringen: een besluit genomen door een van de in artikel 30, eerste lid, genoemde bestuursorganen
