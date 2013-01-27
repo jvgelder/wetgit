@@ -5,11 +5,7 @@
 - a. de moeder, tenzij het kind de leeftijd van zestien jaar heeft bereikt;
 - b. het kind.
 
-**2.** Vaststelling van het vaderschap kan niet geschieden, indien:
-
-- a. het kind twee ouders heeft;
-- b. tussen de man en de moeder van het kind krachtens artikel 41 geen huwelijk zou mogen worden gesloten; of
-- c. de in de aanhef van het eerste lid bedoelde man een minderjarige is die de leeftijd van zestien jaren nog niet heeft bereikt, tenzij hij voordat hij deze leeftijd heeft bereikt is overleden.
+**2.** b. tussen de in de aanhef van het eerste lid bedoelde persoon en de moeder van het kind krachtens artikel 41 geen huwelijk zou mogen worden gesloten of krachtens artikel 80a, zesde lid, geen partnerschap zou mogen worden geregistreerd;.
 
 **3.** Het verzoek wordt door de moeder ingediend binnen vijf jaren na de geboorte van het kind of, in geval van onbekendheid met de identiteit van de vermoedelijke verwekker dan wel van onbekendheid met zijn verblijfplaats, binnen vijf jaren na de dag waarop de identiteit en de verblijfplaats aan de moeder bekend zijn geworden.
 

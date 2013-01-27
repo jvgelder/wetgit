@@ -1,6 +1,6 @@
 # Artikel 202
 
-**1.** Nadat de beschikking houdende gegrondverklaring van een ontkenning van een door huwelijk ontstaan vaderschap in kracht van gewijsde is gegaan, wordt het door huwelijk ontstane vaderschap geacht nimmer gevolg te hebben gehad.
+**1.** Nadat de beschikking houdende gegrondverklaring van een ontkenning van een door huwelijk of geregistreerd partnerschap ontstaan vaderschap in kracht van gewijsde is gegaan, wordt het door huwelijk of geregistreerd partnerschap ontstane vaderschap geacht nimmer gevolg te hebben gehad.
 
 **2.** Te goeder trouw door derden verkregen rechten worden hierdoor nochtans niet geschaad.
 

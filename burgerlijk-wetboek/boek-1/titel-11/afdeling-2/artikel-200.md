@@ -5,7 +5,7 @@
 - a. door de vader of de moeder van het kind;
 - b. door het kind zelf.
 
-**2.** De vader of moeder kan het in artikel 199, onder a en b, bedoelde vaderschap niet ontkennen, indien de man vóór het huwelijk heeft kennis gedragen van de zwangerschap.
+**2.** De vader of moeder kan het in artikel 199, onder a en b, bedoelde vaderschap niet ontkennen, indien de man vóór het huwelijk of geregistreerd partnerschap heeft kennis gedragen van de zwangerschap.
 
 **3.** De vader of moeder kan het in artikel 199, onder a en b, bedoelde vaderschap evenmin ontkennen, indien de man heeft ingestemd met een daad die de verwekking van het kind tot gevolg kan hebben gehad.
 

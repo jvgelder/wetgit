@@ -4,4 +4,5 @@
 
 **2.** Door huwelijk of door geregistreerd partnerschap ontstaat tussen de ene echtgenoot dan wel de ene geregistreerde partner en een bloedverwant van de andere echtgenoot dan wel de andere geregistreerde partner aanverwantschap in dezelfde graad als er bloedverwantschap bestaat tussen de andere echtgenoot dan wel de andere geregistreerde partner en diens bloedverwant.
 
-**3.** Door ontbinding van het huwelijk wordt de aanverwantschap niet opgeheven.
+**3.** Door het eindigen van het huwelijk of geregistreerd partnerschap wordt de aanverwantschap niet opgeheven.
+
