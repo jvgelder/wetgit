@@ -9,3 +9,5 @@
 - c. indien zich anderszins een omstandigheid heeft voorgedaan waaruit voortvloeit dat de dag van de terechtzitting dan wel die van de nadere terechtzitting de verdachte tevoren bekend was.
 
 **3.** De mededeling vermeldt de rechter die het vonnis heeft gewezen, de dagtekening van het vonnis, de benaming van het strafbaar feit met vermelding van de plaats en het tijdstip waarop het zou zijn begaan, en voor zoveel in het vonnis vermeld, naam en voornamen, geboortedatum en -plaats, en de woon- of verblijfplaats van de verdachte.
+
+**4.** Indien de verdachte de Nederlandse taal niet of onvoldoende beheerst, wordt hem tevens een schriftelijke vertaling van de mededeling in een voor hem begrijpelijke taal verstrekt.
