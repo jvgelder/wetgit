@@ -1,6 +1,6 @@
 # Artikel 552qa
 
-**1.** Voor zover een verdrag daarin voorziet of ter uitvoering van een kaderbesluit van de Raad van de Europese Unie, kan de officier van justitie voor een beperkte periode, ten behoeve van het gezamenlijk uitvoeren van strafrechtelijke onderzoeken, tezamen met de bevoegde autoriteiten van andere landen een gemeenschappelijk onderzoeksteam instellen. Artikel 552l, eerste lid, onder c, is niet van toepassing.
+**1.** Voor zover een verdrag daarin voorziet of ter uitvoering van een kaderbesluit van de Raad van de Europese Unie, kan de officier van justitie voor een beperkte periode, ten behoeve van het gezamenlijk uitvoeren van strafrechtelijke onderzoeken, tezamen met de bevoegde autoriteiten van andere landen een gemeenschappelijk onderzoeksteam instellen.
 
 **2.** De instelling van een gemeenschappelijk onderzoeksteam wordt door de officier van justitie met de bevoegde autoriteiten van de betrokken landen schriftelijk overeengekomen.
 
