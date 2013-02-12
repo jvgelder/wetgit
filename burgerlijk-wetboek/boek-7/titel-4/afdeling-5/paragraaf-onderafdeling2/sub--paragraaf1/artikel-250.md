@@ -9,4 +9,4 @@
 
 **3.** In afwijking van lid 1 kan de huurprijs worden verhoogd tegen het einde van een tijdvak dat even zoveel korter dan twaalf maanden is als het daaraan voorafgaande tijdvak langer dan twaalf maanden is geweest.
 
-**4.** De huurprijs kan op verzoek van de huurder worden verlaagd op de wijze voorgeschreven in de artikelen 252 en 254.
+**4.** De huurprijs kan op verzoek van de huurder worden verlaagd op de wijze voorgeschreven in de artikelen 252, 252b en 254.
