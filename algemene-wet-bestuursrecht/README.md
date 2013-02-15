@@ -51,6 +51,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
     - [Paragraaf 4.4.4.1 De aanmaning](hoofdstuk-4/titel-4.4/afdeling-4.4.4/paragraaf-4.4.4.1/)
     - [Paragraaf 4.4.4.2 Invordering bij dwangbevel](hoofdstuk-4/titel-4.4/afdeling-4.4.4/paragraaf-4.4.4.2/)
   - [Afdeling 4.4.5 Bezwaar en beroep](hoofdstuk-4/titel-4.4/afdeling-4.4.5/)
+- [Titel 4.5 Nadeelcompensatie](hoofdstuk-4/titel-4.5/)
 - [Titel 5.1 Algemene bepalingen](hoofdstuk-5/titel-5.1/)
 - [Titel 5.2 Toezicht op de naleving](hoofdstuk-5/titel-5.2/)
 - [Titel 5.3 Herstelsancties](hoofdstuk-5/titel-5.3/)
