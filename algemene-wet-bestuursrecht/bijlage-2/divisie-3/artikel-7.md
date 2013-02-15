@@ -2,6 +2,8 @@
 
 Tegen een besluit, genomen op grond van een in dit artikel genoemd voorschrift of anderszins in dit artikel omschreven, kan beroep worden ingesteld bij de rechtbank Rotterdam.
 
+Aanbestedingswet op defensie- en veiligheidsgebied, artikel 3.8
+
 Bankwet 1998: artikel 6a
 
 Burgerlijk Wetboek:
