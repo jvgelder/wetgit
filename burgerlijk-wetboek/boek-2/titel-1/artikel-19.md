@@ -6,7 +6,7 @@
 - b. bij het intreden van een gebeurtenis die volgens de statuten de ontbinding tot gevolg heeft, en die niet een besluit of een op ontbinding gerichte handeling is;
 - c. na faillietverklaring door hetzij opheffing van het faillissement wegens de toestand van de boedel, hetzij door insolventie;
 - d. door het geheel ontbreken van leden, indien de rechtspersoon een vereniging, een coöperatie of een onderlinge waarborgmaatschappij is;
-- e. door een beschikking van de Kamer van Koophandel en Fabrieken als bedoeld in artikel 19a;
+- e. door een beschikking van de Kamer van Koophandel als bedoeld in artikel 19a;
 - f. door de rechter in de gevallen die de wet bepaalt.
 
 **2.** De rechtbank verklaart op verzoek van het bestuur, een belanghebbende of het openbaar ministerie, of en op welk tijdstip de rechtspersoon is ontbonden in een geval als bedoeld in lid 1 onder *b* of *d*. De beschikking is voor een ieder bindend. Is de rechtspersoon in een register ingeschreven, dan wordt de in kracht van gewijsde gegane uitspraak, inhoudende de verklaring, door de zorg van de griffier aldaar ingeschreven.
