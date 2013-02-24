@@ -1,3 +1,5 @@
 # Artikel 28a
 
-Bij de aangifte wordt overgelegd een verklaring van een deskundige die behoort tot een bij algemene maatregel van bestuur aangewezen categorie van deskundigen inzake genderdysforie, afgegeven ten hoogste zes maanden voor de datum van de aangifte. De deskundigenverklaring bevat het oordeel dat de overtuiging van degene op wie de aangifte betrekking heeft dat hij tot het andere geslacht behoort dan in de akte van geboorte is vermeld, als van blijvende aard is te beschouwen gelet op daarbij te vermelden feiten of omstandigheden.
+**1.** Bij de aangifte wordt overgelegd een verklaring van een bij of krachtens algemene maatregel van bestuur aangewezen deskundige, afgegeven ten hoogste zes maanden voor de datum van de aangifte.
+
+**2.** De deskundigenverklaring vermeldt dat degene op wie de aangifte betrekking heeft jegens de deskundige heeft verklaard de overtuiging te hebben tot het andere geslacht te behoren dan is vermeld in zijn akte van geboorte en jegens de deskundige er blijk van heeft gegeven diens voorlichting omtrent de reikwijdte en de betekenis van deze staat te hebben begrepen en de wijziging van de vermelding van het geslacht in de akte van geboorte weloverwogen te blijven wensen. De deskundige geeft de verklaring niet af indien hij gegronde reden heeft om aan de gegrondheid van bedoelde overtuiging te twijfelen.
