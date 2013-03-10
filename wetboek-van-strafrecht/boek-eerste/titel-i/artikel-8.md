@@ -1,3 +1,3 @@
 # Artikel 8
 
-De toepasselijkheid van de artikelen 2-7 wordt beperkt door de uitzonderingen in het volkenrecht erkend.
+De Nederlandse strafwet is toepasselijk op de Nederlandse ambtenaar die zich buiten Nederland schuldig maakt aan een van de misdrijven omschreven in Titel XXVIII van het Tweede Boek.
