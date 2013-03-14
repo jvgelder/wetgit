@@ -69,7 +69,7 @@ Reconstructiewet Midden-Delfland: de artikelen 36, eerste lid, 37, 44, eerste li
 
 Rijkswet Onderzoeksraad voor veiligheid, met uitzondering van beslissingen ten aanzien van de algemeen secretaris en de medewerkers van het bureau
 
-Telecommunicatiewet: de artikelen 3.4, eerste lid, onderdeel b, voor zover het betreft een aanwijzing, 3.10 en 18.9, eerste en tweede lid
+Telecommunicatiewet: de artikelen 3.5, 3.22 en 18.9, eerste en tweede lid
 
 Tracéwet: de artikelen 2, eerste lid, 4, eerste lid, onderdeel c, en 23, eerste lid
 
