@@ -1,8 +1,8 @@
 # Artikel 126nb
 
-**1.** Teneinde toepassing te kunnen geven aan artikel 126m of artikel 126n kan de officier van justitie met inachtneming van artikel 3.10, vierde lid, van de Telecommunicatiewet bevelen dat met behulp van in dat artikel bedoelde apparatuur het nummer waarmee de gebruiker van een communicatiedienst kan worden geïdentificeerd, wordt verkregen.
+**1.** Teneinde toepassing te kunnen geven aan artikel 126m of artikel 126n kan de officier van justitie met inachtneming van artikel 3.22, eerste lid, van de Telecommunicatiewet bevelen dat met behulp van in dat artikel bedoelde apparatuur het nummer waarmee de gebruiker van een communicatiedienst kan worden geïdentificeerd, wordt verkregen.
 
-**2.** Het bevel wordt gegeven aan een ambtenaar als bedoeld in artikel 3.10, vierde lid, onder a, van de Telecommunicatiewet en is schriftelijk. Bij dringende noodzaak kan het bevel mondeling worden gegeven. In dat geval stelt de officier van justitie het bevel binnen drie dagen op schrift.
+**2.** Het bevel wordt gegeven aan een ambtenaar als bedoeld in artikel 3.22, eerste lid, onder a, van de Telecommunicatiewet en is schriftelijk. Bij dringende noodzaak kan het bevel mondeling worden gegeven. In dat geval stelt de officier van justitie het bevel binnen drie dagen op schrift.
 
 **3.** Het bevel wordt gegeven voor een periode van ten hoogste een week en vermeldt:
 
