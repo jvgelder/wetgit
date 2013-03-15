@@ -1,6 +1,6 @@
 # Artikel 250
 
-**1.** De huurprijs kan op verzoek van de verhuurder worden verhoogd op de wijze voorgeschreven in de artikelen 252 en 253:
+**1.** De huurprijs kan op verzoek van de verhuurder worden verhoogd op de wijze voorgeschreven in de artikelen 252, 252a en 253:
 
 - a. gedurende het eerste tijdvak van twaalf maanden na de dag van ingang van de huur ten hoogste eenmaal, en
 - b. telkens tegen het einde van elkaar opvolgende tijdvakken van twaalf maanden na hetzij het ingaan van de onder a bedoelde verhoging, hetzij bij gebreke van zodanige verhoging de dag van ingang van de huur.
