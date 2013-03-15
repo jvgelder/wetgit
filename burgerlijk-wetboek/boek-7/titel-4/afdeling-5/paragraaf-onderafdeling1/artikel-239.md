@@ -1,3 +1,3 @@
 # Artikel 239
 
-Onder Onze Minister wordt verstaan de Minister voor Wonen, Wijken en Integratie.
+Onder Onze Minister wordt verstaan Onze Minister voor Wonen en Rijksdienst.
