@@ -22,11 +22,24 @@
 
 **6.** Zij van wie één of meer goederen onder een bewind als bedoeld in titel 19 staan, zij die in staat van faillissement verkeren en zij ten aanzien van wie de schuldsaneringsregeling natuurlijke personen van toepassing is, kunnen niet tot curator worden benoemd, tenzij het gaat om een persoon als bedoeld in het derde lid en het bewind over het vermogen van de onder curatele gestelde door de medecurator wordt gevoerd.
 
-**7.** Dit lid is nog niet in werking getreden.
+**7.** Een andere persoon dan in het derde lid bedoeld, die ten behoeve van drie of meer personen curator, bewindvoerder of mentor is, komt alleen dan voor benoeming in aanmerking indien deze wat zijn bedrijfsvoering en scholing betreft, alsmede, voor zover van toepassing, de werving, de scholing en begeleiding van en het toezicht op de personen door wie hij de taken van een curator uitoefent, voldoet aan bij algemene maatregel van bestuur te stellen kwaliteitseisen, alsmede aan de verplichtingen bedoeld in artikel 386, derde lid, en in artikel 15i van boek 3.
 
-**8.** Dit lid is nog niet in werking getreden.
+**8.** De persoon, bedoeld in het zevende lid, legt aan de rechter die hem benoemt, over:
 
-**9.** Dit lid is nog niet in werking getreden.
+- a. zijn verklaring dat hij aan de in het zevende lid bedoelde kwaliteitseisen en verplichtingen voldoet,
+- b. een verslag van een accountant als bedoeld in artikel 393, eerste lid, van boek 2, van diens bevindingen over de wijze waarop aan de eisen en verplichtingen wordt voldaan, en
+- c. een verklaring van de accountant omtrent de balans en staat van baten en lasten, bedoeld in artikel 10 van boek 2, dan wel, voor zover van toepassing, omtrent de jaarrekening overeenkomstig titel 9 van boek 2. Artikel 396, zevende lid, van boek 2 is ten aanzien van artikel 393 lid 1 niet van toepassing.
+
+Bij algemene maatregel van bestuur kunnen nadere regels worden gesteld omtrent de vorm en de inhoud van de verklaringen en het verslag, alsmede de wijze van overlegging. Toont de persoon aan dat hij in de twaalf maanden voorafgaande aan zijn benoeming de verklaringen en het verslag reeds aan de rechter heeft overgelegd, dan is hij van de overlegging vrijgesteld.
+
+**9.** Van de overlegging van de in het achtste lid bedoelde verklaring van de accountant zijn vrijgesteld:
+
+- a. zij die een financiële onderneming zijn die ingevolge de Wet op het financieel toezicht het bedrijf van bank mogen uitoefenen,
+- b. notarissen,
+- c. gerechtsdeurwaarders,
+- d. accountants.
+
+Bij algemene maatregel van bestuur kunnen de in de vorige zin bedoelde ondernemingen en beroepsbeoefenaren geheel of gedeeltelijk worden vrijgesteld van de in het zevende lid bedoelde eisen inzake de werving, scholing en bedrijfsvoering.
 
 **10.** De rechter kan twee curatoren benoemen, tenzij gegronde redenen zich tegen zodanige benoeming verzetten. Zijn er twee curatoren, dan kan ieder van hen de taken die aan een curator toekomen, alleen verrichten. De rechter kan zo nodig een taakverdeling tussen de curatoren vaststellen. Bij verschil van mening tussen de curatoren beslist op verzoek van een van hen of op verzoek van een instelling als bedoeld in artikel 379, tweede lid, de kantonrechter. Deze kan ook een verdeling van de beloning vaststellen.
 
