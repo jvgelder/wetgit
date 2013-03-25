@@ -54,6 +54,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel 11 Afstamming](titel-11/)
   - [Afdeling 1 Algemeen](titel-11/afdeling-1/)
   - [Afdeling 2 Ontkenning van het door huwelijk ontstane vaderschap](titel-11/afdeling-2/)
+  - [Afdeling 2a **Ontkenning van het door huwelijk of geregistreerd partnerschap ontstane moederschap**](titel-11/afdeling-2a/)
   - [Afdeling 3 Erkenning](titel-11/afdeling-3/)
   - [Afdeling 4 Gerechtelijke vaststelling van het vaderschap](titel-11/afdeling-4/)
   - [Afdeling 5 Inroeping of betwisting van staat](titel-11/afdeling-5/)
