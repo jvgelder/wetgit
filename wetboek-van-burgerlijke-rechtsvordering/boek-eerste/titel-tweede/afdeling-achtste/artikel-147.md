@@ -4,6 +4,6 @@
 
 **2.** Was het verstek tegen de oorspronkelijk gedaagde verleend wegens het niet tijdig voldoen van het door hem verschuldigde griffierecht, dan zorgt de oorspronkelijk gedaagde dat het verschuldigde griffierecht is voldaan op de eerste roldatum van het verzet. Is het verschuldigde griffierecht, bedoeld in de eerste zin, niet alsnog tijdig voldaan, dan bekrachtigt de rechter het verstekvonnis.
 
-**3.** Was het verstek tegen de oorspronkelijk gedaagde verleend wegens het niet verschijnen in het geding, dan houdt de rechter de zaak aan zolang de gedaagde het verschuldigde griffierecht niet heeft voldaan en de termijn genoemd in artikel 3, tweede lid, van de Wet griffierechten burgerlijke zaken nog loopt. De tweede zin van het tweede lid is van overeenkomstige toepassing.
+**3.** Was het verstek tegen de oorspronkelijk gedaagde verleend wegens het niet verschijnen in het geding, dan houdt de rechter de zaak aan zolang de gedaagde het verschuldigde griffierecht niet heeft voldaan en de termijn genoemd in artikel 3, derde lid, van de Wet griffierechten burgerlijke zaken nog loopt. De tweede zin van het tweede lid is van overeenkomstige toepassing.
 
 **4.** Artikel 127a, derde en vierde lid, is van overeenkomstige toepassing.
