@@ -26,9 +26,9 @@ Burgerlijk Wetboek, Boek 2, voor zover het besluit is bekendgemaakt voor 1 juli 
   - 1. een besluit tot weigering, wijziging of intrekking van de ontheffing
   - 2. een besluit tot verlening van de ontheffing voor zover daaraan voorschriften zijn verbonden dan wel daarbij beperkingen zijn opgelegd
 
-Elektriciteitswet 1998, met inbegrip van een besluit van de raad van bestuur van de Nederlandse Mededingingsautoriteit, genomen op grond van de artikelen 36, 37, 41, 41c, 55, 56, tweede lid, en 57, derde en vierde lid, dat kan worden aangemerkt als algemeen verbindend voorschrift als bedoeld in artikel 8:3, eerste lid, van de Algemene wet bestuursrecht en met uitzondering van een besluit op grond van de artikelen 9b, vierde lid, 9c, derde lid, 9d, tweede en derde lid, 9e, vijfde lid, 9f, zesde lid, 20a, derde lid, 20b, derde lid, 20c, tweede en derde lid, 77h en 77i
+Elektriciteitswet 1998, met inbegrip van een besluit van de Autoriteit Consument en Markt, genomen op grond van de artikelen 36, 37, 41, 41c, 55, 56, tweede lid, en 57, derde en vierde lid, dat kan worden aangemerkt als algemeen verbindend voorschrift als bedoeld in artikel 8:3, eerste lid, van de Algemene wet bestuursrecht en met uitzondering van een besluit op grond van de artikelen 9b, vierde lid, 9c, derde lid, 9d, tweede en derde lid, 9e, vijfde lid, 9f, zesde lid, 20a, derde lid, 20b, derde lid, 20c, tweede en derde lid, 77h en 77i
 
-Gaswet, met inbegrip van een besluit van de raad van bestuur van de Nederlandse Mededingingsautoriteit, genomen op grond van de artikelen 12f, 12g, 23, 24, tweede lid, 25, derde en vierde lid, 81, 81c en 82, dat kan worden aangemerkt als algemeen verbindend voorschrift als bedoeld in artikel 8:3, eerste lid, van de Algemene wet bestuursrecht en met uitzondering van een besluit op grond van de artikelen 16, 39b, derde lid, 39c, derde lid, 39d, tweede en derde lid, 60ac en 60ad
+Gaswet, met inbegrip van een besluit van de Autoriteit Consument en Markt, genomen op grond van de artikelen 12f, 12g, 23, 24, tweede lid, 25, derde en vierde lid, 81, 81c en 82, dat kan worden aangemerkt als algemeen verbindend voorschrift als bedoeld in artikel 8:3, eerste lid, van de Algemene wet bestuursrecht en met uitzondering van een besluit op grond van de artikelen 16, 39b, derde lid, 39c, derde lid, 39d, tweede en derde lid, 60ac en 60ad
 
 Gemeentewet: artikel 125, voor zover het betreft een besluit dat betrekking heeft op de handhaving van het bepaalde bij of krachtens de Winkeltijdenwet
 
@@ -62,7 +62,7 @@ Prijzenwet
 
 Sanctiewet 1977: artikel 9, derde lid
 
-Telecommunicatiewet, voor zover het betreft een besluit van het college, genoemd in artikel 2 van de Wet Onafhankelijke post- en telecommunicatieautoriteit, genomen op grond van:
+Telecommunicatiewet, voor zover het betreft een besluit van de Autoriteit Consument en Markt, genomen op grond van:
 
 - a. hoofdstuk 6, tenzij beroep kon worden ingesteld voor de inwerkingtreding van de Wet implementatie Europees regelgevingskader voor de elektronische communicatiesector 2002
 - b. de hoofdstukken 6A, 6B en 12
@@ -127,11 +127,7 @@ Wet vermindering afdracht loonbelasting en premie voor de volksverzekeringen: ee
 
 Wet vervoer over zee
 
-Wet voorraadvorming aardolieproducten 2001:
-
-- a. hoofdstuk 2, met uitzondering van artikel 21
-- b. een besluit dat is genomen op grond van een bilateraal akkoord en betrekking heeft op het niet in Nederland aanhouden van een wettelijke voorraad
-- c. een besluit op grond van een bilateraal akkoord als bedoeld in artikel 25 inzake het in Nederland aanhouden van een wettelijke voorraad ten behoeve van een andere staat dan Nederland of een onderdaan van die staat
+Wet voorraadvorming aardolieproducten 2012, met uitzondering van artikel 26 en met inbegrip van een besluit van Onze Minister van Economische Zaken, Landbouw en Innovatie dat is genomen op grond van een bilateraal akkoord en betrekking heeft op het niet in Nederland aanhouden van een wettelijke voorraad
 
 Wet wegvervoer goederen
 
