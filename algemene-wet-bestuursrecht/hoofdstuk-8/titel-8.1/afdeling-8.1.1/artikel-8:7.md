@@ -1,6 +1,6 @@
 # Artikel 8:7
 
-**1.** Indien beroep wordt ingesteld tegen een besluit van een bestuursorgaan van een provincie, een gemeente of een waterschap dan wel tegen een besluit van een gemeenschappelijk orgaan of een bestuursorgaan van een openbaar lichaam dat is ingesteld met toepassing van de Wet gemeenschappelijke regelingen, is bevoegd de rechtbank binnen het rechtsgebied waarvan het bestuursorgaan zijn zetel heeft.
+**1.** Indien beroep wordt ingesteld tegen een besluit van een bestuursorgaan van een provincie, een gemeente of een waterschap dan wel tegen een besluit van een gemeenschappelijk orgaan, een bestuur van een bedrijfsvoeringsorganisatie of een bestuursorgaan van een openbaar lichaam dat is ingesteld met toepassing van de Wet gemeenschappelijke regelingen, is bevoegd de rechtbank binnen het rechtsgebied waarvan het bestuursorgaan zijn zetel heeft.
 
 **2.** Indien beroep wordt ingesteld tegen een besluit van een ander bestuursorgaan, is bevoegd de rechtbank binnen het rechtsgebied waarvan de indiener van het beroepschrift zijn woonplaats in Nederland heeft. Indien de indiener van het beroepschrift geen woonplaats in Nederland heeft, is bevoegd de rechtbank binnen het rechtsgebied waarvan het bestuursorgaan zijn zetel heeft.
 
