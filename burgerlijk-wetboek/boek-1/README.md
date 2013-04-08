@@ -22,7 +22,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 10 Inschrijving van buitenlandse akten en de rechterlijke last tot het opmaken van een vervangende akte van geboorte](titel-4/afdeling-10/)
   - [Afdeling 11 De verklaring voor recht omtrent de rechtsgeldigheid in Nederland van een buitenlandse akte of uitspraak](titel-4/afdeling-11/)
   - [Afdeling 12 Voorziening tegen de weigering tot het opmaken van een akte van de burgerlijke stand of tot een andere verrichting](titel-4/afdeling-12/)
-  - [Afdeling 13 De rechterlijke last tot wijziging van de vermelding van het geslacht in de akte van geboorte](titel-4/afdeling-13/)
+  - [Afdeling 13 Wijziging van de vermelding van het geslacht in de akte van geboorte](titel-4/afdeling-13/)
   - [Afdeling 14 De Commissie van advies voor de zaken betreffende de burgerlijke staat en de nationaliteit](titel-4/afdeling-14/)
 - [Titel 5 Het huwelijk](titel-5/)
   - [Algemene bepaling](titel-5/afdeling/)
