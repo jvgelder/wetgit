@@ -54,6 +54,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel XXIX Scheepvaart- en luchtvaartmisdrijven](boek-tweede/titel-xxix/)
 - [Titel XXX Begunstiging](boek-tweede/titel-xxx/)
 - [Titel XXXA Witwassen](boek-tweede/titel-xxxa/)
+- [Titel XXXI Financieren van terrorisme](boek-tweede/titel-xxxi/)
 - [Titel I Overtredingen betreffende de algemene veiligheid van personen en goederen](boek-derde/titel-i/)
 - [Titel II Overtredingen betreffende de openbare orde](boek-derde/titel-ii/)
 - [Titel III Overtredingen betreffende het openbaar gezag](boek-derde/titel-iii/)
