@@ -20,7 +20,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel VI Samenloop van strafbare feiten](boek-eerste/titel-vi/)
 - [Titel VII Indiening en intrekking van de klacht bij misdrijven alleen op klacht vervolgbaar](boek-eerste/titel-vii/)
 - [Titel VIII Verval van het recht tot strafvordering en van de straf](boek-eerste/titel-viii/)
-- [Titel VIII A Bijzondere bepalingen voor jeugdige personen](boek-eerste/titel-viiia/)
+- [Titel VIII A Bijzondere bepalingen voor jeugdigen en jongvolwassenen](boek-eerste/titel-viiia/)
 - [Titel IX Betekenis van sommige in het wetboek voorkomende uitdrukkingen](boek-eerste/titel-ix/)
 - [Slotbepaling](boek-eerste/titel/)
 - [Titel I Misdrijven tegen de veiligheid van de staat](boek-tweede/titel-i/)
