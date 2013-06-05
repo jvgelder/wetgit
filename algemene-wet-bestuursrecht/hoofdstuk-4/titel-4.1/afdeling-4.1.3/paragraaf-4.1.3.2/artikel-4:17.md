@@ -17,5 +17,3 @@
 - c. de aanvraag kennelijk niet-ontvankelijk of kennelijk ongegrond is.
 
 **7.** Indien er meer dan één aanvrager is, is de dwangsom aan ieder van de aanvragers voor een gelijk deel verschuldigd.
-
-**8.** De in het tweede lid genoemde bedragen kunnen bij algemene maatregel van bestuur worden gewijzigd voorzover de consumentenprijsindex daartoe aanleiding geeft.

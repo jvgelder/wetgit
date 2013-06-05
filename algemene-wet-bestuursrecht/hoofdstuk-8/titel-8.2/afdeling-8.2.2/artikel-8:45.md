@@ -1,6 +1,6 @@
 # Artikel 8:45
 
-**1.** De bestuursrechter kan partijen en anderen verzoeken binnen een door haar te bepalen termijn schriftelijk inlichtingen te geven en onder hen berustende stukken in te zenden.
+**1.** De bestuursrechter kan partijen en anderen verzoeken binnen een door hem te bepalen termijn schriftelijk inlichtingen te geven en onder hen berustende stukken in te zenden.
 
 **2.** Bestuursorganen zijn, ook als zij geen partij zijn, verplicht aan het verzoek, bedoeld in het eerste lid, te voldoen. Artikel 8:29 is van overeenkomstige toepassing.
 
@@ -10,4 +10,4 @@
 
 **5.** Op het verstrekken van inlichtingen of advies door de Europese Commissie is artikel 8:29 van overeenkomstige toepassing.
 
-**6.** Partijen kunnen binnen vier weken na de dag van verzending aan hen van de inlichtingen of het advies van de Europese Commissie schriftelijk hun zienswijze met betrekking tot de inlichtingen of het advies naar voren brengen. De rechtbank kan deze termijn verlengen.
+**6.** Partijen kunnen binnen vier weken na de dag van verzending aan hen van de inlichtingen of het advies van de Europese Commissie schriftelijk hun zienswijze met betrekking tot de inlichtingen of het advies naar voren brengen. De bestuursrechter kan deze termijn verlengen.
