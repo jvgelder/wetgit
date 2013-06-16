@@ -1,6 +1,6 @@
 # Artikel 5
 
-**1.** In deze titel wordt verstaan onder "consumentenkoop": de koop met betrekking tot een roerende zaak, elektriciteit daaronder begrepen, die wordt gesloten door een verkoper die handelt in de uitoefening van een beroep of bedrijf, en een koper, natuurlijk persoon, die niet handelt in de uitoefening van een beroep of bedrijf.
+**1.** In deze titel wordt verstaan onder "consumentenkoop": de koop met betrekking tot een roerende zaak, elektriciteit, warmte en koude daaronder begrepen, die wordt gesloten door een verkoper die handelt in de uitoefening van een beroep of bedrijf, en een koper, natuurlijk persoon, die niet handelt in de uitoefening van een beroep of bedrijf.
 
 **2.** Wordt de zaak verkocht door een gevolmachtigde die handelt in de uitoefening van beroep of bedrijf, dan wordt de koop aangemerkt als een consumentenkoop, tenzij de koper ten tijde van het sluiten van de overeenkomst weet dat de volmachtgever niet handelt in de uitoefening van een beroep of bedrijf.
 
