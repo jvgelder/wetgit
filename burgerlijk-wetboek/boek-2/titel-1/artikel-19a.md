@@ -4,7 +4,7 @@
 
 - a. er staan gedurende ten minste een jaar geen bestuurders van de rechtspersoon in het register ingeschreven, terwijl ook geen opgaaf tot inschrijving is gedaan, dan wel er doet zich, indien er wel bestuurders staan ingeschreven, met betrekking tot alle ingeschreven bestuurders een van de navolgende omstandigheden voor:
   - 1°. bestuurder is overleden,
-  - 2°. de bestuurder is ten minste een jaar niet bereikbaar gebleken op het in het register vermelde adres, en evenmin op het in de gemeentelijke basisadministratie persoonsgegevens ingeschreven adres, dan wel in die administratie staat ten minste een jaar geen adres van de bestuurder vermeld;
+  - 2°. de bestuurder is ten minste een jaar niet bereikbaar gebleken op het in het register vermelde adres, en evenmin op het in de basisregistratie personen vermelde adres, of betrokkene is niet ingeschreven in de basisregistratie personen;
 - b. de rechtspersoon is ten minste een jaar in gebreke met de nakoming van de verplichting tot openbaarmaking van de jaarrekening of de balans en de toelichting overeenkomstig de artikelen 394, 396 of 397;
 - c. de rechtspersoon heeft ten minste een jaar geen gevolg gegeven aan een aanmaning als bedoeld in artikel 9, lid 3 van de Algemene wet inzake rijksbelastingen tot het doen van aangifte voor de vennootschapsbelasting.
 
