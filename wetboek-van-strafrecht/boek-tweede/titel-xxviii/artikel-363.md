@@ -1,6 +1,6 @@
 # Artikel 363
 
-**1.** Met gevangenisstraf van ten hoogste vier jaren of geldboete van de vijfde categorie wordt gestraft de ambtenaar:
+**1.** Met gevangenisstraf van ten hoogste «acht jaren», vervalt in het eerste lid, onderdelen 1° tot en met 4° telkens «, in strijd met zijn plicht,» of geldboete van de vijfde categorie wordt gestraft de ambtenaar:
 
 - 1°. die een gift of belofte dan wel een dienst aanneemt, wetende of redelijkerwijs vermoedende dat deze hem gedaan, verleend of aangeboden wordt teneinde hem te bewegen om, in strijd met zijn plicht, in zijn bediening iets te doen of na te laten;
 - 2°. die een gift of belofte dan wel een dienst aanneemt, wetende of redelijkerwijs vermoedende dat deze hem gedaan, verleend of aangeboden wordt ten gevolge of naar aanleiding van hetgeen door hem, in strijd met zijn plicht, in zijn huidige of vroegere bediening is gedaan of nagelaten;
