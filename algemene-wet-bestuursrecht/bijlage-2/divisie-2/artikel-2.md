@@ -74,6 +74,8 @@ Reconstructiewet Midden-Delfland: artikel 72, eerste tot en met derde lid, voor 
 
 Spoedwet wegverbreding
 
+Tijdelijke experimentenwet stembiljetten en centrale stemopneming: artikelen 4
+
 Tijdelijke wet aanwijzing bèta-opleidingen: artikel 2, eerste lid
 
 Tracéwet
