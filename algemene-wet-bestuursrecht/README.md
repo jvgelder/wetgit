@@ -86,7 +86,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 8.2.6 Uitspraak](hoofdstuk-8/titel-8.2/afdeling-8.2.6/)
   - [Afdeling 8.2.7 Tussenuitspraak](hoofdstuk-8/titel-8.2/afdeling-8.2.7/)
 - [Titel 8.3 Voorlopige voorziening en onmiddellijke uitspraak in de hoofdzaak](hoofdstuk-8/titel-8.3/)
-- [Titel 8.4](hoofdstuk-8/titel-8.4/)
+- [Titel 8.4 Schadevergoeding](hoofdstuk-8/titel-8.4/)
 - [Titel 8.5 **Hoger beroep**](hoofdstuk-8/titel-8.5/)
 - [Titel 8.6 Herziening](hoofdstuk-8/titel-8.6/)
 - [Titel 9.1 Klachtbehandeling door een bestuursorgaan](hoofdstuk-9/titel-9.1/)

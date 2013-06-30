@@ -6,4 +6,4 @@
 
 **3.** Indien het hoger beroep schriftelijk wordt ingetrokken, wordt het verzoek schriftelijk gedaan. In dat geval zijn de artikelen 6:5 tot en met 6:9, 6:11, 6:14, 6:15, 6:17 en 6:21 van overeenkomstige toepassing.
 
-**4.** Artikel 8:73a, tweede en derde lid, is van overeenkomstige toepassing.
+**4.** Artikel 8:75a, tweede en derde lid, is van overeenkomstige toepassing.
