@@ -1,8 +1,19 @@
 # Artikel 8:4
 
-**1.** c. als bedoeld in artikel 7:1a, vierde lid, 7:10, tweede, derde of vierde lid, of 7:24, derde tot en met zesde lid,
+**1.** Geen beroep kan worden ingesteld tegen een besluit:
+
+- a. inhoudende een weigering op grond van artikel 2:15,
+- b. inhoudende een aanmaning als bedoeld in artikel 4:112 of een dwangbevel,
+- c. als bedoeld in artikel 7:1a, vierde lid, 7:10, tweede, derde of vierde lid, of 7:24, derde tot en met zesde lid,
+- d. inhoudende schorsing of vernietiging van een besluit van een ander bestuursorgaan,
+- e. als bedoeld in artikel 3:21, eerste lid, onderdeel b,
+- f. inzake vergoeding van schade wegens onrechtmatig bestuurshandelen.
 
 **2.** Onverminderd hoofdstuk 2 van de bij deze wet behorende Bevoegdheidsregeling bestuursrechtspraak kan geen beroep worden ingesteld tegen een besluit:
+
+- a. op grond van een in enig wettelijk voorschrift voor het geval van buitengewone omstandigheden toegekende bevoegdheid of opgelegde verplichting in deze omstandigheden genomen,
+- b. genomen op grond van een wettelijk voorschrift ter beveiliging van de militaire belangen van het Koninkrijk of zijn bondgenoten,
+- c. genomen op grond van een wettelijk voorschrift inzake de verplichte krijgsdienst, voor zover het keuring, herkeuring, werkelijke dienst, groot verlof of diensteindiging betreft, tenzij het besluit betrekking heeft op verlenging van werkelijke dienst of kostwinnersvergoeding.
 
 **3.** Geen beroep kan worden ingesteld tegen een besluit:
 
