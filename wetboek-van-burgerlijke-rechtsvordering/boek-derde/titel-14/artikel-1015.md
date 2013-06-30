@@ -13,6 +13,6 @@
 
 **3.** Artikel 907, vijfde lid, van Boek 7 van het Burgerlijk Wetboek is niet van toepassing op hetgeen in een ingevolge het tweede lid hervat geding wordt gevorderd.
 
-**4.** Behoudens de gevallen, bedoeld in het tweede lid, wordt na schorsing van een hangende procedure het geding op verzoek van de meest gerede partij van de rol afgevoerd wanneer de beschikking tot verbindendverklaring onherroepelijk is geworden.
+**4.** Behoudens de gevallen, bedoeld in het tweede lid, wordt na schorsing van een hangende procedure het geding op verzoek van de meest gerede partij van de rol afgevoerd indien de in artikel 908, tweede lid, van Boek 7 van het Burgerlijk Wetboek bedoelde termijn is verstreken.
 
 **5.** De artikelen 225, tweede lid, tweede zin, en derde lid en 227, tweede en derde lid, zijn van toepassing.
