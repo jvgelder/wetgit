@@ -8,4 +8,4 @@
 
 **4.** Toezending vindt plaats bij brief. Toezending van strafbeschikkingen houdende betalingsverplichtingen uit hoofde van geldboete en schadevergoedingsmaatregel die afzonderlijk of gezamenlijk meer belopen dan € 2000, geschiedt bij aangetekende brief. Van elke uitreiking of toezending wordt aantekening gehouden op de wijze, bij algemene maatregel van bestuur bepaald.
 
-**5.** Indien bij de officier van justitie opgave is gedaan overeenkomstig artikel 51g, tweede lid, wordt aan de benadeelde partij een afschrift van de strafbeschikking toegezonden. Voorts wordt een afschrift toegezonden aan de rechtstreeks belanghebbende die de officier van justitie bekend is.
+**5.** Indien bij de officier van justitie een verzoek als bedoeld in artikel 51a, derde lid, is gedaan, wordt aan het slachtoffer een afschrift van de strafbeschikking toegezonden. Voorts wordt een afschrift toegezonden aan de rechtstreeks belanghebbende die de officier van justitie bekend is.

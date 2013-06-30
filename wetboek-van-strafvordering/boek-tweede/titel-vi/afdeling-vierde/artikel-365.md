@@ -4,7 +4,7 @@
 
 **2.** Zoo één of meer hunner daartoe buiten staat zijn, wordt hiervan aan het slot van het vonnis melding gemaakt.
 
-**3.** Zoodra het vonnis is geteekend en in ieder geval na afloop van den termijn in het eerste lid vermeld, kan de verdachte of zijn raadsman daarvan en van het proces-verbaal der terechtzitting kennis nemen. De voorzitter verstrekt desgevraagd een afschrift van het vonnis en het proces-verbaal aan de verdachte en zijn raadsman.
+**3.** Zoodra het vonnis is geteekend en in ieder geval na afloop van den termijn in het eerste lid vermeld, kan de verdachte, zijn raadsman of de benadeelde partij daarvan en van het proces-verbaal der terechtzitting kennis nemen. De voorzitter verstrekt desgevraagd een afschrift van het vonnis en het proces-verbaal aan de verdachte, zijn raadsman en de benadeelde partij.
 
 **4.** De voorzitter verstrekt desgevraagd een afschrift van het vonnis en het proces-verbaal der terechtzitting aan ieder ander dan de verdachte of zijn raadsman, tenzij verstrekking naar het oordeel van de voorzitter ter bescherming van de belangen van degene ten aanzien van wie het vonnis is gewezen of van de derden die in het vonnis of in het proces-verbaal worden genoemd, geheel of gedeeltelijk dient te worden geweigerd. In het laatste geval kan de voorzitter een geanonimiseerd afschrift of een uittreksel van het vonnis en het proces-verbaal verstrekken.
 
