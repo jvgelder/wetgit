@@ -12,11 +12,11 @@ Algemene Wet Bijzondere Ziektekosten,met uitzondering van een besluit van Onze M
 
 Besluit administratieve bepalingen inzake het wegverkeer: hoofdstuk IV
 
-Besluit bovenwettelijke werkloosheidsregeling voor onderwijspersoneel primair onderwijs, voor zover het betreft een besluit van Onze Minister van Onderwijs, Cultuur en Wetenschap, dan wel Onze Minister van Economische Zaken, Landbouw en Innovatie
+Besluit bovenwettelijke werkloosheidsregeling voor onderwijspersoneel primair onderwijs, voor zover het betreft een besluit van Onze Minister van Onderwijs, Cultuur en Wetenschap, dan wel Onze Minister van Economische Zaken
 
-Besluit Werkloosheid onderwijs- en onderzoekpersoneel, voor zover het betreft een besluit van Onze Minister van Onderwijs, Cultuur en Wetenschap, dan wel Onze Minister van Economische Zaken, Landbouw en Innovatie
+Besluit Werkloosheid onderwijs- en onderzoekpersoneel, voor zover het betreft een besluit van Onze Minister van Onderwijs, Cultuur en Wetenschap, dan wel Onze Minister van Economische Zaken
 
-Besluit ziekte en arbeidsongeschiktheid voor onderwijspersoneel primair onderwijs, voor zover het besluiten van Onze Minister van Onderwijs, Cultuur en Wetenschap, dan wel Onze Minister van Economische Zaken, Landbouw en Innovatie
+Besluit ziekte en arbeidsongeschiktheid voor onderwijspersoneel primair onderwijs, voor zover het betreft een besluit van Onze Minister van Onderwijs, Cultuur en Wetenschap, dan wel Onze Minister van Economische Zaken
 
 Kaderwet SZW-subsidies, voor zover het betreft een ministeriële regeling op grond van artikel 9
 
@@ -55,6 +55,8 @@ Wet op de arbeidsongeschiktheidsverzekering
 Wet overheidspersoneel onder de werknemersverzekeringen
 
 Wet overige OCW-subsidies: artikel 19a
+
+Wet participatiebudget
 
 Wet sociale werkvoorziening
 
