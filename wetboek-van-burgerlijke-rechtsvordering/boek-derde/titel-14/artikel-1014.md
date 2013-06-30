@@ -1,3 +1,3 @@
 # Artikel 1014
 
-Een stichting of vereniging met volledige rechtsbevoegdheid die ingevolge haar statuten de belangen van de personen behartigt ten behoeve van wie de overeenkomst is gesloten, kan een verweerschrift indienen.
+Een stichting of vereniging met volledige rechtsbevoegdheid die ingevolge haar statuten de belangen van personen behartigt ten behoeve van wie de overeenkomst is gesloten, kan een verweerschrift indienen.
