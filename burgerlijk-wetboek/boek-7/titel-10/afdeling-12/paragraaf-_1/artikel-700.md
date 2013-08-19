@@ -1,0 +1,3 @@
+# Artikel 700
+
+Een zeevarende kan niet worden beperkt in zijn bevoegdheid om na het einde van de zee-arbeidsovereenkomst op zekere wijze werkzaam te zijn.

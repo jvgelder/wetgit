@@ -1,0 +1,3 @@
+# Artikel 741
+
+De werkgever en de zeevarende in de zeevisserij, wiens loon bestaat uit een aandeel in de vangst of de opbrengst daarvan, komen een garantieloon overeen.

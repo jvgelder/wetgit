@@ -1,3 +1,0 @@
-# Artikel 444
-
-Iedere beëindiging van den dienst aan boord van het schip wordt door den kapitein aangeteekend op de monsterrol.

@@ -1,0 +1,3 @@
+# Artikel 713
+
+Een rechtsvordering op grond van de artikelen 709 tot en met 712 verjaart na verloop van zes maanden na het ontstaan van het vorderingsrecht.
