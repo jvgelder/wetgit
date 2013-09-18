@@ -11,3 +11,5 @@
 **2.** Onze Minister van Justitie kan voorschriften voor de jaarrekening aanwijzen die, zo nodig aangevuld met door hem gegeven voorschriften, als gelijkwaardig zullen gelden aan voorschriften overeenkomstig de zevende richtlijn. Intrekking van een aanwijzing kan slechts boekjaren betreffen die nog niet zijn begonnen.
 
 **3.** De rechtspersoon moet de toepassing van lid 1 in de toelichting vermelden.
+
+**4.** Dit artikel is niet van toepassing op een rechtspersoon waarvan effecten zijn toegelaten tot de handel op een gereglementeerde markt als bedoeld in de Wet op het financieel toezicht of een met een gereglementeerde markt vergelijkbaar systeem uit een staat die geen lidstaat is.
