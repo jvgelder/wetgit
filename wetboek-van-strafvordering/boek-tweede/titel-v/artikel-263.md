@@ -1,6 +1,6 @@
 # Artikel 263
 
-**1.** De verdachte is bevoegd getuigen en deskundigen ter terechtzitting te doen oproepen. De verdachte die de Nederlandse taal niet of niet voldoende beheerst, kan de officier van justitie verzoeken om bijstand van een tolk op de terechtzitting.
+**1.** De verdachte is bevoegd getuigen en deskundigen ter terechtzitting te doen oproepen. De verdachte die de Nederlandse taal niet of onvoldoende beheerst, kan de officier van justitie verzoeken om bijstand van een tolk op de terechtzitting.
 
 **2.** Hij geeft deze daartoe, indien tussen de dag waarop de dagvaarding aan de verdachte is betekend en die der terechtzitting ten minste veertien dagen verlopen, ten minste tien dagen voor de terechtzitting aan de officier van justitie op. Indien de dagvaarding later dan op de veertiende dag voor de terechtzitting wordt betekend, eindigt de termijn op de vierde dag na die der betekening, doch uiterlijk op de derde dag voor die der terechtzitting.
 

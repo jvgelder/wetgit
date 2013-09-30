@@ -6,6 +6,8 @@
 
 **3.** De verdachte en andere procesdeelnemers kunnen zich bij de behandeling door de raadkamer door een raadsman of advocaat doen bijstaan.
 
-**4.** Het openbaar ministerie legt aan de raadkamer de op de zaak betrekking hebbende stukken over. De verdachte en andere procesdeelnemers zijn, evenals hun raadsman of advocaat, bevoegd van de inhoud van deze stukken kennis te nemen.
+**4.** Indien de verdachte de Nederlandse taal niet of onvoldoende beheerst, wordt de bijstand van een tolk ingeroepen. Het openbaar ministerie roept de tolk op. Artikel 276, derde lid, is van overeenkomstige toepassing.
 
-**5.** Het tweede tot en met het vierde lid zijn niet van toepassing, voor zover het belang van het onderzoek hierdoor ernstig wordt geschaad.
+**5.** Het openbaar ministerie legt aan de raadkamer de op de zaak betrekking hebbende stukken over. De verdachte en andere procesdeelnemers zijn, evenals hun raadsman of advocaat, bevoegd van de inhoud van deze stukken kennis te nemen.
+
+**6.** Het tweede tot en met vijfde lid zijn niet van toepassing, voor zover het belang van het onderzoek hierdoor ernstig wordt geschaad.

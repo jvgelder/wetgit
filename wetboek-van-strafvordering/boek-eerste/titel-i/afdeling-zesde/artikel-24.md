@@ -10,4 +10,4 @@ Indien openbare behandeling door de raadkamer is voorgeschreven, wordt zij in he
 
 **4.** De beschikking wordt, tenzij anders is voorgeschreven, onverwijld toegezonden aan de verdachte en andere procesdeelnemers.
 
-**5.** Het vereiste van de onverwijlde toezending, bedoeld in het vierde lid geldt niet, indien op grond van artikel 23, vijfde lid, van het oproepen van de verdachte of andere procesdeelnemers is afgezien. Toezending vindt plaats, zodra het belang van het onderzoek dat toelaat.
+**5.** Het vereiste van de onverwijlde toezending, bedoeld in het vierde lid geldt niet, indien op grond van artikel 23, zesde lid, van het oproepen van de verdachte of andere procesdeelnemers is afgezien. Toezending vindt plaats, zodra het belang van het onderzoek dat toelaat.

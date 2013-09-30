@@ -120,6 +120,8 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [B Buitengewone rechtsmiddelen](boek-derde/hoofdstuk-b/)
   - [Titel VII Cassatie "in het belang der wet"](boek-derde/hoofdstuk-b/titel-vii/)
   - [Titel VIII Herziening van arresten en vonnissen](boek-derde/hoofdstuk-b/titel-viii/)
+    - [Eerste Afdeling Herziening ten voordele van de gewezen verdachte](boek-derde/hoofdstuk-b/titel-viii/afdeling-eerste/)
+    - [Tweede Afdeling Herziening ten nadele van de gewezen verdachte](boek-derde/hoofdstuk-b/titel-viii/afdeling-tweede/)
 - [Titel I Strafvordering ter zake van strafbare feiten waarvan de Hooge Raad in eersten aanleg kennis neemt](boek-vierde/titel-i/)
 - [Titel II Strafvordering in zaken betreffende jeugdige personen](boek-vierde/titel-ii/)
   - [Eerste afdeling Algemene bepalingen](boek-vierde/titel-ii/afdeling-eerste/)
