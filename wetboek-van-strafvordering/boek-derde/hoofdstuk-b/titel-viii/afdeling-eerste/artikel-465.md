@@ -6,6 +6,6 @@
 
 **3.** Indien de herzieningsaanvraag kennelijk ongegrond is, wijst de Hoge Raad deze af.
 
-**4.** In de overige gevallen zijn de navolgende bepalingen uit deze titel van toepassing.
+**4.** In de overige gevallen zijn de navolgende bepalingen uit deze afdeling van toepassing.
 
 **5.** De Hoge Raad kan alvorens een beslissing te nemen opdracht geven tot een nader onderzoek als bedoeld in de artikelen 461 en 463 of tot het inwinnen van advies van de in artikel 462 bedoelde commissie.
