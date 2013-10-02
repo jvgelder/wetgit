@@ -13,7 +13,7 @@
 - a. de geslachtsnaam van de vader in geval het kind door geboorte in familierechtelijke betrekking tot beide ouders komt te staan;
 - b. de geslachtsnaam van de moeder in geval een ouder en zijn echtgenoot of geregistreerde partner die niet de ouder is, van rechtswege gezamenlijk het gezag als bedoeld in artikel 253sa over het kind uitoefenen.
 
-**6.** Indien de moeder na de geboorte van het kind op grond van artikel 199, onderdeel b, het vaderschap van de overleden echtgenoot ontkent en zij ten tijde van de geboorte en van de ontkenning is hertrouwd, kunnen de moeder en haar echtgenoot gezamenlijk ter gelegenheid van de ontkenning verklaren welke van hun beider geslachtsnamen het kind zal hebben. Van de verklaring van de ouders wordt een akte van naamskeuze opgemaakt. Bij gebreke van een verklaring heeft het kind de geslachtsnaam van de vader.
+**6.** Indien de moeder na de geboorte van het kind op grond van artikel 199, onderdeel b, het vaderschap van de overleden echtgenoot of geregistreerde partner ontkent of op grond van artikel 198, tweede lid, het moederschap van de overleden echtgenote of geregistreerde parnter ontkent en zij ten tijde van de geboorte en van de ontkenning is hertrouwd of een nieuw partnerschap heeft laten registreren, kunnen de moeder en haar echtgenoot of geregistreerde partner gezamenlijk ter gelegenheid van de ontkenning verklaren welke van hun beider geslachtsnamen het kind zal hebben. Van de verklaring van de ouders wordt een akte van naamskeuze opgemaakt. Bij gebreke van een verklaring heeft het kind de geslachtsnaam van de echtgenoot of geregistreerde partner.
 
 **7.** Indien een kind op het tijdstip van het ontstaan van de familierechtelijke betrekking met beide ouders zestien jaar of ouder is, verklaart het zelf ten overstaan van de ambtenaar van de burgerlijke stand of van de notaris of, in geval van adoptie of gerechtelijke vaststelling van het vaderschap, ten overstaan van de rechter of het de geslachtsnaam van de ene of de andere ouder zal hebben. Van deze verklaring wordt melding gemaakt in de akte van erkenning of in de rechterlijke uitspraak inzake adoptie of gerechtelijke vaststelling van het vaderschap.
 
@@ -26,3 +26,5 @@
 **11.** Indien op grond van het tweede tot en met negende lid een kind, wiens vader van adel is, niet zijn geslachtsnaam verkrijgt, gaat de adeldom niet over op dat kind.
 
 **12.** De geslachtsnaam van kinderen geboren uit een huwelijk met een lid van het koninklijk huis wordt bij koninklijk besluit bepaald.
+
+**13.** In het tweede, vijfde en zesde lid wordt onder «moeder» verstaan de vrouw uit wie het kind is geboren. In deze leden wordt met «de vader» van het kind en zijn «vaderschap» gelijkgesteld de moeder die niet de vrouw is uit wie het kind is geboren onderscheidenlijk haar moederschap.
