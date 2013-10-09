@@ -8,7 +8,7 @@
 
 **4.** Een statutaire regeling waarbij aan certificaathouders vergaderrecht is toegekend, kan slechts met instemming van de betrokken certificaathouders worden gewijzigd, tenzij bij het toekennen van het vergaderrecht de bevoegdheid tot wijziging uitdrukkelijk in de statuten was voorbehouden. De vorige zin is van overeenkomstige toepassing op vruchtgebruikers en pandhouders.
 
-**5.** Bij de statuten kan de bevoegdheid van vergadergerechtigden zich te doen vertegenwoordigen worden beperkt. De bevoegdheid van vergadergerechtigden zich te doen vertegenwoordigen door een advocaat, notaris, kandidaat-notaris, registeraccountant of accountant-administratieconsulent kan niet worden uitgesloten.
+**5.** Bij de statuten kan de bevoegdheid van vergadergerechtigden zich te doen vertegenwoordigen worden beperkt. De bevoegdheid van vergadergerechtigden zich te doen vertegenwoordigen door een advocaat, notaris, toegevoegd notaris, kandidaat-notaris, registeraccountant of accountant-administratieconsulent kan niet worden uitgesloten.
 
 **6.** De statuten kunnen bepalen dat het vergaderrecht is opgeschort zolang een vergadergerechtigde in gebreke is te voldoen aan een wettelijke of statutaire verplichting. De statuten kunnen bepalen, dat voor bijwoning van de algemene vergadering vereist is, dat de vergadergerechtigde van zijn voornemen hiertoe kennis geeft aan het bestuur van de vennootschap. Bij de oproeping van de vergadering wordt alsdan vermeld de dag waarop de kennisgeving uiterlijk moet geschieden. Deze dag kan niet vroeger worden gesteld dan op de derde dag voor die van de vergadering.
 
