@@ -4,7 +4,7 @@
 
 - a. een uitspraak als bedoeld in artikel 8:66, eerste lid, of artikel 8:67, eerste lid, van de rechtbank,
 - b. een uitspraak als bedoeld in artikel 8:86, eerste lid, van de voorzieningenrechter van de rechtbank,
-- c. een uitspraak van de rechtbank op een verzoekschrift als bedoeld in artikel 8:95.
+- c. een uitspraak van de rechtbank op een verzoek als bedoeld in artikel 8:88, eerste lid.
 
 **2.** Geen hoger beroep kan worden ingesteld tegen:
 
