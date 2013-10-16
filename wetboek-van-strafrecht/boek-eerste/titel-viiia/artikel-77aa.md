@@ -2,9 +2,9 @@
 
 **1.** Met het toezicht op de naleving van de voorwaarden is het openbaar ministerie belast.
 
-**2.** De rechter kan aan een stichting als bedoeld in artikel 1, eerste lid, van de Wet op de jeugdzorg, of, in bijzondere gevallen en na overleg met een dergelijke rechtspersoon, aan een particulier persoon, opdracht geven toezicht te houden op de naleving van de voorwaarden en de veroordeelde ten behoeve daarvan te begeleiden. Daarbij stelt de stichting de identiteit van de veroordeelde vast op de wijze, bedoeld in artikel 27a, eerste lid, eerste volzin, en tweede lid, van het Wetboek van Strafvordering.
+**2.** De rechter kan aan een gecertificeerde instelling als bedoeld in artikel 1.1 van de Jeugdwet, of, in bijzondere gevallen en na overleg met een dergelijke rechtspersoon, aan een particulier persoon, opdracht geven toezicht te houden op de naleving van de voorwaarden en de veroordeelde ten behoeve daarvan te begeleiden. Daarbij stelt de gecertificeerde instelling de identiteit van de veroordeelde vast op de wijze, bedoeld in artikel 27a, eerste lid, eerste volzin, en tweede lid, van het Wetboek van Strafvordering.
 
-**3.** De rechter kan, indien de veroordeelde ingevolge artikel 254 van Boek 1 van het Burgerlijk Wetboek onder toezicht is gesteld, aan een stichting als bedoeld in artikel 1, eerste lid, van de Wet op de jeugdzorg opdragen aan de veroordeelde ter zake van de naleving der bijzondere voorwaarden hulp en steun te verlenen.
+**3.** Indien de veroordeelde onder toezicht is gesteld ingevolge artikel 255 van Boek 1 van het Burgerlijk Wetboek, kan de rechter de gecertificeerde instelling, bedoeld in artikel 1.1 van de Jeugdwet, die met dit toezicht is belast, opdracht geven op de naleving van de voorwaarden toe te zien en de veroordeelde ten behoeve daarvan te begeleiden.
 
 **4.** Indien de jeugdige de leeftijd van zestien jaren heeft bereikt, kan de rechter een in artikel 14d, tweede lid, bedoelde reclasseringsinstelling opdracht geven toezicht te houden op de naleving van de voorwaarden en de veroordeelde ten behoeve daarvan te begeleiden.
 

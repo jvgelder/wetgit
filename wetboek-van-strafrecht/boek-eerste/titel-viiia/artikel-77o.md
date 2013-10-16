@@ -1,6 +1,6 @@
 # Artikel 77o
 
-**1.** De raad voor de kinderbescherming heeft tot taak de voorbereiding en de ondersteuning van de tenuitvoerlegging van taakstraffen. Over de wijze waarop de veroordeelde de taakstraf uitvoert, kan het openbaar ministerie inlichtingen inwinnen bij de raad voor de kinderbescherming. Het openbaar ministerie kan diens medewerking inroepen en hem de nodige opdrachten geven. De raad voor de kinderbescherming is bevoegd aanwijzingen te geven aan de stichting, bedoeld in artikel 1, eerste lid, van de Wet op de jeugdzorg, wanneer het de tenuitvoerlegging van een taakstraf door de stichting, bedoeld in artikel 1, eerste lid, van de Wet op de jeugdzorg betreft.
+**1.** De raad voor de kinderbescherming heeft tot taak de voorbereiding en de ondersteuning van de tenuitvoerlegging van taakstraffen. Over de wijze waarop de veroordeelde de taakstraf uitvoert, kan het openbaar ministerie inlichtingen inwinnen bij de raad voor de kinderbescherming. Het openbaar ministerie kan diens medewerking inroepen en hem de nodige opdrachten geven. De raad voor de kinderbescherming is bevoegd aanwijzingen te geven wanneer het de tenuitvoerlegging van een taakstraf door die instelling betreft.
 
 **2.** Bij de tenuitvoerlegging van de taakstraf wordt de identiteit van de veroordeelde vastgesteld op de wijze, bedoeld in artikel 27a, eerste lid, eerste volzin, en tweede lid, van het Wetboek van Strafvordering.
 
