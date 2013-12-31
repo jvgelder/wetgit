@@ -6,6 +6,6 @@
 
 **3.** Het strafrechtelijk financieel onderzoek wordt ingesteld krachtens een met redenen omklede machtiging van de rechter-commissaris, op vordering van de officier van justitie die met de opsporing van het strafbare feit is belast, verleend.
 
-**4.** De vordering van de officier van justitie is met redenen omkleed. Bij de vordering wordt een lijst van voorwerpen overgelegd die reeds op grond van artikel 94a, tweede, derde en vierde lid, in beslag zijn genomen.
+**4.** De vordering van de officier van justitie is met redenen omkleed. Bij de vordering wordt een lijst van voorwerpen overgelegd die reeds op grond van artikel 94a, tweede, vierde en vijfde lid, in beslag zijn genomen.
 
 **5.** De officier van justitie informeert periodiek uit eigen beweging of op diens verzoek de rechter-commissaris over de voortgang van het strafrechtelijk financieel onderzoek. De rechter-commissaris licht de rechtbank in, indien hij zulks met het oog op artikel 126e, eerste lid, nodig oordeelt. De rechter-commissaris doet hiervan mededeling aan de officier van justitie.
