@@ -6,7 +6,7 @@ Aanbestedingswet 2012, artikel 4.21
 
 Aanbestedingswet op defensie- en veiligheidsgebied, artikel 3.8
 
-Bankwet 1998: artikel 6a
+Bankwet 1998: artikel 9c, eerste en tweede lid
 
 Burgerlijk Wetboek: de artikelen 63d, tweede lid, 156 en 266 van Boek 2
 
@@ -24,11 +24,13 @@ Mededingingswet, met uitzondering van artikel 49a, eerste lid, voor zover de aan
 
 Meststoffenwet: artikel 51
 
+Muntwet 2002: artikel 11, eerste en tweede lid
+
 Overgangswet elektriciteitsproductiesector
 
 Pensioenwet
 
-Postwet 2009
+Postwet 2009, met uitzondering van hoofdstuk 3a
 
 Spoorwegwet
 
@@ -44,6 +46,8 @@ Telecommunicatiewet, met uitzondering van:
   - 3. hoofdstuk 15, met uitzondering van een besluit op grond van de artikelen 15.2a en 15.4
 
 Warenwet
+
+Warmtewet: artikel 18
 
 Wet aanwijzing nationale accreditatie-instantie: hoofdstuk 3
 
