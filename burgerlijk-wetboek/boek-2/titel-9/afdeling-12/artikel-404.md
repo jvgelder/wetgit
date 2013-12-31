@@ -7,7 +7,7 @@
 **3.** De overblijvende aansprakelijkheid wordt ten opzichte van de schuldeiser beëindigd, indien de volgende voorwaarden zijn vervuld:
 
 - a. de rechtspersoon behoort niet meer tot de groep;
-- b. een mededeling van het voornemen tot beëindiging heeft ten minste twee maanden lang ter inzage gelegen ten kantore van het handelsregister waar de rechtspersoon is ingeschreven;
+- b. een mededeling van het voornemen tot beëindiging heeft ten minste twee maanden lang ter inzage gelegen ten kantore van het handelsregister;
 - c. ten minste twee maanden zijn verlopen na de aankondiging in een landelijk verspreid dagblad dat en waar de mededeling ter inzage ligt;
 - d. tegen het voornemen heeft de schuldeiser niet tijdig verzet gedaan of zijn verzet is ingetrokken dan wel bij onherroepelijke rechterlijke uitspraak ongegrond verklaard.
 

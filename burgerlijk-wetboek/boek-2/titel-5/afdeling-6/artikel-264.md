@@ -12,4 +12,4 @@
 
 **6.** Een verzoek tot vaststelling van de statuten kan worden ingediend door een daartoe aangewezen vertegenwoordiger van het bestuur of van de raad van commissarissen en door degene die gerechtigd is tot agendering ingevolge artikel 224a.
 
-**7.** De ondernemingskamer regelt zo nodig de gevolgen van de door haar genomen beslissing. De griffier van de ondernemingskamer doet ten kantore van het handelsregister waar de vennootschap is ingeschreven een afschrift van de beschikking van de ondernemingskamer neerleggen.
+**7.** De ondernemingskamer regelt zo nodig de gevolgen van de door haar genomen beslissing. De griffier van de ondernemingskamer doet ten kantore van het handelsregister een afschrift van de beschikking van de ondernemingskamer neerleggen.
