@@ -18,7 +18,7 @@ Algemene wet inzake rijksbelastingen, tenzij het beroep of hoger beroep door een
 - b. de Wet op de omzetbelasting 1968
 - c. de Wet op de belasting van personenauto’s en motorrijwielen 1992
 - d. de Wet op de accijns
-- e. de Wet op de verbruiksbelastingen van alcoholvrije dranken en van enkele andere produkten
+- e. de Wet op de verbruiksbelasting van alcoholvrije dranken
 - f. de Wet belastingen op milieugrondslag
 
 Besluit administratieve bepalingen inzake het wegverkeer: hoofdstuk IV
