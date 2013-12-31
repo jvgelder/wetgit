@@ -1,6 +1,6 @@
 # Artikel 445
 
-**1.** De bewindvoerder legt, tenzij andere tijdstippen zijn bepaald, jaarlijks en aan het einde van het bewind rekening en verantwoording af aan de rechthebbende, alsmede aan het einde van zijn taak aan zijn opvolger. De rekening en verantwoording wordt afgelegd ten overstaan van de kantonrechter.
+**1.** De bewindvoerder legt, tenzij andere tijdstippen zijn bepaald, jaarlijks en aan het einde van het bewind rekening en verantwoording af aan de rechthebbende, alsmede aan het einde van zijn taak aan zijn opvolger. De rekening en verantwoording wordt afgelegd ten overstaan van de kantonrechter. Onze Minister van Veiligheid en Justitie kan een model vaststellen volgens hetwelk de rekening en verantwoording moet worden opgemaakt.
 
 **2.** Indien de rechthebbende niet in staat is de rekening op te nemen, of het onzeker is wie de rechthebbende is, wordt de rekening en verantwoording afgelegd aan de kantonrechter. Goedkeuring van deze rekening en verantwoording door de kantonrechter belet niet dat de rechthebbende na het einde van het bewind nogmaals over dezelfde tijdsruimte rekening en verantwoording vraagt, voor zover dit niet onredelijk is.
 

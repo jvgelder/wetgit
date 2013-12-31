@@ -5,7 +5,7 @@
 **2.** Het eerste lid is niet van toepassing ten aanzien van:
 
 - a. feiten die naar hun aard vatbaar zijn voor inschrijving in een register van de burgerlijke stand, een huwelijksgoederenregister of een boedelregister, ook indien het feit in een gegeven geval daarin niet kan worden ingeschreven, omdat daarop de Nederlandse wet niet van toepassing is;
-- b. in het curateleregister ingeschreven ondercuratelestelling en opheffing van curatele;
+- b. in het curatele- en bewindregister ingeschreven ondercuratelestelling en opheffing van curatele;
 - c. in het faillissementsregister, het surséanceregister en het register schuldsaneringsregeling natuurlijke personen ingeschreven rechterlijke uitspraken;
 - d. aanvaarding en verwerping van een nalatenschap;
 - e. verjaring.
