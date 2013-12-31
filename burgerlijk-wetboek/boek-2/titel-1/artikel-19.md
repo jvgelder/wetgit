@@ -11,9 +11,9 @@
 
 **2.** De rechtbank verklaart op verzoek van het bestuur, een belanghebbende of het openbaar ministerie, of en op welk tijdstip de rechtspersoon is ontbonden in een geval als bedoeld in lid 1 onder *b* of *d*. De beschikking is voor een ieder bindend. Is de rechtspersoon in een register ingeschreven, dan wordt de in kracht van gewijsde gegane uitspraak, inhoudende de verklaring, door de zorg van de griffier aldaar ingeschreven.
 
-**3.** Aan de registers waar de rechtspersoon is ingeschreven wordt van de ontbinding opgaaf gedaan: in de gevallen als bedoeld in lid 1, onder *a, b* en *d* door de vereffenaar, indien deze er is en anders door het bestuur, in het geval als bedoeld in lid 1, onder *c* door de faillissementscurator, in het geval als bedoeld in lid 1, onder *e* door de Kamer van Koophandel en Fabrieken en in het geval als bedoeld in lid 1 onder *f* door de griffier van het betrokken gerecht.
+**3.** Aan de registers waar de rechtspersoon is ingeschreven wordt van de ontbinding opgaaf gedaan: in de gevallen als bedoeld in lid 1, onder *a, b* en *d* door de vereffenaar, indien deze er is en anders door het bestuur, in het geval als bedoeld in lid 1, onder *c* door de faillissementscurator, in het geval als bedoeld in lid 1, onder *e* door de Kamer van Koophandel en in het geval als bedoeld in lid 1 onder *f* door de griffier van het betrokken gerecht.
 
-**4.** Indien de rechtspersoon op het tijdstip van zijn ontbinding geen baten meer heeft, houdt hij alsdan op te bestaan. In dat geval doet het bestuur of, bij toepassing van artikel 19a, de Kamer van Koophandel en Fabrieken, daarvan opgaaf aan de registers waar de rechtspersoon is ingeschreven.
+**4.** Indien de rechtspersoon op het tijdstip van zijn ontbinding geen baten meer heeft, houdt hij alsdan op te bestaan. In dat geval doet het bestuur of, bij toepassing van artikel 19a, de Kamer van Koophandel, daarvan opgaaf aan de registers waar de rechtspersoon is ingeschreven.
 
 **5.** De rechtspersoon blijft na ontbinding voortbestaan voor zover dit tot vereffening van zijn vermogen nodig is. In stukken en aankondigingen die van hem uitgaan, moet aan zijn naam worden toegevoegd: *in liquidatie*.
 
