@@ -6,7 +6,7 @@ Aanbestedingswet 2012, artikel 4.21
 
 Aanbestedingswet op defensie- en veiligheidsgebied, artikel 3.8
 
-Bankwet 1998: artikel 6a
+Bankwet 1998: artikel 9c, eerste en tweede lid
 
 Burgerlijk Wetboek:
 
@@ -25,9 +25,11 @@ Loodsenwet, met uitzondering van artikel 27f
 
 Mededingingswet, met uitzondering van artikel 49a, eerste lid, voor zover de aanvraag is afgewezen, en artikel 49c, tweede lid, voor zover de intrekking of wijziging geschiedt op de gronden, bedoeld in het eerste lid, onderdelen b of c, van dat artikel
 
+Muntwet 2002: artikel 11, eerste en tweede lid
+
 Pensioenwet
 
-Postwet 2009
+Postwet 2009, met uitzondering van hoofdstuk 3a
 
 Spoorwegwet, met uitzondering van artikel 19 en 21
 
@@ -43,6 +45,8 @@ Telecommunicatiewet, met uitzondering van:
   - 3. hoofdstuk 15, met uitzondering van de artikelen 15.2a en 15.4
 
 Warenwet
+
+Warmtewet: artikel 18
 
 Wet bekostiging financieel toezicht
 
