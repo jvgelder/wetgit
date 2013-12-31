@@ -2,8 +2,8 @@
 
 **1.** Indien de ondernemingskamer het in artikel 454 bedoelde verzoek toewijst, geeft zij de effectenuitgevende instelling een bevel om binnen een door de ondernemingskamer te stellen termijn in een openbare mededeling uit te leggen:
 
-- a. op welke wijze de in artikel 5:25c van de Wet op het financieel toezicht bedoelde voorschriften in de toekomst zullen worden toegepast en de gevolgen daarvan voor de financiële verslaggeving te beschrijven; of
-- b. op welke onderdelen de financiële verslaggeving niet voldoet aan de in artikel 5:25c van de Wet op het financieel toezicht bedoelde voorschriften en de gevolgen daarvan voor de financiële verslaggeving te beschrijven. Het bevel bevat daartoe nauwkeurige aanwijzingen.
+- a. op welke wijze de in artikel 454, lid 2, bedoelde voorschriften in de toekomst zullen worden toegepast en de gevolgen daarvan voor de financiële verslaggeving te beschrijven; of
+- b. op welke onderdelen de financiële verslaggeving niet voldoet aan de in artikel 454, lid 2, bedoelde voorschriften en de gevolgen daarvan voor de financiële verslaggeving te beschrijven. Het bevel bevat daartoe nauwkeurige aanwijzingen.
 
 **2.** De effectenuitgevende instelling is verplicht met inachtneming van het bevel de openbare mededeling te doen.
 
