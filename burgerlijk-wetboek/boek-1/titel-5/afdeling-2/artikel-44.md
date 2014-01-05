@@ -2,7 +2,7 @@
 
 **1.** Voor de aangifte van het huwelijk worden de volgende bescheiden aan de ambtenaar van de burgerlijke stand overgelegd:
 
-- a. de geboorteakte van ieder der aanstaande echtgenoten en van elk van hen een gewaarmerkt afschrift van gegevens uit de basisadministratie persoonsgegevens, tenzij zij niet als ingezetene in een basisadministratie persoonsgegevens behoeven te zijn ingeschreven;
+- a. de geboorteakte van ieder der aanstaande echtgenoten en van elk van hen een gewaarmerkt afschrift van gegevens uit de basisregistratie personen, tenzij zij niet als ingezetenen zijn ingeschreven in de basisregistratie personen;
 - b. een akte van huwelijkstoestemming, gegeven door hen, wier toestemming tot het huwelijk noodzakelijk is. De akte van huwelijkstoestemming wordt door een ambtenaar van de burgerlijke stand of door een notaris opgemaakt. De toestemming kan ook bij de huwelijksakte worden gegeven. Is de toestemming door de rechter verleend, dan wordt diens beschikking overgelegd;
 - c. een akte van overlijden van allen, wier toestemming voor het huwelijk was vereist, als zij in leven waren geweest;
 - d. ingeval van tweede of verder huwelijk dan wel huwelijk na registratie, bewijsstukken aantonende dat het vorige huwelijk dan wel het eerdere geregistreerd partnerschap geen beletsel voor een nieuw huwelijk oplevert;
@@ -16,4 +16,4 @@
 
 **2.** De verklaring, bedoeld in het eerste lid, onderdeel k, is niet vereist indien de aanstaande echtgenoten aannemelijk kunnen maken dat zij beiden buiten Nederland woonplaats hebben. De verklaring is evenmin vereist indien de aanstaande echtgenoot die niet de Nederlandse nationaliteit bezit, in Nederland rechtmatig verblijft op grond van artikel 8, onder b, d of e, van de Vreemdelingenwet 2000.
 
-**3.** Bij algemene maatregel van bestuur worden nadere regels gesteld met betrekking tot de inhoud van het in het eerste lid onder *a* bedoelde gewaarmerkt afschrift van gegevens uit de basisadministratie persoonsgegevens, alsmede de in hetzelfde lid onder *k* bedoelde verklaring.
+**3.** Bij algemene maatregel van bestuur worden nadere regels gesteld met betrekking tot de inhoud van het in het eerste lid onder *a* bedoelde gewaarmerkt afschrift van gegevens uit de basisregistratie personen, alsmede de in hetzelfde lid onder *k* bedoelde verklaring.
