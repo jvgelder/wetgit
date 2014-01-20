@@ -4,4 +4,4 @@
 
 **2.** Een schuldenaar die, afgaande op de in een verklaring van erfrecht vermelde feiten, heeft betaald aan iemand die niet bevoegd was de betaling te ontvangen, kan aan degene aan wie betaald moest worden, tegenwerpen dat hij bevrijdend heeft betaald.
 
-**3.** Het in de vorige leden bepaalde lijdt uitzondering, indien van degene die op de verklaring is afgegaan, op grond van bijzondere omstandigheden een nader onderzoek kon worden gevergd, dat hem de onjuistheid van de verklaring zou hebben doen blijken.
+**3.** Het in de vorige leden bepaalde lijdt uitzondering, indien degene die op de verklaring is afgegaan, wist of door grove nalatigheid niet wist, dat de inhoud van de verklaring niet met de werkelijkheid overeenstemt.
