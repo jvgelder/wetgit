@@ -2,7 +2,7 @@
 
 **1.** De voorzieningenrechter van de rechtbank kan de tenuitvoerlegging van het arbitraal vonnis slechts weigeren, indien hem na een summierlijk onderzoek is gebleken dat het aannemelijk is dat het vonnis zal worden vernietigd op een van de gronden genoemd in artikel 1065, eerste lid, of herroepen op een van de gronden genoemd in artikel 1068, eerste lid, dan wel indien in strijd met artikel 1056 een dwangsom is opgelegd. In dit laatste geval betreft de weigering alleen de tenuitvoerlegging van de dwangsom.
 
-**2.** Als de termijn voor het instellen van een vordering tot vernietiging als bedoeld in artikel 1064a is verstreken, dan kan de voorzieningenrechter van de rechtbank het verlof tot tenuitvoerlegging van het arbitraal vonnis slechts weigeren, indien hem na een summierlijk onderzoek is gebleken dat het aannemelijk is dat het vonnis in strijd is met artikel 1065, eerste lid, onder e.
+**2.** Als de termijn voor het instellen van een vordering tot vernietiging als bedoeld in artikel 1064a ongebruikt is verstreken, dan kan de voorzieningenrechter van de rechtbank het verlof tot tenuitvoerlegging van het arbitraal vonnis slechts weigeren, indien hem na een summierlijk onderzoek is gebleken dat het aannemelijk is dat het vonnis in strijd is met artikel 1065, eerste lid, onder e.
 
 **3.** De griffier zendt ten spoedigste aan de partijen een gewaarmerkt afschrift van de beschikking van de voorzieningenrechter van de rechtbank waarbij het verlof tot tenuitvoerlegging wordt geweigerd.
 

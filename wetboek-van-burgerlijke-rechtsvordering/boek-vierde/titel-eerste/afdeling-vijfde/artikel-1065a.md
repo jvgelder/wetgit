@@ -1,6 +1,6 @@
 # Artikel 1065a
 
-**1.** Het gerechtshof kan, op verzoek van een partij of uit eigen beweging, de vernietigingsprocedure schorsen voor een door het gerechtshof te bepalen termijn om het scheidsgerecht in staat te stellen de grond tot vernietiging ongedaan te maken door het heropenen van het arbitraal geding dan wel door het nemen van een andere maatregel als het scheidsgerecht gerade acht. Tegen een beslissing van het gerechtshof staat geen hogere voorziening open.
+**1.** Het gerechtshof kan, op verzoek van een partij of uit eigen beweging, de vernietigingsprocedure schorsen voor een door het gerechtshof te bepalen termijn om het scheidsgerecht in staat te stellen de grond tot vernietiging ongedaan te maken door het heropenen van het arbitraal geding dan wel door het nemen van een andere maatregel als het scheidsgerecht geraden acht. Tegen een beslissing van het gerechtshof staat geen hogere voorziening open.
 
 **2.** Voordat het scheidsgerecht beslist, stelt het de partijen in de gelegenheid te worden gehoord.
 
