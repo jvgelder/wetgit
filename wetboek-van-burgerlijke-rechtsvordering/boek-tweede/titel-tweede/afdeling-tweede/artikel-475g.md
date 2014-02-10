@@ -1,8 +1,8 @@
 # Artikel 475g
 
-**1.** Een schuldenaar is verplicht aan een deurwaarder die gerechtigd is tegen hem beslag te leggen, desgevraagd zijn bronnen van inkomsten op te geven. Een deurwaarder die beslag heeft gelegd, is verplicht hem op te geven hoeveel zijn beslagvrije voet bedraagt, berekend volgens artikel 475d, eerste lid.
+**1.** Een schuldenaar is verplicht aan een deurwaarder die gerechtigd is tegen hem beslag te leggen, desgevraagd zijn bronnen van inkomsten op te geven. Een deurwaarder die beslag heeft gelegd, is verplicht hem op te geven hoeveel zijn beslagvrije voet bedraagt, berekend volgens artikel 475d.
 
-**2.** Zo lang als de schuldenaar desgevraagd niet aan de beslaglegger of diens vertegenwoordiger opgeeft of en hoeveel inkomen toekomt aan degene aan wie samen met hem gezinsbijstand zou kunnen toekomen, wordt de beslagvrije voet gehalveerd.
+**2.** Zo lang als de schuldenaar desgevraagd niet aan de beslaglegger of diens vertegenwoordiger opgeeft of en hoeveel inkomen toekomt aan degene aan wie samen met hem gezinsbijstand zou kunnen toekomen, wordt de beslagvrije voet gehalveerd. Indien het periodieke inkomen van de alleenstaande of alleenstaande ouder niet bij de beslaglegger bekend is, bedraagt de beslagvrije voet 72% van de voor de beslagene geldende bijstandsnorm.
 
 **3.** Een deurwaarder die gerechtigd is tegen een schuldenaar beslag te leggen, is bevoegd aan degene van wie hij vermoedt dat deze aan de schuldenaar periodieke betalingen verricht of schuldig is, te vragen of dat zo is. Ieder is verplicht hierop desgevraagd schriftelijk te antwoorden. Daarbij moeten de termijn van de betalingen en hun omvang na aftrek van de in artikel 475a genoemde inhoudingen worden opgegeven alsmede eventuele gelegde beslagen. De Staat en degenen die periodieke betalingen doen aan personen wier naam zij niet rechtstreeks uit hun administratie kunnen lichten, behoeven de vraag slechts te beantwoorden ten aanzien van in de vraag omschreven betalingen of aangeduide collectieve verzekeringen.
 
