@@ -1,6 +1,6 @@
 # Artikel 302
 
-**1.** De rechter kan de voogdij opdragen aan een stichting als bedoeld in artikel 1, onder f, van de Wet op de jeugdzorg.
+**1.** De rechter kan de voogdij opdragen aan een stichting als bedoeld in artikel 1, eerste lid, van de Wet op de jeugdzorg.
 
 **2.** Onverminderd diens bevoegdheid een natuurlijke persoon tot voogd te benoemen, kan de rechter de voogdij over een minderjarige door of voor wie een aanvraag tot het verlenen van een verblijfsvergunning voor bepaalde tijd als bedoeld in artikel 28 van de Vreemdelingenwet 2000 is ingediend, en in verband daarmee in Nederland verblijft, alsmede over door Onze Minister van Justitie aan te wijzen categorieën andere minderjarigen, uitsluitend opdragen aan een daartoe door Onze Minister van Justitie aanvaarde rechtspersoon.
 
