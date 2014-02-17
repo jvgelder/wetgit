@@ -9,4 +9,6 @@
 
 **3.** Spreekt de rechter de ontbinding uit op grond van hetgeen is bepaald in het eerste lid onder *b*, dan kan hij aan een der partijen een vergoeding toekennen. Hij kan bepalen dat deze in termijnen wordt betaald.
 
-**4.** Het vijfde, zesde, zevende, negende, tiende en elfde lid van artikel 685 van Boek 7 zijn van overeenkomstige toepassing.
+**4.** De behandeling vangt niet later aan dan in de vierde week volgende op die waarin het verzoekschrift is ingediend.
+
+**5.** Indien de rechter de ontbinding uitspreekt, bepaalt hij op welk tijdstip de agentuurovereenkomst eindigt.
