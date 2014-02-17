@@ -1,6 +1,6 @@
 # Artikel 628
 
-**1.** De werknemer behoudt het recht op het naar tijdruimte vastgestelde loon indien hij de overeengekomen arbeid niet heeft verricht door een oorzaak die in redelijkheid voor rekening van de werkgever behoort te komen.
+**1.** De werkgever is verplicht het naar tijdruimte vastgestelde loon te voldoen indien de werknemer de overeengekomen arbeid geheel of gedeeltelijk niet heeft verricht, tenzij het geheel of gedeeltelijk niet verrichten van de overeengekomen arbeid in redelijkheid voor rekening van de werknemer behoort te komen.
 
 **2.** Indien de werknemer krachtens enige wettelijk voorgeschreven verzekering of krachtens enige verzekering of uit enig fonds waarin de deelneming is overeengekomen bij of voortvloeit uit de arbeidsovereenkomst, een geldelijke uitkering toekomt, wordt het loon verminderd met het bedrag van die uitkering.
 
@@ -16,4 +16,6 @@
 
 **8.** Bij regeling van Onze Minister van Sociale Zaken en Werkgelegenheid kan op verzoek van de Stichting van de Arbeid worden bepaald dat op bepaalde bedrijfstakken, of onderdelen daarvan, lid 5, 6 of 7 niet van toepassing is.
 
-**9.** Elk beding dat ten nadele van de werknemer afwijkt van dit artikel is nietig.
+**9.** Bij regeling van Onze Minister van Sociale Zaken en Werkgelegenheid kan worden bepaald dat de in lid 1 genoemde verplichting geheel of gedeeltelijk niet geldt indien het niet verrichten van de overeengekomen arbeid het gevolg is van bij die regeling te bepalen buitengewone omstandigheden en aan bij die regeling te bepalen voorwaarden wordt voldaan.
+
+**10.** Elk beding dat ten nadele van de werknemer afwijkt van dit artikel is nietig.
