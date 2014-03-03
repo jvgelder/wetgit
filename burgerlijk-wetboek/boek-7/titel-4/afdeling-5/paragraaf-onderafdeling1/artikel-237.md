@@ -4,4 +4,4 @@
 
 **2.** Onder huurprijs wordt verstaan de prijs die is verschuldigd voor het enkele gebruik van de woonruimte.
 
-**3.** Onder servicekosten wordt verstaan de vergoeding voor de in verband met de bewoning van de woonruimte geleverde zaken en diensten. Bij algemene maatregel van bestuur kunnen zaken en diensten worden aangewezen waarvoor de vergoeding moet worden aangemerkt als servicekosten.
+**3.** In deze afdeling wordt verstaan onder kosten voor nutsvoorzieningen met een individuele meter: de vergoeding in verband met de levering van elektriciteit, gas en water voor het verbruik in het woonruimtegedeelte van het gehuurde op basis van een zich in dat gedeelte bevindende individuele meter. Onder servicekosten wordt verstaan de vergoeding voor de overige zaken en diensten die geleverd worden in verband met de bewoning van de woonruimte. Bij algemene maatregel van bestuur kunnen zaken en diensten worden aangewezen waarvoor de vergoeding moet worden aangemerkt als servicekosten.
