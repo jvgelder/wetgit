@@ -4,4 +4,4 @@
 
 **2.** Indien de plaats van arbitrage noch door de partijen noch door het scheidsgerecht is bepaald, geldt de plaats van de uitspraak, door het scheidsgerecht in het vonnis vermeld, als plaats van arbitrage.
 
-**3.** Het scheidsgerecht kan zitting houden, beraadslagen, getuigen en deskundigen horen op elke andere plaats, in of buiten Nederland, die het daartoe geschikt acht.
+**3.** Het scheidsgerecht kan zitting houden, beraadslagen, getuigen en deskundigen horen op elke andere plaats, in of buiten Nederland, die het daartoe geschikt acht, tenzij de partijen anders zijn overeengekomen. Het scheidsgerecht is bevoegd om een van zijn leden aan te wijzen om de zitting als bedoeld in de vorige zin te houden, tenzij de partijen anders zijn overeengekomen.

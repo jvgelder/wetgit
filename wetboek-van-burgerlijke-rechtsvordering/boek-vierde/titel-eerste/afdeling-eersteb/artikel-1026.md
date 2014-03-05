@@ -7,3 +7,5 @@
 **3.** Indien de partijen een even aantal arbiters zijn overeengekomen, benoemen deze arbiters een aanvullend arbiter als voorzitter van het scheidsgerecht.
 
 **4.** Bij gebreke van overeenstemming tussen de arbiters wordt deze aanvullend arbiter, tenzij de partijen anders zijn overeengekomen, op verzoek van de meest gerede partij benoemd door de voorzieningenrechter van de rechtbank.
+
+**5.** Artikel 1027, vierde lid, is van overeenkomstige toepassing op het bepaalde in het tweede en het vierde lid.

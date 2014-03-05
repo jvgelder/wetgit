@@ -4,6 +4,5 @@
 
 **2.** Het arbitraal vonnis, houdende een vergelijk tussen de partijen, geldt als een arbitraal vonnis waarop de bepalingen van de derde tot en met de vijfde afdeling van deze Titel van toepassing zijn, met dien verstande dat:
 
-- a. het vonnis slechts kan worden vernietigd op de grond dat het in strijd is met de openbare orde of de goede zeden;
-- b. het vonnis, in afwijking van het bepaalde in artikel 1057, niet de gronden waarop het berust, behoeft te bevatten; en
-- c. het vonnis door de partijen wordt mede-ondertekend.
+- a. het vonnis slechts kan worden vernietigd op de grond dat het in strijd is met de openbare orde; en
+- b. het vonnis, in afwijking van het bepaalde in artikel 1057, niet de gronden waarop het berust, behoeft te bevatten.
