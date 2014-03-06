@@ -9,4 +9,4 @@
 
 **3.** Het recht eindigt, indien de zeevarende is teruggekeerd of heeft kunnen terugkeren naar het land waar hij zijn woonplaats of gewone verblijfplaats heeft.
 
-**4.** Op de aanspraken, die de zeevarende heeft ingevolge dit artikel, komen de aanspraken ingevolge de Algemene Wet Bijzondere Ziektekosten in mindering.
+**4.** Op de aanspraken, die de zeevarende heeft ingevolge dit artikel, komen de aanspraken ingevolge de Wet langdurige zorg in mindering.
