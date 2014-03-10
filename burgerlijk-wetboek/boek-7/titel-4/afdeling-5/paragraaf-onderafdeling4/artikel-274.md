@@ -35,7 +35,7 @@ Onder student wordt in dit lid verstaan een deelnemer die is ingeschreven aan ee
 
 **5.** Een vordering, gegrond op eigen gebruik in de zin van lid 1 onder c is niet toewijsbaar
 
-- a. ten aanzien van woonruimte waarop hoofdstuk II van de Huisvestingswet van toepassing is, zolang de verhuurder geen huisvestingsvergunning als bedoeld in artikel 7 lid 1 van die wet overlegt behoudens het geval dat het eigen gebruik in iets anders bestaat dan bewoning;
+- a. ten aanzien van woonruimte waarop hoofdstuk 2 van de Huisvestingswet 2014 van toepassing is, zolang de verhuurder geen huisvestingsvergunning als bedoeld in artikel 8 van die wet overlegt behoudens het geval dat het eigen gebruik in iets anders bestaat dan bewoning;
 - b. indien de verhuurder de rechtsopvolger van de vorige verhuurder is en de opzegging is geschied binnen drie jaar nadat de rechtsopvolging schriftelijk ter kennis van de huurder is gebracht.
 
 **6.** In de gevallen bedoeld in lid 1 onder a en d kan de rechter, voordat hij de vordering toewijst, aan de huurder een termijn van ten hoogste een maand toestaan om alsnog aan zijn verplichtingen te voldoen of het aanbod te aanvaarden.
