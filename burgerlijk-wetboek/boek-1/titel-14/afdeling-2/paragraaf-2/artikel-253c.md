@@ -9,6 +9,6 @@
 
 **3.** Wanneer de andere ouder het gezag over het kind uitoefent, wordt het verzoek om de tot het gezag bevoegde ouder, bedoeld in het eerste lid, alleen met het gezag te belasten slechts ingewilligd, indien de rechtbank dit in het belang van het kind wenselijk oordeelt.
 
-**4.** Wanneer niet in het gezag is voorzien of wanneer een voogd het gezag uitoefent, wordt het verzoek om de vader alleen met het gezag te belasten slechts afgewezen, indien gegronde vrees bestaat dat bij inwilliging de belangen van het kind zouden worden verwaarloosd.
+**4.** Wanneer niet in het gezag is voorzien of wanneer een voogd het gezag uitoefent, wordt het verzoek om de tot het gezag bevoegde ouder, bedoeld in het eerste lid, alleen met het gezag te belasten slechts afgewezen, indien gegronde vrees bestaat dat bij inwilliging de belangen van het kind zouden worden verwaarloosd.
 
-**5.** Een verzoek om de ouders met het gezamenlijk gezag te belasten als bedoeld in het eerste lid, kan ook door de moeder worden gedaan.
+**5.** Een verzoek om de ouders met het gezamenlijk gezag te belasten als bedoeld in het eerste lid, kan ook door de moeder uit wie het kind is geboren worden gedaan.
