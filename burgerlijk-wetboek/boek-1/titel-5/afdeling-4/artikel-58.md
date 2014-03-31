@@ -1,6 +1,6 @@
 # Artikel 58
 
-**1.** Komt vast te staan dat op het tijdstip waarop de voltrekking van het huwelijk zal plaatsvinden meer dan zes maanden zullen zijn verstreken sinds de afgifte van een verklaring als bedoeld in artikel 44, eerste lid, onder k, dan doet de ambtenaar van de burgerlijke stand zich, alvorens tot de voltrekking van het huwelijk over te gaan, wederom een zodanige verklaring overleggen, tenzij zulks op grond van het derde lid niet vereist is.
+**1.** Komt vast te staan dat op het tijdstip waarop de voltrekking van het huwelijk zal plaatsvinden meer dan zes maanden zullen zijn verstreken sinds de afgifte van een verklaring als bedoeld in artikel 44, eerste lid, onder k, dan doet de ambtenaar van de burgerlijke stand zich, alvorens tot de voltrekking van het huwelijk wordt overgegaan, wederom een zodanige verklaring overleggen, tenzij zulks op grond van het derde lid niet vereist is.
 
 **2.** Indien de overlegging van een verklaring als bedoeld in artikel 44, eerste lid, onder k, op het tijdstip van de aangifte van het huwelijk niet werd vereist, doet de ambtenaar van de burgerlijke stand zich, alvorens tot voltrekking van het huwelijk wordt overgegaan, alsnog een zodanige verklaring overleggen, tenzij zulks op grond van het derde lid niet vereist is.
 
