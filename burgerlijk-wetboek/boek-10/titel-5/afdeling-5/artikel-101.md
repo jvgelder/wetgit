@@ -5,7 +5,7 @@
 **2.** De weigeringsgrond, bedoeld in artikel 100 lid 1, onderdeel c, van dit Boek doet zich met betrekking tot de erkenning in elk geval voor
 
 - a. indien deze is verricht door een Nederlander die naar Nederlands recht niet bevoegd zou zijn het kind te erkennen;
-- b. indien, wat de toestemming van de moeder of het kind betreft, niet is voldaan aan de vereisten van het recht dat ingevolge artikel 95 lid 4, van dit Boek toepasselijk is, of
+- b. indien, wat de toestemming van de moeder of het kind betreft, niet is voldaan aan de vereisten van het recht dat ingevolge artikel 95 lid 3, van dit Boek toepasselijk is, of
 - c. indien de akte kennelijk op een schijnhandeling betrekking heeft.
 
 **3.** De voorgaande leden laten de toepassing van de in artikel 98 lid 1, van dit Boek genoemde Overeenkomst onverlet.

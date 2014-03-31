@@ -10,4 +10,4 @@
 
 **5.** Het vierde lid is van overeenkomstige toepassing, indien een echtgenoot op eigen naam een onderneming uitoefent.
 
-**6.** De vordering tot verrekening, bedoeld in het eerste lid, verjaart niet eerder dan drie jaren na de beëindiging van het huwelijk dan wel het onherroepelijk worden van de beschikking tot scheiding van tafel en bed. Deze termijn kan niet worden verkort.
+**6.** De rechtsvordering tot verrekening, bedoeld in het eerste lid, verjaart niet eerder dan drie jaren na de beëindiging van het huwelijk dan wel na de inschrijving van de beschikking tot scheiding van tafel en bed in het register, bedoeld in artikel 116. Deze termijn kan niet worden verkort.
