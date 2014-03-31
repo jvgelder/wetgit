@@ -7,7 +7,7 @@
 
 **2.** Artikel 14g, tweede, derde en vijfde lid is van overeenkomstige toepassing, met dien verstande dat indien bij overeenkomstige toepassing van artikel 14g, derde lid, onder a, het daar bedoelde strafbare feit wordt vervolgd voor de politierechter, deze tevens bevoegd is tot toepassing van het eerste lid voor zover de ten uitvoer te leggen straf een geldboete, een taakstraf, een jeugddetentie van niet meer dan twaalf maanden of een gedragsmaatregel betreft.
 
-**3.** Indien de veroordeelde bij aanvang van de tenuitvoerlegging de leeftijd van achttien jaren heeft bereikt, wordt de jeugddetentie waarvan de rechter op grond van het eerste lid de tenuitvoerlegging heeft gelast, ten uitvoer gelegd als gevangenisstraf, tenzij de veroordeelde naar het oordeel van de rechter ook in het geval hij de leeftijd van achttien jaren heeft bereikt in aanmerking komt voor jeugddetentie.
+**3.** Indien de veroordeelde bij aanvang van de tenuitvoerlegging de leeftijd van achttien jaren heeft bereikt, kan de jeugddetentie waarvan de rechter op grond van het eerste lid de tenuitvoerlegging heeft gelast, worden ten uitvoer gelegd als gevangenisstraf indien de veroordeelde naar het oordeel van de rechter niet meer voor jeugddetentie in aanmerking komt.
 
 **4.** Bij toepassing van het eerste of tweede lid, beveelt de rechter dat de vrijheidsbeneming ondergaan uit hoofde van artikel 77cca geheel in mindering zal worden gebracht bij de tenuitvoerlegging van de straf. Indien hij dit bevel geeft terzake van een taakstraf of de maatregel betreffende het gedrag van de jeugdige, bepaalt hij in zijn uitspraak volgens welke maatstaf de aftrek zal geschieden.
 
