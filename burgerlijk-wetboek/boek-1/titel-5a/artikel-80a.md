@@ -14,4 +14,4 @@
 
 **7.** Op de nietigverklaring van een partnerschapsregistratie zijn van overeenkomstige toepassing de artikelen 69 tot en met 73, 74, 75 tot en met 77, eerste lid en tweede lid.
 
-**8.** Op het bewijs van het bestaan van de partnerschapsregistratie zijn de artikelen 78 en 79 van overeenkomstige toepassing.
+**8.** Op het bewijs van het bestaan van de partnerschapsregistratie zijn de artikelen 78, 79 en 80 van overeenkomstige toepassing.
