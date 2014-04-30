@@ -33,7 +33,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel IX Meineed](boek-tweede/titel-ix/)
 - [Titel X Valsheid in muntspeciën en munt- en bankbiljetten](boek-tweede/titel-x/)
 - [Titel XI Valsheid in zegels en merken](boek-tweede/titel-xi/)
-- [Titel XII Valsheid in geschriften, opgave van onware gegevens en schending van de verplichting gegevens te verstrekken](boek-tweede/titel-xii/)
+- [Titel XII Valsheid met geschriften, gegevens en biometrische kenmerken](boek-tweede/titel-xii/)
 - [Titel XIII Misdrijven tegen de burgerlijke staat](boek-tweede/titel-xiii/)
 - [Titel XIV Misdrijven tegen de zeden](boek-tweede/titel-xiv/)
 - [Titel XV Verlating van hulpbehoevenden](boek-tweede/titel-xv/)

@@ -8,4 +8,4 @@
 
 **4.** De foto’s en vingerafdrukken, bedoeld in het tweede en derde lid, kunnen ook worden verwerkt voor het voorkomen, opsporen, vervolgen en berechten van strafbare feiten en het vaststellen van de identiteit van een lijk.
 
-**5.** Bij of krachtens algemene maatregel van bestuur worden regels gesteld voor het verwerken van de foto’s en vingerafdrukken, bedoeld in het tweede en derde lid.
+**5.** Bij of krachtens algemene maatregel van bestuur worden regels gesteld over de uitvoering van het nemen van de foto’s en vingerafdrukken, bedoeld in het tweede en derde lid, en voor het verwerken van de resultaten daarvan.
