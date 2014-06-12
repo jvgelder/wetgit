@@ -5,3 +5,5 @@
 **2.** Onder aflevering wordt verstaan het stellen van de zaak in het bezit van de koper.
 
 **3.** In geval van koop met eigendomsvoorbehoud wordt onder aflevering verstaan het stellen van de zaak in de macht van de koper.
+
+**4.** Bij een consumentenkoop levert de verkoper de zaken onverwijld en in ieder geval binnen dertig dagen na het sluiten van de overeenkomst af. De partijen kunnen een andere termijn overeenkomen. Op de termijn van dertig dagen is Verordening (EEG, Euratom) nr. 1182/71 (PbEG L 124) van de Raad van 3 juni 1971 houdende vaststelling van de regels die van toepassing zijn op termijnen, data en aanvangs- en vervaltijden van overeenkomstige toepassing.

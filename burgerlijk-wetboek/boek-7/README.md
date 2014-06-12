@@ -16,7 +16,6 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 7 Schadevergoeding](titel-1/afdeling-7/)
   - [Afdeling 8 Recht van reclame](titel-1/afdeling-8/)
   - [Afdeling 9 Koop op proef](titel-1/afdeling-9/)
-  - [Afdeling 9A Overeenkomsten op afstand](titel-1/afdeling-9a/)
   - [Afdeling 10 Koop van vermogensrechten](titel-1/afdeling-10/)
   - [Afdeling 12 Ruil](titel-1/afdeling-12/)
 - [Titel 1a Overeenkomsten betreffende het gebruik in deeltijd, vakantieproducten van lange duur, bijstand en uitwisseling](titel-1a/)
