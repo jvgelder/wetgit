@@ -1,0 +1,3 @@
+# Artikel 140
+
+Van deze titel kan niet ten nadele van de pandbelener worden afgeweken.
