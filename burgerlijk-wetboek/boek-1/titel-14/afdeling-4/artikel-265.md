@@ -2,7 +2,7 @@
 
 **1.** Verzoeken op grond van artikel 254, vijfde lid, en de artikelen 256-264 moeten schriftelijk worden gedaan. Voor zover zij zich tot de kinderrechter richten, kunnen zij worden ingediend zonder advocaat.
 
-**2.** De stichting, bedoeld in artikel 1, onder f, van de Wet op de jeugdzorg die een verzoek indient of wordt opgeroepen, zendt bij het verzoekschrift of onverwijld na de oproep, het plan, bedoeld in artikel 13, derde lid, van de Wet op de jeugdzorg en een verslag van het verloop van de ondertoezichtstelling aan de kinderrechter.
+**2.** De gecertificeerde instelling, bedoeld in artikel 1.1 van de Jeugdwet die een verzoek indient of wordt opgeroepen, zendt bij het verzoekschrift of onverwijld na de oproep, het plan, bedoeld in artikel 4.1.3, eerste lid, van de Jeugdwet en een verslag van het verloop van de ondertoezichtstelling aan de kinderrechter.
 
 **3.** Het plan en het verslag, bedoeld in het tweede lid, worden eveneens gezonden aan de raad voor de kinderbescherming.
 
