@@ -56,7 +56,7 @@ Wet rechtspositionele voorzieningen rampbestrijders
 
 Wet studiefinanciering 2000
 
-Wet tegemoetkoming chronisch zieken en gehandicapten: de artikelen 2 en 10
+Wet tegemoetkoming chronisch zieken en gehandicapten: artikel 2
 
 Wet tegemoetkoming onderwijsbijdrage en schoolkosten
 
