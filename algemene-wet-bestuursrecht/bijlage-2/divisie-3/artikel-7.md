@@ -19,19 +19,21 @@ Gaswet: de artikelen 16, 60ac en 60ad
 
 Gezondheids- en welzijnswet voor dieren: artikel 120b, eerste lid
 
+Instellingswet Autoriteit Consument en Markt
+
 Invoerings- en aanpassingswet Pensioenwet
 
-Loodsenwet, met uitzondering van artikel 27f
+Loodsenwet, met uitzondering van de artikelen 21, derde lid, 27b, vierde lid, 27d, 27e, 27f, 27h en 27l
 
-Mededingingswet, met uitzondering van artikel 49a, eerste lid, voor zover de aanvraag is afgewezen, en artikel 49c, tweede lid, voor zover de intrekking of wijziging geschiedt op de gronden, bedoeld in het eerste lid, onderdelen b of c, van dat artikel
+Mededingingswet
 
 Muntwet 2002: artikel 11, eerste en tweede lid
 
 Pensioenwet
 
-Postwet 2009, met uitzondering van hoofdstuk 3a
+Postwet 2009, met uitzondering van hoofdstuk 3A en artikel 58
 
-Spoorwegwet, met uitzondering van artikel 19 en 21
+Spoorwegwet, met uitzondering van de artikelen 19, 21 en 71, derde lid
 
 Tabakswet
 
@@ -42,7 +44,7 @@ Telecommunicatiewet, met uitzondering van:
 - c. alsmede, voor zover het betreft een besluit van de Autoriteit Consument en Markt:
   - 1. hoofdstuk 6, tenzij beroep kon worden ingesteld voor de inwerkingtreding van de Wet implementatie Europees regelgevingskader voor de elektronische communicatiesector 2002
   - 2. de hoofdstukken 6A, 6B en 12
-  - 3. hoofdstuk 15, met uitzondering van de artikelen 15.2a en 15.4
+  - 3. hoofdstuk 15, met uitzondering van de artikelen 15.2, 15.2a en 15.4
 
 Warenwet
 
@@ -68,7 +70,7 @@ Wet inkomstenbelasting 2001: een boetebesluit als bedoeld in artikel 3.52a, elfd
 
 Wet inzake de geldtransactiekantoren, voor zover die wet nog van toepassing is op grond van artikel IX van de Wijzigingswet financiële markten 2012
 
-Wet luchtvaart, de artikelen 8.25f, eerste lid, en 8.25g, eerste lid
+Wet luchtvaart: artikel 11.24
 
 Wet marktordening gezondheidszorg, voor zover het betreft beschikkingen van de Nederlandse Zorgautoriteit als bedoeld in paragraaf 4 van hoofdstuk 6
 
@@ -95,6 +97,8 @@ Wet toezicht financiële verslaggeving
 Wet toezicht trustkantoren
 
 Wet van 12 juli 2012 tot wijziging van de Elektriciteitswet 1998 en van de Gaswet (implementatie van richtlijnen en verordeningen op het gebied van elektriciteit en gas) (Stb. 2012, 334): artikel XX
+
+Wet van 23 november 2006 tot wijziging van de Elektriciteitswet 1998 en van de Gaswet in verband met nadere regels omtrent een onafhankelijk netbeheer ( Stb. 2006, 614 )
 
 Wet vermindering afdracht loonbelasting en premie voor de volksverzekeringen: een besluit genomen door een van de in artikel 30, eerste lid, genoemde bestuursorganen, waarin toepassing of mede toepassing is gegeven aan artikel 26
 
