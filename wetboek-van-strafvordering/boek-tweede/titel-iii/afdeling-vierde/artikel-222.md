@@ -1,7 +1,7 @@
 # Artikel 222
 
-De rechtbank beveelt de gijzeling van de getuige voor ten hoogste twaalf dagen indien dit in het belang van het onderzoek dringend noodzakelijk is. Zij bepaalt daarbij het tijdstip waarop de getuige wederom aan haar wordt voorgeleid teneinde te worden gehoord.
+**1.** De rechtbank beveelt de gijzeling van de getuige voor ten hoogste twaalf dagen indien dit in het belang van het onderzoek dringend noodzakelijk is. Zij bepaalt daarbij het tijdstip waarop de getuige wederom aan haar wordt voorgeleid teneinde te worden gehoord.
 
-De rechtbank kan op verslag van de rechter-commissaris, op vordering van de officier van justitie, of op verzoek van de verdachte bevelen dat de gijzeling van de getuige die bij zijn verhoor te kennen heeft gegeven te blijven bij zijn weigering aan zijn verplichting tot antwoorden te voldoen en daarvoor geen wettige grond heeft, telkens met ten hoogste twaalf dagen wordt verlengd. Zij bepaalt daarbij telkens een tijdstip van voorgeleiding.
+**2.** De rechtbank kan op verslag van de rechter-commissaris, op vordering van de officier van justitie, of op verzoek van de verdachte bevelen dat de gijzeling van de getuige die bij zijn verhoor te kennen heeft gegeven te blijven bij zijn weigering aan zijn verplichting tot antwoorden te voldoen en daarvoor geen wettige grond heeft, telkens met ten hoogste twaalf dagen wordt verlengd. Zij bepaalt daarbij telkens een tijdstip van voorgeleiding.
 
-De rechtbank kan zich voorafgaand aan de beslissing tot het verlenen van het bevel tot gijzeling of de verlenging daarvan laten voorlichten door een vertegenwoordiger van de beroepsgroep, waartoe de getuige, bedoeld in artikelen 218 tot en met 219b, behoort.
+**3.** De rechtbank kan zich voorafgaand aan de beslissing tot het verlenen van het bevel tot gijzeling of de verlenging daarvan laten voorlichten door een vertegenwoordiger van de beroepsgroep, waartoe de getuige, bedoeld in artikelen 218 tot en met 219b, behoort.

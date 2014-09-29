@@ -1,9 +1,9 @@
 # Artikel 294
 
-Indien de getuige bij zijn verhoor zonder wettige grond weigert de gestelde vragen te beantwoorden, ofwel de gevorderde eed of belofte af te leggen, kan de rechtbank indien dit dringend noodzakelijk is voor het onderzoek, diens gijzeling bevelen voor ten hoogste dertig dagen. De rechtbank beveelt op welk tijdstip, maar in ieder geval uiterlijk binnen veertien dagen nadat het bevel tot gijzeling is gegeven, dat de getuige aan haar wordt voorgeleid.
+**1.** Indien de getuige bij zijn verhoor zonder wettige grond weigert de gestelde vragen te beantwoorden, ofwel de gevorderde eed of belofte af te leggen, kan de rechtbank indien dit dringend noodzakelijk is voor het onderzoek, diens gijzeling bevelen voor ten hoogste dertig dagen. De rechtbank beveelt op welk tijdstip, maar in ieder geval uiterlijk binnen veertien dagen nadat het bevel tot gijzeling is gegeven, dat de getuige aan haar wordt voorgeleid.
 
-Voordat het bevel tot gijzeling wordt gegeven worden de getuige en diens advocaat gehoord over de reden van diens weigering. Tegen dit bevel staat geen rechtsmiddel open.
+**2.** Voordat het bevel tot gijzeling wordt gegeven worden de getuige en diens advocaat gehoord over de reden van diens weigering. Tegen dit bevel staat geen rechtsmiddel open.
 
-De rechtbank gelast het ontslag van de getuige uit de gijzeling, zodra hij aan zijn verplichtingen heeft voldaan of het onderzoek op de terechtzitting is gesloten. Zij is echter bevoegd het ontslag van de getuige uit de gijzeling in elke stand van het onderzoek te bevelen, ook op verzoek van de getuige.
+**3.** De rechtbank gelast het ontslag van de getuige uit de gijzeling, zodra hij aan zijn verplichtingen heeft voldaan of het onderzoek op de terechtzitting is gesloten. Zij is echter bevoegd het ontslag van de getuige uit de gijzeling in elke stand van het onderzoek te bevelen, ook op verzoek van de getuige.
 
-De artikelen 222, derde lid, 223, tweede en derde lid, 224 en 225 zijn van overeenkomstige toepassing.
+**4.** De artikelen 222, derde lid, 223, tweede en derde lid, 224 en 225 zijn van overeenkomstige toepassing.
