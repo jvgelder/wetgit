@@ -6,6 +6,6 @@
 
 **3.** Indien alleen de gedaagde van de aan partijen ingevolge het eerste lid geboden gelegenheid om alsnog advocaat te stellen, geen gebruik maakt, zijn de artikelen 139 tot en met 142 van toepassing.
 
-**4.** Indien de eiser en de gedaagde alsnog advocaat hebben gesteld, wordt het geding in de stand waarin het zich bevindt, voortgezet, met dien verstande dat de rechter, indien hij reeds de dag heeft bepaald waarop hij uitspraak zal doen, partijen alsnog de gelegenheid biedt zich binnen een door hem te bepalen termijn over de zaak uit te laten.
+**4.** Indien de eiser en de verweerder alsnog advocaat hebben gesteld, wordt het geding in de stand waarin het zich bevindt, voortgezet, met dien verstande dat de rechter, indien hij reeds de dag heeft bepaald waarop hij uitspraak zal doen, partijen alsnog de gelegenheid biedt zich binnen een door hem te bepalen termijn over de zaak uit te laten.
 
 **5.** Tegen een beslissing ingevolge het eerste, tweede of vierde lid staat geen hogere voorziening open.

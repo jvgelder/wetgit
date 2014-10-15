@@ -7,4 +7,4 @@
 - c. indien de belangen van minderjarigen of de eerbiediging van de persoonlijke levenssfeer van partijen dit eisen, of
 - d. indien openbaarheid het belang van een goede rechtspleging ernstig zou schaden.
 
-**2.** Indien iemand op een terechtzitting de orde verstoort, kan de rechter hem laten verwijderen.
+**2.** Indien iemand op een zitting de orde verstoort, kan de rechter hem laten verwijderen.
