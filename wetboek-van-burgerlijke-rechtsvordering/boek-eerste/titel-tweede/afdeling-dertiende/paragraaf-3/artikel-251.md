@@ -11,4 +11,4 @@
 - a. de proceshandeling alsnog wordt verricht, of
 - b. de wederpartij van de partij die het verval vordert, aannemelijk maakt dat voor de vertraging van het geding een reden bestaat die deze in redelijkheid kan rechtvaardigen.
 
-**5.** Indien op de ingevolge het eerste lid bepaalde roldatum de proceshandeling waarvoor de zaak staat niet alsnog is of wordt verricht, en voorts de wederpartij van degene die de proceshandeling moet verrichten geen verval van instantie vordert noch zich anderszins uitlaat over de voortgang van het geding als bedoeld in het eerste lid, wordt de zaak op de rol doorgehaald.
+**5.** Indien op de ingevolge het eerste lid bepaalde datum de proceshandeling waarvoor de zaak staat niet alsnog is of wordt verricht, en voorts de wederpartij van degene die de proceshandeling moet verrichten geen verval van instantie vordert noch zich anderszins uitlaat over de voortgang van het geding als bedoeld in het eerste lid, wordt de zaak ter griffie doorgehaald.
