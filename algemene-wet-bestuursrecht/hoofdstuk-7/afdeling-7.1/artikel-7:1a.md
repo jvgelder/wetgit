@@ -8,6 +8,6 @@
 
 **4.** Het bestuursorgaan beslist zo spoedig mogelijk op het verzoek. Een beslissing tot instemming wordt genomen zodra redelijkerwijs kan worden aangenomen dat geen nieuwe bezwaarschriften zullen worden ingediend. De artikelen 4:7 en 4:8 zijn niet van toepassing.
 
-**5.** Indien het bestuursorgaan instemt met het verzoek zendt het het bezwaarschrift, nadat daarop de datum van ontvangst is aangetekend, onverwijld door aan de bevoegde rechter.
+**5.** Indien het bestuursorgaan instemt met het verzoek zendt het het bezwaarschrift, onder vermelding van de datum van ontvangst, onverwijld door aan de bevoegde rechter.
 
 **6.** Een na de instemming ontvangen bezwaarschrift wordt eveneens onverwijld doorgezonden aan de bevoegde rechter. Indien dit bezwaarschrift geen verzoek als bedoeld in het eerste lid bevat, wordt, in afwijking van artikel 8:41, eerste lid, geen griffierecht geheven.

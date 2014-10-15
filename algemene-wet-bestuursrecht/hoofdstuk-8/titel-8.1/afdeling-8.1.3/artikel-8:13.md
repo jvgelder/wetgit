@@ -4,6 +4,6 @@
 
 **2.** Een verzoek tot verwijzing kan worden gedaan tot de aanvang van het onderzoek ter zitting.
 
-**3.** Indien de rechtbank waarnaar een zaak is verwezen, instemt met de verwijzing, worden de op de zaak betrekking hebbende stukken aan haar toegezonden.
+**3.** Indien de rechtbank waarnaar een zaak is verwezen, instemt met de verwijzing, worden de op de zaak betrekking hebbende stukken aan haar ter beschikking gesteld.
 
 **4.** Het eerste tot en met derde lid zijn van overeenkomstige toepassing indien beroep in eerste aanleg kan worden ingesteld bij een gerechtshof.
