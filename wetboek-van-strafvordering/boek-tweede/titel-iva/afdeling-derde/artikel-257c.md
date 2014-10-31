@@ -6,6 +6,6 @@
 
 **3.** Van het horen van de verdachte overeenkomstig het eerste of tweede lid wordt een schriftelijk verslag opgemaakt. Indien de strafbeschikking afwijkt van door de verdachte uitdrukkelijk onderbouwde standpunten, worden de redenen die tot afwijken hebben geleid aan dit verslag toegevoegd, voor zover deze redenen niet reeds mondeling zijn opgegeven.
 
-**4.** In het geval een strafbeschikking zal worden uitgevaardigd tegen de verdachte, reikt de opsporingsambtenaar de verdachte zo mogelijk een aankondiging van de strafbeschikking uit. Deze aankondiging kan bij verdenking van een overtreding die met een motorrijtuig is begaan, ook worden achtergelaten in of aan het motorrijtuig. Het model van de aankondiging wordt bij ministeriële regeling vastgesteld.
+**4.** In het geval een strafbeschikking zal worden uitgevaardigd tegen de verdachte, kan de opsporingsambtenaar de verdachte een aankondiging van de strafbeschikking uitreiken. Deze aankondiging kan bij verdenking van een overtreding die met een motorrijtuig is begaan, ook worden achtergelaten in of aan het motorrijtuig. Het model van de aankondiging wordt bij ministeriële regeling vastgesteld.
 
 **5.** Bij algemene maatregel van bestuur kunnen aan het opleggen en ten uitvoer leggen van straffen, maatregelen en aanwijzingen in een strafbeschikking nadere voorwaarden worden gesteld.
