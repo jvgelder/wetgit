@@ -11,7 +11,7 @@
 
 **4.** Indien een voor onbepaalde tijd aangegane arbeidsovereenkomst, die anders dan door rechtsgeldige opzegging of door ontbinding door de rechter is geëindigd, éénmaal of meermalen is voortgezet door een arbeidsovereenkomst voor bepaalde tijd met tussenpozen van niet meer dan drie maanden, is in afwijking van lid 1 voor de beëindiging van die laatste arbeidsovereenkomst voorafgaande opzegging nodig. De termijn van opzegging wordt berekend vanaf het tijdstip van totstandkoming van de arbeidsovereenkomst voor onbepaalde tijd.
 
-**5.** Van een voortgezette arbeidsovereenkomst als bedoeld in lid 4 is eveneens sprake indien eenzelfde werknemer achtereenvolgens in dienst is geweest bij verschillende werkgevers die redelijkerwijze geacht moeten worden ten aanzien van de verrichte arbeid elkanders opvolger te zijn.
+**5.** Van arbeidsovereenkomsten die elkaar hebben opgevolgd als bedoeld in lid 4 is eveneens sprake indien eenzelfde werknemer achtereenvolgens in dienst is geweest bij verschillende werkgevers die, ongeacht of inzicht bestaat in de hoedanigheid en geschiktheid van de werknemer, redelijkerwijze geacht moeten worden ten aanzien van de verrichte arbeid elkanders opvolger te zijn.
 
 **6.** Voor de beëindiging van een voor onbepaalde tijd aangegane arbeidsovereenkomst is voorafgaande opzegging nodig.
 
