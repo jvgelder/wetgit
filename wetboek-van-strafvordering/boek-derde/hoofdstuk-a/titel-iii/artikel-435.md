@@ -4,4 +4,4 @@
 
 **2.** Van de ontvangst van de stukken, bedoeld in het eerste lid, wordt eveneens kennis gegeven aan de benadeelde partij indien deze zich in het geding heeft gevoegd. In de kennisgeving wordt gewezen op artikel 437, derde lid.
 
-**3.** In afwijking van artikel 586, eerste lid, tweede volzin, geschiedt de aanzegging aan het openbaar ministerie door toezending van een gewone of aangetekende brief over de post.
+**3.** In afwijking van artikel 36c, eerste lid, tweede volzin, geschiedt de aanzegging aan het openbaar ministerie door toezending.

@@ -1,6 +1,6 @@
 # Artikel 390
 
-**1.** In zaken, welke door oproeping op den dag zelven ter terechtzitting aanhangig zijn gemaakt, kunnen getuigen door den ambtenaar, die het feit heeft opgespoord, worden uitgenoodigd om ter terechtzitting van de kantonrechter te verschijnen. De uitnoodiging wordt op de wijze als is voorzien in artikel 587, tweede lid, uitgereikt aan den persoon van den getuige of te zijner woon- of verblijfplaats aan een zijner huisgenooten.
+**1.** In zaken, welke door oproeping op den dag zelven ter terechtzitting aanhangig zijn gemaakt, kunnen getuigen door den ambtenaar, die het feit heeft opgespoord, worden uitgenoodigd om ter terechtzitting van de kantonrechter te verschijnen. De uitnoodiging wordt op de wijze als is voorzien in artikel 36d, derde lid, uitgereikt aan den persoon van den getuige of te zijner woon- of verblijfplaats aan een zijner huisgenooten.
 
 **2.** Een dubbel der uitnoodiging wordt bij de processtukken gevoegd.
 

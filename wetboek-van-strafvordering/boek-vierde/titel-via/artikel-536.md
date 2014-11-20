@@ -1,0 +1,5 @@
+# Artikel 536
+
+**1.** Voor het bedrag van de schadevergoeding wordt door de voorzitter van het college een bevelschrift van tenuitvoerlegging afgegeven.
+
+**2.** Uitbetaling geschiedt door de griffier.

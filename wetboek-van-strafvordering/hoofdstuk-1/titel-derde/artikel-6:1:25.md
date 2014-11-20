@@ -1,0 +1,5 @@
+# Artikel 6:1:25
+
+**1.** De raad voor de kinderbescherming heeft tot taak toezicht te houden op de uitvoering van reclasseringswerkzaamheden met betrekking tot jeugdigen, en is in dat kader bevoegd de gecertificeerde instelling als bedoeld in artikel 1.1 van de Jeugdwet danwel, indien het minderjarigen betreft, een reclasseringsinstelling als bedoeld in artikel 14d, tweede lid, van het Wetboek van Strafrecht aanwijzingen te geven.
+
+**2.** In door Onze Minister aan te wijzen gevallen kan de raad voor de kinderbescherming de gecertificeerde instelling inschakelen voor vrijwillige begeleiding van een jeugdige.

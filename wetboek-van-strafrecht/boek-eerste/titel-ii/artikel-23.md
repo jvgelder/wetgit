@@ -1,6 +1,6 @@
 # Artikel 23
 
-**1.** Hij die tot een geldboete is veroordeeld is verplicht tot betaling van het vastgestelde bedrag aan de staat binnen de termijn door het openbaar ministerie dat met de tenuitvoerlegging van de strafbeschikking of het vonnis of arrest is belast, te stellen.
+**1.** Hij die tot een geldboete is veroordeeld, betaalt het vastgestelde bedrag binnen de door Onze Minister van Veiligheid en Justitie te stellen termijn aan de staat.
 
 **2.** Het bedrag van de geldboete is ten minste € 3.
 

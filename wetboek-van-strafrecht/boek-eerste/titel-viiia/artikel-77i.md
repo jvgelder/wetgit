@@ -7,4 +7,4 @@
 
 **2.** De duur van de jeugddetentie wordt in de rechterlijke uitspraak aangewezen in dagen, weken of maanden.
 
-**3.** De artikelen 26 en 27 zijn bij veroordeling tot jeugddetentie van overeenkomstige toepassing.
+**3.** Artikel 27 is bij veroordeling tot jeugddetentie van overeenkomstige toepassing.
