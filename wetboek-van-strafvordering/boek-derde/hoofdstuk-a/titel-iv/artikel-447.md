@@ -1,6 +1,6 @@
 # Artikel 447
 
-**1.** De partij die in hoger beroep gekomen is kan tegelijk met haar verklaring op de griffie van het gerecht door of bij hetwelk de beschikking is gegeven, een schriftuur, houdende haar grieven, indienen.
+**1.** De partij die in hoger beroep gekomen is kan tegelijk met haar verklaring op de griffie van het gerecht door of bij hetwelk de beschikking is gegeven, een schriftuur, houdende haar grieven, indienen. Artikel 410, eerste lid, laatste twee volzinnen, zijn van overeenkomstige toepassing.
 
 **2.** Indien beroep in cassatie is ingesteld zendt de griffier van het gerecht dat de beschikking heeft gewezen de stukken zo spoedig mogelijk naar de griffier van de Hoge Raad.
 
@@ -8,7 +8,7 @@
 
 **4.** Het openbaar ministerie is verplicht op straffe van niet-ontvankelijkheid binnen een maand nadat de aanzegging is verzonden een schriftuur houdende middelen van cassatie in te dienen.
 
-**5.** De verdachte of andere belanghebbende is op straffe van niet-ontvankelijkheid verplicht binnen een maand nadat de aanzegging is betekend, bij de Hoge Raad door zijn raadsman onderscheidenlijk door een advocaat een schriftuur te doen indienen, houdende zijn middelen van cassatie.
+**5.** De verdachte of andere belanghebbende is op straffe van niet-ontvankelijkheid verplicht binnen een maand nadat de aanzegging is betekend, bij de Hoge Raad door zijn raadsman onderscheidenlijk door een advocaat een schriftuur te doen indienen, houdende zijn middelen van cassatie. Artikel 410, eerste lid, laatste twee volzinnen, zijn van overeenkomstige toepassing.
 
 **6.** Artikel 439, derde en vijfde lid, is van overeenkomstige toepassing.
 

@@ -2,7 +2,7 @@
 
 **1.** De belanghebbenden, anderen dan de verdachte, gewezen verdachte of veroordeelde, kunnen zich schriftelijk beklagen over het uitvaardigen van een strafbeschikking houdende aanwijzingen als bedoeld in artikel 257a, derde lid, onder a, b of c en over een schikking als bedoeld in artikel 511c op de grond dat deze betrekking hebben op hun toekomende voorwerpen en de officier van justitie die de aanwijzingen heeft gegeven, onderscheidenlijk de schikking is aangegaan, niet bereid is gebleken die voorwerpen terug te geven of de waarde die zij bij verkoop redelijkerwijs hadden moeten opbrengen te vergoeden.
 
-**2.** Het klaagschrift wordt, niet later dan drie maanden nadat de verdachte, gewezen verdachte of veroordeelde aan de gegeven aanwijzingen of aan de termen van de schikking heeft voldaan, dan wel de klager daarmee bekend is geworden, ingediend ter griffie van de rechtbank waarbij de in het eerste lid bedoelde officier van justitie is geplaatst.
+**2.** Het klaagschrift wordt, niet later dan drie maanden nadat de verdachte, gewezen verdachte of veroordeelde aan de gegeven aanwijzingen of aan de termen van de schikking heeft voldaan, dan wel de klager daarmee bekend is geworden, ingediend ter griffie van de rechtbank waarbij de in het eerste lid bedoelde officier van justitie is geplaatst. Het klaagschrift kan langs elektronische weg worden overgedragen met behulp van een bij algemene maatregel van bestuur aangewezen elektronische voorziening.
 
 **3.** De behandeling van het klaagschrift door de raadkamer vindt plaats in het openbaar.
 

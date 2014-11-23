@@ -2,7 +2,7 @@
 
 **1.** De belanghebbenden, andere dan de verdachte of veroordeelde, kunnen schriftelijk zich beklagen over de verbeurdverklaring van hun toekomende voorwerpen of over de onttrekking van zodanige voorwerpen aan het verkeer. Geen beklag staat open, indien het bedrag, waarop de verbeurdverklaarde voorwerpen bij de uitspraak zijn geschat, is betaald of ingevorderd, dan wel vervangende vrijheidsstraf is toegepast.
 
-**2.** Het klaagschrift wordt, binnen drie maanden nadat de beslissing uitvoerbaar is geworden, ingediend ter griffie van het gerecht dat in hoogste feitelijke aanleg de beslissing heeft genomen.
+**2.** Het klaagschrift wordt, binnen drie maanden nadat de beslissing uitvoerbaar is geworden, ingediend ter griffie van het gerecht dat in hoogste feitelijke aanleg de beslissing heeft genomen. Het klaagschrift kan langs elektronische weg worden overgedragen met behulp van een bij algemene maatregel van bestuur aangewezen elektronische voorziening.
 
 **3.** De behandeling van het klaagschrift door de raadkamer vindt plaats in het openbaar.
 
