@@ -1,6 +1,6 @@
 # Artikel 696
 
-**1.** Op de zee-arbeidsovereenkomst zijn de bepalingen van de afdelingen 1 tot en met 9 en 11 van deze titel van toepassing, voor zover daarvan in deze afdeling niet is afgeweken. De artikelen 617 en 692 zijn niet van toepassing ten aanzien van de dienst aan boord van het zeeschip.
+**1.** Op de zee-arbeidsovereenkomst zijn de bepalingen van de afdelingen 1 tot en met 9 en 11 van deze titel van toepassing, voor zover daarvan in deze afdeling niet is afgeweken. Artikel 617 is niet van toepassing ten aanzien van de dienst aan boord van het zeeschip.
 
 **2.** Van de artikelen 697 lid 2, 698, 699, 700, 705, 706, 709, 711, 712, 720, 721, 728 en 735 tot en met 738 van deze afdeling kan niet worden afgeweken.
 
