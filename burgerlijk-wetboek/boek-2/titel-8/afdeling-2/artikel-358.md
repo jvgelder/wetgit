@@ -4,4 +4,4 @@
 
 **2.** De griffier der ondernemingskamer doet ten kantore van het handelsregister een afschrift van de beschikkingen der ondernemingskamer nederleggen. Van beschikkingen die niet voorlopig ten uitvoer kunnen worden gelegd, geschiedt de nederlegging zodra zij in kracht van gewijsde zijn gegaan.
 
-**3.** In het geval, bedoeld in artikel 348, ontvangt De Nederlandsche Bank N.V. onderscheidenlijk de Stichting Autoriteit Financiële Markten van de griffier een afschrift van de beschikkingen van de ondernemingskamer.
+**3.** In het geval, bedoeld in artikel 348, ontvangt de in dat artikel genoemde, op de rechtspersoon toezichthoudende instelling van de griffier een afschrift van de beschikkingen van de ondernemingskamer.
