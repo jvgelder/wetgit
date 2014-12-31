@@ -1,6 +1,6 @@
 # Artikel 253v
 
-**1.** Op de gezamenlijke gezagsuitoefening door de ouder en de ander zijn de artikelen 246, 247, 249, 250, 253a, 253j tot en met 253m, 253q, eerste lid, alsmede 253r van overeenkomstige toepassing.
+**1.** Op de gezamenlijke gezagsuitoefening door de ouder en de ander zijn de artikelen 246, 247, 249, 250, 253a, 253j tot en met 253m, 253q, eerste lid, 253r alsmede 253s van overeenkomstige toepassing.
 
 **2.** Artikel 253i is van overeenkomstige toepassing, tenzij de met het gezag belaste ouder het bewind niet voert ingevolge artikel 253i, vierde lid, onder a of c.
 
