@@ -7,7 +7,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 ## Inhoud
 
 - [Titel 1.1 Definities en reikwijdte](hoofdstuk-1/titel-1.1/)
-- [Titel 1.2 Uitvoering van bindende besluiten van organen van de Europese Gemeenschappen](hoofdstuk-1/titel-1.2/)
+- [Titel 1.2 Uitvoering van bindende besluiten van organen van de Europese Unie](hoofdstuk-1/titel-1.2/)
 - [Afdeling 2.1 Algemene bepalingen](hoofdstuk-2/afdeling-2.1/)
 - [Afdeling 2.2 Gebruik van de taal in het bestuurlijk verkeer](hoofdstuk-2/afdeling-2.2/)
 - [Afdeling 2.3 Verkeer langs elektronische weg](hoofdstuk-2/afdeling-2.3/)

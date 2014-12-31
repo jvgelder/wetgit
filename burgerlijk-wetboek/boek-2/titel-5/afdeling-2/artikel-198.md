@@ -8,6 +8,6 @@
 
 **4.** De aandeelhouder die vanwege een pandrecht geen stemrecht heeft en de pandhouder die stemrecht heeft, hebben de rechten die door de wet zijn toegekend aan de houders van certificaten van aandelen waaraan vergaderrecht is verbonden. De pandhouder die geen stemrecht heeft, heeft deze rechten indien de statuten dit bepalen en bij de vestiging of overgang van het pandrecht niet anders is bepaald.
 
-**5.** Bij de vestiging van het pandrecht kan worden bepaald dat artikel 196a lid 2 buiten toepassing blijft. Alsdan zijn de leden 3 en 4 van artikel 239 lid 3 van Boek 3 van overeenkomstige toepassing, waarbij erkenning door of betekening aan de vennootschap in de plaats treedt van de in die bepaling bedoelde mededeling.
+**5.** Bij de vestiging van het pandrecht kan worden bepaald dat artikel 196a lid 2 buiten toepassing blijft. Alsdan zijn de leden 3 en 4 van artikel 239 van Boek 3 van overeenkomstige toepassing, waarbij erkenning door of betekening aan de vennootschap in de plaats treedt van de in die bepaling bedoelde mededeling.
 
 **6.** Een statutaire regeling ten aanzien van de vervreemding en de overdracht van aandelen is van toepassing op de vervreemding en overdracht van de aandelen door de pandhouder of de verblijving van de aandelen aan de pandhouder, met dien verstande dat de pandhouder alle ten aanzien van vervreemding en overdracht aan de aandeelhouder toekomende rechten uitoefent en diens verplichtingen ter zake nakomt.

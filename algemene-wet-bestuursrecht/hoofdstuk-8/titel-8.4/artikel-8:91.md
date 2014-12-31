@@ -1,6 +1,6 @@
 # Artikel 8:91
 
-**1.** Indien het verzoek wordt gedaan gedurende het beroep of het hoger beroep tegen het schadeveroorzakende besluit, wordt het ingediend bij de bestuursrechter waarbij het beroep of het hoger beroep aanhangig is.
+**1.** Indien het verzoek wordt gedaan gedurende het beroep tegen of het hoger beroep omtrent het schadeveroorzakende besluit, wordt het ingediend bij de bestuursrechter waarbij het beroep of het hoger beroep aanhangig is.
 
 **2.** In dat geval is artikel 8:90, tweede lid, niet van toepassing.
 
