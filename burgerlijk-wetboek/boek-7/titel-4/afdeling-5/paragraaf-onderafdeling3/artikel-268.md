@@ -8,7 +8,7 @@
 
 - a. indien de eiser niet aannemelijk heeft gemaakt dat hij aan de vereisten van lid 2 voldoet;
 - b. indien de eiser vanuit financieel oogpunt onvoldoende waarborg biedt voor een behoorlijke nakoming van de huur;
-- c. indien het woonruimte betreft waarop hoofdstuk II van de Huisvestingswet van toepassing is, indien de eiser niet een huisvestingsvergunning als bedoeld in artikel 7 lid 1 van die wet overlegt.
+- c. indien het woonruimte betreft waarop hoofdstuk 2 van de Huisvestingswet 2014 van toepassing is, indien de eiser niet een huisvestingsvergunning als bedoeld in artikel 8 van die wet overlegt.
 
 **4.** Lid 4, de eerste zin van lid 5 en lid 7 van artikel 267 zijn van overeenkomstige toepassing
 
