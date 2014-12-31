@@ -10,6 +10,8 @@ Bankwet 1998: artikel 9c, eerste en tweede lid
 
 Burgerlijk Wetboek: de artikelen 63d, tweede lid, 156 en 266 van Boek 2
 
+Drinkwaterwet: artikel 50, derde lid, in samenhang met artikel 70a van de Mededingingswet
+
 Elektriciteitswet 1998: de artikelen 77h en 77i
 
 Gaswet: de artikelen 16, 60ac en 60ad
@@ -33,6 +35,8 @@ Overgangswet elektriciteitsproductiesector
 Pensioenwet
 
 Postwet 2009, met uitzondering van hoofdstuk 3A en artikel 58
+
+Sanctiewet 1977
 
 Spoorwegwet, met uitzondering van de artikelen 19, 21 en 71, derde lid
 
