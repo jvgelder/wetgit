@@ -1,7 +1,7 @@
 # Artikel 334
 
-**1.** Indien de rechtbank de beëindiging van het voogdij uitspreekt, voorziet zij tevens in het gezag, behoudens het bepaalde in het derde lid.
+**1.** Indien de rechtbank de beëindiging van de voogdij uitspreekt, voorziet zij tevens in het gezag, behoudens het bepaalde in het derde lid.
 
 **2.** Ieder die tot de uitoefening van het gezag bevoegd is, kan tijdens het onderzoek schriftelijk aan de rechtbank verzoeken daarmede te worden belast.
 
-**3.** Indien sprake is van gezamenlijke uitoefening van de voogdij en de beëindiging van het voogdij slechts een van de voogden betreft, wordt de voogdij voortaan door de andere voogd alleen uitgeoefend.
+**3.** Indien sprake is van gezamenlijke uitoefening van de voogdij en de beëindiging van de voogdij slechts een van de voogden betreft, wordt de voogdij voortaan door de andere voogd alleen uitgeoefend.
