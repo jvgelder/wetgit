@@ -7,7 +7,7 @@
   - 2°. een militair ambtenaar als bedoeld in artikel 1 van de Militaire Ambtenarenwet 1931 als zodanig,
   - 3°. een lid van het personeel van een zelfstandig bestuursorgaan waarop ingevolge artikel 15 van de Kaderwet zelfstandige bestuursorganen de ambtelijke rechtspositieregels van overeenkomstige toepassing zijn als zodanig,
   - 4°. een dienstplichtige als bedoeld in hoofdstuk 2 van de Kaderwet dienstplicht als zodanig,
-- b. een andere publiekrechtelijke handeling van een bij of krachtens de Wet op de bedrijfsorganisatie ingesteld bestuursorgaan.
+- b. een andere publiekrechtelijke handeling van de Sociaal-Economische Raad.
 
 **2.** Met een besluit wordt gelijkgesteld de schriftelijke beslissing, inhoudende de weigering van de goedkeuring van:
 
