@@ -2,8 +2,8 @@
 
 **1.** Het griffierecht voor het hoger beroep bedraagt:
 
-- a. € 115 per 1 januari 2014: € 122indien door een natuurlijke persoon hoger beroep is ingesteld tegen een uitspraak omtrent een besluit als omschreven in de bij deze wet behorende Regeling verlaagd griffierecht,
-- b. € 232 per 1 januari 2014: € 246indien door een natuurlijke persoon hoger beroep is ingesteld tegen een uitspraak omtrent een ander besluit, of
-- c. € 466 per 1 januari 2014: € 493als anders dan door een natuurlijke persoon hoger beroep is ingesteld.
+- a. € 115 per 1 januari 2015: € 123indien door een natuurlijke persoon hoger beroep is ingesteld tegen een uitspraak omtrent een besluit als omschreven in de bij deze wet behorende Regeling verlaagd griffierecht,
+- b. € 232 per 1 januari 2015: € 248indien door een natuurlijke persoon hoger beroep is ingesteld tegen een uitspraak omtrent een ander besluit, of
+- c. € 466 per 1 januari 2015: € 497als anders dan door een natuurlijke persoon hoger beroep is ingesteld.
 
 **2.** Indien het bestuursorgaan hoger beroep heeft ingesteld en de aangevallen uitspraak in stand blijft, wordt van het bestuursorgaan een griffierecht geheven dat gelijk is aan het in het eerste lid, onderdeel c, genoemde bedrag.
