@@ -1,6 +1,6 @@
 # Artikel 253v
 
-**1.** Op de gezamenlijke gezagsuitoefening door de ouder en de ander zijn de artikelen 246, 247, 249, 250, 253a, 253j tot en met 253m, 253q, eerste lid, alsmede 253r van overeenkomstige toepassing.
+**1.** Op de gezamenlijke gezagsuitoefening door de ouder en de ander zijn de artikelen 246, 247, 249, 250, 253a, 253j tot en met 253m, 253q, eerste lid, 253r alsmede 253s van overeenkomstige toepassing.
 
 **2.** Artikel 253i is van overeenkomstige toepassing, tenzij de met het gezag belaste ouder het bewind niet voert ingevolge artikel 253i, vierde lid, onder a of c.
 
@@ -10,4 +10,4 @@
 
 **5.** Artikel 253q, tweede lid, is van overeenkomstige toepassing met dien verstande dat de rechtbank geen voogd benoemt dan nadat zij de niet met het gezag belaste ouder in de gelegenheid heeft gesteld te verzoeken in het belang van het kind hem met het gezag over het kind te belasten. Het verzoek, bedoeld in artikel 253q, tweede lid, kan tevens door de ander dan de ouder worden gedaan.
 
-**6.** De afdelingen 4 en 5 van deze titel zijn van overeenkomstige toepassing op het gezamenlijk gezag van de ouder en de ander, met dien verstande dat in geval van ontheffing of ontzetting van de ouder die gezamenlijk met de ander het gezag uitoefent, de ander niet alleen met het gezag wordt belast dan nadat de rechtbank de niet met het gezag belaste ouder in de gelegenheid heeft gesteld te verzoeken hem met het gezag over het kind te belasten.
+**6.** De afdelingen 4 en 5 van deze titel zijn van overeenkomstige toepassing op het gezamenlijk gezag van de ouder en de ander, met dien verstande dat in geval van beëindiging van het gezag van de ouder die gezamenlijk met de ander het gezag uitoefent, de ander niet alleen met het gezag wordt belast dan nadat de rechtbank de niet met het gezag belaste ouder in de gelegenheid heeft gesteld te verzoeken hem met het gezag over het kind te belasten.

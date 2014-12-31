@@ -6,4 +6,4 @@
 
 **3.** De raad voor de kinderbescherming ontvangt daartoe onverwijld een afschrift van het verzoekschrift, en wordt tijdig van het tijdstip van de terechtzitting op de hoogte gesteld.
 
-**4.** Indien de zaak evenwel de ondertoezichtstelling van een minderjarige betreft, de toepassing of overeenkomstige toepassing van de artikelen 259 en 260, van Boek 1 van het Burgerlijk Wetboek daaronder niet begrepen, dan wel de ontheffing of ontzetting van het ouderlijk gezag of van de voogdij, beslist de rechter niet dan na verhoor of behoorlijke oproeping daartoe van de raad voor de kinderbescherming.
+**4.** Indien de zaak evenwel de ondertoezichtstelling van een minderjarige betreft, de toepassing of overeenkomstige toepassing van de artikelen 264 en 265 van Boek 1 van het Burgerlijk Wetboek daaronder niet begrepen, dan wel de beëindiging van het ouderlijk gezag of van de voogdij, beslist de rechter niet dan na verhoor of behoorlijke oproeping daartoe van de raad voor de kinderbescherming.

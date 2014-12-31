@@ -5,7 +5,7 @@
 **2.** De aantekening wordt door de griffier geweigerd, indien op het tijdstip van het verzoek:
 
 - a. één of beide ouders onbevoegd is tot het gezag; of
-- b. één van beide ouders is ontheven of ontzet van het gezag en de andere ouder het gezag uitoefent; of
+- b. het gezag van één van beide ouders is beëindigd en de andere ouder het gezag uitoefent; of
 - c. een voogd met het gezag over het kind is belast; of
 - d. de voorziening in het gezag over het kind is komen te ontbreken; of
 - e. de ouder die het gezag heeft, dit gezamenlijk met een ander dan een ouder uitoefent.
