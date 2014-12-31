@@ -12,6 +12,8 @@ Garantiewet militairen K.N.I.L.
 
 Garantiewet Surinaamse pensioenen
 
+Jeugdwet: artikel 2.3 en paragraaf 8.1
+
 Noodwet Arbeidsvoorziening
 
 Noodwet Geneeskundigen
@@ -34,11 +36,9 @@ Wet educatie en beroepsonderwijs, voor zover het betreft een algemene maatregel 
 
 Wet financiële voorzieningen privatisering ABP
 
-Wet maatschappelijke ondersteuning
+Wet maatschappelijke ondersteuning 2015, met uitzondering van artikel 2.6.8
 
 Wet op de expertisecentra, voor zover het betreft een algemene maatregel van bestuur als bedoeld in de artikelen 33, tweede lid, en 55, voor zover het besluiten van Onze Minister van Onderwijs, Cultuur en Wetenschap betreft
-
-Wet op de jeugdzorg: de artikelen 5, tweede lid, en 6, vierde lid
 
 Wet op de Nederlandse organisatie voor Wetenschappelijk Onderzoek, voor zover het betreft een algemene maatregel van bestuur als bedoeld in artikel 14, voor zover het besluiten van Onze Minister van Onderwijs, Cultuur en Wetenschap betreft
 
