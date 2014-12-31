@@ -8,4 +8,4 @@
 
 **4.** Zijn bemoeiingen laten de godsdienstige of levensbeschouwelijke grondslag van de instellingen van kinderbescherming onverlet.
 
-**5.** Bij algemene maatregel van bestuur worden de zetel, en de organisatie van de raad geregeld.
+**5.** Bij algemene maatregel van bestuur worden de zetel, de werkwijze, voor zover het de samenwerking met de gecertificeerde instelling, bedoeld in artikel 1.1 van de Jeugdwet, betreft en de organisatie van de raad geregeld.

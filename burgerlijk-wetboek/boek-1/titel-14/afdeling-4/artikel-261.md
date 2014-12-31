@@ -1,9 +1,5 @@
 # Artikel 261
 
-**1.** Indien dit noodzakelijk is in het belang van de verzorging en opvoeding van de minderjarige of tot onderzoek van diens geestelijke of lichamelijke gesteldheid, kan de kinderrechter de gecertificeerde instelling, bedoeld in artikel 1.1 van de Jeugdwet, die belast is met de uitvoering van de ondertoezichtstelling op haar verzoek machtigen de minderjarige gedurende dag en nacht uit huis te plaatsen.
+**1.** De kinderrechter kan de ondertoezichtstelling opheffen indien de grond, bedoeld in artikel 255, eerste lid, niet langer is vervuld.
 
-**2.** De machtiging kan eveneens worden verleend op verzoek van de raad voor de kinderbescherming of op verzoek van het openbaar ministerie. De raad voor de kinderbescherming of het openbaar ministerie legt bij het verzoek, bedoeld in het eerste lid, het besluit van het college van burgemeester en wethouders, bedoeld in artikel 2.3, eerste lid, van de Jeugdwet over.
-
-**3.** De kinderrechter kan in afwijking van het tweede lid een machtiging tot uithuisplaatsing verlenen zonder dat het college van burgemeester en wethouders een daartoe strekkend besluit heeft genomen, indien het belang van het kind dit vergt.
-
-**4.** Voor opneming en verblijf als bedoeld in artikel 6.1.2, eerste lid, of 6.1.3, eerste lid, van de Jeugdwet is geen machtiging als bedoeld in het eerste lid vereist, doch een machtiging als bedoeld in genoemde artikelleden. Deze machtiging geldt voor de toepassing van de artikelen 258, derde lid, 268, tweede lid, 269, eerste lid, onder d, en 327, eerste lid, onder g, als een machtiging als bedoeld in het eerste lid.
+**2.** Hij kan dit doen op verzoek van de gecertificeerde instelling die het toezicht heeft. Indien deze gecertificeerde instelling niet tot een verzoek overgaat, zijn de raad voor de kinderbescherming, een met het gezag belaste ouder of de minderjarige van twaalf jaar of ouder bevoegd tot het doen van het verzoek.
