@@ -1,6 +1,6 @@
 # Artikel 276
 
-**1.** Indien de ontheven of ontzette ouder het bewind over het vermogen van zijn kinderen voerde, wordt hij tevens veroordeeld tot het afleggen van rekening en verantwoording aan zijn opvolger in dit bewind.
+**1.** Indien de ouder wiens gezag is beëindigd het bewind over het vermogen van zijn kinderen voerde, wordt hij tevens veroordeeld tot het afleggen van rekening en verantwoording aan zijn opvolger in dit bewind.
 
 **2.** Hebben de kinderen goederen gemeen, maar komen zij onder het gezag van verschillende personen, dan kan de rechtbank een van dezen of een derde aanwijzen om over deze goederen tot de verdeling het bewind te voeren. De aangewezen bewindvoerder stelt de waarborgen die de rechtbank van hem verlangt.
 

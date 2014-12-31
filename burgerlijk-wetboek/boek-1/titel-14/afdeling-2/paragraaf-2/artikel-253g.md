@@ -4,6 +4,6 @@
 
 **2.** De rechter doet dit op verzoek van de raad voor de kinderbescherming, de overlevende ouder of ambtshalve.
 
-**3.** Het verzoek om de overlevende ouder met het gezag te belasten wordt slechts afgewezen, indien gegronde vrees bestaat dat bij inwilliging de belangen van de kinderen zouden worden verwaarloosd.
+**3.** Het verzoek om de overlevende ouder met het gezag te belasten wordt slechts afgewezen, indien de rechter oordeelt dat het belang van de minderjarige zich tegen inwilliging verzet.
 
 **4.** De bepaling van het voorgaande lid is mede van toepassing indien de overleden ouder een voogd had aangewezen overeenkomstig artikel 292 van dit boek.
