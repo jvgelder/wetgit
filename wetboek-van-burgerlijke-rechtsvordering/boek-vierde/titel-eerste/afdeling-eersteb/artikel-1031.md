@@ -1,0 +1,3 @@
+# Artikel 1031
+
+De partijen kunnen gezamenlijk de opdracht van het scheidsgerecht beëindigen.
