@@ -1,8 +1,8 @@
 # Artikel 8 Overige
 
-**1.** Tegen een besluit, genomen op grond van de Overgangswet elektriciteitsproductiesector, kan beroep worden ingesteld bij de rechtbank Oost-Nederland.
+**1.** Tegen een besluit, genomen op grond van de Overgangswet elektriciteitsproductiesector, kan beroep worden ingesteld bij de rechtbank Gelderland.
 
-**2.** Tegen een besluit als bedoeld in artikel 26, eerste lid, van de Algemene wet inzake rijksbelastingen, met inbegrip van een besluit als bedoeld in artikel 26 van de Wet voorraadvorming aardolieproducten 2012, van een bestuursorgaan als bedoeld in artikel 8:7, tweede lid, en tegen een besluit op grond van de afdelingen 5.1.1, 5.1.2, 5.3, 5.4 en 5.5 van de Mijnbouwwet kan beroep worden ingesteld bij de rechtbanken Noord-Nederland, Oost-Nederland, Noord-Holland, Den Haag en Zeeland-West-Brabant in het ressort waarvan de indiener van het beroepschrift zijn woonplaats heeft. Indien de indiener van het beroepschrift geen woonplaats in Nederland heeft, kan beroep worden ingesteld bij de rechtbank binnen het rechtsgebied waarvan het bestuursorgaan zijn zetel heeft.
+**2.** Tegen een besluit als bedoeld in artikel 26, eerste lid, van de Algemene wet inzake rijksbelastingen, met inbegrip van een besluit als bedoeld in artikel 26 van de Wet voorraadvorming aardolieproducten 2012, van een bestuursorgaan als bedoeld in artikel 8:7, tweede lid, en tegen een besluit op grond van de afdelingen 5.1.1, 5.1.2, 5.3, 5.4 en 5.5 van de Mijnbouwwet kan beroep worden ingesteld bij de rechtbanken Noord-Nederland, Gelderland, Noord-Holland, Den Haag en Zeeland-West-Brabant in het ressort waarvan de indiener van het beroepschrift zijn woonplaats heeft. Indien de indiener van het beroepschrift geen woonplaats in Nederland heeft, kan beroep worden ingesteld bij de rechtbank binnen het rechtsgebied waarvan het bestuursorgaan zijn zetel heeft.
 
 **3.** Tegen een besluit van de Raad voor rechtsbijstand, bedoeld in hoofdstuk II van de Wet op de rechtsbijstand, kan beroep worden ingesteld bij de rechtbank in het arrondissement waar de raad is gevestigd.
 
@@ -15,6 +15,6 @@
 - a. de onroerende zaak waarmee het betreffende gegeven verband houdt, geheel of grotendeels is gelegen, of
 - b. de Dienst, genoemd in artikel 1 van de Kadasterwet, is gevestigd indien het betreffende gegeven verband houdt met een te boek staand schip of luchtvaartuig.
 
-**7.** Tegen een beschikking, gegeven op grond van artikel 5, tweede lid, of 6, vierde lid, van de Wet op de jeugdzorg, kan beroep worden ingesteld bij de kinderrechter binnen het rechtsgebied waarvan de stichting haar zetel heeft.
+**7.** Tegen een besluit op grond van artikel 2.3 van de Jeugdwet kan beroep worden ingesteld bij de kinderrechter binnen wiens rechtsgebied de betrokken gemeente is gelegen.
 
 **8.** Tegen een besluit inzake subsidieverstrekking voor een project op grond van de Uitvoeringswet EFRO, kan beroep worden ingesteld bij de rechtbank binnen het rechtsgebied waarvan een autoriteit als bedoeld in artikel 3 van die wet die bevoegd is besluiten te nemen inzake de verstrekking van EFRO-middelen voor het project, haar zetel heeft, tenzij die autoriteit in het buitenland gevestigd is.
