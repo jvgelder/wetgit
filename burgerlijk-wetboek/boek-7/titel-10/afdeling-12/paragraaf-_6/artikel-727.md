@@ -10,4 +10,4 @@ Behalve in de gevallen, genoemd in artikel 679 lid 2, zullen voor de zeevarende 
 - f. voor hem aan boord gevaar voor mishandeling door een andere zeevarende dreigt;
 - g. de accommodatie, de voeding of het drinkwater aan boord niet voldoet aan het bepaalde krachtens de artikelen 48 en 48a van de Wet zeevarenden zodanig dat dit schadelijk is voor de gezondheid van de zeevarenden;
 - h. het zeeschip het recht verliest de vlag van het Koninkrijk te voeren;
-- j. de zee-arbeidsovereenkomst is aangegaan voor een of meer bepaalde reizen en het zeeschip andere reizen maakt.
+- i. de zee-arbeidsovereenkomst is aangegaan voor een of meer bepaalde reizen en het zeeschip andere reizen maakt.
