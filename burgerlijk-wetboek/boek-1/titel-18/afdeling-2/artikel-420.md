@@ -4,6 +4,6 @@
 
 **2.** Voor zover de kantonrechter niet anders bepaalt, vinden op het bewind van de bewindvoerder de artikelen 338, 339, 340, 342-357, 358 lid 1 en 359-363 van dit boek overeenkomstige toepassing, met dien verstande dat de bewindvoerder verplicht is jaarlijks ter griffie van de rechtbank een rekening in te dienen van zijn bewind.
 
-**3.** De bewindvoerder komt als beloning toe vijf ten honderd van de netto-opbrengst der door hem beheerde goederen, tenzij de kantonrechter daarvoor om bijzondere redenen een ander bedrag vaststelt.
+**3.** De bewindvoerder heeft aanspraak op beloning overeenkomstig de regels die daaromtrent bij regeling van Onze Minister van Veiligheid en Justitie zijn vastgesteld.
 
 **4.** De kantonrechter kan te allen tijde de bewindvoerder ontslaan en door een ander vervangen.
