@@ -1,6 +1,6 @@
 # Artikel 392
 
-**1.** De rechter kan in de procedure op verzoek van een partij of ambtshalve de Hoge Raad een rechtsvraag stellen ter beantwoording bij wijze van prejudiciële beslissing, indien een antwoord op deze vraag nodig is om op de eis of het verzoek te beslissen en rechtstreeks van belang is:
+**1.** De rechter kan in de procedure op verzoek van een partij of ambtshalve de Hoge Raad een rechtsvraag stellen ter beantwoording bij wijze van prejudiciële beslissing, indien een antwoord op deze vraag nodig is om op de vordering of het verzoek te beslissen en rechtstreeks van belang is:
 
 - a. voor een veelheid aan vorderingsrechten die gegrond zijn op dezelfde of soortgelijke feiten en uit dezelfde of soortgelijke samenhangende oorzaken voortkomen, of
 - b. voor de beslechting of beëindiging van talrijke andere uit soortgelijke feiten voortvloeiende geschillen, waarin dezelfde vraag zich voordoet.

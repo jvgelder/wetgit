@@ -4,8 +4,8 @@
 
 **2.** Niettemin is de oorspronkelijke verweerder, eiser zijnde in cassatie, niet gehouden tot zekerheidstelling.
 
-**3.** De verweerder in cassatie is daartoe evenmin gehouden, zelfs niet bij het instellen van incidenteel beroep.
+**3.** De verweerder in cassatie is daartoe evenmin gehouden, zelfs niet bij het instellen van incidenteel cassatieberoep.
 
-**4.** De in vroegere instantiën gestelde zekerheid blijft ook verbonden voor de kosten van cassatie.
+**4.** De in vroegere instanties gestelde zekerheid blijft ook verbonden voor de kosten van cassatie.
 
 **5.** De zekerheidstelling wordt gevorderd vóór alle weren van rechten.
