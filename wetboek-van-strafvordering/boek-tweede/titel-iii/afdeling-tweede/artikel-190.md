@@ -1,6 +1,6 @@
 # Artikel 190
 
-**1.** De rechter-commissaris stelt de identiteit van de verdachten, getuigen en deskundigen vast op de wijze, bedoeld in artikel 27a, eerste lid, eerste volzin. De rechter-commissaris is tevens bevoegd de identiteit van de verdachten vast te stellen op de wijze, bedoeld in artikel 27a, tweede lid, en van de getuigen op de wijze, bedoeld in artikel 27a, eerste lid, tweede volzin, indien over hun identiteit twijfel bestaat. Artikel 29a, tweede lid, is ten aanzien van de getuigen van overeenkomstige toepassing.
+**1.** De rechter-commissaris stelt de identiteit van de verdachten, getuigen en deskundigen vast op de wijze, bedoeld in artikel 27a, eerste lid, eerste volzin. De rechter-commissaris is tevens bevoegd de identiteit van de verdachten vast te stellen op de wijze, bedoeld in artikel 27a, tweede lid, en van de getuigen op de wijze, bedoeld in artikel 27a, eerste lid, tweede volzin, indien over hun identiteit twijfel bestaat. Artikel 29c, tweede lid, is ten aanzien van de getuigen van overeenkomstige toepassing.
 
 **2.** Indien de verdachte bekend is, vraagt de rechter-commissaris de getuigen en deskundigen, of zij bloed- of aanverwant zijn van de verdachte en zo ja, in welke graad.
 

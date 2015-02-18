@@ -1,6 +1,6 @@
 # Artikel 290
 
-**1.** De voorzitter stelt voorafgaand aan het verhoor de identiteit van de getuige vast op de wijze, bedoeld in artikel 27a, eerste lid, eerste volzin. De voorzitter is tevens bevoegd de identiteit van de getuige vast te stellen op de wijze, bedoeld in artikel 27a, eerste lid, tweede volzin, indien over zijn identiteit twijfel bestaat. Artikel 29a, tweede lid, is ten aanzien van de getuige van overeenkomstige toepassing.
+**1.** De voorzitter stelt voorafgaand aan het verhoor de identiteit van de getuige vast op de wijze, bedoeld in artikel 27a, eerste lid, eerste volzin. De voorzitter is tevens bevoegd de identiteit van de getuige vast te stellen op de wijze, bedoeld in artikel 27a, eerste lid, tweede volzin, indien over zijn identiteit twijfel bestaat. Artikel 29c, tweede lid, is ten aanzien van de getuige van overeenkomstige toepassing.
 
 **2.** De voorzitter vraagt de getuige naar zijn beroep en of hij bloed- of aanverwant is van de verdachte en zo ja, in welke graad.
 

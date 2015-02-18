@@ -6,6 +6,6 @@
 
 **3.** Een bevel als bedoeld in het tweede lid wordt door de raadkamer ambtshalve, op vordering van het openbaar ministerie, dan wel op het verzoek van de verdachte of andere procesdeelnemers gegeven. De raadkamer geeft het bevel niet dan na het openbaar ministerie, de verdachte alsmede andere procesdeelnemers, zonodig met gesloten deuren, hieromtrent te hebben gehoord.
 
-**4.** De raadkamer is bevoegd de identiteit van de verdachte vast te stellen op de wijze, bedoeld in artikel 27a, eerste lid, eerste volzin, en tweede lid, en van de getuige op de wijze, bedoeld in artikel 27a, eerste lid, eerste en tweede volzin, indien over de identiteit van de verdachte of getuige twijfel bestaat. Artikel 29a, tweede lid, is ten aanzien van de getuige van overeenkomstige toepassing.
+**4.** De raadkamer is bevoegd de identiteit van de verdachte vast te stellen op de wijze, bedoeld in artikel 27a, eerste lid, eerste volzin, en tweede lid, en van de getuige op de wijze, bedoeld in artikel 27a, eerste lid, eerste en tweede volzin, indien over de identiteit van de verdachte of getuige twijfel bestaat. Artikel 29c, tweede lid, is ten aanzien van de getuige van overeenkomstige toepassing.
 
 **5.** Tot bijwoning van de niet openbare behandeling kan de voorzitter bijzondere toegang verlenen.
