@@ -12,4 +12,6 @@
 
 **6.** De behandeling van het klaagschrift of het verzoek door de raadkamer vindt plaats in het openbaar.
 
-**7.** Acht het gerecht het beklag of het verzoek gegrond, dan geeft het de daarmede overeenkomende last.
+**7.** Indien het klaagschrift is ingediend door een persoon met de bevoegdheid tot verschoning als bedoeld in artikel 218 beslist het gerecht binnen dertig dagen na ontvangst van het klaagschrift.
+
+**8.** Acht het gerecht het beklag of het verzoek gegrond, dan geeft het de daarmede overeenkomende last.
