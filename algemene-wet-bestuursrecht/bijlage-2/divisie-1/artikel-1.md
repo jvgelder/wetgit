@@ -213,6 +213,8 @@ Wet van 18 december 2008 tot wijziging van de Wet luchtvaart inzake vernieuwing 
 
 Wet vermindering afdracht loonbelasting en premie voor de volksverzekeringen: artikel 30, tweede lid
 
+Wet vervoer gevaarlijke stoffen: de artikelen 13, eerste lid, en 14, eerste, tweede en vierde lid
+
 Wet werk en inkomen kunstenaars: artikel 14
 
 Zorgverzekeringswet:
