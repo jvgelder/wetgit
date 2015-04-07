@@ -4,4 +4,4 @@
 
 **2.** De deurwaarder stelt het oproepingsbericht op overeenkomstig artikel 30a, derde lid, en artikel 111, tweede lid, onder a tot en met h, en neemt de inhoud van de procesinleiding op in het oproepingsbericht.
 
-**3.** Na betekening van het oproepingsbericht dient eiser onverwijld het oproepingsbericht en de procesinleiding in.
+**3.** Na betekening van het oproepingsbericht dient eiser onverwijld het exploot van betekening, het oproepingsbericht en de procesinleiding in.
