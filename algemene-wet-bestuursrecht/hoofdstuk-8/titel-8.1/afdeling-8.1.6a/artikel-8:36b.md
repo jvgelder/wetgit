@@ -1,6 +1,6 @@
 # Artikel 8:36b
 
-**1.** De verplichting tot procederen langs elektronische weg geldt niet voor natuurlijke personen en verenigingen waarvan de statuten niet zijn opgenomen in een notariële akte, tenzij zij worden vertegenwoordigd door een derde die beroepsmatig rechtsbijstand verleent.
+**1.** De verplichting tot procederen langs elektronische weg geldt niet voor natuurlijke personen en voor verenigingen waarvan de statuten niet zijn opgenomen in een notariële akte, tenzij zij worden vertegenwoordigd door een derde die beroepsmatig rechtsbijstand verleent.
 
 **2.** Bij algemene maatregel van bestuur kunnen andere uitzonderingen worden gemaakt op de verplichting tot stukkenwisseling langs elektronische weg bedoeld in artikel 8:36a.
 
