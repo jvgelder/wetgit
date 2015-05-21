@@ -11,7 +11,7 @@
 **3.** In geval van tenuitvoerlegging van een vrijheidsstraf, opgelegd bij een mondeling vonnis, geschiedt de in het eerste lid bedoelde opneming op grond van:
 
 - a. hetzij het proces-verbaal van de terechtzitting, dan wel een afschrift daarvan of uittreksel daaruit;
-- b. hetzij het aan het dubbel van de dagvaarding of de oproeping gehechte stuk, dan wel een afschrift daarvan, houdende aantekening van het mondelinge vonnis;
+- b. hetzij het aan de kopie van de dagvaarding of de oproeping gehechte stuk, dan wel een afschrift daarvan, houdende aantekening van het mondelinge vonnis;
 - c. hetzij de last tot tenuitvoerlegging van Onze Minister, dan wel een afschrift daarvan.
 
-**4.** In het geval, bedoeld in het derde lid, onder c, doet de ambtenaar die de last heeft gegeven, hetzij het proces-verbaal van de terechtzitting, dan wel een afschrift daarvan of uittreksel daaruit, hetzij het aan het dubbel van de dagvaarding of oproeping gehechte stuk, dan wel een afschrift daarvan, houdende aantekening van het mondelinge vonnis, ten spoedigste toekomen aan het hoofd of de directeur van de inrichting.
+**4.** In het geval, bedoeld in het derde lid, onder c, doet de ambtenaar die de last heeft gegeven, hetzij het proces-verbaal van de terechtzitting, dan wel een afschrift daarvan of uittreksel daaruit, hetzij het aan de kopie van de dagvaarding of oproeping gehechte stuk, dan wel een afschrift daarvan, houdende aantekening van het mondelinge vonnis, ten spoedigste toekomen aan het hoofd of de directeur van de inrichting.

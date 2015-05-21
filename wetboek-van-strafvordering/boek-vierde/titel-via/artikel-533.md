@@ -1,6 +1,6 @@
 # Artikel 533
 
-**1.** Indien de zaak eindigt zonder oplegging van straf of maatregel of met zodanige oplegging, doch op grond van een feit waarvoor voorlopige hechtenis niet is toegelaten, kan de rechter, op verzoek van de gewezen verdachte, hem een vergoeding ten laste van de staat toekennen voor de schade welke hij tengevolge van ondergane verzekering, ondergane inverzekeringstelling, klinische observatie of voorlopige hechtenis heeft geleden. Onder schade is begrepen het nadeel dat niet in vermogensschade bestaat.
+**1.** Indien de zaak eindigt zonder oplegging van straf of maatregel of met zodanige oplegging, doch op grond van een feit waarvoor voorlopige hechtenis niet is toegelaten, kan de rechter, op verzoek van de gewezen verdachte, hem een vergoeding uit ’s Rijks kas toekennen voor de schade welke hij tengevolge van ondergane inverzekeringstelling, klinische observatie of voorlopige hechtenis heeft geleden. Onder schade is begrepen het nadeel dat niet in vermogensschade bestaat.
 
 **2.** Een vergoeding, als bedoeld in het eerste lid, kan ook worden toegekend voor de schade die de gewezen verdachte heeft geleden ten gevolge van vrijheidsbeneming die hij in het buitenland heeft ondergaan in verband met een door Nederlandse autoriteiten gedaan verzoek om uitlevering.
 

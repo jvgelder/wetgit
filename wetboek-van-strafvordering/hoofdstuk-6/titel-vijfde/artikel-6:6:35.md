@@ -6,6 +6,6 @@
 
 **3.** Artikel 6:3:15 is van overeenkomstige toepassing.
 
-**4.** Onverminderd het bepaalde in het tweede lid kan de rechter op vordering van de officier van justitie de tijdelijke opneming in een justitiële jeugdinrichting bevelen in het geval de jeugdige niet naar behoren aan de tenuitvoerlegging van de maatregel meewerkt.
+**4.** Onverminderd het bepaalde in het tweede lid kan de rechter op vordering van de officier van justitie de tijdelijke opneming in een justitiële jeugdinrichting bevelen in het geval de veroordeelde niet naar behoren aan de tenuitvoerlegging van de maatregel meewerkt.
 
 **5.** De tenuitvoerlegging van de tijdelijke opneming schorst de termijn van de maatregel. De maximale aaneengesloten duur van de tijdelijke opneming in de jeugdinrichting bedraagt vier weken. De tijdelijke opneming kan ten hoogste tweemaal tijdens de looptijd van de maatregel worden bevolen, ook in het geval waarin de maatregel is verlengd.

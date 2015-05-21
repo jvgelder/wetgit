@@ -1,6 +1,6 @@
 # Artikel 6:6:14
 
-**1.** De rechter kan na het opleggen van de maatregel van plaatsing in een inrichting voor stelselmatige daders beslissen tot een tussentijdse beoordeling van de noodzaak van de voortzetting van de tenuitvoerlegging van de maatregel.
+**1.** De rechter kan bij het opleggen van de maatregel van plaatsing in een inrichting voor stelselmatige daders beslissen tot een tussentijdse beoordeling van de noodzaak van de voortzetting van de tenuitvoerlegging van de maatregel.
 
 **2.** Indien de rechter bij het opleggen van de maatregel niet beslist tot een tussentijdse beoordeling dan wel beslist tot een beoordeling na een jaar na aanvang van de tenuitvoerlegging van de maatregel, kan de veroordeelde na zes maanden na aanvang van de tenuitvoerlegging van de maatregel verzoeken om een tussentijdse beoordeling. In de overige gevallen kan een verzoek worden gedaan na zes maanden na het onherroepelijk worden van de beslissing om niet tussentijds te beoordelen of van de beslissing dat voortzetting van de tenuitvoerlegging van de maatregel is vereist.
 

@@ -5,7 +5,7 @@
 - a. de voorlopige tenuitvoerlegging van de niet ten uitvoer gelegde vrijheidsstraf of maatregel;
 - b. schorsing van de voorwaardelijke invrijheidsstelling;
 - c. de gehele of gedeeltelijke tenuitvoerlegging van de in het vonnis bepaalde vervangende hechtenis die ten uitvoer wordt gelegd iedere keer dat de veroordeelde zich niet houdt aan de vrijheidsbeperkende maatregel;
-- d. de gehele of gedeeltelijke tenuitvoerlegging van de in het vonnis bepaalde vervangende jeugddetentie of hechtenis voor het geval dat de jeugdige zich niet houdt aan de maatregel betreffende het gedrag van de jeugdige.
+- d. de gehele of gedeeltelijke tenuitvoerlegging van de in het vonnis bepaalde vervangende jeugddetentie of hechtenis voor het geval dat de veroordeelde zich niet houdt aan de maatregel betreffende het gedrag van de jeugdige.
 
 **2.** Een vordering als bedoeld in het eerste lid wordt onverwijld ingediend indien op grond van artikel 6:3:15 de aanhouding van de veroordeelde is bevolen. In dat geval wordt tegelijkertijd een vordering als bedoeld in artikel 6:6:21, eerste lid, ingediend.
 

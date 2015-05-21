@@ -1,6 +1,6 @@
 # Artikel 426
 
-**1.** Behoudens artikel 425, derde lid, en indien er schriftelijk arrest wordt gewezen, blijft het opmaken van een proces-verbaal van de terechtzitting achterwege en wordt de uitspraak binnen twee maal vier en twintig uur op een aan het dubbel van de dagvaarding te hechten stuk aangetekend. De aantekening wordt door de enkelvoudige kamer gewaarmerkt.
+**1.** Behoudens artikel 425, derde lid, en indien er schriftelijk arrest wordt gewezen, blijft het opmaken van een proces-verbaal van de terechtzitting achterwege en wordt de uitspraak binnen twee maal vier en twintig uur op een aan de kopie van de dagvaarding te hechten stuk aangetekend. De aantekening wordt door de enkelvoudige kamer gewaarmerkt.
 
 **2.** De gegevens die de aantekening, bedoeld in het eerste lid, moet bevatten, worden vastgesteld door Onze Minister van Veiligheid en Justitie. De aantekening vermeldt in elk geval:
 

@@ -4,4 +4,4 @@
 
 **2.** Het bezwaarschrift kan ook worden ingediend nadat dertig dagen zijn verstreken sedert de indiening van het verzoek, waarop nog niet is beslist.
 
-**3.** Indien de rechter het bezwaarschrift gegrond acht, beveelt het de teruggave van het verschil bedoeld in artikel 6:3:7, tweede lid. Indien het te betalen bedrag was verhoogd omdat het bedrag niet binnen de daarvoor gestelde termijn geheel was voldaan, vervalt deze verhoging van rechtswege.
+**3.** Indien de rechter het bezwaarschrift gegrond acht, beveelt hij de teruggave van het verschil bedoeld in artikel 6:3:7, tweede lid. Indien het te betalen bedrag was verhoogd omdat het bedrag niet binnen de daarvoor gestelde termijn geheel was voldaan, vervalt deze verhoging van rechtswege.
