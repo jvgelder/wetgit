@@ -2,7 +2,7 @@
 
 **1.** Het verzoek wordt gedaan zodra de feiten of omstandigheden aan de verzoeker bekend zijn geworden.
 
-**2.** Het verzoek geschiedt schriftelijk en is gemotiveerd. Na de aanvang van een terechtzitting kan het ook mondeling geschieden.
+**2.** Het verzoek geschiedt schriftelijk en is gemotiveerd. Na de aanvang van een zitting kan het ook mondeling geschieden.
 
 **3.** Alle feiten of omstandigheden moeten tegelijk worden voorgedragen.
 

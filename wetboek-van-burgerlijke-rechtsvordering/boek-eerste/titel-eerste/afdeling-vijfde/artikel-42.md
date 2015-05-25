@@ -1,6 +1,6 @@
 # Artikel 42
 
-**1.** Het openbaar ministerie is bevoegd alle op een zaak betrekking hebbende bescheiden in te zien en op elke terechtzitting tegenwoordig te zijn.
+**1.** Het openbaar ministerie is bevoegd alle op een zaak betrekking hebbende bescheiden in te zien en op elke zitting tegenwoordig te zijn.
 
 **2.** Het openbaar ministerie kan op verzoek van de rechter of een partij bescheiden waarover het beschikt, in de procedure brengen. Indien een zodanig verzoek niet wordt ingewilligd, wordt dit gemotiveerd.
 
