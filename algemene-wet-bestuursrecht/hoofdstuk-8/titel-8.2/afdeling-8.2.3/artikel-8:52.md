@@ -5,7 +5,7 @@
 **2.** In dat geval kan de bestuursrechter:
 
 - a. de in artikel 8:41, vijfde lid, bedoelde termijn verkorten,
-- b. de in artikel 8:42, eerste lid, bedoelde termijn verkorten,
+- b. de in artikel 8:42, eerste lid, bedoelde termijnen verkorten,
 - c. artikel 8:43, tweede lid, geheel of gedeeltelijk buiten toepassing laten,
 - d. artikel 8:47, derde lid, geheel of gedeeltelijk buiten toepassing laten,
 - e. de in artikel 8:47, vijfde lid, bedoelde termijn verkorten, en

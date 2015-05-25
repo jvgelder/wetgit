@@ -1,6 +1,6 @@
 # Artikel 8:57
 
-**1.** De bestuursrechter kan bepalen dat het onderzoek ter zitting achterwege blijft indien partijen daarvoor toestemming hebben verleend.
+**1.** De bestuursrechter kan bepalen dat het onderzoek ter zitting achterwege blijft indien geen van de partijen, nadat zij zijn gewezen op hun recht ter zitting te worden gehoord, binnen een door hem gestelde redelijke termijn heeft verklaard dat zij gebruik wil maken van dit recht.
 
 **2.** Is het beroep reeds ter zitting behandeld, dan kan de bestuursrechter na toepassing van artikel 8:51a bepalen dat een nader onderzoek ter zitting achterwege blijft indien:
 
