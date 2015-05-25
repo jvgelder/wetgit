@@ -6,7 +6,7 @@
 - b. verandering van de persoonlijke staat van een partij;
 - c. het ophouden van de betrekkingen waarin een partij het geding voerde, hetzij ten gevolge van rechtsopvolging onder algemene titel op een ander, hetzij door een andere oorzaak.
 
-**2.** Schorsing vindt plaats door betekening van de ingeroepen grond voor de schorsing aan de wederpartij dan wel door een daartoe strekkende akte ter rolle. Bij gebreke hiervan wordt het geding op naam van de oorspronkelijke partij voortgezet.
+**2.** Schorsing vindt plaats door een daartoe strekkende akte. Bij gebreke hiervan wordt het geding op naam van de oorspronkelijke partij voortgezet.
 
 **3.** Alle proceshandelingen, verricht nadat de schorsing is ingetreden, zijn nietig.
 
