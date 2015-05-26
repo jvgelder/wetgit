@@ -4,4 +4,4 @@
 
 **2.** Heeft de voorzieningenrechter geen termijn als bedoeld in het eerste lid gesteld, dan verliest de voorlopige voorziening haar werking door een verklaring als bedoeld in het eerste lid, wanneer na ten minste 31 dagen, waarvan ten minste 20 werkdagen, geen eis in de hoofdzaak is ingesteld.
 
-**3.** Bij een verklaring als bedoeld in het eerste lid wordt een afschrift overgelegd van het vonnis. Is daartegen een rechtsmiddel ingesteld, dan wordt dit in de verklaring vermeld. De gedaagde zendt zo spoedig mogelijk een afschrift van zijn verklaring aan de eiser.
+**3.** Bij een verklaring als bedoeld in het eerste lid wordt een afschrift overgelegd van het vonnis. Is daartegen een rechtsmiddel ingesteld, dan wordt dit in de verklaring vermeld. De verweerder zendt zo spoedig mogelijk een afschrift van zijn verklaring aan de eiser.

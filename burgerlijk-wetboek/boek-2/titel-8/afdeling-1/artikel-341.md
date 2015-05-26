@@ -6,7 +6,7 @@
 
 **3.** Indien in het geval van lid 2 geen aandelen zijn aanvaard of minder aandelen zijn aanvaard dan zijn aangeboden, of de vastgestelde prijs niet binnen twee weken na ontvangst van de mededeling van de vennootschap omtrent de toewijzing van de aandelen aan de gedaagde die tot gelijktijdige levering wilde overgaan wordt voldaan, vindt lid 1 toepassing ten aanzien van de aandelen, de overgebleven aandelen of de aandelen waarvoor niet tijdig betaling is ontvangen.
 
-**4.** Blijft de gedaagde in gebreke met de levering van zijn aandelen, dan levert de vennootschap namens hem de aandelen tegen gelijktijdige betaling.
+**4.** Blijft de verweerder in gebreke met de levering van zijn aandelen, dan levert de vennootschap namens hem de aandelen tegen gelijktijdige betaling.
 
 **5.** Blijven een of meer eisers in gebreke met de aanvaarding van de aandelen tegen gelijktijdige betaling van de vastgestelde prijs, dan zijn de overige eisers verplicht om binnen twee weken nadat dit is komen vast te staan die aandelen tegen gelijktijdige betaling te aanvaarden, ieder zoveel mogelijk naar evenredigheid van zijn aandelenbezit.
 

@@ -6,6 +6,6 @@
 
 **3.** Tegen een arbitraal tussenvonnis kan de vordering tot vernietiging slechts worden ingesteld tezamen met de vordering tot vernietiging van het geheel of gedeeltelijk eindvonnis.
 
-**4.** Alle gronden tot vernietiging moeten, op straffe van verval van het recht daartoe, in de dagvaarding worden voorgedragen.
+**4.** Alle gronden tot vernietiging moeten, op straffe van verval van het recht daartoe, in de procesinleiding worden voorgedragen.
 
 **5.** Tegen een uitspraak op grond van het eerste lid kan beroep in cassatie worden ingesteld. Partijen kunnen overeenkomen dat geen beroep in cassatie kan worden ingesteld tegen een uitspraak op grond van het eerste lid, tenzij een van hen een natuurlijk persoon is niet handelend in de uitoefening van een beroep of bedrijf.

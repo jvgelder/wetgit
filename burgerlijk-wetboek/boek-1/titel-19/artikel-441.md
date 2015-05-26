@@ -8,7 +8,7 @@
 - b. een making of gift waaraan lasten of voorwaarden zijn verbonden, aannemen;
 - c. geld lenen of de rechthebbende als borg of hoofdelijke medeschuldenaar verbinden;
 - d. overeenkomen dat een boedel, waartoe de rechthebbende gerechtigd is, voor een bepaalde tijd onverdeeld wordt gelaten;
-- e. het aangaan, buiten het geval van artikel 87 van het Wetboek van Burgerlijke Rechtsvordering, van een overeenkomst tot het beëindigen van een geschil, tenzij het voorwerp van het geschil een waarde van € 700 niet te boven gaat;
+- e. het aangaan, buiten het geval van artikel 30k, lid 1, onder c van het Wetboek van Burgerlijke Rechtsvordering, van een overeenkomst tot het beëindigen van een geschil, tenzij het voorwerp van het geschil een waarde van € 700 niet te boven gaat;
 - f. andere bij de instelling van het bewind of nadien aangewezen handelingen.
 
 **3.** De kantonrechter kan ook aan de bewindvoerder een doorlopende machtiging met zodanige voorwaarden als hij geraden acht, verlenen om handelingen als in het vorige lid bedoeld te verrichten en een verleende machtiging te allen tijde wijzigen of intrekken.

@@ -4,7 +4,7 @@
 
 - a. de in artikel 167 lid 1 bedoelde handelingen verrichten;
 - b. geld lenen of de rechthebbende als borg of hoofdelijk schuldenaar verbinden;
-- c. een overeenkomst tot beëindiging van een geschil aangaan; hij behoeft deze toestemming niet in het geval van artikel 87 van het Wetboek van Burgerlijke Rechtsvordering, of indien het voorwerp van het geschil een waarde van € 700 niet te boven gaat.
+- c. een overeenkomst tot beëindiging van een geschil aangaan; hij behoeft deze toestemming niet in het geval van artikel 30k, lid 1, onder c, van het Wetboek van Burgerlijke Rechtsvordering, of indien het voorwerp van het geschil een waarde van € 700 niet te boven gaat.
 
 **2.** Is het bewind uitsluitend of mede in het belang van een ander dan de rechthebbende of in hun gemeenschappelijk belang ingesteld, dan is ook toestemming van die ander vereist.
 

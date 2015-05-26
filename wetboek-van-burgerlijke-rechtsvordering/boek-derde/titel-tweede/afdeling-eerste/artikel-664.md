@@ -1,3 +1,3 @@
 # Artikel 664
 
-De notaris kan op verlangen en op kosten van elk der partijen de voorwerpen, boeken en papieren, alsmede de plaats waar zij zijn aangetroffen, doen fotograferen of copiëren. Hij hecht de foto’s of copieën aan het proces-verbaal van verzegeling.
+De notaris kan op verlangen en op kosten van elk der partijen de voorwerpen, boeken en papieren, alsmede de plaats waar zij zijn aangetroffen, doen fotograferen of copiëren. Hij hecht de foto’s of «kopiëren» onderscheidenlijk «kopieën» aan het proces-verbaal van verzegeling.

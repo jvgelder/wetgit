@@ -9,7 +9,7 @@
 
 **2.** De deurwaarder vermeldt in zijn proces-verbaal zo mogelijk het getal en de nummers der in beslag genomen aandelen.
 
-**3.** Aan de vennootschap zal afschrift worden gelaten van het beslagexploit en van de executoriale titel uit hoofde waarvan het beslag wordt gelegd.
+**3.** Aan de vennootschap zal afschrift worden gelaten van het beslagexploot en van de executoriale titel uit hoofde waarvan het beslag wordt gelegd.
 
 **4.** In het register van aandeelhouders wordt terstond een namens de vennootschap ondertekende en door de deurwaarder mede-ondertekende aantekening geplaatst vermeldende de datum en het tijdstip van het gelegde beslag, de naam van de beslaglegger en het getal en zo mogelijk de nummers der in beslag genomen aandelen.
 
@@ -19,4 +19,4 @@
 
 **7.** Bij gebreke van enige medewerking als bedoeld in de drie voorafgaande leden is artikel 444b van overeenkomstige toepassing.
 
-**8.** Indien het betreft aandelen op naam in vennootschappen als bedoeld in artikel 86*c* van boek 2 van het Burgerlijk Wetboek, welker statuten voorschrijven, dat voor levering daarvan al dan niet onder bepaalde omstandigheden afgifte van het aandeelbewijs bij de vennootschap vereist is, geschiedt het beslag bij exploit van een deurwaarder met aanzegging als in het eerste lid vermeld na voorafgaande inbeslagneming van de desbetreffende aandeelbewijzen op de wijze als omschreven in de eerste afdeling. Deze inbeslagneming en de bewaargeving, bedoeld in artikel 445, zullen onder verwijzing naar de akte of processen-verbaal, bedoeld in de artikelen 440 en 443, in het exploit worden vermeld.
+**8.** Indien het betreft aandelen op naam in vennootschappen als bedoeld in artikel 86*c* van boek 2 van het Burgerlijk Wetboek, welker statuten voorschrijven, dat voor levering daarvan al dan niet onder bepaalde omstandigheden afgifte van het aandeelbewijs bij de vennootschap vereist is, geschiedt het beslag bij exploot van een deurwaarder met aanzegging als in het eerste lid vermeld na voorafgaande inbeslagneming van de desbetreffende aandeelbewijzen op de wijze als omschreven in de eerste afdeling. Deze inbeslagneming en de bewaargeving, bedoeld in artikel 445, zullen onder verwijzing naar de akte of processen-verbaal, bedoeld in de artikelen 440 en 443, in het exploot worden vermeld.

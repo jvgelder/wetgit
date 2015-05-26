@@ -2,7 +2,7 @@
 
 **1.** De hypotheekhouder is verplicht de executie te doen inleiden door een aanzegging daarvan of van de in artikel 509 bedoelde overneming aan de hypotheekgever, de schuldenaar en hen van wier recht of beslag uit de registers blijkt en wier recht door de executoriale verkoop zal tenietgaan of vervallen.
 
-**2.** De aanzegging van de executie of de overneming daarvan geschiedt bij exploit van een deurwaarder en houdt in:
+**2.** De aanzegging van de executie of de overneming daarvan geschiedt bij exploot van een deurwaarder en houdt in:
 
 - a. zo nauwkeurig mogelijk het bedrag waarvoor de hypotheekhouder uit hoofde van zijn recht tot executie wil overgaan, en de ter zake tot het tijdstip van de aanzegging reeds gemaakte kosten;
 - b. de aanwijzing van de notaris ten overstaan van wie de verkoop zal plaatsvinden.

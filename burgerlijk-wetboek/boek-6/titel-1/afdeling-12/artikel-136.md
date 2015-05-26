@@ -1,3 +1,3 @@
 # Artikel 136
 
-De rechter kan een vordering ondanks een beroep van de gedaagde op verrekening toewijzen, indien de gegrondheid van dit verweer niet op eenvoudige wijze is vast te stellen en de vordering overigens voor toewijzing vatbaar is.
+De rechter kan een vordering ondanks een beroep van de verweerder op verrekening toewijzen, indien de gegrondheid van dit verweer niet op eenvoudige wijze is vast te stellen en de vordering overigens voor toewijzing vatbaar is.
