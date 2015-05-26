@@ -2,7 +2,7 @@
 
 **1.** De rechter kan op verzoek van een partij of ambtshalve een bericht of een verhoor van deskundigen bevelen. Het vonnis vermeldt de punten waarover het oordeel van deskundigen wordt gevraagd.
 
-**2.** De rechter benoemt bij vonnis of bij latere rolbeschikking een of meer deskundigen na overleg met partijen, met opdracht bij hem schriftelijk bericht in te leveren of aan hem mondeling verslag uit te brengen. Tegen deze benoeming staat geen hogere voorziening open.
+**2.** De rechter benoemt bij vonnis of bij latere beslissing een of meer deskundigen na overleg met partijen, met opdracht bij hem schriftelijk bericht in te leveren of aan hem mondeling verslag uit te brengen. Tegen deze benoeming staat geen hogere voorziening open.
 
 **3.** De griffier zendt afschrift van deze benoeming aan de deskundigen.
 
