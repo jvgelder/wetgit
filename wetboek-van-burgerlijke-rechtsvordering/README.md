@@ -75,7 +75,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Tweede afdeling De termijn van beroep in cassatie in vorderingsprocedures en de schorsende kracht daarvan](boek-eerste/titel-elfde/afdeling-tweede/)
   - [Derde afdeling Van de rechtspleging in cassatie in vorderingsprocedures](boek-eerste/titel-elfde/afdeling-derde/)
   - [Vierde afdeling Uitspraak in cassatie in vorderingsprocedures](boek-eerste/titel-elfde/afdeling-vierde/)
-  - [Vijfde afdeling Van beroep in cassatie tegen beschikkingen op rekest](boek-eerste/titel-elfde/afdeling-vijfde/)
+  - [Vijfde afdeling Beroep in cassatie in verzoekprocedures](boek-eerste/titel-elfde/afdeling-vijfde/)
 - [Eerste titel Algemene regels](boek-tweede/titel-eerste/)
 - [Tweede titel Van de gerechtelijke tenuitvoerlegging op goederen die geen registergoederen zijn](boek-tweede/titel-tweede/)
   - [Eerste afdeling Van executoriaal beslag op roerende zaken die geen registergoederen zijn](boek-tweede/titel-tweede/afdeling-eerste/)
