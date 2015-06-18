@@ -26,3 +26,7 @@
 - q. *richtlijn nr. 2002/65/EG:* richtlijn nr. 2002/65/EG van het Europees Parlement en de Raad van de Europese Unie van 23 september 2002 betreffende de verkoop op afstand van financiële diensten aan consumenten (PbEG L 271/16).
 
 **2.** Voor de toepassing van deze afdeling gelden voor een overeenkomst die zowel de levering van roerende zaken als het verrichten van diensten betreft, met uitzondering van artikel 230s lid 4, slechts de bepalingen die van toepassing zijn op consumentenkoop.
+
+**3.** Indien een overeenkomst waarop deze afdeling van toepassing is tot stand is gekomen via een andere persoon, handelend in het kader van zijn handels-, bedrijfs-, ambachts- of beroepsactiviteit, die daarbij optreedt namens of voor rekening van een handelaar, kan de consument zich ook jegens die andere persoon beroepen op het in deze afdeling bepaalde.
+
+**4.** Het derde lid is van overeenkomstige toepassing voordat de consument is gebonden aan een overeenkomst waarop deze afdeling van toepassing is, dan wel aan een daartoe strekkend aanbod.

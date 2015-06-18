@@ -1,3 +1,3 @@
 # Artikel 216
 
-Hetgeen in deze en de volgende vier afdelingen is bepaald, vindt overeenkomstige toepassing op andere meerzijdige vermogensrechtelijke rechtshandelingen, voor zover de strekking van de betrokken bepalingen in verband met de aard van de rechtshandeling zich daartegen niet verzet.
+Hetgeen in deze en de volgende vijf afdelingen is bepaald, vindt overeenkomstige toepassing op andere meerzijdige vermogensrechtelijke rechtshandelingen, voor zover de strekking van de betrokken bepalingen in verband met de aard van de rechtshandeling zich daartegen niet verzet.
