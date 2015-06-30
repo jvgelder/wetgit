@@ -129,8 +129,6 @@ Wet ammoniak en veehouderij:
 - a. artikel 2, eerste lid
 - b. een besluit tot wijziging van een besluit als bedoeld in artikel 2, eerste lid
 
-Wet balansverkorting geldelijke steun volkshuisvesting, voor zover het betreft een beschikking
-
 Wet bereikbaarheid en mobiliteit: artikel 3, eerste lid
 
 Wet bescherming Antarctica
@@ -207,6 +205,8 @@ Wet op het voortgezet onderwijs:
 - a. titel III: de afdelingen I, met uitzondering van artikel 74, en III
 - b. de artikelen 85a, 89 en 104
 
+Wet raadgevend referendum: de artikelen 6, 14, 21b, derde lid, 22 juncto D 6 respectievelijk D 8 van de Kieswet, 32, eerste lid, 44, eerste lid, 60 juncto K 8 van de Kieswet, 61 juncto L 11 van de Kieswet, 62 juncto M 4 van de Kieswet, 79, 80, 81 en 90, tweede lid
+
 Wet ruimtelijke ordening:
 
 - a. een besluit omtrent vaststelling van een bestemmingsplan, een inpassingsplan of een rijksbestemmingsplan als bedoeld in artikel 10.3, eerste lid
@@ -221,7 +221,9 @@ Wet ruimtelijke ordening:
 
 Wet toelating zorginstellingen
 
-Woningwet: artikel 70, voor zover het betreft de intrekking van een toelating
+Wet windenergie op zee: artikelen 3, eerste lid en 11, eerste lid
+
+Woningwet: artikel 19, voor zover het betreft de intrekking van een toelating
 
 Zorgverzekeringswet: voor zover het betreft een besluit van Onze Minister van Volksgezondheid, Welzijn en Sport of van het College zorgverzekeringen, met uitzondering van:
 
