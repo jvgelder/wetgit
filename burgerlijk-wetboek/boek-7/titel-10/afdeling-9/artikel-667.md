@@ -1,6 +1,6 @@
 # Artikel 667
 
-**1.** Een arbeidsovereenkomst eindigt van rechtswege, wanneer de tijd is verstreken bij overeenkomst, bij de wet of door het gebruik aangegeven.
+**1.** Een arbeidsovereenkomst eindigt van rechtswege, wanneer de tijd is verstreken bij overeenkomst of bij de wet aangegeven.
 
 **2.** Voorafgaande opzegging is in dat geval nodig:
 
@@ -9,9 +9,9 @@
 
 **3.** Een arbeidsovereenkomst als bedoeld in lid 1 kan slechts tussentijds worden opgezegd indien voor ieder der partijen dat recht schriftelijk is overeengekomen.
 
-**4.** Indien een voor onbepaalde tijd aangegane arbeidsovereenkomst, die anders dan door rechtsgeldige opzegging of door ontbinding door de rechter is geëindigd, éénmaal of meermalen is voortgezet door een arbeidsovereenkomst voor bepaalde tijd met tussenpozen van niet meer dan drie maanden, is in afwijking van lid 1 voor de beëindiging van die laatste arbeidsovereenkomst voorafgaande opzegging nodig. De termijn van opzegging wordt berekend vanaf het tijdstip van totstandkoming van de arbeidsovereenkomst voor onbepaalde tijd.
+**4.** Indien een voor onbepaalde tijd aangegane arbeidsovereenkomst, die anders dan door opzegging als bedoeld in artikel 671, lid 1, onderdelen a tot en met h, of artikel 40 van de Faillissementswet of door ontbinding door de rechter is geëindigd, aansluitend of na een tussenpoos van ten hoogste zes maanden is opgevolgd door een arbeidsovereenkomst voor bepaalde tijd, is in afwijking van lid 1 voor de beëindiging van die opvolgende arbeidsovereenkomst opzegging nodig. De termijn van opzegging wordt berekend vanaf het tijdstip van totstandkoming van de arbeidsovereenkomst voor onbepaalde tijd. Dit lid is niet van toepassing indien de voor onbepaalde tijd aangegane arbeidsovereenkomst is geëindigd wegens het bereiken van de pensioengerechtigde leeftijd van de werknemer op grond van een daartoe strekkend beding.
 
-**5.** Van een voortgezette arbeidsovereenkomst als bedoeld in lid 4 is eveneens sprake indien eenzelfde werknemer achtereenvolgens in dienst is geweest bij verschillende werkgevers die redelijkerwijze geacht moeten worden ten aanzien van de verrichte arbeid elkanders opvolger te zijn.
+**5.** Van arbeidsovereenkomsten die elkaar hebben opgevolgd als bedoeld in lid 4 is eveneens sprake indien eenzelfde werknemer achtereenvolgens in dienst is geweest bij verschillende werkgevers die, ongeacht of inzicht bestaat in de hoedanigheid en geschiktheid van de werknemer, redelijkerwijze geacht moeten worden ten aanzien van de verrichte arbeid elkaars opvolger te zijn.
 
 **6.** Voor de beëindiging van een voor onbepaalde tijd aangegane arbeidsovereenkomst is voorafgaande opzegging nodig.
 
