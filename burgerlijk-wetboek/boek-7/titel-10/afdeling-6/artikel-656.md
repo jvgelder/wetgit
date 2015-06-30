@@ -10,9 +10,9 @@
 - d. een opgave van de wijze waarop de arbeidsovereenkomst is geëindigd;
 - e. indien de werkgever de arbeidsovereenkomst heeft opgezegd, de reden daartoe.
 
-**3.** De in lid 2, onderdelen *c*, *d* en *e*, genoemde gegevens worden slechts op verzoek van de werknemer in het getuigschrift vermeld.
+**3.** De in lid 2, onderdelen c, d en e, genoemde gegevens worden slechts op verzoek van de werknemer in het getuigschrift vermeld.
 
-**4.** Indien de werknemer de arbeidsovereenkomst heeft opgezegd en hij deswege schadeplichtig is geworden, is de werkgever gerechtigd dit in het getuigschrift te vermelden.
+**4.** Indien de werknemer de arbeidsovereenkomst heeft opgezegd en hij in verband daarmee een vergoeding aan de werkgever verschuldigd is, is de werkgever gerechtigd dit in het getuigschrift te vermelden.
 
 **5.** De werkgever die weigert het gevraagde getuigschrift af te geven, nalaat aan een verzoek als bedoeld in lid 3 te voldoen, in het getuigschrift door opzet of schuld onjuiste mededelingen opneemt of het getuigschrift van een kenmerk voorziet of op een bepaalde wijze inricht om daarmee aangaande de werknemer enige mededeling te doen die niet in de bewoordingen van het getuigschrift is vervat, is zowel jegens de werknemer als jegens derden aansprakelijk voor de daardoor veroorzaakte schade.
 
