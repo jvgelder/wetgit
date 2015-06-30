@@ -30,10 +30,9 @@
 
 **13.** De referentievoorschriften bedoeld in artikel 1:31 lid 2 van de Wet rol werknemers bij Europese rechtspersonen zijn van overeenkomstige toepassing vanaf de datum van inschrijving van de verkrijgende vennootschap met haar statutaire zetel in Nederland, indien er vóór de inschrijving van de verkrijgende vennootschap in een of meer van de fuserende vennootschappen een of meer vormen van medezeggenschap van toepassing waren die ten minste 33 1/3% van het totale aantal werknemers van de fuserende vennootschappen bestreken en:
 
-a) indien de fuserende vennootschappen en de bijzondere onderhandelingsgroep dit overeenkomen, dan wel
+- a) indien de fuserende vennootschappen en de bijzondere onderhandelingsgroep dit overeenkomen, dan wel
+- b) indien er binnen de in lid 7 bedoelde termijn geen overeenkomst is gesloten en de fuserende vennootschappen besluiten ermee in te stemmen dat de referentievoorschriften worden toegepast en de bijzondere onderhandelingsgroep heeft geen besluit genomen als bedoeld in lid 9.
 
-b) indien er binnen de in lid 7 bedoelde termijn geen overeenkomst is gesloten en de fuserende vennootschappen besluiten ermee in te stemmen dat de referentievoorschriften worden toegepast en de bijzondere onderhandelingsgroep heeft geen besluit genomen als bedoeld in lid 9.
-
-**14.** De artikelen 1:5 en 1:6 leden 2 en 3 van de Wet rol werknemers bij Europese rechtspersonen en artikel 670 leden 4 en 11 en artikel 670a lid 1 onderdeel a van Boek 7 van het Burgerlijk Wetboek zijn van overeenkomstige toepassing.
+**14.** De artikelen 1:5 en 1:6 leden 2 en 3 van de Wet rol werknemers bij Europese rechtspersonen en artikel 670 leden 4, 10 onderdeel a en 12 van Boek 7 van het Burgerlijk Wetboek zijn van overeenkomstige toepassing.
 
 **15.** Indien een vennootschap binnen drie jaar na het van kracht worden van de fusie deelneemt aan een fusie als bedoeld in deze titel, is dit artikel van overeenkomstige toepassing.
