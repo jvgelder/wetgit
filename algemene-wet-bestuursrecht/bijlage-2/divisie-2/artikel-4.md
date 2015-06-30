@@ -140,6 +140,8 @@ Wet voorraadvorming aardolieproducten 2012, met uitzondering van artikel 26 en m
 
 Wet wegvervoer goederen
 
+Wet windenergie op zee: artikelen 15, vierde lid, 16, 17, 21, tweede lid, en 25
+
 Wetboek van Koophandel: artikel 311a
 
 Winkeltijdenwet
