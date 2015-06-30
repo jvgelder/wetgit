@@ -4,7 +4,7 @@
 
 **2.** De kantonrechter bepaalt de duur van de gijzeling, die ten minste één dag en ten hoogste een week beloopt per strafbaar feit. Voor elke volle € 25 van het bedrag waarvoor verhaal is gezocht, wordt niet meer dan één dag opgelegd.
 
-**3.** Op de vordering wordt niet beslist dan nadat degene aan wie de geldboete is opgelegd door de kantonrechter is gehoord, althans behoorlijk is opgeroepen. Indien degene aan wie de geldboete is opgelegd niet bekend is met de vervolging, wordt de oproeping betekend. Tegen de beslissing van de kantonrechter staat geen rechtsmiddel open. Artikel 273, eerste lid, is van overeenkomstige toepassing.
+**3.** Op de vordering wordt niet beslist dan nadat degene aan wie de geldboete is opgelegd door de kantonrechter is gehoord, althans behoorlijk is opgeroepen. De oproeping van degene die niet als ingezetene staat ingeschreven in de basisregistratie personen en die bij het doen van verzet geen adres heeft opgegeven, vindt plaats in de Staatscourant. Indien degene aan wie de geldboete is opgelegd niet bekend is met de vervolging, wordt de oproeping betekend. Tegen de beslissing van de kantonrechter staat geen rechtsmiddel open. Artikel 273, eerste lid, is van overeenkomstige toepassing.
 
 **4.** De officier van justitie of de ambtenaar die door hem is belast met de toepassing van de gijzeling heeft voor het in gijzeling stellen van degene aan wie de geldboete is opgelegd toegang tot elke plaats.
 
