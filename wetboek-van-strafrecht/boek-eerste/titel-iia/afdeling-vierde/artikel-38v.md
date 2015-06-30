@@ -9,9 +9,10 @@
 
 - a. zich niet op te houden in een bepaald gebied,
 - b. zich te onthouden van contact met een bepaalde persoon of bepaalde personen,
-- c. zich op bepaalde tijdstippen te melden bij de daartoe aangewezen opsporingsambtenaar.
+- c. op bepaalde tijdstippen of gedurende een bepaalde periode op een bepaalde locatie aanwezig te zijn,
+- d. zich op bepaalde tijdstippen te melden bij de daartoe aangewezen opsporingsambtenaar.
 
-**3.** De maatregel kan voor een periode van ten hoogste twee jaren worden opgelegd.
+**3.** De maatregel kan voor een periode van ten hoogste vijf jaren worden opgelegd.
 
 **4.** De rechter kan bij zijn uitspraak, ambtshalve of op vordering van de officier van justitie, bevelen dat de maatregel dadelijk uitvoerbaar is indien er ernstig rekening mee moet worden gehouden dat de verdachte opnieuw een strafbaar feit pleegt of zich belastend gedraagt jegens een bepaalde persoon of bepaalde personen.
 
