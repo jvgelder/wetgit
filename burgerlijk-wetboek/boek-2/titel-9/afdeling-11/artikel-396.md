@@ -23,4 +23,4 @@
 **9.** Indien de rechtspersoon geen winst beoogt, behoeft hij artikel 394 niet toe te passen, mits hij
 
 - a. de in lid 8 bedoelde stukken aan schuldeisers en houders van aandelen in zijn kapitaal of certificaten daarvan of anderen aan wie het vergaderrecht toekomt op hun verzoek onmiddellijk kosteloos toezendt of ten kantore van de rechtspersoon ter inzage geeft; en
-- b. ten kantore van het handelsregister een verklaring van een accountant heeft neergelegd, inhoudende dat de rechtspersoon in het boekjaar geen werkzaamheden heeft verricht buiten de doelomschrijving en dat dit artikel op hem van toepassing is.
+- b. bij het handelsregister een verklaring van een accountant heeft gedeponeerd, inhoudende dat de rechtspersoon in het boekjaar geen werkzaamheden heeft verricht buiten de doelomschrijving en dat dit artikel op hem van toepassing is.
