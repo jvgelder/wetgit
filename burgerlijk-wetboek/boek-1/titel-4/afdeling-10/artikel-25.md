@@ -9,12 +9,10 @@
 
 **3.** De ambtenaar van de burgerlijke stand van de gemeente 's-Gravenhage kan ook ambtshalve de in de vorige leden bedoelde akten inschrijven.
 
-**4.** Alvorens op grond van het eerste of derde lid tot de inschrijving van een huwelijksakte of van een akte van registratie van een partnerschap over te gaan, doet de ambtenaar van de burgerlijke stand van de gemeente 's-Gravenhage zich een door de korpschef in de zin van de Vreemdelingenwet 2000 afgegeven verklaring als bedoeld in artikel 44, eerste lid, onder k, overleggen. Deze verklaring wordt opgesteld op verzoek van de echtgenoot of de geregistreerde partner op wie zij betrekking heeft. Bij het verzoek wordt een gewaarmerkt afschrift als bedoeld in artikel 44, eerste lid, onder a, overgelegd. Heeft deze geen woonplaats in Nederland, dan wordt zij opgesteld op verzoek van de andere echtgenoot of de andere geregistreerde partner. De verklaring is niet vereist indien:
+**4.** Indien de inschrijving van een huwelijksakte of van een akte van registratie van een partnerschap op grond van het eerste lid wordt verzocht door een belanghebbende en betrekking heeft op een huwelijk of een geregistreerd partnerschap tussen personen van wie er een niet de Nederlandse nationaliteit bezit of rechtmatig in Nederland verblijft als bedoeld in artikel 8, onder b, d of e, van de Vreemdelingenwet 2000, dienen de echtgenoten of geregistreerde partners ten behoeve van de ambtenaar van de burgerlijke stand van de gemeente ’s-Gravenhage een verklaring af te leggen inzake het verblijfsrecht van de echtgenoot of geregistreerde partner die niet de Nederlandse nationaliteit bezit alsmede inhoudende dat hun huwelijk of geregistreerd partnerschap niet is aangegaan met het oogmerk om verblijfsrecht in Nederland te verkrijgen. De verklaring is niet vereist indien:
 
-- a. de echtgenoten of geregistreerde partners aannemelijk kunnen maken dat zij beiden buiten Nederland woonplaats hebben;
-- b. de betrokken echtgenoot of geregistreerde partner die niet de Nederlandse nationaliteit bezit, in Nederland rechtmatig verblijft op grond van artikel 8, onder b, d of e, van de Vreemdelingenwet 2000;
-- c. het huwelijk of het geregistreerd partnerschap ten minste tien jaren vóór de inschrijving is voltrokken, of
-- d. het huwelijk of het geregistreerd partnerschap is geëindigd.
+- a. sinds de voltrekking van het huwelijk of de registratie van het partnerschap ten minste tien jaren zijn verstreken, of
+- b. het huwelijk of geregistreerd partnerschap inmiddels is geëindigd.
 
 **5.** In geval van adoptie gelast de rechtbank, die de adoptie uitspreekt, ambtshalve afzonderlijk de inschrijving van de in het eerste en het tweede lid bedoelde akte van geboorte.
 
