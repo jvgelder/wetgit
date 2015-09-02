@@ -4,7 +4,7 @@
 
 **2.** Tot het verlenen van de opdracht is de algemene vergadering bevoegd. Gaat deze daartoe niet over, dan is de raad van commissarissen bevoegd of, zo deze ontbreekt of in gebreke blijft, het bestuur. De aanwijzing van een accountant wordt door generlei voordracht beperkt. De opdracht kan worden ingetrokken door de algemene vergadering en door degene die haar heeft verleend; de door het bestuur verleende opdracht kan bovendien door de raad van commissarissen worden ingetrokken. De opdracht kan enkel worden ingetrokken om gegronde redenen; daartoe behoort niet een meningsverschil over methoden van verslaggeving of controlewerkzaamheden. De algemene vergadering hoort de accountant op diens verlangen omtrent de intrekking van een hem verleende opdracht of omtrent het hem kenbaar gemaakte voornemen daartoe. Het bestuur en de accountant stellen de Stichting Autoriteit Financiële Markten onverwijld in kennis van de intrekking van de opdracht door de rechtspersoon of tussentijdse beëindiging ervan door de accountant en geven hiervoor een afdoende motivering.
 
-**3.** De accountant onderzoekt of de jaarrekening het in artikel 362 lid 1 vereiste inzicht geeft. Hij gaat voorts na, of de jaarrekening aan de bij en krachtens de wet gestelde voorschriften voldoet, of het jaarverslag, voor zover hij dat kan beoordelen, overeenkomstig deze titel is opgesteld en met de jaarrekening verenigbaar is, en of de in artikel 392 lid 1, onderdelen b tot en met h vereiste gegevens zijn toegevoegd.
+**3.** De accountant onderzoekt of de jaarrekening het in artikel 362 lid 1 vereiste inzicht geeft. Hij gaat voorts na, of de jaarrekening aan de bij en krachtens de wet gestelde voorschriften voldoet, of het bestuursverslag overeenkomstig deze titel is opgesteld en met de jaarrekening verenigbaar is, en of het bestuursverslag in het licht van de tijdens het onderzoek van de jaarrekening verkregen kennis en begrip omtrent de rechtspersoon en zijn omgeving, materiële onjuistheden bevat, en of de in artikel 392 lid 1, onderdelen b tot en met f, vereiste gegevens zijn toegevoegd.
 
 **4.** De accountant brengt omtrent zijn onderzoek verslag uit aan de raad van commissarissen en aan het bestuur. Hij maakt daarbij ten minste melding van zijn bevindingen met betrekking tot de betrouwbaarheid en continuïteit van de geautomatiseerde gegevensverwerking.
 
@@ -14,8 +14,9 @@
 - b. een beschrijving van de reikwijdte van het onderzoek, waarin ten minste wordt vermeld welke richtlijnen voor de accountantscontrole in acht zijn genomen;
 - c. een oordeel of de jaarrekening het vereiste inzicht geeft en aan de bij en krachtens de wet gestelde regels voldoet;
 - d. een verwijzing naar bepaalde zaken waarop de accountant in het bijzonder de aandacht vestigt, zonder een verklaring als bedoeld in lid 6, onderdeel b, af te geven;
-- e. een vermelding van de gebleken tekortkomingen naar aanleiding van het onderzoek overeenkomstig lid 3 of het jaarverslag overeenkomstig deze titel is opgesteld en of de in artikel 392 lid 1, onder b tot en met g, vereiste gegevens zijn toegevoegd;
-- f. een oordeel over de verenigbaarheid van het jaarverslag met de jaarrekening.
+- e. een vermelding van de gebleken tekortkomingen naar aanleiding van het onderzoek overeenkomstig lid 3 of het bestuursverslag overeenkomstig deze titel is opgesteld en of de in artikel 392 lid 1, onder b tot en met f, vereiste gegevens zijn toegevoegd;
+- f. een oordeel over de verenigbaarheid van het bestuursverslag met de jaarrekening;
+- g. een oordeel of er, in het licht van de tijdens het onderzoek van de jaarrekening verkregen kennis en begrip omtrent de rechtspersoon en zijn omgeving, materiële onjuistheden in het bestuursverslag zijn gebleken onder opgave van de aard van die onjuistheden.
 
 **6.** De accountantsverklaring, bedoeld in lid 5, heeft de vorm van:
 

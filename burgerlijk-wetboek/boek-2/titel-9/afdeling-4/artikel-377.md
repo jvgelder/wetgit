@@ -3,9 +3,8 @@
 **1.** Op de winst- en verliesrekening worden afzonderlijk opgenomen:
 
 - a. de baten en lasten uit de gewone bedrijfsuitoefening, de belastingen daarover en het resultaat uit de gewone bedrijfsuitoefening na belastingen;
-- b. de buitengewone baten en lasten, de belastingen daarover en het buitengewone resultaat na belastingen;
-- c. de overige belastingen;
-- d. het resultaat na belastingen.
+- b. de overige belastingen;
+- c. het resultaat na belastingen.
 
 **2.** De baten en lasten uit de gewone bedrijfsuitoefening worden hetzij overeenkomstig lid 3, hetzij overeenkomstig lid 4 gesplitst.
 
@@ -45,4 +44,6 @@
 
 **6.** Onder de netto-omzet wordt verstaan de opbrengst uit levering van goederen en diensten uit het bedrijf van de rechtspersoon, onder aftrek van kortingen en dergelijke en van over de omzet geheven belastingen.
 
-**7.** Als buitengewone baten en lasten worden aangemerkt de baten en lasten die niet uit de gewone uitoefening van het bedrijf van de rechtspersoon voortvloeien. Tenzij deze baten en lasten van ondergeschikte betekenis zijn voor de beoordeling van het resultaat, worden zij naar aard en omvang toegelicht; hetzelfde geldt voor de baten en lasten welke aan een ander boekjaar moeten worden toegerekend, voor zover zij niet tot de buitengewone baten en lasten zijn gerekend.
+**7.** Baten en lasten welke aan een ander boekjaar moeten worden toegerekend, worden naar aard en omvang toegelicht.
+
+**8.** Vermeld wordt het bedrag en de aard van de posten van baten en lasten die van uitzonderlijke omvang zijn of in uitzonderlijke mate voorkomen.

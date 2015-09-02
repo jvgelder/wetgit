@@ -1,6 +1,6 @@
 # Artikel 381
 
-**1.** Vermeld wordt tot welke belangrijke, niet in de balans opgenomen, financiële verplichtingen de rechtspersoon voor een aantal toekomstige jaren is verbonden, zoals die welke uit langlopende overeenkomsten voortvloeien. Daarbij worden afzonderlijk vermeld de verplichtingen jegens groepsmaatschappijen. Artikel 375 lid 3 is van overeenkomstige toepassing.
+**1.** Vermeld wordt tot welke belangrijke, niet in de balans opgenomen, financiële verplichtingen de rechtspersoon voor een aantal toekomstige jaren is verbonden, zoals die welke uit langlopende overeenkomsten voortvloeien. Tevens wordt vermeld tot welke voorwaardelijke activa, voorwaardelijke verplichtingen en niet verwerkte verplichtingen de rechtspersoon is verbonden. Daarbij worden afzonderlijk vermeld de verplichtingen jegens groepsmaatschappijen. Artikel 375 lid 3 is van overeenkomstige toepassing.
 
 **2.** Tevens wordt vermeld wat de aard, het zakelijk doel en de financiële gevolgen van niet in de balans opgenomen regelingen van de rechtspersoon zijn, indien de risico’s of voordelen die uit deze regelingen voortvloeien van betekenis zijn en voor zover de openbaarmaking van dergelijke risico’s of voordelen noodzakelijk is voor de beoordeling van de financiële positie van de rechtspersoon.
 
