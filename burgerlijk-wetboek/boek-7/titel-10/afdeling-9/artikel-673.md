@@ -27,11 +27,7 @@
 - a. kosten van maatregelen in verband met het eindigen of niet voortzetten van de arbeidsovereenkomst, gericht op het voorkomen van werkloosheid of het bekorten van de periode van werkloosheid van de werknemer; en
 - b. kosten verband houdende met het bevorderen van de bredere inzetbaarheid van de werknemer die tijdens de arbeidsovereenkomst zijn gemaakt.
 
-**7.** De transitievergoeding is niet verschuldigd indien het eindigen of niet voortzetten van de arbeidsovereenkomst:
-
-- a. geschiedt voor de dag waarop de werknemer de leeftijd van achttien jaar heeft bereikt en de gemiddelde omvang van de door hem verrichte arbeid ten hoogste twaalf uur per week heeft bedragen;
-- b. geschiedt in verband met of na het bereiken van de in artikel 7a, lid 1, van de Algemene Ouderdomswet bedoelde leeftijd of een andere leeftijd waarop voor de werknemer recht op pensioen ontstaat; of
-- c. het gevolg is van ernstig verwijtbaar handelen of nalaten van de werknemer.
+**7.** b. geschiedt in verband met of na het bereiken van een bij of krachtens wet vastgestelde of tussen partijen overeengekomen leeftijd waarop de arbeidsovereenkomst eindigt, of, indien geen andere leeftijd geldt, de in artikel 7, onderdeel a, van de Algemene Ouderdomswet bedoelde leeftijd; of.
 
 **8.** In afwijking van lid 7, onderdeel c, kan de kantonrechter de transitievergoeding geheel of gedeeltelijk aan de werknemer toekennen indien het niet toekennen ervan naar maatstaven van redelijkheid en billijkheid onaanvaardbaar is.
 

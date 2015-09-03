@@ -18,4 +18,4 @@
 
 **6.** Bij regeling van Onze Minister van Sociale Zaken en Werkgelegenheid kan worden bepaald dat de kantonrechter de vergoeding, bedoeld in lid 4, op een hoger bedrag kan stellen ten laste van de werknemer, indien de werknemer een in die regeling aan te wijzen functie in een bedrijfstak uitoefende. Uitsluitend functies in een bedrijfstak die zijn aangewezen in de ministeriële regeling, bedoeld in artikel 668a, lid 8, kunnen worden aangewezen als een functie als bedoeld in de eerste zin.
 
-**7.** Elk beding waarbij de bevoegdheid, bedoeld in lid 1, wordt uitgesloten of beperkt, is nietig.
+**7.** Elk beding waarbij de bevoegdheid, bedoeld in lid 1 of in lid 4, laatste zin, wordt uitgesloten of beperkt, is nietig.

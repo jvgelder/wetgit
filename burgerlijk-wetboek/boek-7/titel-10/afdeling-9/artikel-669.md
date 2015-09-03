@@ -15,7 +15,7 @@
 - g. een verstoorde arbeidsverhouding, zodanig dat van de werkgever in redelijkheid niet kan worden gevergd de arbeidsovereenkomst te laten voortduren;
 - h. andere dan de hiervoor genoemde omstandigheden die zodanig zijn dat van de werkgever in redelijkheid niet kan worden gevergd de arbeidsovereenkomst te laten voortduren.
 
-**4.** Tenzij schriftelijk anders is overeengekomen, kan de werkgever de arbeidsovereenkomst eveneens opzeggen tegen of na de dag waarop de werknemer de in artikel 7a, lid 1, van de Algemene Ouderdomswet bedoelde leeftijd heeft bereikt, of, indien voor hem een afwijkende pensioenleeftijd geldt, de leeftijd heeft bereikt waarop voor hem recht op pensioen ontstaat, indien de arbeidsovereenkomst is aangegaan voor het bereiken van die leeftijd.
+**4.** Tenzij schriftelijk anders is overeengekomen, kan de werkgever de arbeidsovereenkomst, die is ingegaan voor het bereiken van een tussen partijen overeengekomen leeftijd waarop de arbeidsovereenkomst eindigt, of, indien geen andere leeftijd is overeengekomen, de in artikel 7, onderdeel a, van de Algemene Ouderdomswet bedoelde leeftijd, eveneens opzeggen in verband met of na het bereiken van de tussen partijen overeengekomen leeftijd waarop de arbeidsovereenkomst eindigt, of, indien geen andere leeftijd is overeengekomen, de in artikel 7, onderdeel a, van de Algemene Ouderdomswet bedoelde leeftijd.
 
 **5.** Bij regeling van Onze Minister van Sociale Zaken en Werkgelegenheid worden:
 
