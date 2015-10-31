@@ -1,6 +1,6 @@
 # Artikel 363
 
-**1.** De samenvoeging, de ontleding en de rangschikking van de gegevens in de jaarrekening en de toelichting op die gegevens zijn gericht op het inzicht dat de jaarrekening krachtens artikel 362 lid 1 beoogt te geven. Daarbij worden de voorschriften krachtens lid 6 en de andere afdelingen van deze titel in acht genomen.
+**1.** De samenvoeging, de ontleding en de rangschikking van de gegevens in de jaarrekening en de toelichting op die gegevens zijn gericht op het inzicht dat de jaarrekening krachtens artikel 362 lid 1 beoogt te geven. Daarbij worden de voorschriften krachtens lid 6 en de andere afdelingen van deze titel in acht genomen. De toelichting houdt de volgorde van de vermelding van de posten aan.
 
 **2.** Het is niet geoorloofd in de jaarrekening activa en passiva of baten en lasten tegen elkaar te laten wegvallen, indien zij ingevolge deze titel in afzonderlijke posten moeten worden opgenomen.
 

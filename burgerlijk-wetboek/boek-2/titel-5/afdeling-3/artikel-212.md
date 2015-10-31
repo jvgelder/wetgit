@@ -1,3 +1,3 @@
 # Artikel 212
 
-De vennootschap zorgt dat de opgemaakte jaarrekening, het jaarverslag en de krachtens artikel 392 lid 1 toe te voegen gegevens vanaf de oproep voor de algemene vergadering, bestemd tot hun behandeling, te haren kantore aanwezig zijn. De aandeelhouders en de overige vergadergerechtigden kunnen de stukken aldaar inzien en kosteloos een afschrift verkrijgen.
+De vennootschap zorgt dat de opgemaakte jaarrekening, het bestuursverslag en de krachtens artikel 392 lid 1 toe te voegen gegevens vanaf de oproep voor de algemene vergadering, bestemd tot hun behandeling, te haren kantore aanwezig zijn. De aandeelhouders en de overige vergadergerechtigden kunnen de stukken aldaar inzien en kosteloos een afschrift verkrijgen.

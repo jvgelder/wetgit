@@ -4,9 +4,9 @@
 
 **2.** Is de jaarrekening niet binnen twee maanden na afloop van de voor het opmaken voorgeschreven termijn overeenkomstig de wettelijke voorschriften vastgesteld, dan maakt het bestuur onverwijld de opgemaakte jaarrekening op de in lid 1 voorgeschreven wijze openbaar; op de jaarrekening wordt vermeld dat zij nog niet is vastgesteld. Binnen twee maanden na gerechtelijke vernietiging van een jaarrekening moet de rechtspersoon een afschrift van de in de uitspraak opgenomen bevelen met betrekking tot de jaarrekening neerleggen ten kantore van het handelsregister, met vermelding van de uitspraak.
 
-**3.** Uiterlijk dertien maanden na afloop van het boekjaar moet de rechtspersoon de jaarrekening op de in lid 1 voorgeschreven wijze openbaar hebben gemaakt.
+**3.** Uiterlijk twaalf maanden na afloop van het boekjaar moet de rechtspersoon de jaarrekening op de in lid 1 voorgeschreven wijze openbaar hebben gemaakt.
 
-**4.** Gelijktijdig met en op dezelfde wijze als de jaarrekening wordt een in de zelfde taal of in het Nederlands gesteld exemplaar van het jaarverslag en van de overige in artikel 392 bedoelde gegevens openbaar gemaakt. Het voorafgaande geldt, behalve voor de in artikel 392 lid 1 onder a, c, f en g genoemde gegevens, niet, indien de stukken ten kantore van de rechtspersoon ter inzage van een ieder worden gehouden en op verzoek een volledig of gedeeltelijk afschrift daarvan ten hoogste tegen de kostprijs wordt verstrekt; hiervan doet de rechtspersoon opgaaf ter inschrijving in het handelsregister.
+**4.** Gelijktijdig met en op dezelfde wijze als de jaarrekening wordt een in de zelfde taal of in het Nederlands gesteld exemplaar van het bestuursverslag en van de overige in artikel 392 bedoelde gegevens openbaar gemaakt. Het voorafgaande geldt, behalve voor de in artikel 392 lid 1 onder a en f genoemde gegevens, niet, indien de stukken ten kantore van de rechtspersoon ter inzage van een ieder worden gehouden en op verzoek een volledig of gedeeltelijk afschrift daarvan ten hoogste tegen de kostprijs wordt verstrekt; hiervan doet de rechtspersoon opgaaf ter inschrijving in het handelsregister.
 
 **5.** De vorige leden gelden niet, indien Onze Minister van Economische Zaken de in artikel 58, artikel 101 of artikel 210 genoemde ontheffing heeft verleend; alsdan wordt een afschrift van die ontheffing ten kantore van het handelsregister nedergelegd.
 
@@ -18,4 +18,4 @@
 
 - a. lid 1, indien zij de vastgestelde jaarrekening op grond van artikel 5:25o, eerste lid, van die wet heeft toegezonden aan de Stichting Autoriteit Financiële Markten;
 - b. lid 2, eerste volzin, indien zij mededeling heeft gedaan op grond van artikel 5:25o, tweede lid, van die wet aan de Stichting Autoriteit Financiële Markten;
-- c. vierde lid, eerste volzin, indien zij het jaarverslag en de overige in artikel 392 bedoelde gegevens op grond van artikel 5:25o, vierde lid, van de Wet op het financieel toezicht heeft toegezonden aan de Stichting Autoriteit Financiële Markten.
+- c. vierde lid, eerste volzin, indien zij het bestuursverslag en de overige in artikel 392 bedoelde gegevens op grond van artikel 5:25o, vierde lid, van de Wet op het financieel toezicht heeft toegezonden aan de Stichting Autoriteit Financiële Markten.

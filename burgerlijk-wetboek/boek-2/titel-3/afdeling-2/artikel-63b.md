@@ -1,6 +1,6 @@
 # Artikel 63b
 
-**1.** Een coöperatie of onderlinge waarborgmaatschappij moet, indien lid 2 op haar van toepassing is, binnen twee maanden na de vaststelling van haar jaarrekening door de algemene vergadering, aan het handelsregister opgeven dat zij voldoet aan de in lid 2 gestelde voorwaarden. Totdat artikel 63c lid 3 toepassing heeft gevonden, vermeldt het bestuur in elk volgend jaarverslag wanneer de opgave is gedaan; wordt de opgaaf doorgehaald, dan wordt daarvan melding gemaakt in het eerste jaarverslag dat na de doorhaling wordt uitgebracht.
+**1.** Een coöperatie of onderlinge waarborgmaatschappij moet, indien lid 2 op haar van toepassing is, binnen twee maanden na de vaststelling van haar jaarrekening door de algemene vergadering, aan het handelsregister opgeven dat zij voldoet aan de in lid 2 gestelde voorwaarden. Totdat artikel 63c lid 3 toepassing heeft gevonden, vermeldt het bestuur in elk volgend bestuursverslag wanneer de opgave is gedaan; wordt de opgaaf doorgehaald, dan wordt daarvan melding gemaakt in het eerste bestuursverslag dat na de doorhaling wordt uitgebracht.
 
 **2.** De verplichting tot opgave geldt, indien:
 

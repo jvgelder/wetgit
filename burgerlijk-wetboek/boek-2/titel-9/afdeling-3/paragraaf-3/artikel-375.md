@@ -13,9 +13,9 @@
 - i. schulden ter zake van pensioenen;
 - j. overige schulden.
 
-**2.** Bij elke in lid 1 vermelde groep van schulden wordt aangegeven tot welk bedrag de resterende looptijd langer is dan een jaar, met aanduiding van de rentevoet daarover en met afzonderlijke vermelding tot welk bedrag de resterende looptijd langer is dan vijf jaar.
+**2.** Bij elke in lid 1 vermelde groep van schulden wordt aangegeven tot welk bedrag de resterende looptijd langer is dan een jaar, met aanduiding van de rentevoet daarover. Voor het totaal van de in lid 1 vermelde schulden wordt aangegeven tot welk bedrag de resterende looptijd langer is dan vijf jaar.
 
-**3.** Onderscheiden naar de in lid 1 genoemde groepen, wordt aangegeven voor welke schulden zakelijke zekerheid is gesteld en in welke vorm dat is geschied. Voorts wordt medegedeeld ten aanzien van welke schulden de rechtspersoon zich, al dan niet voorwaardelijk, heeft verbonden tot het bezwaren of niet bezwaren van goederen, voor zover dat noodzakelijk is voor het verschaffen van het in artikel 362 lid 1 bedoelde inzicht.
+**3.** Voor het totaal van de in lid 1 genoemde groepen, wordt aangegeven voor welke schulden zakelijke zekerheid is gesteld en in welke vorm dat is geschied. Voorts wordt medegedeeld ten aanzien van welke schulden de rechtspersoon zich, al dan niet voorwaardelijk, heeft verbonden tot het bezwaren of niet bezwaren van goederen, voor zover dat noodzakelijk is voor het verschaffen van het in artikel 362 lid 1 bedoelde inzicht.
 
 **4.** Aangegeven wordt tot welk bedrag schulden in rang zijn achtergesteld bij de andere schulden; de aard van deze achterstelling wordt toegelicht.
 
