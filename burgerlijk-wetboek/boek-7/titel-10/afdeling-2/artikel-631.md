@@ -11,7 +11,7 @@
 - c. deel te nemen in enig ander fonds dan in onderdeel a bedoeld, mits dat fonds voldoet aan de voorwaarden, bij algemene maatregel van bestuur gesteld;
 - d. deel te nemen aan een regeling tot sparen te zijnen behoeve, anders dan in de onderdelen *a* tot en met *c* bedoeld, mits die regeling voldoet aan de voorwaarden, bij algemene maatregel van bestuur gesteld.
 
-Onder enig ander fonds als bedoeld in onderdeel c, wordt niet verstaan een fonds dat tot doel heeft aan de werkgever of aan de werknemer een uitkering te doen die verband houdt met het recht van de werknemer op doorbetaling van loon tijdens ziekte, zwangerschap of bevalling als bedoeld in artikel 629 lid 1, of met de betaling van een uitkering als bedoeld in artikel 83 van de Wet werk en inkomen naar arbeidsvermogen dan wel als bedoeld in artikel 75a van de Wet op de arbeidsongeschiktheidsverzekering.
+Onder enig ander fonds als bedoeld in onderdeel c, wordt niet verstaan een fonds dat tot doel heeft aan de werkgever of aan de werknemer een uitkering te doen die verband houdt met het recht van de werknemer op doorbetaling van loon tijdens ziekte, zwangerschap of bevalling als bedoeld in artikel 629 lid 1, of met de betaling van een uitkering als bedoeld in artikel 84 van de Wet werk en inkomen naar arbeidsvermogen dan wel als bedoeld in artikel 75a van de Wet op de arbeidsongeschiktheidsverzekering.
 
 **4.** Voor de nakoming van een beding als bedoeld in lid 3 mag de werkgever de daartoe nodige bedragen op het loon van de werknemer inhouden; hij is alsdan verplicht deze bedragen overeenkomstig het beding ten behoeve van de werknemer te voldoen.
 
