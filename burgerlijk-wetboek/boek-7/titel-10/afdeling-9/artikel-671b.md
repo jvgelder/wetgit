@@ -10,7 +10,7 @@
 
 **3.** Indien het verzoek om ontbinding is gegrond op artikel 669, lid 3, onderdeel a, is artikel 671a, leden 5 en 7, van overeenkomstige toepassing.
 
-**4.** Indien het verzoek om ontbinding is gegrond op artikel 669, lid 3, onderdeel c, wijst de kantonrechter het verzoek af, indien de werkgever niet beschikt over een verklaring ter zake van een deskundige als bedoeld in artikel 629a.
+**4.** Indien het verzoek om ontbinding is gegrond op artikel 669, lid 3, onderdeel c, wijst de kantonrechter het verzoek af, indien de werkgever niet beschikt over een verklaring ter zake van een deskundige als bedoeld in artikel 629a, tenzij het overleggen van deze verklaring in redelijkheid niet van de werkgever kan worden gevergd.
 
 **5.** Indien het verzoek om ontbinding is gegrond op artikel 669, lid 3, onderdeel e, in verband met het, zonder deugdelijke grond door de werknemer niet nakomen van de verplichtingen, bedoeld in artikel 660a, wijst de kantonrechter het verzoek af, indien de werkgever:
 
