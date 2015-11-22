@@ -8,4 +8,4 @@
 
 **4.** Het onderzoek, bedoeld in het eerste lid, omvat mede de identificatie van de verdachte, de voorbereidingen voor het verhoor, het verhoor en het uitreiken van mededelingen in persoon over het vervolg van de strafzaak.
 
-**5.** Tijdens het ophouden voor onderzoek wordt de verdachte verhoord op de wijze bepaald in artikelen 29 en 29a.
+**5.** Tijdens het ophouden voor onderzoek wordt de verdachte verhoord op de wijze bepaald in de artikelen 29 en 29a.
