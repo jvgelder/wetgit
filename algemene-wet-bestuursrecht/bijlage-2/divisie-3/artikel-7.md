@@ -50,6 +50,8 @@ Telecommunicatiewet, met uitzondering van:
   - 2. de hoofdstukken 6A, 6B en 12
   - 3. hoofdstuk 15, met uitzondering van de artikelen 15.2, 15.2a en 15.4
 
+Verordening (EU) nr. 806/2014 van het Europees parlement en de Raad van 15 juli 2014 tot vaststelling van eenvormige regels en een eenvormige procedure voor de afwikkeling van kredietinstellingen en bepaalde beleggingsondernemingen in het kader van een gemeenschappelijk afwikkelingsmechanisme en een gemeenschappelijk bankenafwikkelingsfonds en tot wijziging van Verordening (EU) nr. 1093/2010 van het Europees parlement en de Raad (PbEU 2014, L 225), met uitzondering van de artikelen 16, 18 en 21
+
 Warenwet
 
 Warmtewet: artikel 18
