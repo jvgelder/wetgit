@@ -78,6 +78,8 @@ Wet inzake de geldtransactiekantoren, voor zover die wet nog van toepassing is o
 
 Wet langdurige zorg: hoofdstuk 10, § 4
 
+Wet lokaal spoor, met uitzondering van artikel 12
+
 Wet luchtvaart: artikel 11.24
 
 Wet marktordening gezondheidszorg, voor zover het betreft beschikkingen van de Nederlandse Zorgautoriteit als bedoeld in paragraaf 4 van hoofdstuk 6
