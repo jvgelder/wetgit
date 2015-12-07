@@ -2,7 +2,7 @@
 
 **1.** Het openbaar ministerie is belast met het toezicht op de naleving van:
 
-- a. bijzondere voorwaarden die zijn gesteld bij:
+- a. voorwaarden die zijn gesteld bij:
 
 1°. uitstel van de beslissing of vervolging plaats moet hebben;
 
