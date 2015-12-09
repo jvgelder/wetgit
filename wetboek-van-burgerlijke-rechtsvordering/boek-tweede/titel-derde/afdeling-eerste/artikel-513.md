@@ -9,4 +9,4 @@
 
 **3.** Tegen een beschikking krachtens het tweede lid is geen hogere voorziening toegelaten.
 
-**4.** Bij toepassing van het tweede lid wordt de overneming bij exploit aan de geëxecuteerde aangezegd.
+**4.** Bij toepassing van het tweede lid wordt de overneming bij exploot aan de geëxecuteerde aangezegd.

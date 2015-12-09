@@ -6,7 +6,7 @@
 
 **3.** De vennootschap publiceert de aanvraag om een duplicaat in de prijscourant van een gereglementeerde markt of een multilaterale handelsfaciliteit, als bedoeld in artikel 1:1 van de Wet op het financieel toezicht of een met een gereglementeerde markt of multilaterale handelsfaciliteit vergelijkbaar systeem uit een staat die geen lidstaat is of, indien de aandelen daarin niet zijn opgenomen, in een landelijk verspreid dagblad.
 
-**4.** Iedere belanghebbende kan binnen zes weken vanaf de dag na de publicatie van de aanvraag door een verzoekschrift aan de rechtbank in verzet komen tegen de verstrekking van het duplicaat.
+**4.** Iedere belanghebbende kan binnen zes weken vanaf de dag na de publicatie van de aanvraag door het indienen van een verzoek bij de rechtbank in verzet komen tegen de verstrekking van het duplicaat.
 
 **5.** Indien niet tijdig verzet is ingesteld of indien een verzet bij onherroepelijk geworden uitspraak ongegrond is verklaard, wordt het duplicaat tegen vergoeding van de kosten verstrekt. Het duplicaat treedt in de plaats van het verloren gegane aandeelbewijs. Na het verstrekken van een duplicaat kunnen aan het vervangen bewijs van aandeel geen rechten worden ontleend.
 

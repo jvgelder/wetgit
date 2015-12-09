@@ -2,9 +2,9 @@
 
 **1.** Een stichting of vereniging met volledige rechtsbevoegdheid kan een rechtsvordering instellen die strekt tot bescherming van gelijksoortige belangen van andere personen, voorzover zij deze belangen ingevolge haar statuten behartigt.
 
-**2.** Een rechtspersoon als bedoeld in lid 1 is niet ontvankelijk, indien hij in de gegeven omstandigheden onvoldoende heeft getracht het gevorderde door het voeren van overleg met de gedaagde te bereiken. Een termijn van twee weken na de ontvangst door de gedaagde van een verzoek tot overleg onder vermelding van het gevorderde, is daartoe in elk geval voldoende. Een rechtspersoon als bedoeld in lid 1 is eveneens niet ontvankelijk, indien met de rechtsvordering de belangen van de personen ten behoeve van wie de rechtsvordering is ingesteld onvoldoende gewaarborgd zijn.
+**2.** Een rechtspersoon als bedoeld in lid 1 is niet ontvankelijk, indien hij in de gegeven omstandigheden onvoldoende heeft getracht het gevorderde door het voeren van overleg met de verweerder te bereiken. Een termijn van twee weken na de ontvangst door de verweerder van een verzoek tot overleg onder vermelding van het gevorderde, is daartoe in elk geval voldoende. Een rechtspersoon als bedoeld in lid 1 is eveneens niet ontvankelijk, indien met de rechtsvordering de belangen van de personen ten behoeve van wie de rechtsvordering is ingesteld onvoldoende gewaarborgd zijn.
 
-**3.** Een rechtsvordering als bedoeld in lid 1 kan strekken tot veroordeling van de gedaagde tot het openbaar maken of laten openbaar maken van de uitspraak, zulks op een door de rechter te bepalen wijze en op kosten van de door de rechter aan te geven partij of partijen. Zij kan niet strekken tot schadevergoeding te voldoen in geld.
+**3.** Een rechtsvordering als bedoeld in lid 1 kan strekken tot veroordeling van de verweerder tot het openbaar maken of laten openbaar maken van de uitspraak, zulks op een door de rechter te bepalen wijze en op kosten van de door de rechter aan te geven partij of partijen. Zij kan niet strekken tot schadevergoeding te voldoen in geld.
 
 **4.** Een gedraging kan niet ten grondslag worden gelegd aan een rechtsvordering als bedoeld in lid 1, voor zover degene die door deze gedraging wordt getroffen, daartegen bezwaar maakt.
 

@@ -6,4 +6,4 @@
 
 **3.** Tegen een beschikking als bedoeld in het tweede lid is geen hogere voorziening toegelaten.
 
-**4.** Bij toepassing van het tweede lid wordt de overneming bij exploit aangezegd aan de in artikel 565, derde en vierde lid, aangewezen personen.
+**4.** Bij toepassing van het tweede lid wordt de overneming bij exploot aangezegd aan de in artikel 565, derde en vierde lid, aangewezen personen.

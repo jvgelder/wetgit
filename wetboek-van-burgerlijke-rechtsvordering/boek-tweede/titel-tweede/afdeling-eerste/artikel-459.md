@@ -1,6 +1,6 @@
 # Artikel 459
 
-**1.** Indien de executant in gebreke blijft om binnen vier weken na afloop van de in artikel 462 bedoelde termijn de verkoop tot stand te brengen, kan iedere beslaglegger die een executoriale titel heeft, de executie van de door hem in beslag genomen zaken overnemen door zulks bij exploit aan de executant en de geëxecuteerde aan te zeggen.
+**1.** Indien de executant in gebreke blijft om binnen vier weken na afloop van de in artikel 462 bedoelde termijn de verkoop tot stand te brengen, kan iedere beslaglegger die een executoriale titel heeft, de executie van de door hem in beslag genomen zaken overnemen door zulks bij exploot aan de executant en de geëxecuteerde aan te zeggen.
 
 **2.** De overneming kan niet geschieden dan nadat aan de executant schriftelijk een redelijke termijn is gesteld om alsnog tot verkoop over te gaan.
 

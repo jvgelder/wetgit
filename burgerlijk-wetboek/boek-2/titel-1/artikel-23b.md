@@ -12,7 +12,7 @@
 
 **4.** De vereffenaar legt de rekening en verantwoording en het plan van verdeling neer ten kantore van de registers waarin de rechtspersoon is ingeschreven, en in elk geval ten kantore van de rechtspersoon, als dat er is, of op een andere plaats in het arrondissement waar de rechtspersoon woonplaats heeft. De stukken liggen daar twee maanden voor ieder ter inzage. De vereffenaar maakt in een nieuwsblad bekend waar en tot wanneer zij ter inzage liggen. De rechter kan aankondiging in de *Staatscourant* bevelen.
 
-**5.** Binnen twee maanden nadat de rekening en verantwoording en het plan zijn neergelegd en de nederlegging overeenkomstig lid 4 is bekendgemaakt en aangekondigd, kan iedere schuldeiser of gerechtigde daartegen door een verzoekschrift aan de rechtbank in verzet komen. De vereffenaar doet van gedaan verzet mededeling op de zelfde wijze als waarop de nederlegging van de rekening en verantwoording en het plan van verdeling zijn medegedeeld.
+**5.** Binnen twee maanden nadat de rekening en verantwoording en het plan zijn neergelegd en de nederlegging overeenkomstig lid 4 is bekendgemaakt en aangekondigd, kan iedere schuldeiser of gerechtigde daartegen door het indienen van een verzoek bij de rechtbank in verzet komen. De vereffenaar doet van gedaan verzet mededeling op de zelfde wijze als waarop de nederlegging van de rekening en verantwoording en het plan van verdeling zijn medegedeeld.
 
 **6.** Telkens wanneer de stand van het vermogen daartoe aanleiding geeft, kan de vereffenaar een uitkering bij voorbaat aan de gerechtigden doen. Na de aanvang van de verzettermijn doet hij dit niet zonder machtiging van de rechter.
 
