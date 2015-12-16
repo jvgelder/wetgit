@@ -7,3 +7,5 @@
 **3.** De dag van registratie is de achtentwintigste dag voor die van de vergadering.
 
 **4.** Bij de oproeping wordt de dag van de registratie vermeld, alsmede de wijze waarop de stem- of vergadergerechtigden zich kunnen laten registreren en de wijze waarop zij hun rechten kunnen uitoefenen.
+
+**5.** Indien de oproeping van de algemene vergadering plaatsvindt onder toepassing van een bepaling in de statuten als bedoeld in artikel 115 lid 3, worden de stemmen in afwijking van lid 1 tweede volzin en lid 3 niet eerder uitgebracht dan op een in de statuten te bepalen dag van registratie.
