@@ -5,7 +5,7 @@
 **2.** Als betrokkenen in de zin van het eerste lid worden aangemerkt:
 
 - a. de persoon ten aanzien van wie een van de bevoegdheden van titel IVa, V, Va, Vb of Vc is uitgeoefend;
-- b. de gebruiker van telecommunicatie of de technische hulpmiddelen waarmee de telecommunicatie plaatsvindt, bedoeld in artikel 126m, derde lid, onderdeel c, artikel 126t, derde lid, onderdeel c, en artikel 126zg, tweede lid, onderdeel a;
+- b. de gebruiker van telecommunicatie of de technische hulpmiddelen waarmee de telecommunicatie plaatsvindt, bedoeld in artikel 126m, tweede lid, onderdeel c, artikel 126t, tweede lid, onderdeel c, en artikel 126zg, tweede lid, onderdeel a;
 - c. de rechthebbende van een besloten plaats als bedoeld in de artikelen 126g, tweede lid, 126k, 126l, tweede lid, 126o, tweede lid, 126r, 126s, tweede lid, en 126zd, derde lid.
 
 **3.** Indien de betrokkene de verdachte is, kan mededeling achterwege blijven, indien hij op grond van artikel 126aa, eerste of vierde lid, met de bevoegdheidstoepassing op de hoogte komt.

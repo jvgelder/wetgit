@@ -11,6 +11,6 @@
 
 **3.** De officier van justitie kan in het belang van het onderzoek bepalen dat bij de uitoefening van de bevoegdheid, bedoeld in het eerste lid, onder a, een besloten plaats, niet zijnde een woning, kan worden betreden zonder toestemming van de rechthebbende.
 
-**4.** De officier van justitie kan voorts bepalen dat bij de uitoefening van de bevoegdheid, bedoeld in het eerste lid, onder a, een technisch hulpmiddel kan worden aangewend, voor zover daarmee geen vertrouwelijke communicatie wordt opgenomen. Een technisch hulpmiddel wordt niet op een persoon bevestigd, tenzij met diens toestemming.
+**4.** Een technisch hulpmiddel wordt niet op een persoon bevestigd, tenzij met diens toestemming dan wel in het geval, bedoeld in artikel 126zpa, eerste lid, onder c.
 
 **5.** Het bevel tot uitoefening van de bevoegdheden, bedoeld in het eerste lid, onder a of c, wordt gegeven voor een periode van ten hoogste drie maanden. De geldigheidsduur kan telkens voor een periode van drie maanden worden verlengd.
