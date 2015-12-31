@@ -56,8 +56,6 @@ Wet rechtspositionele voorzieningen rampbestrijders
 
 Wet studiefinanciering 2000
 
-Wet tegemoetkoming chronisch zieken en gehandicapten: artikel 2
-
 Wet tegemoetkoming onderwijsbijdrage en schoolkosten
 
 Wet van 21 december 1951, houdende een onderstandsregeling ingevolge artikel 2 Garantiewet Burgerlijk Overheidspersoneel Indonesië (Stb. 1951, 592)
