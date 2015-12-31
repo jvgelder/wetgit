@@ -16,8 +16,9 @@
 **5.** De toestemming om een arbeidsovereenkomst voor onbepaalde tijd op te zeggen op grond van artikel 669, lid 3, onderdeel a, wordt slechts verleend, indien de werkgever:
 
 - a. de arbeidsrelatie met personen die niet op grond van een arbeidsovereenkomst voor onbepaalde tijd op de arbeidsplaatsen die vervallen werkzaam zijn, heeft beëindigd;
-- b. de arbeidsrelatie met personen die op grond van een arbeidsovereenkomst als bedoeld in artikel 628a op de arbeidsplaatsen die vervallen werkzaam zijn, heeft beëindigd; en
-- c. de overeenkomsten met betrekking tot ingeleende personen die op de arbeidsplaatsen die vervallen werkzaam zijn, heeft beëindigd.
+- b. de arbeidsrelatie met personen die op grond van een arbeidsovereenkomst als bedoeld in artikel 628a op de arbeidsplaatsen die vervallen werkzaam zijn, heeft beëindigd;
+- c. de overeenkomsten met betrekking tot ingeleende personen die op de arbeidsplaatsen die vervallen werkzaam zijn, heeft beëindigd; en
+- d. de arbeidsrelatie met personen die op basis van een arbeidsovereenkomst op de arbeidsplaatsen die vervallen werkzaam zijn en de in artikel 7, onderdeel a, van de Algemene Ouderdomswet bedoelde leeftijd hebben bereikt, heeft beëindigd.
 
 **6.** De toestemming voor opzegging is geldig gedurende vier weken na de dagtekening van de beslissing op het verzoek, bedoeld in lid 1 of lid 2. De werkgever zegt schriftelijk op onder vermelding van de reden voor de opzegging.
 
@@ -28,3 +29,5 @@
 **9.** Elk beding waarbij de verplichting tot het vragen van toestemming, bedoeld in lid 1 of lid 2, wordt uitgesloten of beperkt, is nietig evenals elk beding dat de termijn, bedoeld in lid 6, verruimt.
 
 **10.** Bij regeling van Onze Minister van Sociale Zaken en Werkgelegenheid kunnen regels worden gesteld met betrekking tot de commissie, bedoeld in lid 2, en de procedure betreffende het verlenen van toestemming door die commissie.
+
+**11.** De toestemming, bedoeld in lid 1 of lid 2, wordt niet verleend als een opzegverbod als bedoeld in artikel 670, leden 1 tot en met 4 en 10, of een met deze opzegverboden naar aard en strekking vergelijkbaar opzegverbod in een ander wettelijk voorschrift geldt, tenzij redelijkerwijs mag worden verwacht dat het opzegverbod niet meer geldt binnen vier weken na de dagtekening van de beslissing op het verzoek. Dit lid is van overeenkomstige toepassing op de toestemming, bedoeld in artikel 671, lid 1, onderdeel h.

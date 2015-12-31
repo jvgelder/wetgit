@@ -13,7 +13,7 @@
 
 **2.** De werknemer heeft het recht zijn instemming als bedoeld in lid 1 binnen veertien dagen na de dagtekening ervan zonder opgaaf van redenen door een schriftelijke, aan de werkgever gerichte, verklaring te herroepen.
 
-**3.** Indien de werkgever de werknemer niet binnen twee werkdagen na de instemming schriftelijk wijst op het recht, bedoeld in lid 2, bedraagt de termijn, bedoeld in lid 2, drie weken.
+**3.** Indien de werkgever de werknemer niet uiterlijk twee werkdagen na de instemming schriftelijk wijst op het recht, bedoeld in lid 2, bedraagt de termijn, bedoeld in lid 2, drie weken.
 
 **4.** Voor zover op grond van lid 1 de instemming vereist was voor een rechtsgeldige opzegging, wordt na een herroeping als bedoeld in lid 2 de opzegging geacht niet te hebben plaatsgevonden.
 
