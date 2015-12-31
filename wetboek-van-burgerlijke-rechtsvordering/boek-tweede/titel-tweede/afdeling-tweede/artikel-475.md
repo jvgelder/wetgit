@@ -5,7 +5,8 @@
 - a. een bevel aan de derde om het verschuldigde of de zaken onder zich te houden op straffe van onwaarde van elke in weerwil van het beslag gedane betaling of afgifte;
 - b. een vermelding van de naam, voornaam en woonplaats van de executant en de naam en woonplaats van de geëxecuteerde;
 - c. een vermelding van de titel uit hoofde waarvan het beslag wordt gelegd, en een opgave van hetgeen de geëxecuteerde krachtens deze titel aan de executant verschuldigd is;
-- d. een keuze van woonplaats ten kantore van de deurwaarder.
+- d. een keuze van woonplaats ten kantore van de deurwaarder;
+- e. een vermelding dat in weerwil van het beslag de koopsom aan de notaris kan worden betaald, in geval het beslag is gelegd op de vordering tot betaling van de koopsom van een onroerende zaak, nadat de koop van de zaak is ingeschreven in de openbare registers, bedoeld in afdeling 2 van titel 1 van Boek 3 van het Burgerlijk Wetboek, op de wijze die is voorgeschreven in artikel 3 van Boek 7 van het Burgerlijk Wetboek.
 
 **2.** De deurwaarder laat aan de derde-beslagene afschrift van het beslagexploit en van de executoriale titel uit hoofde waarvan het beslag wordt gelegd, alsmede een formulier in tweevoud volgens een bij algemene maatregel van bestuur vast te stellen model, waarop de verklaring bedoeld in artikel 476b kan worden gedaan.
 
