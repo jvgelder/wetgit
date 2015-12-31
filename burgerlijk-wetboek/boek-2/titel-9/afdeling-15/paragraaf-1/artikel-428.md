@@ -4,6 +4,6 @@
 
 **2.** Voor verzekeringsmaatschappijen gelden de deelnemingen en de immateriële activa als vaste activa. Andere beleggingen en verdere activa gelden als vaste activa, voor zover zij bestemd zijn om duurzaam voor de bedrijfsuitoefening te worden gebruikt.
 
-**3.** Over ontwerpen van een algemene maatregel van bestuur als bedoeld in de artikelen 363 lid 6 of 442 lid 1, voor zover deze strekken ter uitvoering van de bepalingen van deze afdeling, en over een ontwerp van een algemene maatregel van bestuur als bedoeld in artikel 444 lid 2 wordt De Nederlandsche Bank N.V. gehoord.
+**3.** Over ontwerpen van een algemene maatregel van bestuur als bedoeld in de artikelen 363 lid 6 of 442 lid 1, voor zover deze strekken ter uitvoering van de bepalingen van deze afdeling, wordt De Nederlandsche Bank N.V. gehoord.
 
 **4.** Ten aanzien van een verzekeringsmaatschappij geeft Onze Minister van Economische Zaken geen beslissing op een verzoek om ontheffing als bedoeld in de artikelen 58 lid 5, 101 lid 4, 210 lid 4 of 392 lid 4 dan nadat hij daarover De Nederlandsche Bank N.V. heeft gehoord.
