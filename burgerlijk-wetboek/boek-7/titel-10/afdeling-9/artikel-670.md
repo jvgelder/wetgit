@@ -2,8 +2,10 @@
 
 **1.** De werkgever kan niet opzeggen gedurende de tijd dat de werknemer ongeschikt is tot het verrichten van zijn arbeid wegens ziekte, tenzij de ongeschiktheid:
 
-- a. ten minste twee jaren heeft geduurd, of
+- a. ten minste twee jaren heeft geduurd, dan wel zes weken voor de werknemer die de in artikel 7, onderdeel a, van de Algemene Ouderdomswet bedoelde leeftijd heeft bereikt, of
 - b. een aanvang heeft genomen nadat een verzoek om toestemming als bedoeld in artikel 671a door het Uitvoeringsinstituut werknemersverzekeringen of door de commissie, bedoeld in artikel 671a, lid 2, is ontvangen.
+
+Indien de ongeschiktheid wegens ziekte een aanvang heeft genomen voor de datum waarop de werknemer de in onderdeel a bedoelde leeftijd heeft bereikt, geldt vanaf die datum de in dat onderdeel genoemde termijn van zes weken, voor zover het totale tijdvak gedurende welke de werkgever niet kan opzeggen niet meer bedraagt dan twee jaren.
 
 Voor de berekening van de termijn, bedoeld in onderdeel a, worden perioden van ongeschiktheid tot het verrichten van arbeid ten gevolge van zwangerschap voorafgaand aan het zwangerschapsverlof en perioden van ongeschiktheid tijdens het zwangerschaps- of bevallingsverlof, bedoeld in artikel 3:1, tweede en derde lid, van de Wet arbeid en zorg, niet in aanmerking genomen. Voorts worden perioden van ongeschiktheid tot het verrichten van arbeid, anders dan bedoeld in de vorige zin, samengeteld, indien zij elkaar met een onderbreking van minder dan vier weken opvolgen, of indien zij direct voorafgaan aan en aansluiten op een periode waarin zwangerschaps- of bevallingsverlof wordt genoten overeenkomstig artikel 3:1, tweede en derde lid, van de Wet arbeid en zorg, tenzij de ongeschiktheid redelijkerwijs niet geacht kan worden voort te vloeien uit dezelfde oorzaak.
 
