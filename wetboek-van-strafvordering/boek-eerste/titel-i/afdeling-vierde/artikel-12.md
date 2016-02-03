@@ -5,3 +5,5 @@
 **2.** Onder rechtstreeks belanghebbende wordt mede verstaan een rechtspersoon die krachtens zijn doelstelling en blijkens zijn feitelijke werkzaamheden een belang behartigt dat door de beslissing tot niet vervolging of niet verdere vervolging rechtstreeks wordt getroffen.
 
 **3.** Geen beklag is mogelijk indien er sprake is van een onherroepelijke einduitspraak als bedoeld in artikel 482a.
+
+**4.** Het klaagschrift kan langs elektronische weg worden overgedragen met behulp van een bij algemene maatregel van bestuur aangewezen elektronische voorziening.
