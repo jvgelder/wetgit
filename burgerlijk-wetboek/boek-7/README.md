@@ -27,6 +27,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 4 Jaarlijks kostenpercentage](titel-2a/afdeling-4/)
   - [Afdeling 5 Kredietgevers en kredietbemiddelaars](titel-2a/afdeling-5/)
   - [Afdeling 6 Slotbepalingen](titel-2a/afdeling-6/)
+- [Titel 2b Consumentenkredietovereenkomsten betreffende voor bewoning bestemde onroerende zaken](titel-2b/)
 - [Titel 2d Overeenkomst van pandbelening](titel-2d/)
 - [Titel 3 Schenking](titel-3/)
 - [Titel 4 Huur](titel-4/)
