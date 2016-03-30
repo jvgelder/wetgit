@@ -1,0 +1,3 @@
+# Artikel 98
+
+Van artikel 92 kan niet ten nadele van de kredietnemer worden afgeweken.

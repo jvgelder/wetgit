@@ -1,0 +1,3 @@
+# Artikel 100
+
+Het in deze afdeling bepaalde vindt overeenkomstige toepassing op vermogensrechten, niet zijnde registergoederen, voor zover dat in overeenstemming is met de aard van het recht.
