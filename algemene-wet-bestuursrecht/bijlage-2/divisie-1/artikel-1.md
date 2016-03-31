@@ -20,7 +20,7 @@ Burgerlijk Wetboek:
 - b. Boek 2: de artikelen 63d, tweede lid, 156 en 266, voor zover de aanvraag is toegewezen
 - c. Boek 7: artikel 671a.
 
-Elektriciteitswet 1998: de artikelen 9b, vierde lid, 9c, derde lid, 9d, tweede en derde lid, 9f, zesde lid, 20a, derde lid, 20b, derde lid, en 20c, tweede en derde lid
+Elektriciteitswet 1998: de artikelen 9b, vierde lid, 9c, derde lid, 9d, tweede en derde lid, 9f, zesde lid, 20a, derde lid, 20b, derde lid, artikel 20c, tweede en derde lid en artikel 20ca
 
 Faillissementswet: artikel 285
 
@@ -122,10 +122,7 @@ Wet algemene bepalingen omgevingsrecht:
 - e. artikel 5.2a, vierde lid, betreffende de toepassing van hoofdstuk XVII van de Gemeentewet, voor zover het betreft de weigering om een besluit tot vernietiging te nemen en het niet tijdig nemen van een besluit tot vernietiging en voor zover het betreft de weigering om een voordracht tot vernietiging te doen
 - f. artikel 5.8, eerste lid, laatste volzin
 
-Wet bekostiging financieel toezicht:
-
-- a. een besluit omtrent de goedkeuring als bedoeld in de artikelen 3 en 6
-- b. een besluit als bedoeld in artikel 13, derde lid
+Wet bekostiging financieel toezicht: een besluit omtrent de goedkeuring als bedoeld in de artikelen 3 en 6
 
 Wet bijzondere opneming in psychiatrische ziekenhuizen
 
