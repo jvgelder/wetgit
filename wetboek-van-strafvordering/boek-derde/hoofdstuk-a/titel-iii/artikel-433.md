@@ -5,3 +5,5 @@
 **2.** De verdachte kan binnen veertien dagen nadat aan hem de aanzegging van het beroep door het openbaar ministerie in persoon is betekend of zich enige andere omstandigheid heeft voorgedaan, waaruit voortvloeit dat het beroep hem bekend is, zijnerzijds alsnog beroep in cassatie instellen.
 
 **3.** Indien de benadeelde partij zich in het geding gevoegd heeft, wordt haar van elk ingesteld beroep in cassatie, binnen veertien dagen na de aantekening vanwege het openbaar ministerie bij het gerecht dat het vonnis of arrest heeft gewezen, kennis gegeven.
+
+**4.** Van elk ingesteld beroep in cassatie wordt kennisgegeven aan het slachtoffer dat daarom verzoekt, binnen veertien dagen nadat dit beroep is ingesteld. Eveneens wordt van elke intrekking van een beroep in cassatie kennisgegeven aan het slachtoffer dat daarom verzoekt, binnen veertien dagen nadat dit beroep is ingetrokken.
