@@ -1,7 +1,5 @@
 # Artikel 305
 
-**1.** De gecertificeerde instelling, bedoeld in artikel 1.1 van de Jeugdwet, die hem toevertrouwde minderjarigen uit huis plaatst, houdt de raad voor de kinderbescherming schriftelijk op de hoogte van de plaatsen waar zij zich bevinden.
+**1.** De gecertificeerde instelling, bedoeld in artikel 1.1 van de Jeugdwet, zendt jaarlijks aan de raad voor de kinderbescherming een afschrift van het plan, bedoeld in artikel 4.1.3, eerste lid, van de Jeugdwet, dat tevens de gegevens bevat over het verloop van de voogdij.
 
-**2.** De plaatsen, waar een stichting als bedoeld in artikel 1, onder f, van de Wet op de jeugdzorg, minderjarigen heeft geplaatst, worden door de raad voor de kinderbescherming bezocht, zo vaak hij dit ter beoordeling van de toestand der minderjarigen dienstig acht.
-
-**3.** De artikelen 265b, vijfde lid, 265c, eerste en derde lid, 265j, tweede lid, eerste zin, en 265d, vierde lid, eerste zin, en 265k, eerste lid, zijn van overeenkomstige toepassing.
+**2.** Geschillen tussen de gecertificeerde instelling en de raad voor de kinderbescherming die de uitoefening van de voogdij door de gecertificeerde instelling betreffen, kunnen op verzoek van een van beide aan de kinderrechter worden voorgelegd. De kinderrechter neemt een zodanige beslissing als hem in het belang van de minderjarige wenselijk voorkomt. Hij beproeft alvorens te beslissen een vergelijk tussen de betrokkenen.

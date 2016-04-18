@@ -7,6 +7,6 @@
 
 **2.** Indien de voogdij gezamenlijk wordt uitgeoefend, wordt na schorsing van de voogdij van één van hen de voogdij door de andere voogd alleen uitgeoefend, tenzij de kinderrechter een gecertificeerde instelling als bedoeld in artikel 1.1 van de Jeugdwet, met de voorlopige voogdij over het kind belast. In dat geval is ook het gezag van deze andere voogd geschorst.
 
-**4.** Artikel 329, eerste en tweede lid, is van overeenkomstige toepassing.
+**3.** Artikel 329, eerste en tweede lid, is van overeenkomstige toepassing.
 
-**5.** De schorsing in de uitoefening van het gezag vervalt na verloop van drie maanden na de dag van de beschikking, tenzij voor het einde van deze termijn om een beëindiging van de voogdij is verzocht.
+**4.** De schorsing in de uitoefening van het gezag vervalt na verloop van drie maanden na de dag van de beschikking, tenzij voor het einde van deze termijn om een beëindiging van de voogdij is verzocht.
