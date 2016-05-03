@@ -1,6 +1,6 @@
 # Artikel 252a
 
-**1.** Een verhuurder kan ten aanzien van woonruimte die een zelfstandige woning vormt een voorstel als bedoeld in artikel 252 doen, strekkend tot verhoging van de huurprijs op de grond dat het huishoudinkomen over het inkomenstoetsjaar hoger is dan het in artikel 10 lid 2 van de Uitvoeringswet huurprijzen woonruimte bedoelde bedrag. De eerste volzin is niet van toepassing ten aanzien van een huishouden waarvan een lid of meerdere leden de pensioengerechtigde leeftijd, bedoeld in artikel 7a lid 1 van de Algemene Ouderdomswet, heeft of hebben bereikt en een huishouden van 4 of meer personen.
+**1.** Een verhuurder kan ten aanzien van woonruimte die een zelfstandige woning vormt een voorstel als bedoeld in artikel 252 doen, strekkend tot verhoging van de huurprijs op de grond dat het huishoudinkomen over het inkomenstoetsjaar hoger is dan het in artikel 10 lid 2 van de Uitvoeringswet huurprijzen woonruimte bedoelde bedrag. De eerste volzin is niet van toepassing ten aanzien van een huishouden waarvan een lid of meerdere leden de pensioengerechtigde leeftijd, bedoeld in artikel 7a lid 1 van de Algemene Ouderdomswet, heeft of hebben bereikt of een huishouden van 4 of meer personen.
 
 **2.** In dit artikel wordt verstaan onder:
 
