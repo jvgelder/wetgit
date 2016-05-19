@@ -39,7 +39,7 @@ Sanctiewet 1977: de artikelen 10ba tot en met 10d
 
 Spoorwegwet, met uitzondering van de artikelen 19 en hoofdstuk 5, paragraaf 2, en artikel 71, tweede lid
 
-Tabakswet
+Tabaks- en rookwarenwet
 
 Telecommunicatiewet, met uitzondering van:
 
