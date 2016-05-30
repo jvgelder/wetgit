@@ -4,6 +4,6 @@
 
 **2.** Indien bij de onherroepelijke uitspraak aan de gewezen verdachte een tot vrijheidsbeneming strekkende maatregel is opgelegd, kan het in het eerste lid bedoelde bevel tot gevangenhouding ten uitvoer worden gelegd in een inrichting die ingevolge de Penitentiaire beginselenwet of de Beginselenwet verpleging ter beschikking gestelden bestemd is voor de tenuitvoerlegging van de opgelegde maatregel. Voor de gewezen verdachte blijft de rechtspositie van de Penitentiaire beginselenwet of de Beginselenwet verpleging ter beschikking gestelden onverminderd van toepassing.
 
-**3.** Indien de gewezen verdachte, tegen wie een bevel tot gevangenhouding als bedoeld in het eerste lid is uitgevaardigd, geen raadsman heeft, wordt deze hem ambtshalve door het bestuur van de raad voor rechtsbijstand op last van de voorzitter van het gerechtshof toegevoegd.
+**3.** Indien tegen de gewezen verdachte een bevel tot gevangenhouding als bedoeld in het eerste lid is uitgevaardigd, en deze geen raadsman heeft, wordt voor hem op last van de voorzitter van het gerechtshof door het bestuur van de raad voor rechtsbijstand een raadsman aangewezen.
 
 **4.** Hangende de beslissing op de herzieningsaanvraag kan de Hoge Raad te allen tijde de tenuitvoerlegging van de onherroepelijke uitspraak opschorten.

@@ -6,7 +6,7 @@
 
 **3.** De rechter-commissaris beslist binnen driemaal vierentwintig uur na aanhouding. Hangende de beslissing van de rechter-commissaris wordt de veroordeelde niet in vrijheid gesteld.
 
-**4.** De veroordeelde wordt door de rechter-commissaris gehoord. Artikel 77ee, tweede lid, en de artikelen 40 en 191 van het Wetboek van Strafvordering zijn van overeenkomstige toepassing. De raadsman is bevoegd bij het onderzoek tegenwoordig te zijn en van de daarop betrekking hebbende stukken kennis te nemen.
+**4.** De veroordeelde wordt door de rechter-commissaris gehoord. Artikel 77ee, tweede lid, en de artikelen 39 en 191 van het Wetboek van Strafvordering zijn van overeenkomstige toepassing. De raadsman is bevoegd bij het onderzoek tegenwoordig te zijn en van de daarop betrekking hebbende stukken kennis te nemen.
 
 **5.** Indien de rechter-commissaris de vordering van het openbaar ministerie toewijst, beveelt hij de voorlopige tenuitvoerlegging van de niet ten uitvoer gelegde jeugddetentie of de maatregel tot plaatsing in een inrichting voor jeugdigen. Indien hij de vordering afwijst, beveelt hij de invrijheidstelling van de veroordeelde.
 
