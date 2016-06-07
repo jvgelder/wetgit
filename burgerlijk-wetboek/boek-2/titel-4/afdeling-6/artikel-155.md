@@ -1,6 +1,6 @@
 # Artikel 155
 
-**1.** In afwijking van artikel 154 geldt artikel 162 niet voor een vennootschap waarin een deelneming voor ten minste de helft van het geplaatste kapitaal wordt gehouden:
+**1.** In afwijking van artikel 154 gelden de artikelen 162 en 164a lid 2 niet voor een vennootschap waarin een deelneming voor ten minste de helft van het geplaatste kapitaal wordt gehouden:
 
 - a. door een rechtspersoon waarvan de werknemers in meerderheid buiten Nederland werkzaam zijn, of door afhankelijke maatschappijen daarvan
 - b. volgens een onderlinge regeling tot samenwerking door een aantal van zulke rechtspersonen of maatschappijen, of
