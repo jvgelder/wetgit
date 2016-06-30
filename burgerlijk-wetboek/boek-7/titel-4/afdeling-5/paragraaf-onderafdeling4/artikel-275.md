@@ -4,7 +4,7 @@
 
 **2.** De rechter kan, voordat hij een beslissing geeft, waarin dit bedrag wordt vastgesteld, zijn voornemen ter kennis van partijen brengen en een termijn stellen waarbinnen de verhuurder de opzegging kan intrekken. Maakt de verhuurder van deze bevoegdheid gebruik, dan beslist de rechter uitsluitend over de proceskosten.
 
-**3.** Bij beëindiging van de huurovereenkomst op de gronden, bedoeld in artikel 274 lid 1 onder c in verbinding met lid 3 onder a en in artikel 274 lid 1 onder e, draagt de verhuurder bij in de kosten die de verhuizing voor de huurder meebrengt.
+**3.** Bij beëindiging van de huurovereenkomst op de gronden, bedoeld in artikel 274 lid 1 onder c in verbinding met lid 3 en in artikel 274 lid 1 onder e, draagt de verhuurder bij in de kosten die de verhuizing voor de huurder meebrengt.
 
 **4.** De minimumbijdrage in de verhuis- en inrichtingskosten voor de huurders van zelfstandige woningen, woonwagens en standplaatsen wordt bij ministeriële regeling van de Minister voor Wonen, Wijken en Integratie vastgesteld en zal jaarlijks voor 1 maart worden gewijzigd voor zover de consumentenprijsindex daartoe aanleiding geeft. Het in de eerste zin genoemde bedrag wordt afgerond op hele euro’s.
 
