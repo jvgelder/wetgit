@@ -1,8 +1,8 @@
 # Artikel 274c
 
-**1.** Onder eigen gebruik in de zin van artikel 274 lid 1 onder c wordt mede begrepen het verstrekken van woonruimte aan een jongere indien aan de in de volgende leden vermelde voorwaarden is voldaan.
+**1.** Onder eigen gebruik in de zin van artikel 274 lid 1 onder c wordt mede begrepen het verstrekken van woonruimte aan een jongere, indien aan de in de volgende leden vermelde voorwaarden is voldaan.
 
-**2.** Onder jongere wordt in dit artikel verstaan een persoon die de leeftijd van 18 jaren, maar nog niet de leeftijd van 28 jaren heeft bereikt.
+**2.** Onder jongere wordt in dit artikel verstaan een persoon die nog niet de leeftijd van 28 jaren heeft bereikt.
 
 **3.** De woonruimte moet krachtens de huurovereenkomst bestemd zijn voor jongeren.
 
