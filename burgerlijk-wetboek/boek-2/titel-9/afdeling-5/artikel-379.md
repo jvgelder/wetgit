@@ -19,4 +19,4 @@
 
 **4.** Onze Minister van Economische Zaken kan van de verplichtingen, bedoeld in de leden 1, 2 en 3, desverzocht ontheffing verlenen, indien gegronde vrees bestaat dat door de vermelding ernstig nadeel kan ontstaan. Deze ontheffing kan telkens voor ten hoogste vijf jaren worden gegeven. In de toelichting wordt vermeld dat ontheffing is verleend of aangevraagd. Hangende de aanvraag is openbaarmaking niet vereist.
 
-**5.** De vermeldingen, vereist in dit artikel en in artikel 414 mogen gezamenlijk worden opgenomen. De rechtspersoon mag het deel van de toelichting dat deze vermeldingen bevat afzonderlijk ter inzage van ieder neerleggen ten kantore van het handelsregister, mits beide delen van de toelichting naar elkaar verwijzen.
+**5.** De vermeldingen, vereist in dit artikel en in artikel 414 mogen gezamenlijk worden opgenomen. De rechtspersoon mag het deel van de toelichting dat deze vermeldingen bevat afzonderlijk ter inzage van ieder deponeren bij het handelsregister, mits beide delen van de toelichting naar elkaar verwijzen.
