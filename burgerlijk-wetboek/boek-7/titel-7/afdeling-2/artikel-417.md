@@ -6,5 +6,4 @@
 
 **3.** Een lasthebber heeft geen recht op loon jegens een lastgever ten opzichte van wie hij in strijd met het in de vorige leden bepaalde handelt, onverminderd zijn gehoudenheid tot vergoeding van de dientengevolge door die lastgever geleden schade. Van deze bepaling kan niet ten nadele van een lastgever worden afgeweken.
 
-**4.** Van deze bepaling kan niet ten nadele van de koper of huurder worden afgeweken, ongeacht of de verkoper of verhuurder ter zake van de door hem gegeven last loon is verschuldigd.
-
+**4.** Indien een der lastgevers een persoon is als bedoeld in artikel 408 lid 3, en de rechtshandeling strekt tot koop of verkoop dan wel huur of verhuur van een onroerende zaak of een gedeelte daarvan of van een recht waaraan de zaak is onderworpen, heeft de lasthebber geen recht op loon jegens de koper of huurder. Van deze bepaling kan niet ten nadele van de koper of huurder worden afgeweken, ongeacht of de verkoper of verhuurder ter zake van de door hem gegeven last loon is verschuldigd.
