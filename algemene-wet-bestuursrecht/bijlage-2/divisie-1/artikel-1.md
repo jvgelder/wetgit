@@ -93,7 +93,7 @@ Richtlijn 2008/50/EG van het Europees Parlement en de Raad van 21 mei 2008 betre
 
 Rijkswet Onderzoeksraad voor veiligheid, met uitzondering van beslissingen ten aanzien van de algemeen secretaris en de medewerkers van het bureau
 
-Telecommunicatiewet: de artikelen 3.5, 3.22 en 18.9, eerste en tweede lid
+Telecommunicatiewet: de artikelen 3.5, 3.5a, 3.5b, 3.22 en 18.9, eerste en tweede lid
 
 Tijdelijke experimentenwet stembiljetten en centrale stemopneming: artikel 2
 
