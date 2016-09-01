@@ -16,7 +16,7 @@
 **5.** De toestemming om een arbeidsovereenkomst voor onbepaalde tijd op te zeggen op grond van artikel 669, lid 3, onderdeel a, wordt slechts verleend, indien de werkgever:
 
 - a. de arbeidsrelatie met personen die niet op grond van een arbeidsovereenkomst voor onbepaalde tijd op de arbeidsplaatsen die vervallen werkzaam zijn, heeft beëindigd;
-- b. de arbeidsrelatie met personen die op grond van een arbeidsovereenkomst als bedoeld in artikel 628a op de arbeidsplaatsen die vervallen werkzaam zijn, heeft beëindigd;
+- b. de arbeidsrelatie met personen die op grond van een arbeidsovereenkomst waarin de omvang van de arbeid niet is vastgelegd op de arbeidsplaatsen die vervallen werkzaam zijn, heeft beëindigd;
 - c. de overeenkomsten met betrekking tot ingeleende personen die op de arbeidsplaatsen die vervallen werkzaam zijn, heeft beëindigd; en
 - d. de arbeidsrelatie met personen die op basis van een arbeidsovereenkomst op de arbeidsplaatsen die vervallen werkzaam zijn en de in artikel 7, onderdeel a, van de Algemene Ouderdomswet bedoelde leeftijd hebben bereikt, heeft beëindigd.
 
