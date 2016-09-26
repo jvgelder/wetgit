@@ -8,7 +8,7 @@
 
 - a. de rechter op grond van artikel 14a heeft bepaald dat een gedeelte van de vrijheidsstraf niet ten uitvoer zal worden gelegd;
 - b. de rechter een last als bedoeld in artikel 14g, eerste lid, heeft gegeven;
-- c. de veroordeelde een vreemdeling is die geen rechtmatig verblijf heeft in Nederland in de zin van artikel 8 van de Vreemdelingenwet 2000.
+- c. de veroordeelde een vreemdeling is die geen rechtmatig verblijf heeft in Nederland in de zin van artikel 8, onder a tot en met e of l, van de Vreemdelingenwet 2000.
 
 **4.** Voor de toepassing van het eerste en het tweede lid wordt de tijd die door de veroordeelde voor de tenuitvoerlegging van de uitspraak in verzekering, in voorlopige hechtenis of in detentie in het buitenland ingevolge een Nederlands verzoek om uitlevering is doorgebracht onder de termijn begrepen, tenzij die tijd, met toepassing van artikel 68, eerste lid, laatste volzin, van het Wetboek van Strafvordering, reeds in mindering is gebracht op een andere straf die de veroordeelde heeft ondergaan.
 
