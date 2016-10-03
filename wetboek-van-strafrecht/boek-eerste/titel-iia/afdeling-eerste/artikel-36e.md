@@ -23,4 +23,4 @@
 
 **10.** Bij de oplegging van de maatregel wordt rekening gehouden met uit hoofde van eerdere beslissingen opgelegde verplichtingen tot betaling van een geldbedrag ter ontneming van wederrechtelijk verkregen voordeel.
 
-**11.** Lijfsdwang kan met toepassing van artikel 577c van het Wetboek van Strafvordering door de rechter tot maximaal drie jaar worden bevolen en geldt als maatregel.
+**11.** De rechter bepaalt bij de oplegging van de maatregel de duur van de gijzeling die met toepassing van artikel 6:6:25 van het Wetboek van Strafvordering ten hoogste kan worden gevorderd. Bij het bepalen van de duur wordt voor elke volle € 25 van het opgelegde bedrag niet meer dan één dag gerekend. De duur beloopt ten hoogste drie jaar.

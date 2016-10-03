@@ -11,6 +11,8 @@
 
 **4.** De volmacht, bedoeld in het derde lid, kan worden overgedragen met behulp van een bij algemene maatregel van bestuur aangewezen elektronische voorziening. De ontvangst van de volmacht wordt bevestigd. Als de dag en het tijdstip waarop de volmacht is ontvangen gelden de dag en het tijdstip van vastlegging van de volmacht in de aangewezen elektronische voorziening. De volmacht wordt bij de processtukken gevoegd. Bij algemene maatregel van bestuur worden nadere regels gesteld over het gebruik van de elektronische voorziening.
 
-**5.** De uitreiking van de oproeping aan de gemachtigde geldt als een uitreiking in persoon aan de verdachte. Een afschrift van de dagvaarding wordt als gewone brief over de post aan het door of namens de verdachte daartoe opgegeven adres toegezonden.
+**5.** De uitreiking van de oproeping aan de gemachtigde geldt als een uitreiking in persoon aan de verdachte. Een afschrift van de dagvaarding wordt aan het door of namens de verdachte daartoe opgegeven adres toegezonden.
 
 **6.** Indien de in het eerste lid bedoelde gemachtigde weigert de oproeping in ontvangst te nemen, wordt deze niettemin geacht op het tijdstip van aanbieding te zijn uitgereikt. Van de weigering wordt aantekening gemaakt in de akte van uitreiking.
+
+**7.** Indien bij het aanwenden van het rechtsmiddel, bedoeld in het eerste lid, gebruik is gemaakt van de elektronische voorziening, bedoeld in het vierde lid, geschiedt de verdere kennisgeving van gerechtelijke mededelingen, bedoeld in titel IIb van het eerste boek, door toezending door elektronische overdracht als bedoeld in artikel 36b, derde lid. Indien de toezending door elektronische overdracht van de dagvaarding van de verdachte om tegen een bepaalde datum ter terechtzitting te verschijnen niet binnen drie dagen na het aanwenden van het rechtsmiddel geschiedt, is de eerste volzin niet van toepassing.

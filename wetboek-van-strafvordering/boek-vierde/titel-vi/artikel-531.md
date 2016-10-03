@@ -1,3 +1,0 @@
-# Artikel 531
-
-Heeft de uitreiking niet overeenkomstig artikel 529, tweede of derde lid, of artikel 530, tweede of derde lid, kunnen plaatsvinden, dan wordt het schrijven teruggezonden aan de autoriteit van welke het is uitgegaan en vervolgens uitgereikt aan de griffier van de rechtbank waar of in welker rechtsgebied de zaak zal dienen of laatstelijk heeft gediend. Het openbaar ministerie zendt alsdan een afschrift van het schrijven onverwijld toe aan het in het schrijven vermelde adres, van welk feit aantekening wordt gedaan op de akte van uitreiking.

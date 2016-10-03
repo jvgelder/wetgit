@@ -7,3 +7,5 @@
 **3.** Beslag op grond van artikel 94a kan in geval van ontdekking op heterdaad op vordering van de officier van justitie ook worden gelegd krachtens mondelinge machtiging van de rechter-commissaris. Door de opsporingsambtenaar wordt een proces-verbaal van de inbeslagneming opgemaakt. Aan de verdachte of veroordeelde wordt een bewijs van ontvangst afgegeven. Zo het beslag onder een derde is gelegd wordt ook aan deze een bewijs van ontvangst afgegeven. De rechter-commissaris stelt de mondeling gegeven machtiging achteraf op schrift. Het tweede lid is van overeenkomstige toepassing.
 
 **4.** Het in het derde lid bepaalde is niet van toepassing ten aanzien van voorwerpen als bedoeld in artikel 94b.
+
+**5.** Het openbaar ministerie kan voor inbeslagneming op grond van artikel 94a de nodige bijzondere lasten geven aan de gerechtsdeurwaarders en aan opsporingsambtenaren. Voor de tenuitvoerlegging van bevelen tot inbeslagneming van aandelen en effecten op naam en tot inbeslagneming en teruggave van onroerende registergoederen wordt de bijzondere last gericht tot de gerechtsdeurwaarder.

@@ -1,0 +1,11 @@
+# Artikel 530
+
+**1.** Indien de zaak eindigt zonder oplegging van straf of maatregel en zonder dat toepassing is gegeven aan artikel 9a van het Wetboek van Strafrecht wordt aan de gewezen verdachte of zijn erfgenamen uit ’s Rijks kas een vergoeding toegekend voor zijn ten behoeve van het onderzoek en de behandeling van de zaak gemaakte reis- en verblijfkosten, berekend op de voet van het bij en krachtens de Wet tarieven in strafzaken bepaalde.
+
+**2.** Indien de zaak eindigt zonder oplegging van straf of maatregel en zonder dat toepassing is gegeven aan artikel 9a van het Wetboek van Strafrecht kan aan de gewezen verdachte of zijn erfgenamen uit ’s Rijks kas een vergoeding worden toegekend voor de schade welke hij tengevolge van tijdverzuim door de vervolging en de behandeling van de zaak ter terechtzitting werkelijk heeft geleden, alsmede, behoudens voor zover artikel 44a van de Wet op de rechtsbijstand van toepassing is, in de kosten van een raadsman. Een vergoeding voor de kosten van een raadsman gedurende de verzekering en de voorlopige hechtenis is hierin begrepen. Een vergoeding voor deze kosten kan voorts worden toegekend in het geval dat de zaak eindigt met oplegging van straf of maatregel op grond van een feit, waarvoor voorlopige hechtenis niet is toegelaten.
+
+**3.** Het eerste en tweede lid zijn van overeenkomstige toepassing voor ouders van een minderjarige verdachte, die zijn opgeroepen ingevolge artikel 496, eerste lid.
+
+**4.** De artikelen 529, tweede tot en met vijfde lid, 534 en 535 zijn van overeenkomstige toepassing.
+
+**5.** Indien de gewezen verdachte na het indienen van zijn verzoek overleden is, geschiedt de toekenning ten behoeve van zijn erfgenamen.

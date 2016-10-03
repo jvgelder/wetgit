@@ -17,3 +17,5 @@
 - c. indien een straf of maatregel is opgelegd, de opgelegde straf of maatregel, alsmede de wettelijke voorschriften waarop deze is gegrond.
 
 De schriftelijke mededeling blijft achterwege indien de verdachte bij de uitspraak aanwezig was en deze op grond van artikel 362, derde lid, voor hem is vertolkt dan wel indien de verdachte op grond van artikel 366, vierde lid, in een voor hem begrijpelijke taal mededeling van het vonnis is gedaan.
+
+**7.** Het ondertekende vonnis wordt binnen veertien dagen na de uitspraak verstrekt aan het openbaar ministerie.

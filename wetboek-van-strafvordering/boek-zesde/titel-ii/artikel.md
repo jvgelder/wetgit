@@ -1,3 +1,0 @@
-# Artikel  Slotbepaling
-
-Het in werking treden van het Wetboek van Strafvordering wordt nader bij de wet geregeld.
