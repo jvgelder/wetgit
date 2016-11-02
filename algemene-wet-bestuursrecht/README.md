@@ -73,6 +73,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 8.1.4 Wraking en verschoning van rechters](hoofdstuk-8/titel-8.1/afdeling-8.1.4/)
   - [Afdeling 8.1.5 Partijen](hoofdstuk-8/titel-8.1/afdeling-8.1.5/)
   - [Afdeling 8.1.6 Getuigen, deskundigen en tolken](hoofdstuk-8/titel-8.1/afdeling-8.1.6/)
+  - [Afdeling 8.1.6a **Verkeer langs elektronische weg met de bestuursrechter**](hoofdstuk-8/titel-8.1/afdeling-8.1.6a/)
   - [Afdeling 8.1.7 Verzending van stukken](hoofdstuk-8/titel-8.1/afdeling-8.1.7/)
 - [Titel 8.2 Behandeling van het beroep in eerste aanleg](hoofdstuk-8/titel-8.2/)
   - [Afdeling 8.2.1 Griffierecht](hoofdstuk-8/titel-8.2/afdeling-8.2.1/)
