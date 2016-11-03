@@ -2,7 +2,7 @@
 
 **1.** Indien ondernemingen door een gemeenschappelijk optreden een inbreuk hebben gepleegd op het mededingingsrecht, is elk van hun voor het geheel van de door de inbreuk veroorzaakte schade aansprakelijk.
 
-**2.** In afwijking van het bepaalde in lid 1 is een kleine of middelgrote onderneming als bedoeld in Aanbeveling 2003/361/EG van de Europese Commissie die een inbreuk op het mededingingsrecht heeft gepleegd slechts jegens zijn directe en indirecte afnemers aansprakelijk, indien:
+**2.** Mits volledige vergoeding van schade kan worden verkregen van de andere bij de inbreuk betrokken ondernemingen, is in afwijking van het bepaalde in lid 1 een kleine of middelgrote onderneming als bedoeld in Aanbeveling 2003/361/EG van de Europese Commissie die een inbreuk op het mededingingsrecht heeft gepleegd slechts jegens zijn directe en indirecte afnemers aansprakelijk, indien:
 
 - a. haar marktaandeel op de relevante markt tijdens de inbreuk voortdurend minder dan vijf procent bedroeg, en
 - b. de toepassing van lid 1 haar economische levensvatbaarheid onherstelbaar in gevaar zou brengen en haar vermogensbestanddelen al hun waarde zou doen verliezen.
