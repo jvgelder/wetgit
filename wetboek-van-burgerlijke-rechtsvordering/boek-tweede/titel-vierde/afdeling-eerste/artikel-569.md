@@ -2,7 +2,7 @@
 
 **1.** Indien meer schuldeisers op hetzelfde schip beslag hebben gelegd, zal de executie plaatsvinden op vervolging van degene die het oudste executoriale beslag heeft gelegd.
 
-**2.** De voorzieningenrechter van de rechtbank binnen welker rechtsgebied de verkoop zal plaats vinden, kan op verzoek van een schuldeiser die later beslag heeft gelegd, bepalen dat deze de executie zal overnemen, indien de executant de executie niet met redelijke spoed voortzet.
+**2.** De voorzieningenrechter van de rechtbank in het rechtsgebied waarbinnen de verkoop zal plaatsvinden of van de rechtbank Rotterdam, kan op verzoek van een schuldeiser die later beslag heeft gelegd, bepalen dat deze de executie zal overnemen, indien de executant de executie niet met redelijke spoed voortzet.
 
 **3.** Tegen een beschikking als bedoeld in het tweede lid is geen hogere voorziening toegelaten.
 
