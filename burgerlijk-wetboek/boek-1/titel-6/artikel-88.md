@@ -5,7 +5,7 @@
 - a. overeenkomsten strekkende tot vervreemding, bezwaring of ingebruikgeving en rechtshandelingen strekkende tot beëindiging van het gebruik van een door de echtgenoten tezamen of door de andere echtgenoot alleen bewoonde woning of van zaken die bij een zodanige woning of tot de inboedel daarvan behoren;
 - b. giften, met uitzondering van de gebruikelijke, niet bovenmatige;
 - c. overeenkomsten die ertoe strekken dat hij, anders dan in de normale uitoefening van zijn beroep of bedrijf, zich als borg of hoofdelijk medeschuldenaar verbindt, zich voor een derde sterk maakt, of zich tot zekerheidstelling voor een schuld van de derde verbindt;
-- d. overeenkomsten van koop op afbetaling, behalve van zaken welke kennelijk uitsluitend of hoofdzakelijk ten behoeve van de normale uitoefening van zijn beroep of bedrijf strekken.
+- d. overeenkomsten van goederenkrediet als bedoeld in artikel 84 van Boek 7, behalve indien zij zaken betreffen die kennelijk uitsluitend of hoofdzakelijk ten behoeve van de normale uitoefening van zijn beroep of bedrijf strekken.
 
 **2.** De echtgenoot behoeft de toestemming niet, indien hij tot het verrichten der rechtshandeling is verplicht op grond van de wet of op grond van een voorafgaande rechtshandeling waarvoor die toestemming is verleend of niet was vereist.
 

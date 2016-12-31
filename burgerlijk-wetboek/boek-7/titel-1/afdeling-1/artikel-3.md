@@ -19,5 +19,3 @@
 **5.** Nadat de inschrijving haar werking heeft verloren, kan gedurende zes maanden geen koop tussen dezelfde partijen met betrekking tot hetzelfde goed worden ingeschreven.
 
 **6.** Inschrijving van de koop vindt slechts plaats indien onder de koopakte een ondertekende en gedateerde verklaring van een notaris is opgenomen, die zijn naam, voornamen, standplaats en kwaliteit bevat en waarin verklaard wordt dat de leden 1, 2 en 5 niet aan inschrijving in de weg staan.
-
-**7.** De leden 1–6 zijn niet van toepassing op huurkoop.

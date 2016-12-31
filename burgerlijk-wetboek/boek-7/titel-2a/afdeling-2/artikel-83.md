@@ -1,0 +1,3 @@
+# Artikel 83
+
+Van het in deze afdeling bepaalde kan niet ten nadele van de consument worden afgeweken.
