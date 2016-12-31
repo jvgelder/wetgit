@@ -5,3 +5,9 @@
 **2.** Als een overeenkomst van goederenkrediet worden onder meer beschouwd de koop op afbetaling, de huurkoop en voorts alle overeenkomsten die dezelfde strekking hebben als een overeenkomst van goederenkrediet onder welke vorm of benaming aangegaan.
 
 **3.** In deze afdeling worden verstaan onder:
+
+- a. *koop op afbetaling:* de koop van een roerende zaak die niet een registergoed is, waarbij partijen overeenkomen dat de koopprijs wordt betaald in termijnen, waarvan ten minste een termijn later verschijnt dan drie maanden nadat de verkochte zaak aan de koper is afgeleverd;
+- b. *huurkoop:* de koop op afbetaling waarbij de verkoper zich de eigendom van de afgeleverde zaak voorbehoudt;
+- c. *huur:* een huurovereenkomst van een roerende zaak die niet een registergoed is, indien zij de in lid 2 bedoelde strekking heeft;
+- d. *doorlopend goederenkrediet:* een goederenkrediet waarbij de kredietgever dan wel de leverancier ervoor heeft te zorgen dat aan de kredietnemer op verschillende tijdstippen het genot van zaken wordt verschaft, voor zover het uitstaande saldo een bepaald bedrag, de kredietlimiet, niet overschrijdt.
+- e. *kredietsom:* het verschil tussen het totaal van de contante prijzen van de zaken waarvan de kredietnemer het genot wordt verschaft en de door deze in dat kader gedane contante betalingen met dien verstande dat bij doorlopend goederenkrediet de kredietlimiet als dat verschil wordt aangemerkt.
