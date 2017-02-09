@@ -4,4 +4,6 @@
 
 **2.** Op een verzoek ingevolge artikel 15, derde lid, tweede alinea, van de verordening verstrekt de rechter aan de Autoriteit Consument en Markt of de Commissie van de Europese Gemeenschappen de in die bepaling bedoelde stukken. Partijen kunnen binnen een door de rechter te bepalen termijn hun mening over de te verstrekken stukken geven.
 
-**3.** Partijen kunnen binnen een door de rechter te bepalen termijn op de opmerkingen van de Autoriteit Consument en Markt of de Commissie van de Europese Gemeenschappen reageren.
+**3.** Op verzoek van de rechter kan de Autoriteit Consument en Markt bijstand verlenen bij het bepalen van de omvang van de schade door een inbreuk op het mededingingsrecht als bedoeld in artikel 193k, onderdeel a, van Boek 6 van het Burgerlijk Wetboek.
+
+**4.** Partijen kunnen binnen een door de rechter te bepalen termijn op de opmerkingen van de Autoriteit Consument en Markt of de Commissie van de Europese Gemeenschappen reageren.

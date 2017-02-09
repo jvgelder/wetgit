@@ -138,6 +138,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
     - [§ 4 Ontbinding van een geregistreerd partnerschap](boek-derde/titel-zesde/afdeling-tweede/paragraaf-4/)
 - [Zevende titel Enige bijzondere rechtsplegingen](boek-derde/titel-zevende/)
   - [Eerste afdeling Afschrift, uittreksel en inzage van akten en andere bewijsmiddelen](boek-derde/titel-zevende/afdeling-eerste/)
+  - [Afdeling 1A Toegang tot bescheiden in zaken betreffende schending van mededingingsrecht](boek-derde/titel-zevende/afdeling-1a/)
   - [Tweede afdeling Van gerechtelijke bewaring](boek-derde/titel-zevende/afdeling-tweede/)
 - [Negende titel Van de formaliteiten, vereist voor de tenuitvoerlegging van in vreemde Staten tot stand gekomen executoriale titels](boek-derde/titel-negende/)
   - [Eerste afdeling Algemene bepalingen](boek-derde/titel-negende/afdeling-eerste/)
