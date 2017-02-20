@@ -8,4 +8,6 @@
 
 **4.** Indien de appartementseigenaars voor een in lid 2 genoemde schuld gezamenlijk aansprakelijk zijn, is de vereniging voor die schuld hoofdelijk verbonden.
 
-**5.** Voor de schulden der vereniging zijn zij die appartementseigenaar waren ten tijde van het ontstaan van de schuld, met de vereniging hoofdelijk verbonden, en wel, indien de prestatie deelbaar is, ieder voor een deel in de verhouding bedoeld in lid 2.
+**5.** Voor de schulden der vereniging zijn zij die appartementseigenaar waren ten tijde van het ontstaan van de schuld, met de vereniging hoofdelijk verbonden, en wel, indien de prestatie deelbaar is, ieder voor een deel in de verhouding bedoeld in lid 2. Indien de schuld een geldlening is als bedoeld in artikel 126 lid 4, wordt in het geval van overgang onder bijzondere titel of toedeling van een appartementsrecht de appartementseigenaar bij de overdracht of toedeling ontslagen uit zijn aansprakelijkheid voor die schuld, voor zover ten aanzien van die schuld overeenkomstig artikel 122 lid 5 aan de aldaar bedoelde verkrijger opgave is gedaan.
+
+**6.** Voor de toepassing van de leden 2 en 3 is de uit een geldlening als bedoeld in artikel 126 lid 4 voortvloeiende schuld deelbaar.
