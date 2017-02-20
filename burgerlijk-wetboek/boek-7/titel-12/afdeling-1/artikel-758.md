@@ -5,3 +5,5 @@
 **2.** Na oplevering is het werk voor risico van de opdrachtgever. Derhalve blijft hij de prijs verschuldigd, ongeacht tenietgaan of achteruitgang van het werk door een oorzaak die niet aan de aannemer kan worden toegerekend.
 
 **3.** De aannemer is ontslagen van de aansprakelijkheid voor gebreken die de opdrachtgever op het tijdstip van oplevering redelijkerwijs had moeten ontdekken.
+
+**4.** In afwijking van het derde lid, is bij aanneming van bouwwerken de aannemer aansprakelijk voor gebreken die bij de oplevering van het werk niet zijn ontdekt, tenzij deze gebreken niet aan de aannemer zijn toe te rekenen. Van dit lid kan niet ten nadele van de opdrachtgever worden afgeweken, voor zover de opdrachtgever een natuurlijk persoon is die niet handelt in de uitoefening van een beroep of bedrijf. In andere gevallen kan van dit lid alleen ten nadele van de opdrachtgever worden afgeweken, indien dit uitdrukkelijk in de overeenkomst is opgenomen.
