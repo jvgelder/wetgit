@@ -1,3 +1,3 @@
 # Artikel 399
 
-Het beroep staat niet open voor hem die zijn bezwaren kan doen herstellen door dezelfde rechter bij wie de zaak heeft gediend.
+Het beroep in cassatie staat niet open voor hem die zijn bezwaren kan doen herstellen door dezelfde rechter bij wie de zaak heeft gediend.

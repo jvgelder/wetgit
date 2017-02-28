@@ -1,6 +1,6 @@
 # Artikel 401c
 
-**1.** Indien het beroep tegen een bij verstek gewezen uitspraak wordt ingesteld, terwijl verzet nog open staat, kan de verweerder niet meer verzet doen, indien hij heeft gebruik gemaakt van de bevoegdheid, hem in artikel 401*b*, tweede lid, toegekend.
+**1.** Indien het beroep in cassatie van een bij verstek gewezen uitspraak wordt ingesteld, terwijl verzet nog open staat, kan de verweerder niet meer verzet doen, indien hij heeft gebruik gemaakt van de bevoegdheid, hem in artikel 401*b*, tweede lid, toegekend.
 
 **2.** Ingeval van verzet vervalt het geding bij de Hoge Raad, onverminderd het recht van partijen om, na de uitspraak op het verzet, in cassatie op te komen tegen die uitspraak, zomede van de oorspronkelijke eiser om alsdan binnen dezelfde termijn in cassatie op te komen tegen de uitspraak bij verstek voor wat betreft de beslissingen, die door het verzet niet zijn getroffen.
 

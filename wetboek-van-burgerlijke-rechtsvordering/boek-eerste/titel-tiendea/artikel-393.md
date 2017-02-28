@@ -4,11 +4,11 @@
 
 **2.** De Hoge Raad kan bepalen dat ook anderen dan partijen binnen een daartoe te bepalen termijn in de gelegenheid worden gesteld om schriftelijke opmerkingen te maken. De aankondiging hiervan geschiedt op een door de Hoge Raad te bepalen wijze.
 
-**3.** Schriftelijke opmerkingen worden door een advocaat bij de Hoge Raad getekend en ter griffie van de Hoge Raad ingediend. De schriftelijke opmerkingen gaan vergezeld van zoveel afschriften als er partijen zijn. De griffier zendt onverwijld een afschrift aan partijen.
+**3.** Schriftelijke opmerkingen worden door een advocaat bij de Hoge Raad getekend en ter griffie van de Hoge Raad ingediend. De griffier zendt onverwijld een afschrift aan partijen.
 
 **4.** Indien het belang der zaak dit geraden doet voorkomen, kan de Hoge Raad, hetzij ambtshalve, hetzij op een daartoe strekkend verzoek, een dag bepalen voor mondelinge of schriftelijke toelichting door de advocaten van partijen. De Hoge Raad kan, indien hij een mondelinge toelichting heeft bevolen, degenen die ingevolge het tweede lid schriftelijke opmerkingen hebben gemaakt, uitnodigen ter zitting aanwezig te zijn teneinde over hun opmerkingen te worden gehoord.
 
-**5.** De in het vierde lid bedoelde toelichting kan worden gegeven door een andere dan de volgens het derde lid aangewezen advocaat. De daaruit voor een partij ontstaande vermeerdering van kosten is niet in de in artikel 394, tweede lid, bedoelde beslissing over de kosten begrepen. Een schriftelijke toelichting wordt door de advocaat getekend en ter griffie van de Hoge Raad ingediend. Zij gaat vergezeld van zoveel afschriften als er andere partijen zijn. De griffier zendt onverwijld een afschrift aan de door deze andere partijen gestelde advocaten bij de Hoge Raad.
+**5.** De in het vierde lid bedoelde toelichting kan worden gegeven door een andere dan de volgens het derde lid aangewezen advocaat. De daaruit voor een partij ontstane vermeerdering van kosten is niet in de in artikel 394, tweede lid, bedoelde beslissing over de kosten begrepen. Een schriftelijke toelichting wordt door de advocaat getekend en ter griffie van de Hoge Raad ingediend. De griffier zendt onverwijld een afschrift aan de door deze andere partijen gestelde advocaten bij de Hoge Raad.
 
 **6.** Na het verstrijken van de termijn voor het maken van schriftelijke opmerkingen, dan wel na de mondelinge of schriftelijke toelichting, neemt de procureur-generaal bij de Hoge Raad conclusie, hetzij onmiddellijk, hetzij op een daartoe te bepalen dag. De griffier zendt onverwijld een afschrift van de conclusie aan de door partijen gestelde advocaten bij de Hoge Raad.
 
@@ -16,7 +16,7 @@
 
 **8.** De Hoge Raad ziet af van beantwoording indien hij oordeelt dat de vraag zich niet voor beantwoording bij wijze van prejudiciële beslissing leent of de vraag van onvoldoende gewicht is om beantwoording te rechtvaardigen. De Hoge Raad kan zich bij de vermelding van de gronden van zijn beslissing beperken tot dit oordeel.
 
-**9.** Indien het antwoord op de vraag, nadat deze is gesteld, niet meer nodig is om in de procedure als bedoeld in artikel 392, eerste lid, op de eis of het verzoek te beslissen, kan de Hoge Raad, indien hem dat geraden voorkomt, de vraag desondanks beantwoorden.
+**9.** Indien het antwoord op de vraag, nadat deze is gesteld, niet meer nodig is om in de procedure als bedoeld in artikel 392, eerste lid, op de vordering of het verzoek te beslissen, kan de Hoge Raad, indien hem dat geraden voorkomt, de vraag desondanks beantwoorden.
 
 **10.** De Hoge Raad begroot in zijn beslissing de kosten die partijen ingevolge dit artikel hebben gemaakt.
 

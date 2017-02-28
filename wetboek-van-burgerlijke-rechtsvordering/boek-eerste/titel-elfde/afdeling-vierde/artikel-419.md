@@ -1,6 +1,6 @@
 # Artikel 419
 
-**1.** De Hoge Raad bepaalt zich bij zijn onderzoek tot de middelen waarop het beroep steunt.
+**1.** De Hoge Raad bepaalt zich bij zijn onderzoek tot de middelen waarop het beroep in cassatie steunt.
 
 **2.** De feitelijke grondslag der middelen kan alleen worden gevonden in de bestreden uitspraak en in de stukken van het geding.
 
