@@ -14,7 +14,8 @@
   artikel 36 van de Wet op de kansspelen;
   de artikelen 11, tweede lid, en 11a van de Opiumwet;
   artikel 55, tweede lid, van de Wet wapens en munitie;
-  artikel 11 van de Wet tijdelijk huisverbod.
+  artikel 11 van de Wet tijdelijk huisverbod;
+  artikel 8 van de Tijdelijke wet bestuurlijke maatregelen terrorismebestrijding.
 
 **2.** Het bevel kan voorts worden gegeven indien geen vaste woon- of verblijfplaats in Nederland van de verdachte kan worden vastgesteld en hij verdacht wordt van een misdrijf waarvan de rechtbanken kennis nemen en waarop, naar de wettelijke omschrijving gevangenisstraf is gesteld.
 
