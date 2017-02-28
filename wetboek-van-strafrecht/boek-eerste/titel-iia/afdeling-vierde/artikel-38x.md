@@ -6,7 +6,7 @@
 
 **3.** De rechter-commissaris beslist binnen driemaal vierentwintig uur na indiening van de vordering. Hangende de beslissing van de rechter-commissaris wordt de aangehouden veroordeelde niet in vrijheid gesteld.
 
-**4.** De veroordeelde wordt door de rechter-commissaris gehoord. De artikelen 40 en 191 van het Wetboek van Strafvordering zijn van overeenkomstige toepassing. De raadsman is bevoegd bij het onderzoek tegenwoordig te zijn en van de daarop betrekking hebbende stukken kennis te nemen.
+**4.** De veroordeelde wordt door de rechter-commissaris gehoord. De artikelen 39 en 191 van het Wetboek van Strafvordering zijn van overeenkomstige toepassing. De raadsman is bevoegd bij het onderzoek tegenwoordig te zijn en van de daarop betrekking hebbende stukken kennis te nemen.
 
 **5.** Indien de rechter-commissaris de vordering van het openbaar ministerie toewijst, beveelt hij de gehele of gedeeltelijke tenuitvoerlegging van de in het vonnis bepaalde vervangende hechtenis. De vrijheidsbeneming ondergaan op grond van het derde lid wordt geheel in mindering gebracht op de tenuitvoerlegging van de vervangende hechtenis. Indien hij de vordering afwijst, wordt de aangehouden veroordeelde in vrijheid gesteld.
 

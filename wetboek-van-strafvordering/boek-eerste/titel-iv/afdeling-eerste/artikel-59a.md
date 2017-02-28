@@ -1,6 +1,6 @@
 # Artikel 59a
 
-**1.** Uiterlijk binnen drie dagen en vijftien uur, te rekenen vanaf het tijdstip van de aanhouding, wordt de verdachte ten einde te worden gehoord voor de rechter-commissaris geleid.
+**1.** Uiterlijk binnen drie dagen en achttien uur, te rekenen vanaf het tijdstip van de aanhouding, wordt de verdachte ten einde te worden gehoord voor de rechter-commissaris geleid.
 
 **2.** De rechter-commissaris bepaalt, na daartoe van de officier van justitie een verzoek te hebben ontvangen, onverwijld tijd en plaats van het verhoor en geeft hiervan kennis aan de officier van justitie, de verdachte en de raadsman.
 

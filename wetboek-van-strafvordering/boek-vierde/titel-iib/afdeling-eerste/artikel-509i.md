@@ -4,7 +4,7 @@
 
 **2.** Van de aanhouding wordt, indien het een ter beschikking gestelde betreft aan wie proefverlof is verleend, onverwijld kennis gegeven aan Onze Minister van Veiligheid en Justitie. Deze beslist daarna zo spoedig mogelijk omtrent de vrijlating, dan wel de beëindiging van het proefverlof.
 
-**3.** In de overige gevallen dient de officier van justitie, indien hij de gedane aanhouding noodzakelijk blijft vinden, naast de vordering op de voet van artikel 38k, de vordering op de voet van artikel 38la, zesde lid, of de vordering op de voet van artikel 38c, van het Wetboek van Strafrecht, onverwijld een vordering tot voorlopige hervatting van de verpleging onderscheidenlijk een vordering tot voorlopige verpleging in bij de rechter-commissaris. De artikelen 40, 509h, tweede lid, en 509k, tweede lid, zijn van overeenkomstige toepassing.
+**3.** In de overige gevallen dient de officier van justitie, indien hij de gedane aanhouding noodzakelijk blijft vinden, naast de vordering op de voet van artikel 38k, de vordering op de voet van artikel 38la, zesde lid, of de vordering op de voet van artikel 38c, van het Wetboek van Strafrecht, onverwijld een vordering tot voorlopige hervatting van de verpleging onderscheidenlijk een vordering tot voorlopige verpleging in bij de rechter-commissaris. De artikelen 509h, tweede lid, en 509k zijn van overeenkomstige toepassing.
 
 **4.** De rechter-commissaris beslist binnen driemaal vierentwintig uur na aanhouding. De ter beschikking gestelde wordt door de rechter-commissaris gehoord.
 

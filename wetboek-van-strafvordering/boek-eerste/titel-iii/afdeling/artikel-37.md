@@ -1,3 +1,0 @@
-# Artikel 37
-
-Als raadslieden worden slechts toegelaten in Nederland ingeschreven advocaten. Eveneens worden toegelaten de personen bedoeld in artikel 16b dan wel 16h van de Advocatenwet, indien zij samenwerken met een in Nederland ingeschreven advocaat, overeenkomstig het bepaalde in de artikelen 16e respectievelijk 16j van de Advocatenwet.
