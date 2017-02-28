@@ -6,6 +6,6 @@
 
 **3.** Indien eiser de oproeping bij exploot als bedoeld in het tweede lid achterwege laat, wordt hij niet-ontvankelijk verklaard in zijn vordering.
 
-**4.** Het eerste en tweede lid zijn ook van toepassing indien de procesinleiding zowel een vordering als een verzoek bevat.
+**4.** Dit lid is nog niet in werking getreden.
 
 **5.** Indien het tweede lid van toepassing is, kunnen het oproepingsbericht en de procesinleiding door de deurwaarder worden verbeterd of aangevuld, met uitzondering van wijziging van eis. In dat geval vervangen dit gewijzigde oproepingsbericht en deze gewijzigde procesinleiding het eerdere oproepingsbericht onderscheidenlijk de eerdere procesinleiding. De termijn om te verschijnen als bedoeld in de laatste volzin van het tweede lid, wordt in het oproepingsbericht gewijzigd.

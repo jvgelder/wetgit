@@ -14,7 +14,7 @@ voor zover de rechter dit in overeenstemming acht met de eisen van een goede pro
 
 **3.** Voor zover mogelijk bericht de griffier partijen tevoren over het doel van de mondelinge behandeling.
 
-**4.** Partijen verschijnen op de mondelinge behandeling in persoon of bij gemachtigde. In zaken waarin zij niet in persoon kunnen procederen, verschijnen zij bij advocaat. De rechter kan verschijning in persoon bevelen. Partijen die in persoon verschijnen, mogen zich laten bijstaan door hun gemachtigde. In zaken waarin partijen niet in persoon kunnen procederen, is de gemachtigde een advocaat.
+**4.** In zaken waarin zij niet in persoon kunnen procederen, verschijnen zij bij advocaat, met uitzondering van belanghebbenden. De rechter kan verschijning in persoon bevelen. In zaken waarin partijen niet in persoon kunnen procederen, is de gemachtigde een advocaat.
 
 **5.** Onverminderd artikel 85, dienen processtukken en andere stukken zoveel mogelijk onmiddellijk bij de indiening van de procesinleiding onderscheidenlijk het verweerschrift en tot uiterlijk tien dagen voor de mondelinge behandeling te worden ingediend, tenzij de wet een andere termijn voorschrijft. Stukken die na die termijn of ter zitting worden ingediend, worden door de rechter buiten beschouwing gelaten, tenzij artikel 30c, achtste lid, van toepassing is of de goede procesorde zich daartegen verzet.
 
