@@ -1,3 +1,3 @@
 # Artikel 171
 
-Indien een bij aangetekende brief opgeroepen getuige niet ter terechtzitting verschijnt, bepaalt de rechter op verzoek van de belanghebbende partij een dag waartegen de getuige bij exploot kan worden opgeroepen. Daarbij wordt de termijn, bedoeld in artikel 170, eerste lid, in acht genomen.
+Indien een bij aangetekende brief opgeroepen getuige niet ter zitting verschijnt, bepaalt de rechter op verzoek van de belanghebbende partij een dag waartegen de getuige bij exploot kan worden opgeroepen. Daarbij wordt de termijn, bedoeld in artikel 170, eerste lid, in acht genomen.

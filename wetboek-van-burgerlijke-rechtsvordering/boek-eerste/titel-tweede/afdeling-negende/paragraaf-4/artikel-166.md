@@ -4,4 +4,4 @@
 
 **2.** Het vonnis vermeldt aan welke partij en omtrent welke feiten bewijs worden opgedragen alsmede de plaats waar, en de dag en het uur waarop de getuigen zullen worden gehoord. Plaats, dag en uur van het getuigenverhoor kunnen ook later door de rechter worden vastgesteld.
 
-**3.** Het verhoor van getuigen geschiedt ter terechtzitting.
+**3.** Het verhoor van getuigen geschiedt ter zitting.
