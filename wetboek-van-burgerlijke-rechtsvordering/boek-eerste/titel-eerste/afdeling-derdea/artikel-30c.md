@@ -4,7 +4,7 @@
 
 **2.** Waar dit wetboek voorschrijft dat handelingen schriftelijk geschieden, wordt hieraan langs elektronische weg voldaan, tenzij dit wetboek of de rechter anders bepaalt.
 
-**3.** Onder een elektronische handtekening wordt verstaan een handtekening die bestaat uit elektronische gegevens die gehecht zijn aan of logisch verbonden zijn met andere elektronische gegevens en die worden gebruikt door de ondertekenaar om te ondertekenen. Waar in dit wetboek ondertekening is voorgeschreven, is aan dit vereiste voldaan indien het stuk is ondertekend met een elektronische handtekening die voldoet aan bij of krachtens algemene maatregel van bestuur te stellen eisen. Een stuk dat langs elektronische weg is ingediend in het digitale systeem voor gegevensverwerking van de gerechten geldt als ondertekend. Dit lid is niet van toepassing op akten als bedoeld in artikel 156 en op de ondertekening van documenten in een arbitrageprocedure ingevolge het Vierde Boek.
+**3.** Waar in dit wetboek ondertekening is voorgeschreven, is aan dit vereiste voldaan indien het stuk is ondertekend met een elektronische handtekening die voldoet aan bij of krachtens algemene maatregel van bestuur te stellen eisen. Een stuk dat langs elektronische weg is ingediend in het digitale systeem voor gegevensverwerking van de gerechten geldt als ondertekend. Dit lid is niet van toepassing op akten als bedoeld in artikel 156 en op de ondertekening van documenten in een arbitrageprocedure ingevolge het Vierde Boek.
 
 **4.** Dit lid is nog niet in werking getreden.
 
