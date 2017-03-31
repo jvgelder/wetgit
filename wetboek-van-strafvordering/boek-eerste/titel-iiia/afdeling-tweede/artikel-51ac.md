@@ -22,3 +22,5 @@
 **6.** Indien een aanwijsbaar risico bestaat dat de verdachte of de veroordeelde als gevolg van de mededeling als bedoeld in het vierde en vijfde lid schade wordt berokkend, dan blijft elke mededeling achterwege.
 
 **7.** Bij ministeriële regeling kunnen regels worden gesteld inzake het recht van het slachtoffer om informatie te ontvangen over de zaak en inzake het doen van mededeling aan het slachtoffer over de zaak.
+
+**8.** Waar deze wet voorziet in een verzoek van een slachtoffer, kan een schriftelijk verzoek langs elektronische weg worden overgedragen met behulp van een bij algemene maatregel van bestuur aangewezen elektronische voorziening.
