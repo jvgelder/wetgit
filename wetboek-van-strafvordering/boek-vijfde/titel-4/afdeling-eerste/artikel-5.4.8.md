@@ -1,0 +1,5 @@
+# Artikel 5.4.8 (Rechter-commissaris)
+
+**1.** Indien zulks voor de uitvoering van het bevel noodzakelijk of gewenst is, stelt de officier van justitie het Europees onderzoeksbevel, voor zover nodig met toepassing van artikel 181, in handen van de rechter-commissaris. De officier van justitie omschrijft in een schriftelijke vordering welke verrichtingen van de rechter-commissaris worden verlangd. De vordering kan te allen tijde worden ingetrokken.
+
+**2.** De rechter-commissaris stelt de door hem ter uitvoering van het bevel vergaarde voorwerpen, stukken en gegevens zo spoedig mogelijk ter beschikking aan de officier van justitie.

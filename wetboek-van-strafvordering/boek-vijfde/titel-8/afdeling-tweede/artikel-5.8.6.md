@@ -1,4 +1,4 @@
-# Artikel 5:4:6
+# Artikel 5.8.6
 
 **1.** Als de officier van justitie het Europees beschermingsbevel erkent, dan beveelt hij overeenkomstig het Europees beschermingsbevel een of meer van de volgende maatregelen ten aanzien van de persoon die gevaar veroorzaakt:
 
@@ -8,7 +8,7 @@
 
 **2.** Indien de bescherming van betrokkene, de aard van het Europees beschermingsbevel of de uitvoerbaarheid in Nederland dit vereist, past hij de in het eerste lid genoemde maatregelen aan. De aangepaste maatregelen stemmen zo veel mogelijk overeen met de beschermingsmaatregelen die in de uitvaardigende lidstaat werd getroffen en waarop het Europees beschermingsbevel werd gegrond.
 
-**3.** Het in het eerste lid bedoelde bevel geldt voor de termijn van de beschermingsmaatregel die door de autoriteit van de uitvaardigende lidstaat is opgenomen in het formulier als bedoeld in artikel 5:4:3 onder b, met een maximum van een jaar.
+**3.** Het in het eerste lid bedoelde bevel geldt voor de termijn van de beschermingsmaatregel die door de autoriteit van de uitvaardigende lidstaat is opgenomen in het formulier als bedoeld in artikel 5.8.3, onder b, met een maximum van een jaar.
 
 **4.** De officier van justitie doet mededeling aan de persoon die gevaar veroorzaakt, aan de beschermde persoon en aan de bevoegde autoriteit van de uitvaardigende lidstaat van alle overeenkomstig het eerste lid bevolen maatregelen, alsmede van de mogelijke gevolgen van overtreding van deze maatregelen. De mededeling aan de persoon die gevaar veroorzaakt, geschiedt door middel van betekening op de wijze als bepaald in artikel 588 van dit wetboek.
 

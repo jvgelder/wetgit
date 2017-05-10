@@ -1,0 +1,13 @@
+# Artikel 5.4.2 (Ontvangst, erkenning en uitvoering van het bevel)
+
+**1.** De officier van justitie is bevoegd tot erkenning en uitvoering van een Europees onderzoeksbevel.
+
+**2.** De officier van justitie stelt de uitvaardigende autoriteit onverwijld, en in ieder geval binnen een week, in kennis van de ontvangst van het bevel, door toezending van het formulier opgenomen in bijlage B bij richtlijn 2014/41/EU.
+
+**3.** Indien een andere Nederlandse autoriteit dan de officier van justitie een bevel ontvangt, zendt zij het bevel onverwijld door aan de officier van justitie en stelt zij de uitvaardigende autoriteit hiervan in kennis.
+
+**4.** De officier van justitie beslist zo spoedig mogelijk en uiterlijk binnen dertig dagen na de ontvangst van het bevel, over de erkenning en uitvoering van het bevel.
+
+**5.** Indien het bij uitzondering niet mogelijk is om binnen dertig dagen te beslissen, stelt de officier van justitie de bevoegde autoriteit van de uitvaardigende staat hiervan onverwijld in kennis, met opgave van de redenen voor de vertraging en van de voor het nemen van de beslissing nodig geachte tijd. In dat geval kan de termijn voor de beslissing tot erkenning en uitvoering met ten hoogste dertig dagen worden verlengd.
+
+**6.** De officier van justitie stelt de bevoegde autoriteit van de uitvaardigende lidstaat tevens onverwijld op de hoogte van het feit dat het niet mogelijk is om het bevel uit te voeren op de door de uitvaardigende autoriteit aangegeven specifieke datum.

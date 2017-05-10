@@ -1,9 +1,9 @@
-# Artikel 5:4:5
+# Artikel 5.8.5
 
 **1.** De officier van justitie kan de erkenning weigeren indien:
 
 - a. het Europees Beschermingsbevel onvolledig is of niet vervolledigd is binnen de door de door de officier van justitie vastgestelde termijn;
-- b. niet is voldaan aan de voorwaarden van artikel 5:4:3;
+- b. niet is voldaan aan de voorwaarden van artikel 5.8.3;
 - c. het feit waarvoor de beschermingsmaatregel is opgelegd, indien het in Nederland zou zijn begaan, naar Nederlands recht niet strafbaar zou zijn;
 - d. de gevaar veroorzakende persoon in Nederland onschendbaarheid geniet, zodat geen maatregelen op grond van een Europees beschermingsbevel kunnen worden genomen;
 - e. het recht om de gevaar veroorzakende persoon strafrechtelijk te vervolgen wegens de handeling of gedraging met betrekking waartoe de beschermingsmaatregel is genomen, volgens de Nederlandse wet verjaard is, indien over de handeling of gedraging waarvoor de beschermingsmaatregel is opgelegd volgens Nederlands recht rechtsmacht kon worden uitgeoefend;

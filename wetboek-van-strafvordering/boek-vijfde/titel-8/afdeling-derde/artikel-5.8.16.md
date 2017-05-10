@@ -1,4 +1,4 @@
-# Artikel 5:4:16
+# Artikel 5.8.16
 
 **1.** Indien de officier van justitie of rechter overeenkomstig Nederlands recht besluit tot wijziging of intrekking van een beschermingsmaatregel, dan kan de officier van justitie het hierop berustende Europees beschermingsbevel wijzigen of intrekken.
 

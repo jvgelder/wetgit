@@ -1,4 +1,4 @@
-# Artikel 5:4:13
+# Artikel 5.8.13
 
 **1.** De officier van justitie doet mededeling van zijn besluit om een Europees beschermingsbevel uit te vaardigen aan de beschermde persoon en aan de persoon die gevaar veroorzaakt. Het besluit van de officier van justitie is met redenen omkleed.
 

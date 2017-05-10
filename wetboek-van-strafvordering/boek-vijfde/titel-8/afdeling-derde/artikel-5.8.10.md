@@ -1,4 +1,4 @@
-# Artikel 5:4:10
+# Artikel 5.8.10
 
 **1.** De persoon die beschermd wordt door een beschermingsmaatregel op grond van het Nederlandse recht, kan een verzoek tot het uitvaardigen van een Europees beschermingsbevel richten aan de officier van justitie of aan de bevoegde autoriteit van de uitvoerende lidstaat.
 

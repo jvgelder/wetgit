@@ -1,0 +1,23 @@
+# Artikel 5.4.4 (Weigeringsgronden)
+
+**1.** De erkenning of uitvoering van een Europees onderzoeksbevel wordt geweigerd, wanneer na overleg met de uitvaardigende staat en nadat indien nodig de uitvaardigende autoriteit is verzocht om onverwijld aanvullende gegevens te verstrekken, moet worden vastgesteld dat:
+
+- a. de uitvoering van het bevel onverenigbaar is met een krachtens Nederlands recht geldend voorrecht of immuniteit, waaronder mede wordt verstaan een verschoningsrecht, danwel onverenigbaar is met regels ter vaststelling en beperking van strafrechtelijke aansprakelijkheid in verband met de persvrijheid en de vrijheid van meningsuiting in andere media;
+- b. door de uitvoering van het bevel wezenlijke belangen van nationale veiligheid worden geschaad of de bron van informatie in gevaar wordt gebracht dan wel het bevel strekt tot verstrekking van gegevens van inlichtingendiensten die als geclassificeerd zijn aangemerkt;
+- c. het bevel is uitgevaardigd in een procedure als bedoeld in artikel 5.4.1, tweede lid, en de verlangde bevoegdheid naar Nederlands recht in een vergelijkbare binnenlandse zaak niet zou worden toegestaan;
+- d. uitvoering van het bevel zou strekken tot het verlenen van medewerking aan een vervolging of berechting die een schending zou opleveren van het beginsel van ne bis in idem;
+- e. het bevel betrekking heeft op een strafbaar feit dat buiten het grondgebied van de uitvaardigende staat is gepleegd en geheel of gedeeltelijk op het Nederlandse grondgebied is gepleegd, en dat naar Nederlands recht niet strafbaar is;
+- f. er gegronde redenen zijn om aan te nemen dat de uitvoering van het bevel niet verenigbaar zou zijn met de verplichtingen die overeenkomstig artikel 6 VEU en het Handvest op Nederland als uitvoerende staat rusten.
+
+**2.** De uitvoering van het bevel wordt tevens geweigerd, indien;
+
+- a. het feit waarvoor het bevel is uitgevaardigd naar Nederlands recht niet strafbaar is, tenzij het een strafbaar feit betreft vermeld in bijlage D bij richtlijn 2014/41/EU dat in de uitvaardigende staat wordt bedreigd met een vrijheidsstraf of een tot vrijheidsbeneming strekkende maatregel met een maximum van ten minste drie jaar;
+- b. de toepassing van de in het bevel aangegeven bevoegdheid naar Nederlands recht is beperkt tot een lijst of categorie strafbare feiten of tot feiten die bedreigd worden met een straf van tenminste een bepaalde hoogte, waartoe het strafbaar feit waarop het bevel betrekking heeft niet behoort.
+
+**3.** Het tweede lid is niet van toepassing op een bevel dat strekt tot toepassing van de bevoegdheden omschreven in artikel 5.4.7, derde lid.
+
+**4.** Indien het bevel een strafbaar feit betreft in verband met belastingen of heffingen, douane en deviezen, wordt de erkenning of uitvoering niet geweigerd op grond van het feit dat het Nederlandse recht niet voorziet in dezelfde soort belasting of heffing, danwel niet dezelfde soort regeling inzake belastingen, heffingen, douane en deviezen kent als het recht van de uitvaardigende staat.
+
+**5.** Indien een Nederlandse autoriteit bevoegd is tot het opheffen van een voorrecht of immuniteit, wordt die autoriteit in het eerste lid, onderdeel a, bedoelde geval zo spoedig mogelijk door de officier van justitie om opheffing verzocht.
+
+**6.** Van de weigering van erkenning en uitvoering stelt de officier van justitie de uitvaardigende autoriteit onmiddellijk in kennis, op een wijze die schriftelijke vastlegging mogelijk maakt.

@@ -1,3 +1,3 @@
-# Artikel 5:4:17
+# Artikel 5.8.17
 
 Bij ministeriële regeling kunnen regels worden vastgesteld voor het verzamelen en verstrekken van gegevens over de uitvoering van de bepalingen van deze titel.
