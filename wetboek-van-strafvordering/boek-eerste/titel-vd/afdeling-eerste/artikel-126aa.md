@@ -6,6 +6,6 @@
 
 **3.** De voeging bij de processtukken vindt plaats zodra het belang van het onderzoek het toelaat.
 
-**4.** Indien geen processen-verbaal van de uitoefening van een van de bevoegdheden, bedoeld in de titels IVa tot en met Vc, dan wel van de toepassing van artikel 126ff, bij de processtukken zijn gevoegd, wordt van het gebruik van deze bevoegdheid in de processtukken melding gemaakt.
+**4.** Indien geen processen-verbaal van de uitoefening van een van de bevoegdheden, bedoeld in de titels IVa tot en met Vc, dan wel van de toepassing van artikel 126ff, bij de processtukken zijn gevoegd, wordt van het gebruik van deze bevoegdheid in de processtukken melding gemaakt. De eerste volzin is niet van toepassing indien voeging van de melding op grond van artikel 149b achterwege wordt gelaten.
 
 **5.** De verdachte of diens raadsman kan de officier van justitie schriftelijk verzoeken bepaalde door hem aangeduide processen-verbaal of andere voorwerpen bij de processtukken te voegen.
