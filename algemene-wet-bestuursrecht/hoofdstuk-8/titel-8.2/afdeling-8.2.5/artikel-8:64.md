@@ -8,4 +8,4 @@
 
 **4.** De bestuursrechter kan bepalen dat het onderzoek ter zitting opnieuw wordt aangevangen.
 
-**5.** De bestuursrechter kan bepalen dat de nadere zitting achterwege blijft indien partijen daarvoor toestemming hebben gegeven. Artikel 8:57, tweede en derde lid, is van toepassing.
+**5.** De bestuursrechter kan bepalen dat de nadere zitting achterwege blijft indien geen van de partijen, nadat zij zijn gewezen op hun recht ter zitting te worden gehoord, binnen een door hem gestelde redelijke termijn heeft verklaard dat zij gebruik wil maken van dit recht. Artikel 8:57, tweede en derde lid, is van toepassing.

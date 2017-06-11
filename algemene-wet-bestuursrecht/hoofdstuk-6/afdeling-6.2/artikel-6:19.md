@@ -4,7 +4,7 @@
 
 **2.** Het eerste lid geldt ook indien het bezwaar is gemaakt of het beroep is ingesteld nadat het bestuursorgaan het bestreden besluit heeft ingetrokken, gewijzigd of vervangen.
 
-**3.** Het bestuursorgaan doet onverwijld mededeling van het nieuwe besluit aan het orgaan waarbij het beroep aanhangig is.
+**3.** Het bestuursorgaan stelt het nieuwe besluit onverwijld ter beschikking aan het orgaan waarbij het beroep aanhangig is.
 
 **4.** Indien een ander orgaan een bezwaar- of beroepschrift tegen het nieuwe besluit ontvangt, zendt het dit met toepassing van artikel 6:15, eerste en tweede lid, door.
 

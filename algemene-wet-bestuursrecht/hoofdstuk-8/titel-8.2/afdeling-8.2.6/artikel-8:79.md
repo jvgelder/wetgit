@@ -1,6 +1,6 @@
 # Artikel 8:79
 
-**1.** Binnen twee weken na de dagtekening van de uitspraak zendt de griffier kosteloos een afschrift van de uitspraak of van het proces-verbaal van de mondelinge uitspraak aan partijen.
+**1.** Binnen twee weken na de dagtekening van de uitspraak stelt de griffier kosteloos een afschrift van de uitspraak of van het proces-verbaal van de mondelinge uitspraak ter beschikking van partijen.
 
 **2.** Anderen dan partijen kunnen afschriften of uittreksels van de uitspraak of van het proces-verbaal van de mondelinge uitspraak verkrijgen. Met betrekking tot de kosten is het bij en krachtens de Wet tarieven in strafzaken bepaalde van overeenkomstige toepassing.
 
