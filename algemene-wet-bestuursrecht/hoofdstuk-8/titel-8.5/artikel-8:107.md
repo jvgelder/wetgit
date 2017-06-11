@@ -4,4 +4,4 @@
 
 **2.** De griffier van de rechtbank stelt de gedingstukken met de aantekeningen van de zitting, voor zover deze op de zaak betrekking hebben, en een afschrift van de uitspraak binnen een week na ontvangst van de in het eerste lid bedoelde mededeling ter beschikking aan de griffier van de hogerberoepsrechter.
 
-**3.** Op verzoek van de hogerberoepsrechter stelt de griffier van de rechtbank het proces-verbaal van de zitting ter beschikking aan de griffier van de hogerberoepsrechter binnen een door de hogerberoepsrechter te bepalen termijn.
+**3.** Op verzoek van de hogerberoepsrechter stelt de griffier van de rechtbank het proces-verbaal van de zitting of de schriftelijke weergave van een in artikel 8:36e bedoelde beeld- of geluidsopname die het proces-verbaal vervangt, ter beschikking aan de griffier van de hogerberoepsrechter binnen een door de hogerberoepsrechter te bepalen termijn. De griffier van de hogerberoepsrechter stelt dit proces-verbaal of deze schriftelijke weergave ter beschikking aan partijen.

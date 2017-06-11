@@ -1,5 +1,7 @@
 # Artikel 8:36a
 
+Dit artikel is in werking getreden in verband met de invoering van digitaal procederen. Zie voor de procedures en gerechten waarvoor digitaal procederen geldt het Overzicht gefaseerde inwerkingtreding op www.rijksoverheid.nl/KEI.
+
 **1.** Beroep wordt langs elektronische weg ingesteld.
 
 **2.** Partijen en andere betrokkenen dienen ook de overige stukken langs elektronische weg in, tenzij de bestuursrechter anders bepaalt. Artikel 6:9 is van overeenkomstige toepassing.
