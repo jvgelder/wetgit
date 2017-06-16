@@ -1,0 +1,3 @@
+# Artikel 5.4.16 (Doortocht)
+
+De officier van justitie kan toestemming geven om een persoon die in een andere lidstaat van zijn vrijheid is beroofd en ter uitvoering van een Europees onderzoeksbevel wordt overgebracht naar een derde lidstaat, over Nederlands grondgebied te vervoeren. De artikelen 51 en 52 van de Overleveringswet zijn van overeenkomstige toepassing.

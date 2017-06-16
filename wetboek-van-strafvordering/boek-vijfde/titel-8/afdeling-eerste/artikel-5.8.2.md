@@ -1,4 +1,4 @@
-# Artikel 5:4:2
+# Artikel 5.8.2
 
 **1.** De kennisgeving van mededelingen aan de autoriteit van de uitvaardigende lidstaat of van de uitvoerende lidstaat, aan de beschermde persoon of aan de persoon die gevaar veroorzaakt geschiedt door middel van toezending van een gewone of aangetekende brief over de post, via telefax of elektronische post. Van deze wijze van kennisgeving kan worden afgeweken als zulks uitdrukkelijk is bepaald.
 

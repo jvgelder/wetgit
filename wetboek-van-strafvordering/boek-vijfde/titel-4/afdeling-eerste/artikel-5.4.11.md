@@ -1,0 +1,7 @@
+# Artikel 5.4.11 (Aansprakelijkheid)
+
+**1.** Ambtenaren van de uitvaardigende staat die in het kader van de uitvoering van een Europees onderzoeksbevel aanwezig zijn in Nederland, worden met betrekking tot tegen of door hen gepleegde misdrijven beschouwd als Nederlandse ambtenaren.
+
+**2.** Indien in het kader van de uitvoering van het bevel schade wordt veroorzaakt door ambtenaren van een andere lidstaat die aanwezig zijn op Nederlands grondgebied, is het Nederlandse recht van toepassing op die schade. De uitvaardigende lidstaat is aansprakelijk voor de aangerichte schade.
+
+**3.** De Nederlandse staat draagt zorg voor vergoeding van de schade die ambtenaren van een andere lidstaat hebben veroorzaakt.

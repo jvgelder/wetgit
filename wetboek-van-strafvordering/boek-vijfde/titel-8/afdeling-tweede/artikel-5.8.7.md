@@ -1,6 +1,6 @@
-# Artikel 5:4:7
+# Artikel 5.8.7
 
-**1.** De ambtenaren van politie, bedoeld in artikel 2, onder a van de Politiewet 2012, zijn bevoegd om in geval van een overtreding of dreigende overtreding van de maatregelen, bedoeld in artikel 5:4:6, eerste lid, de persoon die gevaar veroorzaakt, te bevelen de desbetreffende maatregel of maatregelen na te leven.
+**1.** De ambtenaren van politie, bedoeld in artikel 2, onder a van de Politiewet 2012, zijn bevoegd om in geval van een overtreding of dreigende overtreding van de maatregelen, bedoeld in artikel 5.8.6, eerste lid, de persoon die gevaar veroorzaakt, te bevelen de desbetreffende maatregel of maatregelen na te leven.
 
 **2.** De officier van justitie doet mededeling aan de volgende autoriteiten van elke overtreding van een op grond van het Europees beschermingsbevel genomen maatregel:
 

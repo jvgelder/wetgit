@@ -1,0 +1,9 @@
+# Artikel 5.4.9 (Overdracht resultaten)
+
+**1.** De officier van justitie stelt de resultaten van de uitvoering van het Europees onderzoeksbevel zo spoedig mogelijk ter beschikking aan de uitvaardigende autoriteit. Indien overeenkomstig artikel 5.4.10 een klaagschrift is ingediend of nog kan worden ingediend, vindt de overdracht van de resultaten eerst plaats nadat onherroepelijk is beslist op het klaagschrift.
+
+**2.** De officier van justitie kan bij de afgifte aan de uitvaardigende autoriteit bedingen, dat over te dragen bewijsmateriaal zal worden teruggezonden zodra daarvan het voor de strafvordering nodige gebruik is gemaakt.
+
+**3.** In afwijking van het eerste lid, kan indien de uitvaardigende autoriteit voldoende heeft gemotiveerd dat een onmiddellijke overdracht essentieel is voor het goede verloop van het onderzoek of voor de bescherming van de individuele rechten, aan de uitvaardigende autoriteit bewijsmateriaal vergaard ter uitvoering van het bevel voorlopig ter beschikking worden gesteld, indien en voor zover dit geen ernstige en onomkeerbare schade toebrengt aan de belangen van de belanghebbende. De voorlopige terbeschikkingstelling vindt plaats onder de voorwaarden dat het Nederlandse recht onverkort blijft gelden ten aanzien van de overhandigde resultaten en dat het gebruik daarvan als bewijsmiddel pas mogelijk is nadat deze definitief ter beschikking worden gesteld.
+
+**4.** Indien de over te dragen resultaten van de uitvoering van het bevel van belang zijn voor andere procedures, kan de officier van justitie op uitdrukkelijk verzoek van en na overleg met de uitvaardigende autoriteit, bewijsmateriaal ter beschikking stellen aan de uitvaardigende autoriteit onder de voorwaarde dat het wordt teruggezonden wanneer de uitvaardigende autoriteit dat niet meer nodig heeft, dan wel op een ander door de bevoegde autoriteiten afgesproken tijdstip.

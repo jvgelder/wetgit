@@ -1,0 +1,8 @@
+# Artikel 5.4.12 (Kosten)
+
+**1.** Indien de officier van justitie van oordeel is dat de kosten voor de uitvoering van een Europees onderzoeksbevel als uitzonderlijk hoog kunnen worden beschouwd, kan hij in overleg met de uitvaardigende autoriteit nagaan of en hoe de kosten kunnen worden gedeeld, dan wel of het bevel kan worden gewijzigd. De officier van justitie verstrekt de uitvaardigende autoriteit voorafgaand aan het overleg een gespecificeerde opgave van het deel van de kosten dat uitzonderlijk hoog wordt geacht.
+
+**2.** In gevallen waarin geen overeenstemming kan worden bereikt over kosten als bedoeld in het eerste lid, kan de uitvaardigende autoriteit besluiten:
+
+- a. het Europees onderzoeksbevel geheel of gedeeltelijk in te trekken, of
+- b. het Europees onderzoeksbevel te handhaven en het deel van de kosten te dragen dat uitzonderlijk hoog wordt geacht.

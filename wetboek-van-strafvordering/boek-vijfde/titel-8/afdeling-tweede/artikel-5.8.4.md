@@ -1,4 +1,4 @@
-# Artikel 5:4:4
+# Artikel 5.8.4
 
 **1.** De officier van justitie is belast met de tenuitvoerlegging van een Europees beschermingsbevel en beveelt daartoe strekkende maatregelen.
 

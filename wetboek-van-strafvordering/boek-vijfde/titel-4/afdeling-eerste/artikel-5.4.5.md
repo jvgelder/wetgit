@@ -1,0 +1,15 @@
+# Artikel 5.4.5 (Uitvoering van het bevel)
+
+**1.** De officier van justitie draagt zorg voor spoedige uitvoering van een voor erkenning en uitvoering vatbaar Europees onderzoeksbevel, met dezelfde snelheid en prioriteit als ware het een vergelijkbare binnenlandse zaak. Indien nodig treedt hij over de uitvoering van het bevel en de verwachte duur van de uitvoering in overleg met de uitvaardigende autoriteit.
+
+**2.** Bij de uitvoering van het verzoek worden de door de uitvaardigende autoriteit aangegeven vormvoorschriften en procedures in acht genomen, tenzij dit strijd oplevert met de grondbeginselen van het Nederlandse recht. Indien dit laatste het geval is, deelt de officier van justitie dit mede aan de uitvaardigende autoriteit.
+
+**3.** Indien de uitvaardigende autoriteit in het bevel heeft aangegeven dat wegens proceduretermijnen, danwel de ernst van het strafbaar feit of andere bijzonder dringende omstandigheden, een kortere doorlooptermijn voor uitvoering van het bevel nodig is dan die welke in dit artikel wordt gegeven, of dat het bevel op een bepaalde datum ten uitvoer dient te worden gelegd, wordt daarmee zoveel mogelijk rekening gehouden.
+
+**4.** Op verzoek van de uitvaardigende autoriteit mogen autoriteiten van de uitvaardigende staat bijstand verlenen bij de uitvoering van het bevel, op de wijze die is overeengekomen tussen de uitvaardigende autoriteit en de officier van justitie, tenzij dit strijd oplevert met grondbeginselen van het Nederlandse recht of met de nationale veiligheid. De autoriteiten van de uitvaardigende staat zijn gebonden aan het Nederlandse recht en volgen de aanwijzingen van de officier van justitie op.
+
+**5.** Tenzij er op grond van artikel 5.4.6 redenen tot uitstel bestaan of indien het in het bevel verlangde reeds voorhanden is, wordt de bevoegdheid door de uitvoerende autoriteit onverwijld en, onverminderd het derde lid, binnen negentig dagen na het nemen van de in artikel 5.4.2, vierde lid, bedoelde beslissing uitgevoerd.
+
+**6.** Indien het niet mogelijk is de in het vijfde lid genoemde termijn na te leven, danwel te voldoen aan de specifieke termijn of datum voor de uitvoering aangegeven door de uitvaardigende autoriteit, stelt de officier van justitie de bevoegde autoriteit van de uitvaardigende staat hiervan onverwijld in kennis, met opgave van de redenen voor de vertraging, en overlegt hij met de uitvaardigende autoriteit over een passend tijdschema voor de uitvoering van het bevel.
+
+**7.** Tijdens de uitvoering van een bevel kunnen, teneinde het onderzoek in de uitvaardigende lidstaat te bevorderen, ook bevoegdheden worden uitgeoefend die door de uitvaardigende autoriteit niet zijn voorzien in het bevel of die ten tijde van het uitvaardigen van het bevel niet konden worden bepaald. De officier van justitie stelt de uitvaardigende autoriteit hiervan onverwijld op de hoogte.
