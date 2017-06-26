@@ -9,7 +9,7 @@
 **4.** Het verzoek kan worden gedaan tot negen maanden na:
 
 - a. de dag van toezending aan de Stichting Autoriteit Financiële Markten van de in artikel 1, onderdeel d, onder 1°, 2° en 3°, van de Wet toezicht financiële verslaggeving bedoelde stukken op grond van artikel 5:25o, eerste en vierde lid, van de Wet op het financieel toezicht;
-- b. de dag van toezending aan de Stichting Autoriteit Financiële Markten van de in artikel 1, onderdeel d, onder 4° tot en met 7°, van de Wet toezicht financiële verslaggeving bedoelde stukken op grond van artikel 5:25m, zesde lid, van de Wet op het financieel toezicht;
+- b. de dag van toezending aan de Stichting Autoriteit Financiële Markten van de in artikel 1, onderdeel d, onder 4° tot en met 7°, van de Wet toezicht financiële verslaggeving bedoelde stukken op grond van artikel 5:25m, vijfde lid, van de Wet op het financieel toezicht;
 - c. de dag waarop de jaarrekening is openbaar gemaakt, bedoeld in artikel 394 lid 1, indien het een effectenuitgevende instelling betreft met statutaire zetel in Nederland, waarvan effecten alleen zijn toegelaten tot de handel op een met een gereglementeerde markt vergelijkbaar systeem in een staat die geen lidstaat is.
 
 De leden 3 en 4 van artikel 449 zijn van overeenkomstige toepassing.
