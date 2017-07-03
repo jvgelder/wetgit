@@ -2,4 +2,4 @@
 
 **1.** Indien geen beschikking tot subsidieverlening is gegeven, bevat de beschikking tot subsidievaststelling een aanduiding van de activiteiten waarvoor subsidie wordt verstrekt.
 
-**2.** De artikelen 4:32, 4:35, tweede lid, 4:38 en 4:39 zijn van overeenkomstige toepassing.
+**2.** De artikelen 4:32, 4:35, tweede en derde lid, 4:38 en 4:39 zijn van overeenkomstige toepassing.
