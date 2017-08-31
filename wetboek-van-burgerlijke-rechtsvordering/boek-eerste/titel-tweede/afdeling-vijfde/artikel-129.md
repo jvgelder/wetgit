@@ -1,3 +1,3 @@
 # Artikel 129
 
-Zolang de rechter nog geen eindvonnis heeft gewezen, kan de eiser te allen tijde zijn eis verminderen.
+Zolang de rechter nog niet heeft medegedeeld binnen welke termijn hij eindvonnis zal wijzen, kan de eiser te allen tijde zijn vordering verminderen.

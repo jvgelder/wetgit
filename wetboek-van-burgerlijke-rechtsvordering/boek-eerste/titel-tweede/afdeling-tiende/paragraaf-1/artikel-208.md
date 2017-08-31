@@ -1,7 +1,5 @@
 # Artikel 208
 
-**1.** Incidentele vorderingen worden ingesteld bij dagvaarding of bij met redenen omklede conclusie. De artikelen 85, 86, 128, 133 en 134 zijn van toepassing.
+**1.** Incidentele vorderingen worden ingesteld bij procesinleiding, verweerschrift of bij met redenen omklede conclusie. De artikelen 85, 86 en 128 zijn van toepassing. De rechter kan in afwijking van artikel 30k, vijfde lid, termijnen vaststellen voor het indienen van incidentele vorderingen.
 
-**2.** De rechter kan in bijzondere gevallen het nemen van conclusies van repliek en dupliek toestaan.
-
-**3.** Incidentele vorderingen worden zoveel mogelijk tegelijk ingesteld.
+**2.** Incidentele vorderingen worden zoveel mogelijk tegelijk ingesteld.

@@ -1,6 +1,6 @@
 # Artikel 39
 
-**1.** Het verzoek tot wraking wordt zo spoedig mogelijk ter terechtzitting behandeld door een meervoudige kamer waarin de rechter van wie wraking is verzocht, geen zitting heeft.
+**1.** Het verzoek tot wraking wordt zo spoedig mogelijk ter zitting behandeld door een meervoudige kamer waarin de rechter van wie wraking is verzocht, geen zitting heeft.
 
 **2.** De verzoeker en de rechter van wie wraking is verzocht, worden in de gelegenheid gesteld te worden gehoord. De meervoudige kamer kan ambtshalve of op verzoek van de verzoeker of de rechter van wie wraking is verzocht, bepalen dat zij niet in elkaars aanwezigheid zullen worden gehoord.
 
