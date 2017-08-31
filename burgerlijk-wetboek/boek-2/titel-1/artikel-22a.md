@@ -1,6 +1,6 @@
 # Artikel 22a
 
-**1.** Voor of bij het doen van een verzoek door het openbaar ministerie tot ontbinding van een naamloze vennootschap of een besloten vennootschap met beperkte aansprakelijkheid, kan het openbaar ministerie de rechter bij verzoekschrift vragen te bevelen dat, tot de uitspraak op genoemd verzoek in kracht van gewijsde gaat, aan de aandeelhouders de bevoegdheid tot het vervreemden, verpanden of met vruchtgebruik belasten van aandelen wordt ontzegd.
+**1.** Voor of bij het doen van een verzoek door het openbaar ministerie tot ontbinding van een naamloze vennootschap of een besloten vennootschap met beperkte aansprakelijkheid, kan het openbaar ministerie de rechter verzoeken te bevelen dat, tot de uitspraak op genoemd verzoek in kracht van gewijsde gaat, aan de aandeelhouders de bevoegdheid tot het vervreemden, verpanden of met vruchtgebruik belasten van aandelen wordt ontzegd.
 
 **2.** De rechter beslist na summier onderzoek. Het bevel wordt gegeven onder voorwaarde dat het instellen van het verzoek tot ontbinding geschiedt binnen een door de rechter daartoe te bepalen termijn. Tegen deze beschikking is geen hogere voorziening toegelaten.
 

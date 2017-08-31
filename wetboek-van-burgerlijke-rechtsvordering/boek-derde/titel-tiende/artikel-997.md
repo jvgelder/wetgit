@@ -1,8 +1,8 @@
 # Artikel 997
 
-**1.** Het verzet van een schuldeiser onderscheidenlijk een wederpartij overeenkomstig de artikelen 100 lid 3, 182 lid 3, 316 lid 2, 334l, of 404 lid 5 van boek 2 van het Burgerlijk Wetboek wordt door de rechter met de meeste spoed behandeld. Indien verschillende verzoekschriften zijn ingediend, wordt op alle tezamen beschikt.
+**1.** Het verzet van een schuldeiser onderscheidenlijk een wederpartij overeenkomstig de artikelen 100 lid 3, 182 lid 3, 316 lid 2, 334l, of 404 lid 5 van boek 2 van het Burgerlijk Wetboek wordt door de rechter met de meeste spoed behandeld. Indien verschillende verzoeken zijn ingediend, wordt op alle tezamen beschikt.
 
-**2.** Van de dag waarop de behandeling zal plaatsvinden, wordt door de griffier aankondiging gedaan in de *Nederlandse Staatscourant* en in een landelijk verspreid dagblad.
+**2.** Van de dag waarop de mondelinge behandeling zal plaatsvinden, wordt door de griffier aankondiging gedaan in de *Nederlandse Staatscourant* en in een landelijk verspreid dagblad.
 
 **3.** Voorts geeft de griffier kennis aan het kantoor van het handelsregister, waar de vennootschap is ingeschreven.
 

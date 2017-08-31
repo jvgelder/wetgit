@@ -1,6 +1,6 @@
 # Artikel 584f
 
-**1.** De beslaglegger legt op de griffie van de rechtbank in welker rechtsgebied het luchtvaartuig zich dan bevindt, neer een afschrift van het proces-verbaal van inbeslagneming, alsmede een uittreksel uit de registratie voor luchtvaartuigen als bedoeld in artikel 102, eerste lid, van de Kadasterwet, dat ten minste de gegevens bevat, bedoeld in artikel 92, tweede lid, Kadasterwet, onder a, c, d, e, f, g en j, alsmede de gegevens omtrent niet doorgehaalde voorlopige aantekeningen, dan wel een soortgelijk uittreksel uit het verdragsregister.
+**1.** De beslaglegger dient bij de rechtbank binnen het rechtsgebied waar het luchtvaartuig zich dan bevindt, een afschrift in van het proces-verbaal van inbeslagneming, alsmede een uittreksel uit de registratie voor luchtvaartuigen als bedoeld in artikel 102, eerste lid, van de Kadasterwet, dat ten minste de gegevens bevat, bedoeld in artikel 92, tweede lid, Kadasterwet, onder a, c, d, e, f, g en j, alsmede de gegevens omtrent niet doorgehaalde voorlopige aantekeningen, dan wel een soortgelijk uittreksel uit het verdragsregister.
 
 **2.** Hij verzoekt voorts aan deze rechtbank:
 

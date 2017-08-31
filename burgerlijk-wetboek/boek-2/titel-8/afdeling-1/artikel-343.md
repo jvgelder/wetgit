@@ -4,10 +4,10 @@
 
 **2.** De artikelen 336 leden 3 en 5, 337, 338 leden 1 en 3, 339 en 340, leden 1, 2 en 3 zijn van toepassing of van overeenkomstige toepassing.
 
-**3.** Is de vordering tegen een aandeelhouder ingesteld, dan kan deze een andere aandeelhouder of de vennootschap in het geding oproepen, indien hij van oordeel is dat de vordering ook of uitsluitend tegen die aandeelhouder of tegen de vennootschap had behoren te worden ingesteld. De oproeping geschiedt uiterlijk tegen de voor het nemen van de conclusie van antwoord bepaalde dag.
+**3.** Is de vordering tegen een aandeelhouder ingesteld, dan kan deze een andere aandeelhouder of de vennootschap in het geding oproepen, indien hij van oordeel is dat de vordering ook of uitsluitend tegen die aandeelhouder of tegen de vennootschap had behoren te worden ingesteld. De oproeping geschiedt uiterlijk tegen de voor het nemen van het verweerschrift bepaalde dag.
 
-**4.** Bij het bepalen van de prijs van de aandelen kan de rechter desgevorderd een billijke verhoging toepassen in verband met gedragingen van de gedaagde, of van anderen dan de gedaagde, indien aannemelijk is dat die gedragingen hebben geleid tot een vermindering van de waarde van de over te dragen aandelen en deze vermindering niet, of niet volledig, voor rekening van eiser behoort te blijven.
+**4.** Bij het bepalen van de prijs van de aandelen kan de rechter desgevorderd een billijke verhoging toepassen in verband met gedragingen van de verweerder, of van anderen dan de verweerder, indien aannemelijk is dat die gedragingen hebben geleid tot een vermindering van de waarde van de over te dragen aandelen en deze vermindering niet, of niet volledig, voor rekening van eiser behoort te blijven.
 
-**5.** Bij toewijzing van de vordering tot uittreding bevat het vonnis tevens een veroordeling van de eiser tot levering aan gedaagden van de hun, zo nodig na toepassing van artikel 343a lid 5, over te dragen aandelen.
+**5.** Bij toewijzing van de vordering tot uittreding bevat het vonnis tevens een veroordeling van de eiser tot levering aan verweerders van de hun, zo nodig na toepassing van artikel 343a lid 5, over te dragen aandelen.
 
 **6.** De rechter kan zijn beslissing omtrent de vordering voor een door hem te bepalen termijn aanhouden, indien ten processe blijkt dat de vennootschap of één of meer mede-aandeelhouders op zich nemen maatregelen te treffen waardoor het nadeel dat de aandeelhouder lijdt zoveel mogelijk wordt ongedaan gemaakt of beperkt.

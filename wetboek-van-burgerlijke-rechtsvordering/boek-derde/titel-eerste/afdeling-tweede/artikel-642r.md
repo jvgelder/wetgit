@@ -1,6 +1,6 @@
 # Artikel 642r
 
-**1.** Verschijnt de schuldeiser die de verificatie vraagt, niet ter terechtzitting van de rechtbank, dan wordt hij geacht zijn vordering voor zover zij betwist is, te hebben ingetrokken.
+**1.** Verschijnt de schuldeiser die de verificatie vraagt, niet ter zitting van de rechtbank, dan wordt hij geacht zijn vordering voor zover zij betwist is, te hebben ingetrokken.
 
 **2.** Verschijnt hij die een betwisting van enige stelling van een schuldenaar of schuldeiser deed, niet, dan wordt hij geacht deze betwisting te hebben laten varen.
 

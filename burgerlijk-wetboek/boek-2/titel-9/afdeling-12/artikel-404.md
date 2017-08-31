@@ -13,6 +13,6 @@
 
 **4.** Indien de schuldeiser dit verlangt moet, op straffe van gegrondverklaring van een verzet als bedoeld in lid 5, voor hem zekerheid worden gesteld of hem een andere waarborg worden gegeven voor de voldoening van zijn vorderingen waarvoor nog aansprakelijkheid loopt. Dit geldt niet, indien hij na het beëindigen van de aansprakelijkheid, gezien de vermogenstoestand van de rechtspersoon of uit anderen hoofde, voldoende waarborgen heeft dat deze vorderingen zullen worden voldaan.
 
-**5.** Tot twee maanden na de aankondiging kan de schuldeiser voor wiens vordering nog aansprakelijkheid loopt, tegen het voornemen tot beëindiging verzet doen door een verzoekschrift aan de rechtbank van de woonplaats van de rechtspersoon die hoofdschuldenaar is.
+**5.** Tot twee maanden na de aankondiging kan de schuldeiser voor wiens vordering nog aansprakelijkheid loopt, tegen het voornemen tot beëindiging verzet doen door het indienen van een verzoek bij de rechtbank van de woonplaats van de rechtspersoon die hoofdschuldenaar is.
 
 **6.** De rechter verklaart het verzet slechts gegrond nadat een door hem omschreven termijn om een door hem omschreven waarborg te geven is verlopen, zonder dat deze is gegeven.

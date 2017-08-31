@@ -6,4 +6,6 @@ Tegen beschikkingen ingevolge
 - b. artikel 278, lid 2 van Boek 1 van het Burgerlijk Wetboek;
 - c. artikel 253s of 336a van Boek 1 van het Burgerlijk Wetboek;
 - d. artikel 435, tweede lid, van Boek 1 van het Burgerlijk Wetboek;
-- e. artikel 452, tweede lid, van Boek 1 van het Burgerlijk Wetboek staat geen andere voorziening open dan cassatie in het belang der wet.
+- e. artikel 452, tweede lid, van Boek 1 van het Burgerlijk Wetboek,
+
+staat geen andere voorziening open dan cassatie in het belang der wet.

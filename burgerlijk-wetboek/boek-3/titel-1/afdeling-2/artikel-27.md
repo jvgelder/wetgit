@@ -8,4 +8,4 @@
 
 Op de onjuistheid kan echter geen beroep worden gedaan ten nadele van hen die, daarmee onbekend, de verkrijger van het vonnis onder bijzondere titel zijn opgevolgd.
 
-**4.** Een openbare oproeping als bedoeld in lid 1 geschiedt overeenkomstig artikel 54, tweede en derde lid van het Wetboek van Burgerlijke Rechtsvordering. Een openbaar exploit als bedoeld in lid 2 geschiedt op dezelfde wijze, tenzij de rechter nadere maatregelen voorschrijft als bedoeld in lid 1. De in lid 1 bedoelde maatregelen kunnen bestaan in het voorschrijven van al of niet herhaalde aankondigingen van een door de rechter vast te stellen inhoud in één of meer binnen- of buitenlandse dagbladen.
+**4.** Een openbare oproeping als bedoeld in lid 1 geschiedt overeenkomstig artikel 54, tweede en derde lid van het Wetboek van Burgerlijke Rechtsvordering. Een openbaar exploot als bedoeld in lid 2 geschiedt op dezelfde wijze, tenzij de rechter nadere maatregelen voorschrijft als bedoeld in lid 1. De in lid 1 bedoelde maatregelen kunnen bestaan in het voorschrijven van al of niet herhaalde aankondigingen van een door de rechter vast te stellen inhoud in één of meer binnen- of buitenlandse dagbladen.

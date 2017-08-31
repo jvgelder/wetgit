@@ -1,6 +1,6 @@
 # Artikel 259
 
-**1.** Indien een overeenkomst ertoe strekt een rechthebbende op of een gebruiker van een registergoed als zodanig te verplichten tot een prestatie die niet bestaat in of gepaard gaat met het dulden van voortdurend houderschap, kan de rechter op zijn verlangen de gevolgen van de overeenkomst wijzigen of deze geheel of gedeeltelijk ontbinden:
+**1.** Indien een overeenkomst ertoe strekt een rechthebbende op of een gebruiker van een registergoed als zodanig te verplichten tot een prestatie die niet bestaat in of gepaard gaat met het dulden van voortdurend houderschap, kan de rechter op zijn vordering de gevolgen van de overeenkomst wijzigen of deze geheel of gedeeltelijk ontbinden:
 
 - a. indien ten minste tien jaren na het sluiten van de overeenkomst zijn verlopen en het ongewijzigd voortduren van de verplichting in strijd is met het algemeen belang;
 - b. indien de schuldeiser bij de nakoming van de verplichting geen redelijk belang meer heeft en het niet aannemelijk is dat dit belang zal terugkeren.

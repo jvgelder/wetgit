@@ -4,6 +4,6 @@
 
 **2.** Rusten op een zaak meer pandrechten, dan komt deze bevoegdheid uitsluitend toe aan de hoogst gerangschikte pandhouder, die tot executie wenst over te gaan.
 
-**3.** De pandhouder, die van deze bevoegdheid gebruik wil maken, dient zulks uiterlijk op het tijdstip van de verkoop bij exploit aan de beslaglegger, aan te zeggen met opgave van de termijn binnen welke hij tot verkoop zal overgaan.
+**3.** De pandhouder, die van deze bevoegdheid gebruik wil maken, dient zulks uiterlijk op het tijdstip van de verkoop bij exploot aan de beslaglegger, aan te zeggen met opgave van de termijn binnen welke hij tot verkoop zal overgaan.
 
 **4.** Zolang geen aanzegging als voormeld plaatsvindt, blijft de beslaglegger bevoegd de executie voort te zetten.
