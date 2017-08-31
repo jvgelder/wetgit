@@ -1,5 +1,5 @@
 # Artikel 719
 
-**1.** Onverminderd hetgeen voortvloeit uit artikel 702, moeten op straffe van nietigheid in het beslagexploit worden vermeld het bedrag waarvoor het in artikel 700 bedoelde verlof werd verleend, alsmede waar de hoofdzaak aanhangig is of binnen welke termijn zij blijkens het verlof ingesteld moet worden.
+**1.** Onverminderd hetgeen voortvloeit uit artikel 702, moeten op straffe van nietigheid in het beslagexploot worden vermeld het bedrag waarvoor het in artikel 700 bedoelde verlof werd verleend, alsmede waar de hoofdzaak aanhangig is of binnen welke termijn zij blijkens het verlof ingesteld moet worden.
 
-**2.** Bij het beslagexploot wordt aan de derde tevens een afschrift betekend van het verlof van de voorzieningenrechter en van de procesinleiding waarop het is gegeven.
+**2.** Bij het beslagexploot wordt aan de derde tevens een afschrift betekend van het verlof van de voorzieningenrechter en van het verzoekschrift waarop het is gegeven.

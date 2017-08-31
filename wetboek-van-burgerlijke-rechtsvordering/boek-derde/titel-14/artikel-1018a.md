@@ -1,8 +1,8 @@
 # Artikel 1018a
 
-**1.** Indien een veelheid aan personen door een gebeurtenis of gelijksoortige gebeurtenissen is benadeeld, kan, voordat een zaak aanhangig is, de rechtbank, teneinde een overeenkomst, bedoeld in artikel 907, eerste lid, van Boek 7 van het Burgerlijk Wetboek, te beproeven, op verzoek van een stichting of vereniging, bedoeld in artikel 907, derde lid, onderdeel f, van Boek 7 van het Burgerlijk Wetboek en van de persoon of personen die voor deze gebeurtenis of gebeurtenissen verantwoordelijk worden gehouden, dan wel op verzoek van een van hen, een verschijning ter terechtzitting van deze partijen bevelen.
+**1.** Indien een veelheid aan personen door een gebeurtenis of gelijksoortige gebeurtenissen is benadeeld, kan, voordat een zaak aanhangig is, de rechtbank, teneinde een overeenkomst, bedoeld in artikel 907, eerste lid, van Boek 7 van het Burgerlijk Wetboek, te beproeven, op verzoek van een stichting of vereniging, bedoeld in artikel 907, derde lid, onderdeel f, van Boek 7 van het Burgerlijk Wetboek en van de persoon of personen die voor deze gebeurtenis of gebeurtenissen verantwoordelijk worden gehouden, dan wel op verzoek van een van hen, een verschijning ter zitting van deze partijen bevelen.
 
-**2.** De procesinleiding vermeldt:
+**2.** Het verzoekschrift vermeldt:
 
 - a. de naam en woonplaats van de verzoeker of verzoekers;
 - b. de naam en woonplaats van de in het eerste lid bedoelde partijen waarvan verschijning wordt verzocht;

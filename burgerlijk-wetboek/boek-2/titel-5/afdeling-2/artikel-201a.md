@@ -6,7 +6,7 @@
 
 **3.** Indien tegen een of meer verweerders verstek is verleend, moet de rechter ambtshalve onderzoeken of de eiser of eisers de vereisten van lid 1 vervullen.
 
-**4.** De rechter wijst de vordering tegen alle verweerders af, indien een gedaagde ondanks de vergoeding ernstige stoffelijke schade zou lijden door de overdracht, een gedaagde houder is van een aandeel waaraan de statuten een bijzonder recht inzake de zeggenschap in de vennootschap verbinden of een eiser jegens een gedaagde afstand heeft gedaan van zijn bevoegdheid de vordering in te stellen.
+**4.** De rechter wijst de vordering tegen alle verweerders af, indien een verweerder ondanks de vergoeding ernstige stoffelijke schade zou lijden door de overdracht, een verweerder houder is van een aandeel waaraan de statuten een bijzonder recht inzake de zeggenschap in de vennootschap verbinden of een eiser jegens een verweerder afstand heeft gedaan van zijn bevoegdheid de vordering in te stellen.
 
 **5.** Indien de rechter oordeelt dat de leden 1 en 4 de toewijzing van de vordering niet beletten, kan hij bevelen dat een of drie deskundigen zullen berichten over de waarde van de over te dragen aandelen. De eerste drie zinnen van artikel 350 lid 3 en de artikelen 351 en 352 zijn van toepassing. De rechter stelt de prijs vast die de over te dragen aandelen op een door hem te bepalen dag hebben. Zo lang en voor zover de prijs niet is betaald, wordt hij verhoogd met rente, gelijk aan de wettelijke rente, van die dag af tot de overdracht; uitkeringen op de aandelen die in dit tijdvak betaalbaar worden gesteld, strekken op de dag van betaalbaarstelling tot gedeeltelijke betaling van de prijs.
 

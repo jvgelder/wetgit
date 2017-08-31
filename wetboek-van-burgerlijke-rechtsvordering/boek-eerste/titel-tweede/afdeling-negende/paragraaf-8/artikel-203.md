@@ -2,7 +2,7 @@
 
 **1.** Het verzoek wordt gedaan aan de rechter waar het geding aanhangig is of, indien het niet aanhangig is, aan de rechter die vermoedelijk bevoegd zal zijn daarvan kennis te nemen. Indien de zaak door de kantonrechter moet worden behandeld en beslist, wordt het verzoek gedaan aan de kantonrechter. De rechter beoordeelt summierlijk of hij absoluut bevoegd is en of de zaak door de kantonrechter moet worden behandeld en beslist.
 
-**2.** De procesinleiding houdt in:
+**2.** Het verzoekschrift houdt in:
 
 - a. de aard en het beloop van de vordering;
 - b. de punten waarover het oordeel van de deskundigen wordt gevraagd of de plaats of de zaak die in ogenschouw moet worden genomen;

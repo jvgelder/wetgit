@@ -2,7 +2,7 @@
 
 **1.** In zaken van echtscheiding of scheiding van tafel en bed kan ieder der echtgenoten om voorlopige voorzieningen als bedoeld in de artikelen 822 en 823 verzoeken. Een verzoek tot voorlopige voorzieningen kan worden gedaan tot het tijdstip waarop een zodanige voorziening, indien gegeven, ingevolge artikel 826 haar kracht verliest.
 
-**2.** De behandeling ter terechtzitting vangt niet later aan dan in de derde week volgende op die waarin de voorziening is gevraagd.
+**2.** De mondelinge behandeling vangt niet later aan dan in de derde week volgende op die waarin de voorziening is gevraagd.
 
 **3.** De rechter beslist zo spoedig mogelijk na de mondelinge behandeling.
 
