@@ -6,6 +6,6 @@
 
 **3.** Indien de vordering wordt toegewezen, bepaalt de rechter de dag waarop zowel de hoofdzaak als de zaak in vrijwaring worden voortgezet. Betreft de zaak in vrijwaring een vordering die ongeacht het beloop of de waarde door de kantonrechter moet worden behandeld, dan verwijst de rechter beide zaken daarbij zo nodig, met overeenkomstige toepassing van artikel 71, naar de kantonrechter.
 
-**4.** Het vonnis waarbij de oproeping in vrijwaring is toegestaan, behoeft aan de waarborg niet betekend te worden. De procesinleiding moet de in het vonnis vermelde beslissing behelzen; bij die procesinleiding moet de procesinleiding in de hoofdzaak in afschrift worden betekend.
+**4.** Het vonnis waarbij de oproeping in vrijwaring is toegestaan, behoeft aan de waarborg niet betekend te worden. De procesinleiding moet de in het vonnis vermelde beslissing behelzen; bij de betekening of bezorging van die procesinleiding moet het oproepingsbericht in de hoofdzaak in afschrift worden gevoegd.
 
 **5.** Indien de vordering wordt afgewezen, bepaalt de rechter bij die beslissing de dag waarop de zaak zal worden voortgezet of beveelt hij een verschijning van partijen ter zitting.

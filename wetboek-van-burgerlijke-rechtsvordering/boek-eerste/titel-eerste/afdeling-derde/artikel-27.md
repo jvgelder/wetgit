@@ -1,6 +1,6 @@
 # Artikel 27
 
-**1.** De terechtzitting is openbaar. De rechter kan evenwel gehele of gedeeltelijke behandeling met gesloten deuren of slechts met toelating van bepaalde personen bevelen:
+**1.** De zitting is openbaar. De rechter kan evenwel gehele of gedeeltelijke behandeling met gesloten deuren of slechts met toelating van bepaalde personen bevelen:
 
 - a. in het belang van de openbare orde of de goede zeden,
 - b. in het belang van de veiligheid van de Staat,
