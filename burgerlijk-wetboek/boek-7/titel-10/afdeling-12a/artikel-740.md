@@ -1,6 +1,6 @@
 # Artikel 740
 
-**1.** Op de arbeidsovereenkomst van de zeevarende in de zeevisserij zijn de afdelingen 1 tot en met 9 en 11 en 12 van deze titel van toepassing, voor zover daarvan in deze afdeling niet is afgeweken. De artikelen 708, 715 en 717 zijn niet van toepassing op de arbeidsovereenkomst in de zeevisserij.
+**1.** Op de arbeidsovereenkomst van de zeevarende in de zeevisserij zijn de afdelingen 1 tot en met 9 en 11 en 12 van deze titel van toepassing, voor zover daarvan in deze afdeling niet is afgeweken. De artikelen 708, 715, 717 en 738a tot en met 738f zijn niet van toepassing op de arbeidsovereenkomst in de zeevisserij.
 
 **2.** Op de arbeidsovereenkomst van de zeevarende in de kustvisserij zijn de afdelingen 1 tot en met 9 en 11 van deze titel van toepassing.
 
