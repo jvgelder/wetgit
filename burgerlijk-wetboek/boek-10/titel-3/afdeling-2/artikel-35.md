@@ -1,6 +1,6 @@
 # Artikel 35
 
-**1.** De persoonlijke rechtsbetrekkingen tussen de echtgenoten onderling worden beheerst door het recht dat de echtgenoten voor of tijdens het huwelijk, al dan niet met wijziging van een eerdere aanwijzing, hebben aangewezen.
+**1.** De persoonlijke rechtsbetrekkingen tussen de echtgenoten onderling die niet worden begrepen onder de Verordening (EU) nr. 2016/1103, worden beheerst door het recht dat de echtgenoten voor of tijdens het huwelijk, al dan niet met wijziging van een eerdere aanwijzing, hebben aangewezen.
 
 **2.** De echtgenoten kunnen slechts een van de volgende rechtsstelsels aanwijzen:
 
