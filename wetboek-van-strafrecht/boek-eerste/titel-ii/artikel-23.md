@@ -8,17 +8,17 @@
 
 **4.** Er zijn zes categorieën:
 
-de eerste categorie, € 335 Per 1 januari 2016: € 410.;
+de eerste categorie, € 335 Per 1 januari 2018: € 415.;
 
-de tweede categorie, € 3 350 Per 1 januari 2016: € 4.100.;
+de tweede categorie, € 3 350 Per 1 januari 2018: € 4.150.;
 
-de derde categorie, € 6 700 Per 1 januari 2016: € 8.200.;
+de derde categorie, € 6 700 Per 1 januari 2018: € 8.300.;
 
-de vierde categorie, € 16 750 Per 1 januari 2016: € 20.500.;
+de vierde categorie, € 16 750 Per 1 januari 2018: € 20.750.;
 
-de vijfde categorie, € 67 000 Per 1 januari 2016: € 82.000.;
+de vijfde categorie, € 67 000 Per 1 januari 2018: € 83.000.;
 
-de zesde categorie, € 670 000 Per 1 januari 2016: € 820.000..
+de zesde categorie, € 670 000 Per 1 januari 2018: € 830.000..
 
 **5.** Voor een overtreding, onderscheidenlijk een misdrijf, waarop geen geldboete is gesteld, kan een geldboete worden opgelegd tot ten hoogste het bedrag van de eerste, onderscheidenlijk de derde categorie.
 
