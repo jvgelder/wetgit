@@ -1,0 +1,8 @@
+# Artikel 513
+
+**1.** De organisator is verplicht de reiziger onverwijld hulp en bijstand te verlenen indien de reiziger in moeilijkheden verkeert, daaronder begrepen de in artikel 510, lid 9, bedoelde omstandigheden, in het bijzonder door:
+
+- a) goede informatie te verstrekken over medische diensten, plaatselijke autoriteiten en consulaire bijstand;
+- b) de reiziger te helpen bij het gebruik van communicatie op afstand en bij het vinden van alternatieve reisarrangementen.
+
+**2.** Indien de moeilijkheden het gevolg zijn van opzet of nalatigheid van de reiziger kan de organisator voor de verleende hulp en bijstand een redelijke vergoeding vragen. Die vergoeding bedraagt in geen geval meer dan de werkelijke kosten voor de organisator.

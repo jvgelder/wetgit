@@ -1,3 +1,0 @@
-# Artikel 510
-
-Een tekortkoming in de nakoming van een verbintenis die hem kan worden toegerekend, verplicht de reisorganisator mede tot vergoeding van ander nadeel dan vermogensschade, voor zover door die tekortkoming derving van reisgenot is veroorzaakt.

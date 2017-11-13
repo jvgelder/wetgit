@@ -1,0 +1,5 @@
+# Artikel 503
+
+**1.** De informatie die op grond van artikel 502, lid 1, onderdelen a, c, d, e en g aan de reiziger wordt verstrekt is onderdeel van de pakketreisovereenkomst en wordt niet gewijzigd, tenzij de partijen bij de overeenkomst uitdrukkelijk anders overeenkomen. De organisator, en, indien van toepassing, de doorverkoper, deelt de reiziger alle wijzigingen in de precontractuele informatie op duidelijke, begrijpelijke en in het oog springende wijze mee voordat de pakketreisovereenkomst wordt gesloten.
+
+**2.** Indien de organisator, en, indien van toepassing, de doorverkoper, de vereisten inzake informatie over bijkomende vergoedingen, toeslagen of andere kosten als bedoeld in artikel 502, lid 1, onderdeel c, niet heeft nageleefd voordat de pakketreisovereenkomst wordt gesloten, zijn deze vergoedingen, toeslagen of andere kosten niet voor rekening van de reiziger.

@@ -1,0 +1,7 @@
+# Artikel 506
+
+**1.** Reizigers kunnen de rechtsverhouding tot de organisator die voortvloeit uit de pakketreisovereenkomst overdragen aan een persoon die voldoet aan alle voorwaarden die voor die overeenkomst gelden, mits zij de organisator binnen een redelijke termijn vóór het begin van de pakketreis via een duurzame gegevensdrager op de hoogte stellen. Van een redelijke termijn is in ieder geval sprake als de organisator uiterlijk zeven dagen vóór het begin van de pakketreis op de hoogte wordt gesteld.
+
+**2.** Degene die de pakketreisovereenkomst overdraagt, en degene die de overeenkomst overneemt, zijn gezamenlijk en hoofdelijk aansprakelijk voor de betaling van het nog verschuldigde bedrag en voor eventuele bijkomende vergoedingen, toeslagen en andere kosten die voortvloeien uit de overdracht. De organisator stelt degene die de overeenkomst overdraagt in kennis van de werkelijke kosten van de overdracht. Deze kosten mogen niet onredelijk zijn en niet meer bedragen dan de werkelijke kosten die voor de organisator voortvloeien uit de overdracht.
+
+**3.** De organisator voorziet degene die de pakketreisovereenkomst overdraagt van bewijsstukken van de bijkomende vergoedingen, toeslagen en andere kosten die uit de overdracht voortvloeien.

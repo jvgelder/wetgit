@@ -1,0 +1,3 @@
+# Artikel 505
+
+Op de handelaar rust de bewijslast voor de naleving van de in de artikelen 502, 503 en 504 neergelegde informatievoorschriften.
