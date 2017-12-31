@@ -19,7 +19,7 @@
 
 **6.** Vruchten van goederen die niet in de gemeenschap vallen, vallen evenmin in de gemeenschap. Buiten de gemeenschap valt hetgeen wordt geïnd op een vordering die buiten de gemeenschap valt, alsmede een vordering tot vergoeding die in de plaats van een eigen goed van een echtgenoot treedt, waaronder begrepen een vordering ter zake van waardevermindering van zulk een goed.
 
-**7.** De gemeenschap omvat, wat haar lasten betreft, alle vóór het bestaan van de gemeenschap ontstane gemeenschappelijke schulden, alle schulden betreffende goederen die reeds vóór de aanvang van de gemeenschap aan de echtgenoten gezamenlijk toebehoorden, en alle tijdens het bestaan van de gemeenschap ontstane schulden van ieder van de echtgenoten, met uitzondering van schulden:
+**7.** De gemeenschap omvat, wat haar lasten betreft, alle vóór het bestaan van de gemeenschap ontstane gemeenschappelijke schulden, alle schulden betreffende goederen die reeds vóór de aanvang van de gemeenschap aan de echtgenoten gezamenlijk toebehoorden, en alle tijdens het bestaan van de gemeenschap ontstane schulden van ieder van de echtgenoten, met uitzondering van schulden:
 
 - a. betreffende van de gemeenschap uitgezonderde goederen;
 - b. die behoren tot een nalatenschap waartoe een echtgenoot is gerechtigd;
