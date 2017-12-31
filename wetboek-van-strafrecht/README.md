@@ -12,7 +12,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Eerste afdeling Onttrekking aan het verkeer, ontneming van het wederrechtelijk verkregen voordeel en schadevergoeding](boek-eerste/titel-iia/afdeling-eerste/)
   - [Tweede afdeling Plaatsing in een psychiatrisch ziekenhuis en terbeschikkingstelling](boek-eerste/titel-iia/afdeling-tweede/)
   - [Derde afdeling Plaatsing in een inrichting voor stelselmatige daders](boek-eerste/titel-iia/afdeling-derde/)
-  - [Vierde afdeling Oplegging vrijheidsbeperkende maatregel](boek-eerste/titel-iia/afdeling-vierde/)
+  - [Vierde afdeling Gedragsbeïnvloedende en vrijheidsbeperkende maatregelen](boek-eerste/titel-iia/afdeling-vierde/)
 - [Titel III Uitsluiting en verhoging van strafbaarheid](boek-eerste/titel-iii/)
 - [Titel IIIa Gronden voor vermindering van straf](boek-eerste/titel-iiia/)
 - [Titel IV Poging en voorbereiding](boek-eerste/titel-iv/)

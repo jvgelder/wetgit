@@ -69,6 +69,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Vierde afdeling Technische hulpmiddelen](boek-eerste/titel-vd/afdeling-vierde/)
   - [Vijfde afdeling Verbod op doorlaten](boek-eerste/titel-vd/afdeling-vijfde/)
 - [Titel VE Verkennend onderzoek](boek-eerste/titel-ve/)
+- [Titel VF Vastleggen en bewaren van kentekengegevens](boek-eerste/titel-vf/)
 - [Titel VI Beteekenis van sommige in het wetboek voorkomende uitdrukkingen](boek-eerste/titel-vi/)
 - [Titel I Het opsporingsonderzoek](boek-tweede/titel-i/)
   - [Eerste afdeeling Algemeene bepalingen](boek-tweede/titel-i/afdeling-eerste/)
