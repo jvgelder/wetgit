@@ -6,4 +6,4 @@
 
 **3.** Tenzij bij de instelling van het vruchtgebruik anders wordt bepaald wordt het aan een appartementsrecht verbonden stemrecht in de vergadering van eigenaars uitgeoefend door de vruchtgebruiker.
 
-**4.** Artikel 122 is van overeenkomstige toepassing bij de vestiging, bij overdracht en bij het einde van het vruchtgebruik van een appartementsrecht.
+**4.** Artikel 122 en artikel 113 lid 5, tweede volzin, zijn van overeenkomstige toepassing bij de vestiging, bij overdracht en bij het einde van het vruchtgebruik van een appartementsrecht.
