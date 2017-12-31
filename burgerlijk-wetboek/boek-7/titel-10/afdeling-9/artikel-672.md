@@ -13,7 +13,7 @@
 
 **4.** De door de werknemer in acht te nemen termijn van opzegging bedraagt één maand.
 
-**5.** Indien de toestemming, bedoeld in artikel 671a, lid 1, is verleend, wordt de door de werkgever in acht te nemen termijn van opzegging verkort met de duur van de periode die aanvangt op de datum waarop het volledige verzoek om toestemming is ontvangen en eindigt op de datum van dagtekening van de beslissing op het verzoek om toestemming, met dien verstande dat een termijn van ten minste een maand resteert.
+**5.** Indien de toestemming, bedoeld in artikel 671a, lid 1 of lid 2, is verleend, wordt de door de werkgever in acht te nemen termijn van opzegging verkort met de duur van de periode die aanvangt op de datum waarop het volledige verzoek om toestemming is ontvangen en eindigt op de datum van dagtekening van de beslissing op het verzoek om toestemming, met dien verstande dat een termijn van ten minste een maand resteert.
 
 **6.** De termijn, bedoeld in lid 2 of lid 3, kan slechts worden verkort bij collectieve arbeidsovereenkomst of bij regeling door of namens een daartoe bevoegd bestuursorgaan. De termijn kan schriftelijk worden verlengd.
 
