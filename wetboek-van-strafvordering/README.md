@@ -61,6 +61,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Derde afdeling Opnemen en onderzoek communicatie](boek-eerste/titel-vb/afdeling-derde/)
   - [Derde afdeling A Vorderen van gegevens](boek-eerste/titel-vb/afdeling-a/)
   - [Vierde afdeling Onderzoek van voorwerpen, vervoermiddelen en kleding](boek-eerste/titel-vb/afdeling-vierde/)
+  - [Vijfde afdeling Onderzoek aan het lichaam en DNA-onderzoek](boek-eerste/titel-vb/afdeling-vijfde/)
 - [Titel VC Bijstand aan opsporing van terroristische misdrijven door burgers](boek-eerste/titel-vc/)
 - [Titel VD Algemene regels betreffende de bevoegdheden in de titels IVA tot en met VC](boek-eerste/titel-vd/)
   - [Eerste afdeling Voeging bij de processtukken](boek-eerste/titel-vd/afdeling-eerste/)
