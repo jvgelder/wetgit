@@ -1,6 +1,6 @@
 # Artikel 616
 
-**1.** Ingeval van geschil over een krachtens vonnis of beschikking te stellen zekerheid wordt daarover op vordering van de meest gerede partij in kort geding beslist door de voorzieningenrechter van de rechtbank, door wie of door wiens college de zaak in eerste aanleg is behandeld, of, in geval van een arbitraal vonnis, van de rechtbank ter griffie waarvan dat vonnis is nedergelegd.
+**1.** Ingeval van geschil over een krachtens vonnis of beschikking te stellen zekerheid wordt daarover op vordering van de meest gerede partij in kort geding beslist door de voorzieningenrechter van de rechtbank, door wie of door wiens college de zaak in eerste aanleg is behandeld, of, in geval van een arbitraal vonnis, van de rechtbank van het arrondissement waarin de plaats van de arbitrage is gelegen.
 
 **2.** Gaat het om een vonnis of beschikking van de kantonrechter, dan wordt de vordering voor deze ingesteld. Gaat het om een uitspraak van een gerechtshof in eerste aanleg, dan wordt de vordering ingesteld voor de voorzieningenrechter van de rechtbank die naar de gewone regels in eerste aanleg bevoegd zou zijn.
 

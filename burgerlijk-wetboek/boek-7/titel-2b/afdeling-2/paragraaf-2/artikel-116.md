@@ -4,4 +4,4 @@
 
 **2.** Evenmin kan worden bedongen dat in geval de huurkoper in de nakoming van zijn verplichtingen tekortschiet, de huurkoopovereenkomst van rechtswege wordt ontbonden of eindigt, dan wel door de huurverkoper kan worden ontbonden of beëindigd zonder ingebrekestelling.
 
-**3.** De verhuurder mag niet tot ontbinding of beëindiging overgaan dan nadat de bij de ingebrekestelling gestelde redelijke termijn van tenminste twee maanden is verstreken en de huurverkoper de huurkoper heeft uitgenodigd om met hem in overleg te treden over diens betalingsachterstand, tenzij dit van de huurverkoper in redelijkheid niet kan worden gevergd.
+**3.** De huurverkoper mag niet tot ontbinding of beëindiging overgaan dan nadat de bij de ingebrekestelling gestelde redelijke termijn van tenminste twee maanden is verstreken en de huurverkoper de huurkoper heeft uitgenodigd om met hem in overleg te treden over diens betalingsachterstand, tenzij dit van de huurverkoper in redelijkheid niet kan worden gevergd.

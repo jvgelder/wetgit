@@ -8,4 +8,4 @@
 
 **4.** Zo spoedig mogelijk nadat het verzoek tot verbindendverklaring onherroepelijk is afgewezen, dragen de verzoekers er zorg voor dat de personen ten behoeve van wie de overeenkomst is gesloten, daar op een door de rechter te bepalen wijze van op de hoogte worden gebracht.
 
-**5.** De verzoekers kunnen het gerechtshof te Amsterdam verzoeken om ter uitvoering van de in het derde en vierde lid bedoelde meldingen en aankondigingen nadere aanwijzingen te verstrekken.
+**5.** De verzoekers kunnen het gerechtshof Amsterdam verzoeken om ter uitvoering van de in het derde en vierde lid bedoelde meldingen en aankondigingen nadere aanwijzingen te verstrekken.

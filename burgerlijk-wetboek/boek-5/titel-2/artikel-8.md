@@ -4,6 +4,6 @@
 
 **2.** Indien de zaak zich niet voor verkoop leent, is de burgemeester bevoegd haar om niet aan een derde in eigendom over te dragen of te vernietigen.
 
-**3.** Indien de gevonden zaak een dier is, is de burgemeester na verloop van twee weken, nadat het dier door de gemeente in bewaring is genomen, bevoegd het zo mogelijk tegen betaling van een koopprijs, en anders om niet, aan een derde in eigendom over te dragen. Mocht ook dit laatste zijn uitgesloten, dan is de burgemeester bevoegd het dier te doen afmaken. De termijn van twee weken behoeft niet te worden in acht genomen, indien het dier slechts met onevenredig hoge kosten gedurende dat tijdvak kan worden bewaard, of afmaking om geneeskundige redenen vereist is.
+**3.** Indien een dier wordt gevonden, is de burgemeester na verloop van twee weken, nadat het dier door de gemeente in bewaring is genomen, bevoegd het zo mogelijk tegen betaling van een koopprijs, en anders om niet, aan een derde in eigendom over te dragen. Mocht ook dit laatste zijn uitgesloten, dan is de burgemeester bevoegd het dier te doen afmaken. De termijn van twee weken behoeft niet te worden in acht genomen, indien het dier slechts met onevenredig hoge kosten gedurende dat tijdvak kan worden bewaard, of afmaking om geneeskundige redenen vereist is.
 
 **4.** De opbrengst treedt in de plaats van de zaak.

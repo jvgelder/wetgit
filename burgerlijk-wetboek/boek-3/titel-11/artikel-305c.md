@@ -1,6 +1,6 @@
 # Artikel 305c
 
-**1.** Een organisatie of openbaar lichaam met zetel buiten Nederland welke geplaatst is op de lijst, bedoeld in artikel 4 lid 3 van richtlijn nr. 98/27/EG van het Europees Parlement en de Raad van de Europese Unie van 19 mei 1998 betreffende het doen staken van inbreuken in het raam van de bescherming van consumentenbelangen (PbEG L 166), kan een rechtsvordering instellen die strekt tot bescherming van de gelijksoortige belangen van andere personen die hun gewone verblijfplaats hebben in het land waar de organisatie of het openbaar lichaam gezeteld is, voorzover de organisatie deze belangen ingevolge haar doelstelling behartigt of aan het openbaar lichaam de behartiging van deze belangen is toevertrouwd.
+**1.** Een organisatie of openbaar lichaam met zetel buiten Nederland welke geplaatst is op de lijst, bedoeld in artikel 4 lid 3 van richtlijn nr. 2009/22/EG van het Europees Parlement en de Raad van 23 april 2009 betreffende het doen staken van inbreuken in het raam van de bescherming van de consumentenbelangen (PbEG L 110), kan een rechtsvordering instellen die strekt tot bescherming van de gelijksoortige belangen van andere personen die hun gewone verblijfplaats hebben in het land waar de organisatie of het openbaar lichaam gezeteld is, voorzover de organisatie deze belangen ingevolge haar doelstelling behartigt of aan het openbaar lichaam de behartiging van deze belangen is toevertrouwd.
 
 **2.** De leden 2 tot en met 5 van artikel 305a zijn van overeenkomstige toepassing.
 
