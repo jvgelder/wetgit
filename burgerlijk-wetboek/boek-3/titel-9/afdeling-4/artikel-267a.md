@@ -4,4 +4,4 @@
 
 **2.** De in lid 1 bedoelde verplichtingen gelden vanaf het moment van aanzegging van de executie, als bedoeld in artikel 544 van het Wetboek van Burgerlijke Rechtsvordering.
 
-**3.** De hypotheekhouder kan ingeval van weigering de bezichtiging doen plaatsvinden met behulp van de sterke arm.
+**3.** De hypotheekhouder kan in geval van weigering de bezichtiging doen plaatsvinden met toepassing van artikel 550 van het Wetboek van Burgerlijke Rechtsvordering.
