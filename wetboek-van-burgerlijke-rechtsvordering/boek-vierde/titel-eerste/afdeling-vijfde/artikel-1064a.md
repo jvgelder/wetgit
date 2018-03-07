@@ -1,6 +1,6 @@
 # Artikel 1064a
 
-**1.** De vordering tot vernietiging wordt ingesteld bij het gerechtshof van het ressort waarin de plaats van arbitrage is gelegen.
+**1.** De vordering tot vernietiging wordt ingesteld bij het gerechtshof van het ressort waarin de plaats van arbitrage is gelegen. Indien de plaats van arbitrage is gelegen in het ressort Amsterdam en partijen dit uitdrukkelijk zijn overeengekomen, kan de vordering tot vernietiging worden ingesteld bij de internationale handelskamer van het gerechtshof Amsterdam («Netherlands Commercial Court of Appeal»). Artikel 30r is van overeenkomstige toepassing.
 
 **2.** De bevoegdheid tot het instellen van de vordering tot vernietiging vervalt drie maanden na de dag van verzending van het vonnis. Indien de partijen zijn overeengekomen gebruik te maken van het in artikel 1058, eerste lid, onderdeel b, bepaalde, vervalt deze bevoegdheid drie maanden na de dag van nederlegging van het vonnis. Wordt echter het vonnis, voorzien van een verlof tot tenuitvoerlegging, aan de wederpartij betekend, dan kan die partij, ongeacht het verstreken zijn van de termijn van drie maanden genoemd in de vorige zin, alsnog binnen drie maanden na deze betekening de vordering tot vernietiging instellen.
 
