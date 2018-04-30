@@ -38,7 +38,7 @@ Wet financiële voorzieningen privatisering ABP
 
 Wet milieubeheer: artikel 18.16a, eerste, tweede of vijfde lid
 
-Wet op de inlichtingen- en veiligheidsdiensten 2002: hoofdstuk 4
+Wet op de inlichtingen- en veiligheidsdiensten 2017: hoofdstuk 5
 
 Wet pensioenvoorzieningen K.N.I.L.
 
