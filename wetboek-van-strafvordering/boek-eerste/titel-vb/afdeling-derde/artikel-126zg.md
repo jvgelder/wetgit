@@ -4,7 +4,7 @@
 
 **2.** Het bevel vermeldt, behalve de gegevens, bedoeld in artikel 126za, tevens:
 
-- a. zo mogelijk het nummer of een andere aanduiding waarmee de individuele gebruiker van de communicatiedienst wordt geïdentificeerd alsmede, voor zover bekend, de naam en het adres van de gebruiker;
+- a. het nummer of een andere aanduiding waarmee de individuele gebruiker van de communicatiedienst wordt geïdentificeerd of de naam en, voor zover bekend, het adres van de gebruiker;
 - b. de geldigheidsduur van het bevel; en
 - c. een aanduiding van de aard van het technisch hulpmiddel of de technische hulpmiddelen waarmee de communicatie wordt opgenomen.
 
