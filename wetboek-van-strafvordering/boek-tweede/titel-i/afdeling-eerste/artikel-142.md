@@ -6,7 +6,7 @@
 - b. de meerderjarige personen, behorend tot door Onze Minister van Veiligheid en Justitie aangewezen categorieën of eenheden;
 - c. de personen die bij of krachtens bijzondere wetten met de opsporing van de daarin bedoelde strafbare feiten worden belast, met uitzondering van de opsporingsambtenaren van de bijzondere opsporingsdiensten als bedoeld in artikel 2 van de Wet op de bijzondere opsporingsdiensten, of die bij of krachtens verordeningen zijn belast met het toezicht op de naleving daarvan, een en ander voor zover het die feiten betreft en de personen zijn beëdigd.
 
-**2.** De opsporingsbevoegdheid van de in het eerste lid, onder a en b, bedoelde buitengewone opsporingsambtenaren strekt zich uit tot de strafbare feiten die behoren tot een bij regeling van Onze Minister van Veiligheid en Justitie vastgesteld en in de akte, onderscheidenlijk aanwijzing genoemd domein. Een domein kan alle strafbare feiten omvatten.
+**2.** De opsporingsbevoegdheid strekt zich uit tot de in de akte of aanwijzing aangeduide strafbare feiten; de akte of aanwijzing kan bepalen dat de opsporingsbevoegdheid alle strafbare feiten omvat.
 
 **3.** Onze Minister van Veiligheid en Justitie kan bepalen dat voor door hem aan te wijzen categorieën of eenheden van de in het eerste lid, onder *c*, genoemde buitengewone opsporingsambtenaren, de opsporingsbevoegdheid zich mede uitstrekt over andere strafbare feiten; het tweede lid is van overeenkomstige toepassing.
 
