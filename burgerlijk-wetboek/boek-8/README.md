@@ -93,7 +93,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Titel 20 Verjaring en verval](hoofdstuk-vii/titel-20/)
     - [Afdeling 1 Algemene bepalingen](hoofdstuk-vii/titel-20/afdeling-1/)
     - [Afdeling 2 Goederenvervoer](hoofdstuk-vii/titel-20/afdeling-2/)
-    - [Afdeling 3 Bijzondere exploitatie-overeenkomsten](hoofdstuk-vii/titel-20/afdeling-3/)
+    - [Afdeling 3 Bijzondere exploitatieovereenkomsten](hoofdstuk-vii/titel-20/afdeling-3/)
     - [Afdeling 4 Overeenkomst tot het doen vervoeren van goederen](hoofdstuk-vii/titel-20/afdeling-4/)
     - [Afdeling 5 Vervoer van personen](hoofdstuk-vii/titel-20/afdeling-5/)
     - [Afdeling 7 Rederij](hoofdstuk-vii/titel-20/afdeling-7/)

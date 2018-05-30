@@ -1,6 +1,6 @@
 # Artikel 1211
 
-**1.** Deze afdeling is niet van toepassing, indien de exploitant jegens degene die de vordering instelt, aansprakelijk is uit hoofde van een exploitatie-overeenkomst of jegens deze persoon een beroep op een exploitatie-overeenkomst heeft.
+**1.** Deze afdeling is niet van toepassing, indien de exploitant jegens degene die de vordering instelt, aansprakelijk is uit hoofde van een exploitatieovereenkomst of jegens deze persoon een beroep op een exploitatieovereenkomst heeft.
 
 **2.** Deze afdeling is van toepassing op de periode waarin een gevaarlijke stof zich in een voertuig bevindt, daaronder begrepen de periode vanaf het begin van de inlading van de gevaarlijke stof in het voertuig tot het einde van de lossing van die stof uit het voertuig.
 
