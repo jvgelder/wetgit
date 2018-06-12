@@ -26,7 +26,7 @@ Indien de werkgever aan de ondernemingsraad of de personeelsvertegenwoordiging e
 
 **6.** De werkgever kan de arbeidsovereenkomst met de werknemer die daarvoor verlof heeft, niet opzeggen wegens het bijwonen van vergaderingen als bedoeld in artikel 643. Hetzelfde geldt indien tussen partijen geen overeenstemming over het verlof bestaat zolang de rechter omtrent het verlof niet heeft beschikt.
 
-**7.** De werkgever kan de arbeidsovereenkomst niet opzeggen wegens de omstandigheid dat de werknemer zijn recht op verlof als bedoeld in artikel 3:1a, eerste of vierde lid, van de Wet arbeid en zorg, zijn recht op adoptieverlof of verlof voor het opnemen van een pleegkind als bedoeld in artikel 3:2 van de Wet arbeid en zorg, op kort- en langdurend zorgverlof als bedoeld in hoofdstuk 5 van de Wet arbeid en zorg, dan wel zijn recht op ouderschapsverlof als bedoeld in hoofdstuk 6 van de Wet arbeid en zorg geldend maakt.
+**7.** De werkgever kan de arbeidsovereenkomst niet opzeggen wegens de omstandigheid dat de werknemer zijn recht op verlof als bedoeld in artikel 3:1a, eerste of vierde lid, van de Wet arbeid en zorg, zijn recht op adoptieverlof of verlof voor het opnemen van een pleegkind als bedoeld in artikel 3:2 van de Wet arbeid en zorg, zijn recht op geboorteverlof of aanvullend geboorteverlof als bedoeld in artikel 4:2 of artikel 4:2a van de Wet arbeid en zorg, op kort- en langdurend zorgverlof als bedoeld in hoofdstuk 5 van de Wet arbeid en zorg, dan wel zijn recht op ouderschapsverlof als bedoeld in hoofdstuk 6 van de Wet arbeid en zorg geldend maakt.
 
 **8.** De werkgever kan de arbeidsovereenkomst met de in zijn onderneming werkzame werknemer niet opzeggen wegens de in artikel 662, lid 2, onderdeel a, bedoelde overgang van die onderneming.
 
