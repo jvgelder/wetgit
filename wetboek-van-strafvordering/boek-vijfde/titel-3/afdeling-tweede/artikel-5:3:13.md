@@ -1,3 +1,0 @@
-# Artikel 5:3:13
-
-Het openbaar ministerie kan te allen tijde de bevoegde autoriteit van de uitvaardigende lidstaat verzoeken om informatie te verschaffen over de noodzaak van het voortduren van het toezicht op de naleving van de toezichtmaatregelen.
