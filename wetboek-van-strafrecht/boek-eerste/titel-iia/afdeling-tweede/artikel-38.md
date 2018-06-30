@@ -18,4 +18,4 @@
 
 **9.** Het bevel, bedoeld in het zesde lid, kan door de rechter die kennisneemt van het hoger beroep, ambtshalve, op verzoek van de veroordeelde of op vordering van het openbaar ministerie, worden opgeheven.
 
-**9.** Bij algemene maatregel van bestuur kunnen nadere regels worden gesteld omtrent de procedure van terbeschikkingstelling met voorwaarden.
+**10.** Bij algemene maatregel van bestuur kunnen nadere regels worden gesteld omtrent de procedure van terbeschikkingstelling met voorwaarden.
