@@ -1,0 +1,7 @@
+# Artikel 512
+
+**1.** De reiziger kan berichten, verzoeken of klachten in verband met de uitvoering van de pakketreis rechtstreeks richten tot de doorverkoper bij wie hij de reis heeft afgenomen. De doorverkoper geeft deze berichten, verzoeken of klachten onverwijld aan de organisator door.
+
+**2.** Om te beoordelen of de in lid 1 bedoelde berichten, verzoeken of klachten binnen de gestelde termijn of de verjaringstermijn zijn ingediend, wordt de inontvangstneming door de doorverkoper beschouwd als inontvangstneming door de organisator.
+
+**3.** Ingeval de organisator buiten de Europese Economische Ruimte is gevestigd, gelden voor de doorverkoper die in een Europese lidstaat is gevestigd de verplichtingen voor organisatoren die zijn vastgelegd in de artikelen 510 tot en met 513a, tenzij de doorverkoper bewijst dat de organisator aan deze artikelen voldoet.

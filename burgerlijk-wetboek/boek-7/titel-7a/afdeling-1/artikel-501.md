@@ -1,0 +1,9 @@
+# Artikel 501
+
+**1.** Deze titel is van toepassing op pakketreizen en gekoppelde reisarrangementen.
+
+**2.** Deze titel is niet van toepassing op:
+
+- a) pakketreizen en gekoppelde reisarrangementen die een periode van minder dan 24 uur beslaan, tenzij zij een overnachting omvatten;
+- b) pakketreizen en gekoppelde reisarrangementen die incidenteel, zonder winstoogmerk en uitsluitend aan een beperkte groep reizigers worden aangeboden of gefaciliteerd;
+- c) pakketreizen en gekoppelde reisarrangementen die worden afgenomen op basis van een algemene overeenkomst voor zakenreizen tussen een handelaar en een natuurlijke persoon of rechtspersoon die handelt in het kader van zijn handels-, bedrijfs-, ambachts- of beroepsactiviteit.
