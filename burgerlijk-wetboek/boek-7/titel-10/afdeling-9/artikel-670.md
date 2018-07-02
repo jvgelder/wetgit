@@ -35,9 +35,8 @@ Indien de werkgever aan de ondernemingsraad of de personeelsvertegenwoordiging e
 **10.** De werkgever kan de arbeidsovereenkomst niet opzeggen met een werknemer die:
 
 - a. geplaatst is op een kandidatenlijst voor een ondernemingsraad dan wel een personeelsvertegenwoordiging of korter dan twee jaar geleden lid is geweest van een ondernemingsraad, van een centrale ondernemingsraad, van een groepsondernemingsraad of van een commissie van die raden, van een personeelsvertegenwoordiging of van een bijzondere onderhandelingsgroep of een Europese ondernemingsraad, een SE-ondernemingsraad of een SCE-ondernemingsraad als bedoeld in de Wet op de Europese ondernemingsraden respectievelijk de hoofdstukken 1 respectievelijk 2 van de Wet rol werknemers bij Europese rechtspersonen dan wel korter dan twee jaar geleden krachtens een van die wetten is opgetreden als vertegenwoordiger bij een andere wijze van informatieverstrekking en raadpleging van werknemers;
-- b. lid is van een voorbereidingscommissie van een ondernemingsraad, van een centrale ondernemingsraad of van een groepsondernemingsraad;
-- c. als deskundige werknemer als bedoeld in artikel 13, leden 1 en 2, van de Arbeidsomstandighedenwet of als deskundige persoon als bedoeld in artikel 14, lid 1, van die wet werkzaam is; of
-- d. als een functionaris voor de gegevensbescherming als bedoeld in artikel 62 van de Wet bescherming persoonsgegevens werkzaam is.
+- b. lid is van een voorbereidingscommissie van een ondernemingsraad, van een centrale ondernemingsraad of van een groepsondernemingsraad; of
+- c. als deskundige werknemer als bedoeld in artikel 13, leden 1 en 2, van de Arbeidsomstandighedenwet of als deskundige persoon als bedoeld in artikel 14, lid 1, van die wet werkzaam is.
 
 **11.** De termijn van twee jaren, bedoeld in lid 1, onderdeel a, wordt verlengd:
 
