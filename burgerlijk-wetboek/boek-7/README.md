@@ -89,7 +89,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 7 Slotbepalingen](titel-7a/afdeling-7/)
 - [Titel 7b Betalingstransactie](titel-7b/)
   - [Afdeling 1 Algemene bepalingen](titel-7b/afdeling-1/)
-  - [Afdeling 2 Instemming met de betaalopdracht](titel-7b/afdeling-2/)
+  - [Afdeling 2 Toestaan van betalingstransacties](titel-7b/afdeling-2/)
   - [Afdeling 3 Uitvoering van de betalingstransactie](titel-7b/afdeling-3/)
     - [Paragraaf 1 Betaalopdrachten, kosten en overgemaakte bedragen](titel-7b/afdeling-3/paragraaf-1/)
     - [Paragraaf 2 Uitvoeringstermijn en valutadatum](titel-7b/afdeling-3/paragraaf-2/)
