@@ -15,8 +15,8 @@ Archiefwet 1995:
 Burgerlijk Wetboek:
 
 - a. Boek 1:
-  - 1. artikel 7, eerste en tweede lid, voor zover de aanvraag is toegewezen
-  - 2. titel 14, afdeling 4, voor zover de aanvraag is toegewezen
+  - 1. artikel 7, eerste en tweede lid
+  - 2. titel 14, afdeling 4
 - b. Boek 2: de artikelen 63d, tweede lid, 156 en 266, voor zover de aanvraag is toegewezen
 - c. Boek 7: artikel 671a.
 
@@ -42,8 +42,6 @@ Gemeentewet:
 Geneesmiddelenwet: artikel 17
 
 Gerechtsdeurwaarderswet: artikel 3a, tweede lid
-
-Herinrichtingswet Oost-Groningen en de Gronings-Drentse Veenkoloniën: de artikelen 20, 21, 22, 72, eerste lid, 75, en 101, derde lid
 
 Instellingswet Autoriteit Consument en Markt: artikel 12h, eerste lid, voor zover de aanvraag is afgewezen
 
@@ -84,8 +82,6 @@ Provinciewet:
 - e. artikel 261, voor zover het betreft de weigering om een besluit tot vernietiging te nemen en het niet tijdig nemen van een besluit tot vernietiging
 - f. artikel 271, voor zover het betreft de weigering om een voordracht tot vernietiging te doen
 - g. de artikelen 271a, vierde lid, en 274, tweede lid, betreffende de toepassing van artikel 121 van de Provinciewet, voor zover het beroep niet wordt ingesteld door provinciale staten, gedeputeerde staten, onderscheidenlijk de commissaris van de Koning
-
-Reconstructiewet Midden-Delfland: de artikelen 36, eerste lid, 37, 44, eerste lid, 45 en 70
 
 Richtlijn 2008/50/EG van het Europees Parlement en de Raad van 21 mei 2008 betreffende de luchtkwaliteit en schonere lucht voor Europa (PbEU 2008, L 152): een kennisgeving als bedoeld in artikel 22, vierde lid
 
@@ -140,8 +136,6 @@ Wet geurhinder en veehouderij: artikel 7
 
 Wet gewasbeschermingsmiddelen en biociden: artikel 108
 
-Wet investeren in jongeren: de artikelen 37, 57 en 91, voor zover het besluiten betreft van de voorzitter van gedeputeerde staten
-
 Wet luchtvaart:
 
 - a. de artikelen 8.4, 8.15 en 8.25fa
@@ -163,8 +157,6 @@ Wet Naleving Europese regelgeving publieke entiteiten:
 - a. artikel 2, eerste lid, voor zover het betreft de weigering om een aanwijzing te geven
 - b. artikel 3, voor zover het betreft de weigering om een aanwijzing te geven
 - c. artikel 5, voor zover het betreft de weigering om een besluit te nemen
-
-Wet natuurbescherming: de artikelen 3.28 en 5.4, vierde lid, ingeval de jachtakte is geweigerd of ingetrokken of mede is geweigerd of ingetrokken om redenen als bedoeld in artikel 3.28, derde lid, onderdeel a, of artikel 5.4, vierde lid, onderdeel c,
 
 Wet op de expertisecentra: artikel 134, vierde lid, zolang de gemeenteraad de aanvulling nog niet heeft bekrachtigd
 
@@ -214,8 +206,6 @@ Wet van 18 december 2008 tot wijziging van de Wet luchtvaart inzake vernieuwing 
 Wet vermindering afdracht loonbelasting en premie voor de volksverzekeringen: artikel 30, tweede lid
 
 Wet vervoer gevaarlijke stoffen: de artikelen 13, eerste lid, en 14, eerste, tweede en vierde lid
-
-Wet werk en inkomen kunstenaars: artikel 14
 
 Wet windenergie op zee: artikel 9, eerste lid
 
