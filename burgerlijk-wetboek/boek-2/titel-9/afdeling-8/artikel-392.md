@@ -11,8 +11,8 @@
 
 **2.** De gegevens mogen niet in strijd zijn met de jaarrekening en met het bestuursverslag.
 
-**3.** Is een recht als bedoeld in lid 1 onder *e* in een aandeel belichaamd, dan wordt vermeld hoeveel zodanige aandelen elk der rechthebbenden houdt. Komt een zodanig recht aan een vennootschap, vereniging, coöperatie, onderlinge waarborgmaatschappij of stichting toe, dan worden tevens de namen van de bestuurders daarvan medegedeeld.
+**3.** Is een recht als bedoeld in lid 1 onder d in een aandeel belichaamd, dan wordt vermeld hoeveel zodanige aandelen elk der rechthebbenden houdt. Komt een zodanig recht aan een vennootschap, vereniging, coöperatie, onderlinge waarborgmaatschappij of stichting toe, dan worden tevens de namen van de bestuurders daarvan medegedeeld.
 
-**4.** Het bepaalde in lid 1 onder *e* en in lid 3 is niet van toepassing, voor zover Onze Minister van Economische Zaken desverzocht aan de rechtspersoon wegens gewichtige redenen ontheffing heeft verleend; deze ontheffing kan telkens voor ten hoogste vijf jaren worden verleend. Geen ontheffing kan worden verleend van het bepaalde in lid 1 onder e wanneer omtrent deze gegevens mededeling moet worden gedaan in het bestuursverslag op grond van artikel 391 lid 5.
+**4.** Het bepaalde in lid 1 onder d en in lid 3 is niet van toepassing, voor zover Onze Minister van Economische Zaken desverzocht aan de rechtspersoon wegens gewichtige redenen ontheffing heeft verleend; deze ontheffing kan telkens voor ten hoogste vijf jaren worden verleend. Geen ontheffing kan worden verleend van het bepaalde in lid 1 onder d wanneer omtrent deze gegevens mededeling moet worden gedaan in het bestuursverslag op grond van artikel 391 lid 5.
 
-**5.** Het bestuur van een stichting of een vereniging als bedoeld in artikel 360 lid 3 behoeft de gegevens, bedoeld in lid 1, onder *b* en *c*, niet aan de jaarrekening en het bestuursverslag toe te voegen.
+**5.** Het bestuur van een stichting of een vereniging als bedoeld in artikel 360 lid 3 behoeft de gegevens, bedoeld in lid 1, onder b, en artikel 380c, niet aan de jaarrekening en het bestuursverslag toe te voegen.

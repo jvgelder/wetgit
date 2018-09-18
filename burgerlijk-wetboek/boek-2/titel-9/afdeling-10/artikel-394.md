@@ -6,7 +6,7 @@
 
 **3.** Uiterlijk twaalf maanden na afloop van het boekjaar moet de rechtspersoon de jaarrekening op de in lid 1 voorgeschreven wijze openbaar hebben gemaakt.
 
-**4.** Gelijktijdig met en op dezelfde wijze als de jaarrekening worden het bestuursverslag en de overige in artikel 392 bedoelde gegevens in het Nederlands of in een van de andere in het eerste lid genoemde talen openbaar gemaakt. Het voorafgaande geldt, behalve voor de in artikel 392 lid 1 onder a en f genoemde gegevens, niet, indien de stukken ten kantore van de rechtspersoon ter inzage van een ieder worden gehouden en op verzoek een volledig of gedeeltelijk afschrift daarvan ten hoogste tegen de kostprijs wordt verstrekt; hiervan doet de rechtspersoon opgaaf ter inschrijving in het handelsregister.
+**4.** Gelijktijdig met en op dezelfde wijze als de jaarrekening worden het bestuursverslag en de overige in artikel 392 bedoelde gegevens in het Nederlands of in een van de andere in het eerste lid genoemde talen openbaar gemaakt. Het voorafgaande geldt, behalve voor de in artikel 392 lid 1 onder a en e genoemde gegevens, niet, indien de stukken ten kantore van de rechtspersoon ter inzage van een ieder worden gehouden en op verzoek een volledig of gedeeltelijk afschrift daarvan ten hoogste tegen de kostprijs wordt verstrekt; hiervan doet de rechtspersoon opgaaf ter inschrijving in het handelsregister.
 
 **5.** De vorige leden gelden niet, indien Onze Minister van Economische Zaken de in artikel 58, artikel 101 of artikel 210 genoemde ontheffing heeft verleend; alsdan wordt een afschrift van die ontheffing bij het handelsregister gedeponeerd.
 

@@ -1,6 +1,6 @@
 # Artikel 192
 
-**1.** Een erfgenaam die zich ondubbelzinnig en zonder voorbehoud als een zuiver aanvaard hebbende erfgenaam gedraagt doordat hij goederen van de nalatenschap verkoopt, bezwaart of op andere wijze aan het verhaal van schuldeisers onttrekt, aanvaardt daardoor de nalatenschap zuiver, tenzij hij zijn keuze reeds eerder heeft gedaan.
+**1.** Een erfgenaam aanvaardt de nalatenschap zuiver wanneer hij zich ondubbelzinnig en zonder voorbehoud als een zuiver aanvaard hebbende erfgenaam gedraagt doordat hij overeenkomsten aangaat strekkende tot vervreemding of bezwaring van goederen van de nalatenschap of deze op andere wijze aan het verhaal van schuldeisers onttrekt. De eerste volzin is niet van toepassing indien de erfgenaam zijn keuze reeds eerder heeft gedaan.
 
 **2.** Indien een erfgenaam zijn keuze nog niet heeft gedaan, kan de kantonrechter hem daarvoor op verzoek van een belanghebbende een termijn stellen, die ingaat op de dag nadat de belanghebbende deze beschikking aan de erfgenaam heeft doen betekenen en de beschikking onder vermelding van de gedane betekening heeft doen inschrijven in het boedelregister. De kantonrechter kan op verzoek van de erfgenaam de termijn voor de afloop daarvan een of meer malen verlengen; de verlenging wordt in het boedelregister ingeschreven.
 

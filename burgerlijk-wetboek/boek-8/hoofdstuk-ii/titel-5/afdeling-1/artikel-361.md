@@ -1,8 +1,8 @@
 # Artikel 361
 
-**1.** Onder "exploitatie-overeenkomsten" worden verstaan: de bevrachtingen van het schip en de overeenkomsten tot vervoer van zaken of personen met het schip.
+**1.** Onder "exploitatieovereenkomsten" worden verstaan: de bevrachtingen van het schip en de overeenkomsten tot vervoer van zaken of personen met het schip.
 
-**2.** Onder "keten der exploitatie-overeenkomsten" worden verstaan: de exploitatie-overeenkomsten gerangschikt:
+**2.** Onder "keten der exploitatieovereenkomsten" worden verstaan: de exploitatieovereenkomsten gerangschikt:
 
 - a. wat betreft bevrachtingen: te beginnen met een mogelijkerwijs aangegane rompbevrachting en vervolgens in de volgorde, waarin de bevrachters hun bevoegdheid over het schip te beschikken van elkaar afleiden.
 - b. wat betreft vervoerovereenkomsten, die geen bevrachting zijn: te beginnen met de vervoerovereenkomst aangegaan door een vervoerder, die de beschikking heeft over het schip of een gedeelte daarvan, en te eindigen met de vervoerovereenkomst aangegaan tussen een vervoerder met het schip en zijn wederpartij, die niet wederom op haar beurt vervoerder met het schip is.

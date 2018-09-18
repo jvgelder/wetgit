@@ -7,7 +7,7 @@
 - c. een onderbewindstelling die na die inschrijving is tot stand gekomen of die, zo zij tevoren tot stand was gekomen, toen niet in de openbare registers was ingeschreven, tenzij de huurkoper haar op het tijdstip van die inschrijving kende;
 - d. een na die inschrijving tot stand gekomen verhuring of verpachting;
 - e. een na die inschrijving ingeschreven beding als bedoeld in artikel 252 van Boek 6;
-- f. een executoriaal of conservatoir beslag waarvan het proces-verbaal na die inschrijving is ingeschreven.
+- f. een executoriaal of conservatoir beslag waarvan het proces-verbaal na die inschrijving is ingeschreven;
 - g. een faillissement of surséance van betaling van de huurverkoper of toepassing ten aanzien van hem van de schuldsaneringsregeling natuurlijke personen, uitgesproken onderscheidenlijk van toepassing na de dag van die inschrijving.
 
 **2.** Indien de huurkoop was ingeschreven op de voet van artikel 3 geldt de inschrijving van de notariële akte van huurkoop voor de toepassing van artikel 3 lid 4 als levering.

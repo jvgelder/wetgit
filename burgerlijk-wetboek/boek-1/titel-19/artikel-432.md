@@ -8,4 +8,4 @@
 
 **4.** Een verzoek tot instelling van een bewind ten behoeve van een rechthebbende die onder curatele is gesteld, wordt aanhangig gemaakt bij de rechter die bevoegd is over opheffing van de curatele te beslissen. Deze rechter kan, bij opheffing van een curatele, ook ambtshalve overgaan tot instelling van het bewind.
 
-**5.** In geval van een bestuursopdracht, of een verzoek daartoe, als bedoeld in artikel 91 van dit boek, zijn het tweede en het derde lid van overeenkomstige toepassing.
+**5.** In geval van een bestuursopdracht, of een verzoek daartoe, als bedoeld in artikel 91 van dit boek, zijn het derde en het vierde lid van overeenkomstige toepassing.

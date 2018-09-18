@@ -10,4 +10,4 @@
 
 **3.** In het bevel wordt aangegeven waarom het opnemen van telecommunicatie van belang wordt geacht voor de strafzaak.
 
-**4.** De uitvaardigende autoriteit kan, indien zij daarvoor een bijzondere redenen heeft, verzoeken om een transcriptie, decodering of ontsleuteling van de opname. Indien de uitvoerende autoriteit hierin toestemt, komen de kosten die voortvloeien uit de transcriptie, decodering of ontsleuteling van de opgenomen telecommunicatie voor rekening van de uitvaardigende autoriteit.
+**4.** De uitvaardigende autoriteit kan, indien zij daarvoor een bijzondere reden heeft, verzoeken om een transcriptie, decodering of ontsleuteling van de opname. Indien de uitvoerende autoriteit hierin toestemt, komen de kosten die voortvloeien uit de transcriptie, decodering of ontsleuteling van de opgenomen telecommunicatie voor rekening van de uitvaardigende autoriteit.

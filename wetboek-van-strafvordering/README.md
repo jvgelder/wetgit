@@ -179,6 +179,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
     - [§ 3 Overname van strafvervolging van een internationaal gerecht](boek-vijfde/titel-3/afdeling-tweede/paragraaf-3/)
 - [Titel 4 Europees onderzoeksbevel](boek-vijfde/titel-4/)
   - [Eerste afdeling Het Europees onderzoeksbevel](boek-vijfde/titel-4/afdeling-eerste/)
+  - [Tweede afdeling Uitvoering van een Europees onderzoeksbevel](boek-vijfde/titel-4/afdeling-tweede/)
   - [Derde afdeling Nadere regeling van de uitvoering van enkele onderzoeksbevoegdheden](boek-vijfde/titel-4/afdeling-derde/)
   - [Vierde afdeling Uitvaardiging van een Europees onderzoeksbevel](boek-vijfde/titel-4/afdeling-vierde/)
 - [Titel 5 Europees bevriezingsbevel](boek-vijfde/titel-5/)

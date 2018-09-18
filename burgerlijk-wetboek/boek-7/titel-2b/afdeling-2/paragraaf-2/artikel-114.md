@@ -4,7 +4,7 @@
 
 **2.** Indien van de huurkoopovereenkomst geen notariële akte is opgemaakt, is ieder der partijen jegens de ander verplicht eraan mee te werken dat tussen hen een notariële akte tot stand komt, zulks onverminderd de bevoegdheid de huurovereenkomst in afwachting daarvan reeds met toepassing van artikel 3 te doen inschrijven.
 
-**3.** Zolang geen notariële akte is tot stand gekomen, is de overeenkomst vernietigbaar. Indien de huurkoper tot vernietiging overgaat, kan hij het reeds door hem betaalde terug vorderen behoudens een vergoeding voor het door hem reeds van de woning gemaakte gebruik. De huurverkoper kan slechts tot vernietiging overgaan, nadat hij aan de huurkoper een redelijke termijn heeft gesteld om aan de notariële akte mee te werken en deze die termijn ongebruikt heeft laten verstrijken.
+**3.** Zolang geen notariële akte is tot stand gekomen, is de overeenkomst vernietigbaar. Indien de huurkoper tot vernietiging overgaat, kan hij het reeds door hem betaalde terugvorderen behoudens een vergoeding voor het door hem reeds van de woning gemaakte gebruik. De huurverkoper kan slechts tot vernietiging overgaan, nadat hij aan de huurkoper een redelijke termijn heeft gesteld om aan de notariële akte mee te werken en deze die termijn ongebruikt heeft laten verstrijken.
 
 **4.** De akte moet in ieder geval vermelden:
 
