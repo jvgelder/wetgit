@@ -24,7 +24,7 @@ Kaderwet SZW-subsidies, voor zover het betreft een ministeriële regeling op gro
 
 Liquidatiewet Ongevallenwetten,met uitzondering van artikel 24, eerste lid
 
-Participatiewet: met uitzondering van de artikelen 52 en 81 en paragraaf 6.5
+Participatiewet, met uitzondering van de artikelen 52, 76, eerste en tweede lid, en 81 en paragraaf 6.5
 
 Tijdelijke wet beperking inkomensgevolgen arbeidsongeschiktheidscriteria
 
@@ -50,8 +50,6 @@ Wet inkomensvoorziening oudere en gedeeltelijk arbeidsongeschikte werkloze werkn
 
 Wet inkomensvoorziening oudere werklozen
 
-Wet investeren in jongeren, met uitzondering van de artikelen 37, 57 en artikel 91, voor zover het besluiten betreft van de voorzitter van gedeputeerde staten
-
 Wet Invoering en financiering Wet werk en inkomen naar arbeidsvermogen: een besluit van het Uitvoeringsinstituut werknemersverzekeringen op grond van artikel 2.3
 
 Wet langdurige zorg, met uitzondering van een Besluit van Onze Minister van Volksgezondheid, Welzijn en Sport en een beschikking op grond van artikel 11.4.1 of 11.4.2
@@ -66,13 +64,11 @@ Wet overige OCW-subsidies: artikel 19a
 
 Wet sociale werkvoorziening
 
-Wet structuur uitvoeringsorganisatie werk en inkomen
+Wet structuur uitvoeringsorganisatie werk en inkomen, met uitzondering van artikel 9, vijfde lid
 
 Wet terugdringing beroep op de arbeidsongeschiktheidsregelingen
 
 Wet werk en inkomen naar arbeidsvermogen
-
-Wet werk en inkomen kunstenaars, met uitzondering van artikel 14
 
 Ziektewet
 
