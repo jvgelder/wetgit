@@ -37,8 +37,6 @@ Gemeentewet:
 - e. artikel 268, eerste lid
 - f. de artikelen 278a, vierde lid, en 281, tweede lid, betreffende de toepassing van artikel 124 van de Gemeentewet voor zover het beroep wordt ingesteld door de raad, het college van burgemeester en wethouders, onderscheidenlijk de burgemeester, en betreffende de toepassing van artikel 124a van de Gemeentewet voor zover het beroep wordt ingesteld door gedeputeerde staten, onderscheidenlijk de commissaris van de Koning
 
-Herinrichtingswet Oost-Groningen en de Gronings-Drentse Veenkoloniën: de artikelen 13, eerste lid, en 74, eerste, tweede, derde en vijfde lid
-
 Interimwet stad-en-milieubenadering:
 
 - a. de artikelen 2 en 3
@@ -61,6 +59,8 @@ Mijnbouwwet:
 
 Ontgrondingenwet: hoofdstuk II en de artikelen 26a, eerste lid, 27 en 29a, eerste lid
 
+Participatiewet: artikel 76, eerste en tweede lid
+
 Provinciewet:
 
 - a. artikel 83, tweede lid
@@ -70,8 +70,6 @@ Provinciewet:
 - e. de artikelen 271a, vierde lid, en 274, tweede lid, betreffende de toepassing van artikel 121 van de Provinciewet, voor zover het beroep wordt ingesteld door provinciale staten, gedeputeerde staten, onderscheidenlijk de commissaris van de Koning
 
 Reconstructiewet concentratiegebieden, voor zover het betreft een besluit tot vaststelling, wijziging of uitwerking van het reconstructieplan, alsmede een besluit dat is genomen met toepassing van de artikelen 40 tot en met 43
-
-Reconstructiewet Midden-Delfland: artikel 72, eerste tot en met derde lid
 
 Spoedwet wegverbreding
 
@@ -209,6 +207,8 @@ Wet ruimtelijke ordening:
 - g. de artikelen 6.8, eerste lid, en 6.9
 - h. een besluit omtrent vaststelling van een exploitatieplan voor gronden, begrepen in een gelijktijdig bekendgemaakt bestemmingsplan, inpassingsplan of wijzigingsplan als bedoeld in artikel 3.6, eerste lid, alsmede herzieningen van het desbetreffende exploitatieplan en besluiten omtrent de afrekening en herberekende exploitatiebijdragen van het desbetreffende exploitatieplan
 - i. een ontheffing als bedoeld in artikel 4.1a of 4.3a, voor zover die ontheffing betrekking heeft op een bestemmingsplan of een provinciaal inpassingsplan
+
+Wet structuur uitvoeringsorganisatie werk en inkomen: artikel 9, vijfde lid
 
 Wet tijdelijke tolheffing Blankenburgverbinding en ViA15: artikel 2, eerste lid
 
