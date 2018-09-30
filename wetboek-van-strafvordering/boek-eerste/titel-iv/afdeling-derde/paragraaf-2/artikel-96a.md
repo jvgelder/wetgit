@@ -7,7 +7,7 @@
 **3.** Op grond van hun bevoegdheid tot verschoning zijn niet verplicht aan het bevel te voldoen:
 
 - a. de personen bedoeld bij artikel 217;
-- b. de personen bedoeld bij artikel 218, voorzover de uitlevering met hun plicht tot geheimhouding in strijd zou zijn;
+- b. de personen bedoeld bij de artikelen 218 en 218a, voorzover de uitlevering met hun plicht tot geheimhouding in strijd zou zijn;
 - c. de personen bedoeld bij artikel 219, voorzover de uitlevering hen of een hunner daarin genoemde betrekkingen aan het gevaar van een strafrechtelijke vervolging zou blootstellen.
 
 **4.** Ten aanzien van brieven kan het bevel alleen worden gegeven, indien deze van de verdachte afkomstig zijn, voor hem bestemd zijn of op hem betrekking hebben, of wel indien zij het voorwerp van het strafbare feit uitmaken of tot het begaan daarvan gediend hebben.

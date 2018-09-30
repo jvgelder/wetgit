@@ -2,7 +2,7 @@
 
 **1.** In geval van verdenking van een misdrijf als omschreven in artikel 67, eerste lid, kan de officier van justitie in het belang van het onderzoek van degene van wie redelijkerwijs kan worden vermoed dat hij toegang heeft tot bepaalde opgeslagen of vastgelegde gegevens, vorderen deze gegevens te verstrekken.
 
-**2.** Een vordering als bedoeld in het eerste lid kan niet worden gericht tot de verdachte. Artikel 96a, derde lid, is van overeenkomstige toepassing. De vordering kan niet betrekking hebben op persoonsgegevens betreffende iemands godsdienst of levensovertuiging, ras, politieke gezindheid, gezondheid, seksuele leven of lidmaatschap van een vakvereniging.
+**2.** Een vordering als bedoeld in het eerste lid kan niet worden gericht tot de verdachte. Artikel 96a, derde lid, is van overeenkomstige toepassing. De vordering kan niet betrekking hebben op persoonsgegevens betreffende iemands godsdienst of levensovertuiging, ras, politieke gezindheid, gezondheid, seksuele leven of lidmaatschap van een vakvereniging. Indien de vordering, bedoeld in het eerste lid, betrekking heeft op een persoon die aanspraak kan maken op bronbescherming, kan deze slechts worden gedaan na schriftelijke machtiging, op vordering van de officier van justitie te verlenen door de rechter-commissaris. Artikel 218a, tweede lid, is van overeenkomstige toepassing.
 
 **3.** Een vordering als bedoeld in het eerste lid is schriftelijk en vermeldt:
 

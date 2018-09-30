@@ -5,7 +5,7 @@
 - a. ten tijde van de vordering zijn verwerkt, dan wel
 - b. na het tijdstip van de vordering worden verwerkt.
 
-**2.** De vordering, bedoeld in het eerste lid, kan worden gericht tot iedere aanbieder van een communicatiedienst. Artikel 96a, derde lid, is van overeenkomstige toepassing.
+**2.** De vordering, bedoeld in het eerste lid, kan worden gericht tot iedere aanbieder van een communicatiedienst. Artikel 96a, derde lid, is van overeenkomstige toepassing. Indien de vordering, bedoeld in het eerste lid, betrekking heeft op een persoon die aanspraak kan maken op bronbescherming, kan deze slechts worden gedaan na schriftelijke machtiging, op vordering van de officier van justitie te verlenen door de rechter-commissaris. Artikel 218a, tweede lid, is van overeenkomstige toepassing.
 
 **3.** Indien de vordering gegevens betreft als bedoeld in het eerste lid, tweede volzin, onder b, wordt de vordering gedaan voor een periode van ten hoogste drie maanden.
 
