@@ -7,7 +7,8 @@
 - c. hij, met toestemming van de werkgever, deelneemt aan een bijeenkomst die wordt georganiseerd door een vakvereniging waarvan hij lid is;
 - d. hij, anders dan ten gevolge van de omstandigheden, bedoeld in de leden 2 en 3, tegen zijn wil niet in staat is om de overeengekomen arbeid te verrichten;
 - e. hij verlof als bedoeld in artikel 643 geniet;
-- f. hij verlof als bedoeld in hoofdstuk 5, afdeling 2, van de Wet arbeid en zorg geniet.
+- f. hij verlof als bedoeld in hoofdstuk 5, afdeling 2, van de Wet arbeid en zorg geniet;
+- g. hij een uitkering op grond van artikel 4:2b van de Wet arbeid en zorg geniet.
 
 **2.** In afwijking van artikel 634 verwerft de vrouwelijke werknemer die wegens zwangerschap of bevalling niet gedurende een geheel jaar aanspraak op loon verwerft, over de volledige overeengekomen arbeidsduur aanspraak op vakantie over het tijdvak dat zij recht heeft op een uitkering als bedoeld in hoofdstuk 3, afdeling 2, van de Wet arbeid en zorg.
 
