@@ -1,6 +1,6 @@
 # Artikel 160
 
-**1.** Ieder die kennis draagt van een der misdrijven omschreven in de artikelen 92-110 van het Wetboek van Strafrecht, in Titel VII van het Tweede Boek van dat Wetboek, voor zoover daardoor levensgevaar is veroorzaakt, of in de artikelen 287 tot en met 294 en 296 van dat wetboek, van menschenroof of van verkrachting, is verplicht daarvan onverwijld aangifte te doen bij een opsporingsambtenaar.
+**1.** Ieder die kennis draagt van een der misdrijven omschreven in de artikelen 92-110 van het Wetboek van Strafrecht, in Titel VII van het Tweede Boek van dat Wetboek, voor zoover daardoor levensgevaar is veroorzaakt, of in de artikelen 287 tot en met 294 en 296 van dat wetboek, van menschenroof of van verkrachting, is verplicht daarvan onverwijld aangifte te doen bij een opsporingsambtenaar. Gelijke verplichting geldt ten aanzien van een ieder die kennis draagt van een terroristisch misdrijf.
 
 **2.** De bepaling van het eerste lid is niet van toepassing op hem die door de aangifte gevaar zou doen ontstaan voor eene vervolging van zichzelven of van iemand bij wiens vervolging hij zich van het afleggen van getuigenis zou kunnen verschoonen.
 

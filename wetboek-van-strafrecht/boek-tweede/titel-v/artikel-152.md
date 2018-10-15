@@ -1,0 +1,3 @@
+# Artikel 152
+
+Bij veroordeling wegens een der misdrijven omschreven in de artikelen 138b, vijfde lid, en 140a kan ontzetting van het in artikel 28, eerste lid, onder 3°, vermelde recht worden uitgesproken.
