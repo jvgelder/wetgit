@@ -1,6 +1,6 @@
 # Artikel 686a
 
-**1.** Over het bedrag van de vergoeding, bedoeld in de artikelen 672, lid 10, en 677, leden 2 en 4, is de wettelijke rente verschuldigd, te rekenen vanaf de dag waarop de arbeidsovereenkomst is geëindigd. Over het bedrag van de transitievergoeding, bedoeld in de artikelen 673, 673a en 673c, is de wettelijke rente verschuldigd, te rekenen vanaf een maand na de dag waarop de arbeidsovereenkomst is geëindigd.
+**1.** Over het bedrag van de vergoeding, bedoeld in de artikelen 672, lid 11, en 677, leden 2 en 4, is de wettelijke rente verschuldigd, te rekenen vanaf de dag waarop de arbeidsovereenkomst is geëindigd. Over het bedrag van de transitievergoeding, bedoeld in de artikelen 673, 673a en 673c, is de wettelijke rente verschuldigd, te rekenen vanaf een maand na de dag waarop de arbeidsovereenkomst is geëindigd.
 
 **2.** De gedingen die op het in, bij of krachtens deze afdeling bepaalde zijn gebaseerd, worden ingeleid met een verzoekschrift.
 
