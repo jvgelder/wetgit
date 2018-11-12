@@ -4,4 +4,4 @@
 
 **2.** Oprichters, leiders of bestuurders worden gestraft met levenslange gevangenisstraf of tijdelijke van ten hoogste dertig jaren of geldboete van de vijfde categorie.
 
-**3.** Het vierde lid van artikel 140 is van overeenkomstige toepassing.
+**3.** Het vijfde lid van artikel 140 is van overeenkomstige toepassing.
