@@ -6,6 +6,6 @@
 
 **3.** De in het eerste lid bedoelde bevoegdheden kunnen slechts worden uitgeoefend indien:
 
-- a. het geweldgebruik, bedoeld in artikel 511a, eerste lid, lichamelijk letsel tot gevolg heeft gehad;
+- a. het geweldgebruik, bedoeld in artikel 511a, eerste lid, lichamelijk letsel of de dood tot gevolg heeft gehad;
 - b. de uitoefening van de desbetreffende bevoegdheid in redelijke verhouding staat tot de aard van het geweldgebruik ter beoordeling waarvan het feitenonderzoek is ingesteld;
 - c. het vergaren van gegevens voor het feitenonderzoek door uitoefening van de desbetreffende bevoegdheid niet op een andere, minder ingrijpende wijze mogelijk is.
