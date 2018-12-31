@@ -1,6 +1,6 @@
 # Artikel 571
 
-**1.** De rechtbanken waken voor de nakoming van de voorschriften der artikelen 566-570 en doen te dien einde de gevangenissen, tuchtscholen, inrichtingen en instellingen, waarin de straf van arrest wordt ten uitvoer gelegd, binnen haar rechtsgebied door commissarissen uit haar midden op onbepaalde tijden, doch ten minste tweemaal ’s jaars, bezoeken.
+**1.** De rechtbanken waken voor de nakoming van de voorschriften der artikelen 566-570 en doen te dien einde de gevangenissen, inrichtingen en instellingen, waarin de straf van arrest wordt ten uitvoer gelegd, binnen haar rechtsgebied door commissarissen uit haar midden op onbepaalde tijden, doch ten minste tweemaal ’s jaars, bezoeken.
 
 **2.** Van de bevindingen wordt telkenmale schriftelijk verslag gedaan aan Onze Minister van Veiligheid en Justitie.
 
