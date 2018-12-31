@@ -102,8 +102,8 @@ Wet implementatie EU-richtlijnen energie-efficiëntie, met uitzondering van de a
 
 Wet inkomstenbelasting 2001:
 
-- a. de artikelen 3.37, eerste lid, en 3.42, eerste lid, voor zover het betreft een besluit van Onze Minister van Economische Zaken, en
-- b. artikel 3.52a, eerste, tweede en elfde lid, voor zover het betreft een besluit van Onze Minister van Economische Zaken, met uitzondering van een boetebesluit als bedoeld in het elfde lid en een daarmee samenhangende correctie-RDA-beschikking als bedoeld in het tweede lid
+- a. de artikelen 3.37, eerste lid, en 3.42, eerste lid, voor zover het betreft een besluit van Onze Minister van Economische Zaken en Klimaat, en
+- b. artikel 3.52a, eerste, tweede en elfde lid, voor zover het betreft een besluit van Onze Minister van Economische Zaken en Klimaat, met uitzondering van een boetebesluit als bedoeld in het elfde lid en een daarmee samenhangende correctie-RDA-beschikking als bedoeld in het tweede lid
 
 Wet langdurige zorg: artikel 11.4.1 en artikel 11.4.2
 
@@ -121,7 +121,7 @@ Wet op het accountantsberoep
 
 Wet op het financieel toezicht:
 
-- a. artikel 1:26, eerste en tweede lid, de artikelen 3A:17 tot en met 3A:19, hoofdstuk 5.1 en de artikelen 5:77, eerste lid, en 5:81, derde lid
+- a. artikel 1:26, eerste en tweede lid, de artikelen 3A:17 tot en met 3A:19, 3A:85 en 3A:86hoofdstuk 5.1 en de artikelen 5:77, eerste lid, en 5:81, derde lid
 - b. een besluit terzake van het ingevolge artikel 5:76, tweede lid, of 5:80b, vijfde lid, bepaalde, met uitzondering van een besluit tot het opleggen van een bestuurlijke boete als bedoeld in artikel 1:80
 
 Wet personenvervoer 2000, met uitzondering van de artikelen 56, eerste lid, 59, eerste lid, 94, eerste lid, en 96, eerste lid
@@ -138,7 +138,7 @@ Wet vermindering afdracht loonbelasting en premie voor de volksverzekeringen: ee
 
 Wet vervoer over zee
 
-Wet voorraadvorming aardolieproducten 2012, met uitzondering van artikel 26 en met inbegrip van een besluit van Onze Minister van Economische Zaken, Landbouw en Innovatie dat is genomen op grond van een bilateraal akkoord en betrekking heeft op het niet in Nederland aanhouden van een wettelijke voorraad
+Wet voorraadvorming aardolieproducten 2012, met uitzondering van artikel 26 en met inbegrip van een besluit van Onze Minister van Economische Zaken en Klimaat dat is genomen op grond van een bilateraal akkoord en betrekking heeft op het niet in Nederland aanhouden van een wettelijke voorraad
 
 Wet wegvervoer goederen
 
