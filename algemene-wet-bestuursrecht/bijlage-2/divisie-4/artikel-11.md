@@ -94,7 +94,7 @@ Wet op de inlichtingen- en veiligheidsdiensten 2017: artikel 53, zevende lid
 
 Wet op het financieel toezicht, met uitzondering van:
 
-- a. de artikelen 3A:17 tot en met 3A:19
+- a. de artikelen 3A:17 tot en met 3A:19, 3A:85 en 3A:86
 - b. hoofdstuk 5.1 en de artikelen 5:77, eerste lid, en 5:81, derde lid
 - c. een besluit terzake van het ingevolge artikel 5:76, tweede lid, of 5:80b, vijfde lid, bepaalde, met uitzondering van een besluit tot het opleggen van een bestuurlijke boete als bedoeld in artikel 1:80
 - d. de artikelen 6:1 en 6:2
@@ -113,7 +113,7 @@ Wet toezicht accountantsorganisaties
 
 Wet toezicht financiële verslaggeving
 
-Wet toezicht trustkantoren
+Wet toezicht trustkantoren 2018
 
 Wet van 12 juli 2012 tot wijziging van de Elektriciteitswet 1998 en van de Gaswet (implementatie van richtlijnen en verordeningen op het gebied van elektriciteit en gas) (Stb. 2012, 334): artikel XX
 
