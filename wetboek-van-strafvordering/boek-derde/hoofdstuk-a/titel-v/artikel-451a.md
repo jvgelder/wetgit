@@ -1,6 +1,6 @@
 # Artikel 451a
 
-**1.** Is degene die een rechtsmiddel wenst aan te wenden ingesloten in een huis van bewaring, gevangenis of justitiële rijksinrichting voor verpleging van ter beschikking gestelden, als bedoeld in artikel 90quinquies, tweede lid, in samenhang met artikel 37d, eerste lid, onder b van het Wetboek van Strafrecht, dan wel in een inrichting waar een vrijheidsbenemende straf of maatregel wordt ten uitvoer gelegd, als bedoeld in artikel 77h van het Wetboek van Strafrecht, dan kan hij de rechtsmiddelen bedoeld in artikel 449 ook aanwenden door middel van een schriftelijke verklaring die hij doet toekomen aan het hoofd van het gesticht.
+**1.** Is degene die een rechtsmiddel wenst aan te wenden ingesloten in een huis van bewaring, gevangenis of rijksinstelling bedoeld in artikel 1.1, onderdeel i, van de Wet forensische zorg, dan wel in een inrichting waar een vrijheidsbenemende straf of maatregel wordt ten uitvoer gelegd, als bedoeld in artikel 77h van het Wetboek van Strafrecht, dan kan hij de rechtsmiddelen bedoeld in artikel 449 ook aanwenden door middel van een schriftelijke verklaring die hij doet toekomen aan het hoofd van het gesticht.
 
 **2.** Het hoofd van het gesticht doet deze verklaring onverwijld inschrijven in een daarvoor bestemd register en zendt haar vervolgens toe aan de griffie van het gerecht door of bij hetwelk de beslissing is gegeven onder kennisgeving van de datum van inschrijving in het register. Als dag waarop het rechtsmiddel is aangewend, geldt de dag van inschrijving van de verklaring in het register.
 
