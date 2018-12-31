@@ -111,7 +111,7 @@ Wet toezicht accountantsorganisaties
 
 Wet toezicht financiële verslaggeving
 
-Wet toezicht trustkantoren
+Wet toezicht trustkantoren 2018
 
 Wet van 12 juli 2012 tot wijziging van de Elektriciteitswet 1998 en van de Gaswet (implementatie van richtlijnen en verordeningen op het gebied van elektriciteit en gas) (Stb. 2012, 334): artikel XX
 
