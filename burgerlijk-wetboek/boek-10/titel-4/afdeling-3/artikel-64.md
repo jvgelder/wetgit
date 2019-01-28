@@ -1,6 +1,6 @@
 # Artikel 64
 
-**1.** De persoonlijke rechtsbetrekkingen tussen de partners onderling worden beheerst door het recht dat de partners voor of tijdens het geregistreerd partnerschap, al dan niet met wijziging van een eerdere aanwijzing, hebben aangewezen.
+**1.** De persoonlijke rechtsbetrekkingen tussen de partners onderling die niet worden begrepen onder de Verordening (EU) nr. 2016/1104, worden beheerst door het recht dat de partners voor of tijdens het geregistreerd partnerschap, al dan niet met wijziging van een eerdere aanwijzing, hebben aangewezen.
 
 **2.** De partners kunnen slechts een rechtsstelsel aanwijzen dat het instituut van het geregistreerd partnerschap kent.
 
