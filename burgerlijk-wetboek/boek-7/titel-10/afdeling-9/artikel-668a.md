@@ -2,19 +2,16 @@
 
 **1.** Vanaf de dag dat tussen dezelfde partijen:
 
-- a. arbeidsovereenkomsten voor bepaalde tijd elkaar met tussenpozen van ten hoogste zes maanden hebben opgevolgd en een periode van 24 maanden, deze tussenpozen inbegrepen, hebben overschreden, geldt met ingang van die dag de laatste arbeidsovereenkomst als aangegaan voor onbepaalde tijd;
+- a. arbeidsovereenkomsten voor bepaalde tijd elkaar met tussenpozen van ten hoogste zes maanden hebben opgevolgd en een periode van 36 maanden, deze tussenpozen inbegrepen, hebben overschreden, geldt met ingang van die dag de laatste arbeidsovereenkomst als aangegaan voor onbepaalde tijd;
 - b. meer dan drie voor bepaalde tijd aangegane arbeidsovereenkomsten elkaar hebben opgevolgd met tussenpozen van ten hoogste zes maanden, geldt de laatste arbeidsovereenkomst als aangegaan voor onbepaalde tijd.
 
 **2.** Lid 1 is van overeenkomstige toepassing op elkaar opvolgende arbeidsovereenkomsten tussen een werknemer en verschillende werkgevers, die, ongeacht of inzicht bestaat in de hoedanigheid en geschiktheid van de werknemer, ten aanzien van de verrichte arbeid redelijkerwijze geacht moeten worden elkaars opvolger te zijn.
 
-**3.** Lid 1, onderdeel a, is niet van toepassing op een arbeidsovereenkomst aangegaan voor ten hoogste drie maanden die onmiddellijk volgt op een tussen dezelfde partijen aangegane arbeidsovereenkomst voor 24 maanden of langer.
+**3.** Lid 1, onderdeel a, is niet van toepassing op een arbeidsovereenkomst aangegaan voor ten hoogste drie maanden die onmiddellijk volgt op een tussen dezelfde partijen aangegane arbeidsovereenkomst voor 36 maanden of langer.
 
 **4.** De termijn van opzegging wordt berekend vanaf het tijdstip van totstandkoming van de eerste arbeidsovereenkomst als bedoeld onder a of b van lid 1.
 
-**5.** Bij collectieve arbeidsovereenkomst of bij regeling door of namens een daartoe bevoegd bestuursorgaan kan de periode van 24 maanden, bedoeld in lid 1, onderdeel a, worden verlengd tot ten hoogste 48 maanden en kan het aantal van drie, bedoeld in lid 1, onderdeel b, worden verhoogd naar ten hoogste zes, indien:
-
-- a. het betreft een uitzendovereenkomst als bedoeld in artikel 690; of
-- b. uit die overeenkomst of regeling blijkt dat voor bij die overeenkomst of regeling te bepalen functies of functiegroepen de intrinsieke aard van de bedrijfsvoering deze verlenging of verhoging vereist.
+**5.** Bij collectieve arbeidsovereenkomst of bij regeling door of namens een daartoe bevoegd bestuursorgaan kan de periode van 36 maanden, bedoeld in lid 1, onderdeel a, worden verlengd tot ten hoogste 48 maanden en kan het aantal van drie, bedoeld in lid 1, onderdeel b, worden verhoogd naar ten hoogste zes, indien uit die overeenkomst of regeling blijkt dat voor bij die overeenkomst of regeling te bepalen functies of functiegroepen de intrinsieke aard van de bedrijfsvoering deze verlenging of verhoging vereist.
 
 **6.** Bij collectieve arbeidsovereenkomst of bij regeling door of namens een daartoe bevoegd bestuursorgaan kan van lid 2 worden afgeweken ten nadele van de werknemer.
 
@@ -30,4 +27,8 @@
 
 **12.** De periode, bedoeld in lid 1, onderdeel a, wordt verlengd tot ten hoogste 48 maanden, en het aantal, bedoeld in lid 1, onderdeel b, bedraagt ten hoogste zes, indien het betreft een arbeidsovereenkomst met een werknemer die de in artikel 7, onderdeel a, van de Algemene Ouderdomswet bedoelde leeftijd heeft bereikt. Voor de vaststelling of de in dit lid bedoelde periode of het bedoelde aantal arbeidsovereenkomsten is overschreden worden alleen arbeidsovereenkomsten in aanmerking genomen die zijn aangegaan na het bereiken van de in artikel 7, onderdeel a, van de Algemene Ouderdomswet bedoelde leeftijd.
 
-**13.** Bij collectieve arbeidsovereenkomst of bij regeling door of namens een daartoe bevoegd bestuursorgaan kunnen de tussenpozen, bedoeld in lid 1, onderdelen a en b, worden verkort tot ten hoogste drie maanden, voor bij die overeenkomst of regeling aangewezen functies, die als gevolg van klimatologische of natuurlijke omstandigheden gedurende een periode van ten hoogste negen maanden per jaar kunnen worden uitgeoefend en niet aansluitend door dezelfde werknemer kunnen worden uitgeoefend gedurende een periode van meer dan negen maanden per jaar.
+**13.** Bij collectieve arbeidsovereenkomst of bij regeling door of namens een daartoe bevoegd bestuursorgaan kunnen de tussenpozen, bedoeld in lid 1, onderdelen a en b, worden verkort tot ten hoogste drie maanden, voor bij die overeenkomst of regeling aangewezen functies, die gedurende een periode van ten hoogste negen maanden per jaar kunnen worden uitgeoefend en niet aansluitend door dezelfde werknemer kunnen worden uitgeoefend gedurende een periode van meer dan negen maanden per jaar.
+
+**14.** Bij regeling van Onze Minister van Sociale Zaken en Werkgelegenheid kunnen op verzoek van de Stichting van de Arbeid de tussenpozen, bedoeld in lid 1, onderdelen a en b, worden verkort tot ten hoogste drie maanden, voor bij die regeling aan te wijzen functies, die gedurende een periode van ten hoogste negen maanden per jaar kunnen worden uitgeoefend en niet aansluitend door dezelfde werknemer kunnen worden uitgeoefend gedurende een periode van meer dan negen maanden per jaar.
+
+**15.** Dit artikel is niet van toepassing op een arbeidsovereenkomst met een werknemer op een school als bedoeld in artikel 1 van de Wet op het primair onderwijs of artikel 1 van de Wet op de expertisecentra, indien die arbeidsovereenkomst is aangegaan in verband met vervanging wegens ziekte van een werknemer die een onderwijsgevende of onderwijsondersteunende functie met lesgebonden of behandeltaken bekleedt.

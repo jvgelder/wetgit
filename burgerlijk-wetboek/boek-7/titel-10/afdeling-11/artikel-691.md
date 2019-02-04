@@ -16,5 +16,6 @@
 
 **8.** Bij collectieve arbeidsovereenkomst of bij regeling door of namens een daartoe bevoegd bestuursorgaan:
 
-- a. kunnen de termijnen, bedoeld in de leden 1, 3 en 7, worden verlengd tot ten hoogste 78 weken; en
-- b. kan van lid 5 worden afgeweken ten nadele van de werknemer.
+- a. kunnen de termijnen, bedoeld in de leden 1, 3 en 7, worden verlengd tot ten hoogste 78 weken;
+- b. kan van lid 5 worden afgeweken ten nadele van de werknemer; en
+- c. kan de periode van 36 maanden, bedoeld in artikel 668a, lid 1, onderdeel a, worden verlengd tot ten hoogste 48 maanden en kan het aantal van drie, bedoeld in artikel 668a, lid 1, onderdeel b, worden verhoogd naar ten hoogste zes.
