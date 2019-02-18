@@ -1,6 +1,6 @@
 # Artikel 532
 
-**1.** Het tijdstip van ontvangst is het tijdstip waarop de rechtstreeks door de betaler of niet-rechtstreeks door of via een begunstigde gegeven betaalopdracht door de betaaldienstverlener van de betaler wordt ontvangen.
+**1.** Het tijdstip van ontvangst is het tijdstip waarop de betaalopdracht door de betaaldienstverlener van de betaler wordt ontvangen.
 
 Indien het tijdstip van ontvangst voor de betaaldienstverlener niet op een werkdag valt, wordt de ontvangen betaalopdracht geacht op de eerstvolgende werkdag te zijn ontvangen. De betaaldienstverlener kan een uiterste tijdstip aan het einde van een werkdag vaststellen, na welk tijdstip een ontvangen betaalopdracht geacht wordt op de eerstvolgende werkdag te zijn ontvangen.
 
