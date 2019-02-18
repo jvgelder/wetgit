@@ -1,6 +1,6 @@
 # Artikel 535
 
-**1.** De betaaldienstverlener(s) van de betaler, de betaaldienstverlener(s) van de begunstigde en eventuele intermediairs van de betaaldienstverlener(s)s maken het volledige bedrag van de betalingstransactie over en houden op het overgemaakte bedrag geen kosten in.
+**1.** De betaaldienstverlener(s) van de betaler, de betaaldienstverlener(s) van de begunstigde en eventuele intermediairs van de betaaldienstverlener(s) maken het volledige bedrag van de betalingstransactie over en houden op het overgemaakte bedrag geen kosten in.
 
 **2.** De begunstigde en zijn betaaldienstverlener kunnen in afwijking van het eerste lid overeenkomen dat de relevante betaaldienstverlener zijn kosten op het overgemaakte bedrag inhoudt voordat hij de rekening van de begunstigde daarmee crediteert. In dat geval worden het volledige bedrag van de betalingstransactie en de kosten afzonderlijk vermeld in de informatie die aan de begunstigde wordt verstrekt.
 
