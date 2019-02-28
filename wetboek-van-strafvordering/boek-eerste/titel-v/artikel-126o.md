@@ -4,7 +4,7 @@
 
 **2.** De officier van justitie kan in het belang van het onderzoek bepalen dat ter uitvoering van het bevel een besloten plaats, niet zijnde een woning, wordt betreden zonder toestemming van de rechthebbende.
 
-**3.** Een technisch hulpmiddel wordt niet op een persoon bevestigd, tenzij met diens toestemming dan wel in het geval, bedoeld in artikel 126uba, eerste lid, onder c.
+**3.** De officier van justitie kan bepalen dat ter uitvoering van het bevel een technisch hulpmiddel wordt aangewend, voor zover daarmee geen vertrouwelijke communicatie wordt opgenomen. Een technisch hulpmiddel wordt niet op een persoon bevestigd, tenzij met diens toestemming dan wel in het geval, bedoeld in artikel 126uba, eerste lid, onder c.
 
 **4.** Het bevel tot observatie is schriftelijk en vermeldt:
 

@@ -1,6 +1,6 @@
 # Artikel 577be
 
-**1.** De officier van justitie kan in het belang van het onderzoek een vordering doen gegevens te verstrekken over een gebruiker van een communicatiedienst en het communicatieverkeer met betrekking tot die gebruiker in de zin van artikel 138f.
+**1.** De officier van justitie kan in het belang van het onderzoek een vordering doen gegevens te verstrekken over een gebruiker van een communicatiedienst en het communicatieverkeer met betrekking tot die gebruiker in de zin van artikel 138h.
 
 **2.** Artikel 126n, eerste lid, tweede volzin, tweede en derde lid, is van overeenkomstige toepassing.
 
