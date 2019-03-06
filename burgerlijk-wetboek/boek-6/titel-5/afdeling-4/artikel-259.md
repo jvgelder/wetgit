@@ -5,4 +5,4 @@
 - a. indien ten minste tien jaren na het sluiten van de overeenkomst zijn verlopen en het ongewijzigd voortduren van de verplichting in strijd is met het algemeen belang;
 - b. indien de schuldeiser bij de nakoming van de verplichting geen redelijk belang meer heeft en het niet aannemelijk is dat dit belang zal terugkeren.
 
-**2.** Voor de termijn vermeld in lid 1 onder *a* telt mee de gehele periode waarin rechthebbende op of gebruikers van het goed aan een beding van dezelfde strekking gebonden zijn geweest. De termijn geldt niet, voor zover de strijd met het algemeen belang hierin bestaat dat het beding een beletsel vormt voor verwerkelijking van een geldend bestemmingsplan.
+**2.** Voor de termijn vermeld in lid 1 onder *a* telt mee de gehele periode waarin rechthebbende op of gebruikers van het goed aan een beding van dezelfde strekking gebonden zijn geweest. De termijn geldt niet, voor zover de strijd met het algemeen belang hierin bestaat dat het beding een beletsel vormt voor verwerkelijking van een geldend omgevingsplan.

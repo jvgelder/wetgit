@@ -12,6 +12,6 @@
 **4.** In het geval van lid 3 wijst de rechter de vordering in ieder geval toe indien zich een der in lid 1, onder a en b, in samenhang met lid 2 omschreven gronden voordoet en voorts indien:
 
 - c. de huurder niet toestemt in een redelijk aanbod tot het aangaan van een nieuwe overeenkomst met betrekking tot het gehuurde, voor zover dit aanbod niet een wijziging van de huurprijs inhoudt, of
-- d. de verhuurder een krachtens een geldig bestemmingsplan op het verhuurde liggende bestemming wil verwezenlijken.
+- d. de verhuurder een krachtens het geldende omgevingsplan aan het verhuurde toegedeelde functie wil verwezenlijken.
 
 **5.** Indien de rechter de vordering toewijst, stelt hij tevens het tijdstip van de ontruiming vast. De toewijzing geldt als een veroordeling tot ontruiming tegen dat tijdstip.
