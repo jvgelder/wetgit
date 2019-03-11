@@ -4,7 +4,7 @@
 
 **2.** Indien de officier van justitie redenen heeft om aan te nemen dat een inbeslaggenomen voorwerp niet uitsluitend aan de beslagene toebehoort of gevorderde of vastgelegde gegevens in overwegende mate betrekking hebben op een andere persoon dan bij wie deze zijn gevorderd, doet hij de nodige naspeuringen naar deze directe belanghebbende in Nederland teneinde hem een kennisgeving bedoeld in het eerste lid te doen toekomen.
 
-**3.** De artikelen 552a, eerste tot en met zesde lid, 552d, eerste en derde lid, en 552e, eerste lid, zijn van overeenkomstige toepassing, met dien verstande dat de rechter geen onderzoek doet naar de gronden voor het uitvaardigen van het bevel, waarvan de uitvoering heeft geleid tot indiening van het klaagschrift.
+**3.** De artikelen 552a, eerste tot en met zesde lid, 552d, eerste en tweede lid, en 552e, eerste lid, zijn van overeenkomstige toepassing, met dien verstande dat de rechter geen onderzoek doet naar de gronden voor het uitvaardigen van het bevel, waarvan de uitvoering heeft geleid tot indiening van het klaagschrift.
 
 **4.** De rechtbank beslist binnen dertig dagen na ontvangst van het klaagschrift. Indien beroep in cassatie wordt ingesteld, beslist de Hoge Raad binnen negentig dagen na indiening van de schriftuur. Artikel 447 is van overeenkomstige toepassing, met dien verstande dat de termijn voor indiening van middelen van cassatie veertien dagen bedraagt.
 
