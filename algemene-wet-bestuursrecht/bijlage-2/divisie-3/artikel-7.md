@@ -81,10 +81,6 @@ Wet inkomstenbelasting 2001: een boetebesluit als bedoeld in artikel 3.52a, elfd
 
 Wet inzake de geldtransactiekantoren, voor zover die wet nog van toepassing is op grond van artikel IX van de Wijzigingswet financiële markten 2012
 
-Wet kwaliteit, klachten en geschillen zorg: Hoofdstuk 4
-
-Wet langdurige zorg: hoofdstuk 10, § 4
-
 Wet lokaal spoor, met uitzondering van artikel 12
 
 Wet luchtvaart: artikel 11.24
