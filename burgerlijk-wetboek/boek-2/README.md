@@ -19,6 +19,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 5 Het bestuur van de naamloze vennootschap en het toezicht op het bestuur](titel-4/afdeling-5/)
   - [Afdeling 6 De raad van commissarissen bij de grote naamloze vennootschap](titel-4/afdeling-6/)
   - [Afdeling 7 Evenwichtige verdeling van de zetels over vrouwen en mannen](titel-4/afdeling-7/)
+  - [Afdeling 8 Transacties met verbonden partijen](titel-4/afdeling-8/)
 - [Titel 5 Besloten vennootschappen met beperkte aansprakelijkheid](titel-5/)
   - [Afdeling 1 Algemene bepalingen](titel-5/afdeling-1/)
   - [Afdeling 2 De aandelen](titel-5/afdeling-2/)
