@@ -4,6 +4,6 @@
 
 **2.** Een Europees onderzoeksbevel kan tevens worden uitgevaardigd in een procedure die door een bestuurlijke of rechterlijke autoriteit is ingesteld in verband met feiten die volgens het nationale recht van de uitvaardigende staat strafbaar zijn, mits tegen de beslissing beroep mogelijk is bij een in het bijzonder in strafzaken bevoegde rechter.
 
-**3.** Een Europees onderzoeksbevel kan niet worden gebruikt voor de instelling van een gemeenschappelijk onderzoeksteam als bedoeld in artikel 552qa.
+**3.** Een Europees onderzoeksbevel kan niet worden gebruikt voor de instelling van een gemeenschappelijk onderzoeksteam als bedoeld in artikel 5.2.1.
 
 **4.** Het Europees onderzoeksbevel wordt opgesteld conform het formulier in bijlage A bij richtlijn 2014/41/EU van het Europees Parlement en de Raad van 3 april 2014 betreffende het Europees onderzoeksbevel in strafzaken.

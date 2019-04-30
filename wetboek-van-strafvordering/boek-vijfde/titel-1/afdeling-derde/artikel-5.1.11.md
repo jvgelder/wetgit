@@ -4,6 +4,6 @@
 
 **2.** Indien de officier van justitie redenen heeft om aan te nemen dat een inbeslaggenomen voorwerp niet uitsluitend aan de beslagene toebehoort of gevorderde gegevens in overwegende mate betrekking hebben op andere personen dan bij wie deze zijn gevorderd, doet hij de nodige naspeuringen naar deze directe belanghebbenden in Nederland teneinde hen een kennisgeving bedoeld in het eerste lid te doen toekomen.
 
-**3.** De artikelen 552a, 552d, eerste en derde lid, en 552e, eerste lid, zijn van overeenkomstige toepassing, met dien verstande dat de rechter geen onderzoek doet naar de gronden voor het uitvaardigen van het rechtshulpverzoek, waarvan de uitvoering heeft geleid tot indiening van het klaagschrift.
+**3.** De artikelen 552a, 552d, eerste en tweede lid, en 552e, eerste lid, zijn van overeenkomstige toepassing, met dien verstande dat de rechter geen onderzoek doet naar de gronden voor het uitvaardigen van het rechtshulpverzoek, waarvan de uitvoering heeft geleid tot indiening van het klaagschrift.
 
 **4.** Indien een klaagschrift is ingediend, stelt de officier van justitie de autoriteiten van de verzoekende staat, zo nodig door tussenkomst van Onze Minister van Veiligheid en Justitie, daarvan in kennis. De autoriteiten van de verzoekende staat worden op dezelfde wijze van de beslissing op het klaagschrift in kennis gesteld.
