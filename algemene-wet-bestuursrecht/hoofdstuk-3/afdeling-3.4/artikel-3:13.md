@@ -2,4 +2,4 @@
 
 **1.** Indien het besluit tot een of meer belanghebbenden zal zijn gericht, zendt het bestuursorgaan voorafgaand aan de terinzagelegging het ontwerp toe aan hen, onder wie begrepen de aanvrager.
 
-**2.** Artikel 3:12, derde lid, is van overeenkomstige toepassing.
+**2.** Artikel 3:12, tweede lid, is van overeenkomstige toepassing.
