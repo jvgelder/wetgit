@@ -1,8 +1,8 @@
 # Artikel 469
 
-**1.** De verkoop wordt gehouden bij opbod of, ter keuze van de executant, bij opbod gevolgd door afmijning en de toewijzing zal geschieden aan de meestbiedende en tegen gerede betaling in handen van de deurwaarder.
+**1.** De verkoop wordt gehouden bij opbod of, ter keuze van de executant, bij opbod gevolgd door afmijning en de toewijzing zal geschieden aan de meestbiedende en tegen gerede betaling of storting in handen van de deurwaarder.
 
-**2.** De deurwaarder is bevoegd te vorderen, dat hem door elke bieder de geboden koopsom wordt ter hand gesteld en mag deze onder zich houden, totdat de zaak is toegewezen.
+**2.** De deurwaarder is bevoegd te vorderen, dat hem door elke bieder de geboden koopsom ter hand wordt gesteld en mag deze onder zich houden, totdat de zaak is toegewezen.
 
 **3.** Stelt een bieder, na de in het vorige lid bedoelde vordering, de geboden koopsom niet aan de deurwaarder ter hand, dan wordt zijn bod niet aangenomen en wordt hij gedurende de gehele verkoping niet meer als bieder toegelaten.
 

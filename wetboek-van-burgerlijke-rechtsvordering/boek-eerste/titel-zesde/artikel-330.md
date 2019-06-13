@@ -1,3 +1,3 @@
 # Artikel 330
 
-Voogden, curators of bewindvoerders zijn hiervan niet uitgesloten, mits daarbij in achtnemende de verpligtingen aan hen bij de wet opgelegd.
+Voogden, curators of bewindvoerders zijn hiervan niet uitgesloten, mits zij daarbij de verplichtingen in acht nemen die bij wet aan hen zijn opgelegd.
