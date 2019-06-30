@@ -4,6 +4,6 @@
 
 **2.** Onder reder worden in deze titel mede verstaan de bevrachter, de huurder of andere gebruiker van een schip met inbegrip van degene in wiens handen de exploitatie van een schip is gelegd.
 
-**3.** Onder hulpverlener wordt in deze titel een ieder verstaan die werkzaamheden verricht in onmiddellijk verband met hulpverlening, waaronder in deze titel mede worden verstaan de in artikel 752, eerste lid, onder d, e en f, genoemde werkzaamheden of maatregelen.
+**3.** Onder hulpverlener wordt in deze titel een ieder verstaan die werkzaamheden verricht in onmiddellijk verband met hulpverlening, waaronder in deze titel mede worden verstaan de in artikel 752, eerste lid, onder d, genoemde werkzaamheden of maatregelen.
 
 **4.** Onder schip wordt in deze titel zeeschip verstaan. Een schip in aanbouw wordt voor de toepassing van deze titel mede als schip aangemerkt van het ogenblik af, dat de stapelloop aanvangt. Een luchtkussenvoertuig wordt voor de toepassing van deze titel niet als schip aangemerkt. Een platform dat is gebouwd ter exploratie of exploitatie van de natuurlijke rijkdommen van de zeebodem of van de ondergrond daarvan en dat kan drijven, wordt voor de toepassing van deze titel niet als schip aangemerkt gedurende de tijd dat het op de zeebodem rust.
