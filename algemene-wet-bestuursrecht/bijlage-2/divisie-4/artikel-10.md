@@ -36,7 +36,7 @@ Wet educatie en beroepsonderwijs, voor zover het betreft een algemene maatregel 
 
 Wet financiële voorzieningen privatisering ABP
 
-Wet maatschappelijke ondersteuning 2015, met uitzondering van artikel 2.6.8
+Wet maatschappelijke ondersteuning 2015, met uitzondering van de artikelen 2.6.8 en 3a.1.1
 
 Wet op de expertisecentra, voor zover het betreft een algemene maatregel van bestuur als bedoeld in de artikelen 33, tweede lid, en 55, voor zover het besluiten van Onze Minister van Onderwijs, Cultuur en Wetenschap betreft
 
