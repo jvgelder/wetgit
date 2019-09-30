@@ -4,7 +4,7 @@
 
 **2.** Waar dit wetboek voorschrijft dat handelingen schriftelijk geschieden, wordt hieraan langs elektronische weg voldaan, tenzij dit wetboek of de rechter anders bepaalt.
 
-**3.** Waar in dit wetboek ondertekening is voorgeschreven, is aan dit vereiste voldaan indien het stuk is ondertekend met een elektronische handtekening die voldoet aan bij of krachtens algemene maatregel van bestuur te stellen eisen. Een stuk dat langs elektronische weg is ingediend in het digitale systeem voor gegevensverwerking van de gerechten geldt als ondertekend. Dit lid is niet van toepassing op akten als bedoeld in artikel 156 en op de ondertekening van documenten in een arbitrageprocedure ingevolge het Vierde Boek.
+**3.** Waar in dit wetboek ondertekening is voorgeschreven, is tevens aan dit vereiste voldaan indien het stuk is ondertekend met een elektronische handtekening die voldoet aan bij of krachtens algemene maatregel van bestuur te stellen eisen. Een stuk dat langs elektronische weg is ingediend in het digitale systeem voor gegevensverwerking van de gerechten geldt als ondertekend. Dit lid is niet van toepassing op akten als bedoeld in artikel 156 en op de ondertekening van documenten in een arbitrageprocedure ingevolge het Vierde Boek.
 
 **4.** Bij algemene maatregel van bestuur kunnen andere uitzonderingen op de verplichting tot stukkenwisseling langs elektronische weg als bedoeld in het eerste en het tweede lid worden gemaakt, en kan indiening of terbeschikkingstelling van stukken en mededelingen langs elektronische weg worden uitgesloten.
 

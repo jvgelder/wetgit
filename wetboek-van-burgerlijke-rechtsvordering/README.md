@@ -147,6 +147,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Twaalfde titel Van rechtspleging in zaken betreffende onredelijk bezwarende bedingen in algemene voorwaarden](boek-derde/titel-twaalfde/)
 - [Titel 13 Van rechtspleging in zaken betreffende de teruggave van cultuurgoederen](boek-derde/titel-13/)
 - [Titel 14 Van rechtspleging in zaken betreffende de verbindendverklaring van overeenkomsten strekkende tot collectieve schadeafwikkeling](boek-derde/titel-14/)
+- [Titel 14a Van rechtspleging in zaken betreffende een collectieve actie en collectieve schadeafwikkeling](boek-derde/titel-14a/)
 - [Titel 15 Van rechtspleging in zaken betreffende rechten van intellectuele eigendom](boek-derde/titel-15/)
 - [Titel 15a Van rechtspleging in zaken betreffende bescherming van bedrijfsgeheimen](boek-derde/titel-15a/)
 - [Titel 16 Van rechtspleging in pachtzaken](boek-derde/titel-16/)
