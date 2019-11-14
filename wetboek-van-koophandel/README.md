@@ -58,7 +58,6 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [§ 3 Van de monsterrol en het monsterboekje](boek-tweede/titel-vierde/paragraaf-3/)
   - [§ 4 Van de schepelingen ter visscherij](boek-tweede/titel-vierde/paragraaf-4/)
   - [§ 5 Van de schepelingen ter zeevisserij die een arbeidsovereenkomst met de zeewerkgever hebben gesloten](boek-tweede/titel-vierde/paragraaf-5/)
-  - [§ 6 Van de kapitein en de schepelingen ter zeevisserij die een maatschapsovereenkomst hebben gesloten](boek-tweede/titel-vierde/paragraaf-6/)
 - [Vijfde titel Van vervrachting en bevrachting van schepen](boek-tweede/titel-vijfde/)
   - [§ 1 Algemeene bepalingen](boek-tweede/titel-vijfde/paragraaf-1/)
   - [§ 2 Tijd-bevrachting](boek-tweede/titel-vijfde/paragraaf-2/)
