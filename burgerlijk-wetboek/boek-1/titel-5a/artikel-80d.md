@@ -1,9 +1,9 @@
 # Artikel 80d
 
-**1.** De in artikel 80c, onder c, bedoelde overeenkomst betreft ten minste de verklaring van beide partners dat hun geregistreerd partnerschap duurzaam ontwricht is en dat zij het willen beëindigen. Voorts betreft de overeenkomst, evenwel niet op straffe van nietigheid:
+**1.** De in artikel 80c, eerste lid, onder c, bedoelde overeenkomst betreft ten minste de verklaring van beide partners dat hun geregistreerd partnerschap duurzaam ontwricht is en dat zij het willen beëindigen. Voorts betreft de overeenkomst, evenwel niet op straffe van nietigheid:
 
 - a. de uitkering tot levensonderhoud ten behoeve van de geregistreerde partner die niet voldoende inkomsten tot zijn levensonderhoud heeft, noch zich in redelijkheid kan verwerven;
-- b. wie van de geregistreerde partners huurder van de woonruimte die hen tot hoofdverblijf dient, zal zijn of wie van de geregistreerde partners gedurende een bij de overeenkomst te bepalen termijn het gebruik zal hebben van de woning en de inboedel die een van hen of hen beiden toebehoren dan wel ten gebruike toekomen;
+- b. wie van de geregistreerde partners huurder van de woonruimte die hun tot hoofdverblijf dient, zal zijn of wie van de geregistreerde partners gedurende een bij de overeenkomst te bepalen termijn het gebruik zal hebben van de woning en de inboedel die een van hen of hun beiden toebehoren dan wel ten gebruike toekomen;
 - c. de verdeling van enige gemeenschap waarin de partners de registratie zijn aangegaan dan wel de verrekening die bij voorwaarden als bedoeld in titel 8 is overeengekomen;
 - d. de verevening of verrekening van pensioenrechten.
 

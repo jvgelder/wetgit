@@ -1,3 +1,3 @@
 # Artikel 38
 
-Hij die wegens een zijn lichamelijke of geestelijke toestand onder curatele staat, mag geen huwelijk aangaan zonder toestemming van de kantonrechter.
+Hij die wegens zijn lichamelijke of geestelijke toestand onder curatele staat, mag geen huwelijk aangaan zonder toestemming van de kantonrechter.
