@@ -10,4 +10,4 @@
 
 **5.** Indien het slachtoffer de Nederlandse taal niet of niet voldoende beheerst, kan hij zich laten bijstaan door een tolk.
 
-**6.** Bij ministeriële regeling kunnen nadere regels worden gesteld inzake de bijstand door een tolk, alsmede inzake de ondersteuning van het slachtoffer bij het begrijpen en bij het zelf worden begrepen bij zijn noodzakelijke contacten met de politie, het openbaar ministerie en de rechter.
+**6.** Bij ministeriële regeling kunnen nadere regels worden gesteld inzake de bijstand door een tolk, alsmede inzake de ondersteuning van het slachtoffer bij het begrijpen en bij het zelf worden begrepen bij zijn noodzakelijke contacten met de politie, het openbaar ministerie, de rechter en Onze Minister voor Rechtsbescherming.
