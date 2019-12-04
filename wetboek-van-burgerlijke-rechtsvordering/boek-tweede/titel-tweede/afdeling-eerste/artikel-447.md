@@ -3,12 +3,12 @@
 **1.** Op de volgende roerende zaken mag geen beslag worden gelegd:
 
 - a. zaken die behoren tot de inboedel, bedoeld in artikel 5 van Boek 3 van het Burgerlijk Wetboek, van de door de schuldenaar bewoonde woning;
-- b. de kleding van de geëxecuteerde en van de tot zijn gezin behorende huisgenoten;
+- b. de kleding van de schuldenaar en van de tot zijn gezin behorende huisgenoten;
 - c. de in de woning aanwezige voorraad levensmiddelen;
-- d. zaken die de geëxecuteerde en de tot zijn gezin behorende huisgenoten redelijkerwijs nodig hebben voor de persoonlijke verzorging en de algemene dagelijkse levensbehoeften;
-- e. de in de woonruimte aanwezige zaken die de geëxecuteerde en de tot zijn gezin behorende huisgenoten redelijkerwijs nodig hebben voor de verwerving van de noodzakelijke middelen van bestaan, dan wel voor hun scholing of studie;
+- d. zaken die de schuldenaar en de tot zijn gezin behorende huisgenoten redelijkerwijs nodig hebben voor de persoonlijke verzorging en de algemene dagelijkse levensbehoeften;
+- e. de in de woonruimte aanwezige zaken die de schuldenaar en de tot zijn gezin behorende huisgenoten redelijkerwijs nodig hebben voor de verwerving van de noodzakelijke middelen van bestaan, dan wel voor hun scholing of studie;
 - f. zaken van hoogstpersoonlijke aard;
-- g. gezelschapsdieren van de geëxecuteerde en van de tot zijn gezin behorende huisgenoten, alsmede de voor de verzorging van deze dieren noodzakelijke zaken.
+- g. gezelschapsdieren van de schuldenaar en van de tot zijn gezin behorende huisgenoten, alsmede de voor de verzorging van deze dieren noodzakelijke zaken.
 
 **2.** In afwijking van het eerste lid is beslag wel toegestaan op de in het lid onder a tot en met f genoemde zaken die in de gegeven omstandigheden bovenmatig zijn. Bij algemene maatregel van bestuur kan nader worden bepaald welke zaken, hetzij afzonderlijk, hetzij door de aanwezigheid van andere, al dan niet gelijksoortige zaken, als bovenmatig zijn aan te merken. Daarbij kan voor bepaalde zaken of categorieën van zaken worden bepaald tot welke waarde bovenmatigheid niet wordt aangenomen.
 
