@@ -4,11 +4,6 @@ Tegen een besluit, genomen op grond van een in dit artikel genoemd voorschrift o
 
 Algemene wet bestuursrecht: artikel 5:32, voor zover het besluit betrekking heeft op de handhaving van het bepaalde bij of krachtens de in artikel 20.3, eerste lid, van de Wet milieubeheer bedoelde wetten of wettelijke bepalingen dan wel de Ontgrondingenwet
 
-Ambtenarenwet:
-
-- a. artikel 126, eerste lid, betreffende de toepassing van artikel 121 van de Provinciewet, voor zover het beroep wordt ingesteld door het dagelijks bestuur of het algemeen bestuur van een waterschap
-- b. artikel 126, tweede lid, betreffende de toepassing van hoofdstuk XVIII van de Provinciewet
-
 Archiefwet 1995: artikel 38, betreffende de toepassing van:
 
 - a. artikel 124 van de Gemeentewet, voor zover het beroep wordt ingesteld door het dagelijks bestuur of het algemeen bestuur van een waterschap;
