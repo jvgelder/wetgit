@@ -34,7 +34,7 @@ Toeslagenwet
 
 Werkloosheidswet
 
-Wet arbeid en zorg: hoofdstuk 3, afdeling 2
+Wet arbeid en zorg: hoofdstuk 3, afdeling 2, en artikel 4:2b
 
 Wet arbeidsongeschiktheidsvoorziening jonggehandicapten
 
