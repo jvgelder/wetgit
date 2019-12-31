@@ -13,7 +13,8 @@
 - e. verwijtbaar handelen of nalaten van de werknemer, zodanig dat van de werkgever in redelijkheid niet kan worden gevergd de arbeidsovereenkomst te laten voortduren;
 - f. het weigeren van de werknemer de bedongen arbeid te verrichten wegens een ernstig gewetensbezwaar, mits aannemelijk is dat de bedongen arbeid niet in aangepaste vorm kan worden verricht;
 - g. een verstoorde arbeidsverhouding, zodanig dat van de werkgever in redelijkheid niet kan worden gevergd de arbeidsovereenkomst te laten voortduren;
-- h. andere dan de hiervoor genoemde omstandigheden die zodanig zijn dat van de werkgever in redelijkheid niet kan worden gevergd de arbeidsovereenkomst te laten voortduren.
+- h. andere dan de hiervoor genoemde omstandigheden die zodanig zijn dat van de werkgever in redelijkheid niet kan worden gevergd de arbeidsovereenkomst te laten voortduren;
+- i. een combinatie van omstandigheden genoemd in twee of meer van de gronden, bedoeld in de onderdelen c tot en met e, g en h, die zodanig is dat van de werkgever in redelijkheid niet kan worden gevergd de arbeidsovereenkomst te laten voortduren.
 
 **4.** Tenzij schriftelijk anders is overeengekomen, kan de werkgever de arbeidsovereenkomst, die is ingegaan voor het bereiken van een tussen partijen overeengekomen leeftijd waarop de arbeidsovereenkomst eindigt, of, indien geen andere leeftijd is overeengekomen, de in artikel 7, onderdeel a, van de Algemene Ouderdomswet bedoelde leeftijd, eveneens opzeggen in verband met of na het bereiken van de tussen partijen overeengekomen leeftijd waarop de arbeidsovereenkomst eindigt, of, indien geen andere leeftijd is overeengekomen, de in artikel 7, onderdeel a, van de Algemene Ouderdomswet bedoelde leeftijd.
 
