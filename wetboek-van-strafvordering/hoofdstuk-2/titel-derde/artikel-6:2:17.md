@@ -1,5 +1,7 @@
 # Artikel 6:2:17
 
-**1.** Indien de duur van de voorwaardelijke beëindiging van de verpleging van overheidswege is verstreken zonder dat een last tot hervatting van de verpleging van overheidswege is gegeven, eindigt de terbeschikkingstelling van rechtswege. Beëindiging van de terbeschikkingstelling vindt niet plaats dan nadat de verpleging van overheidswege gedurende minimaal een jaar voorwaardelijk beëindigd is geweest.
+**1.** Beëindiging door de rechter van de maatregel van terbeschikkingstelling met bevel tot verpleging van overheidswege vindt niet plaats dan nadat de verpleging van overheidswege gedurende minimaal een jaar voorwaardelijk beëindigd is geweest.
 
-**2.** Een terbeschikkingstelling vervalt bij het onherroepelijk worden van een rechterlijke uitspraak waarbij dezelfde persoon wederom ter beschikking wordt gesteld.
+**2.** Het eerste lid is niet van toepassing indien de rechter bij de beslissing de maatregel van terbeschikkingstelling niet te verlengen met toepassing van artikel 2.3 van de Wet forensische zorg een zorgmachtiging als bedoeld in artikel 6:5, aanhef en onderdeel a, van de Wet verplichte geestelijke gezondheidszorg, dan wel een rechterlijke machtiging voor opname en verblijf als bedoeld in artikel 24 van de Wet zorg en dwang psychogeriatrische en verstandelijk gehandicapte cliënten afgeeft.
+
+**3.** Een terbeschikkingstelling vervalt bij het onherroepelijk worden van een rechterlijke uitspraak waarbij dezelfde persoon wederom ter beschikking wordt gesteld.

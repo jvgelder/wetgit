@@ -4,4 +4,4 @@
 
 **2.** Indien het gerechtshof echter, na kennisneming van de stukken van het geding, van oordeel is, dat het beroep kennelijk niet ontvankelijk of ongegrond is, kan het gerechtshof, nadat het de advocaat-generaal, de ter beschikking gestelde en diens raadsman heeft gehoord, zonder nader onderzoek op het beroep beslissen.
 
-**3.** De voorzitter kan, hangende de beslissing, de verpleging van overheidswege voorlopig beëindigen wanneer de vordering tot verlenging door de rechtbank is afgewezen.
+**3.** De voorzitter kan, hangende de beslissing, de verpleging van overheidswege voorlopig beëindigen of de maatregel tot plaatsing in een inrichting voor stelselmatige daders beëindigen wanneer de vordering tot verlenging of de vordering tot voortzetting door de rechtbank is afgewezen.

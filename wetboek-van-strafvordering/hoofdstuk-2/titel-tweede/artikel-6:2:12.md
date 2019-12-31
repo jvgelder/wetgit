@@ -2,13 +2,10 @@
 
 **1.** Voorwaardelijke invrijheidstelling kan worden uitgesteld of achterwege blijven indien:
 
-- a. de veroordeelde op grond van de gebrekkige ontwikkeling of psychische stoornis van zijn geestvermogens is geplaatst in een instelling voor verpleging van ter beschikking gestelden en zijn verpleging voortzetting behoeft;
+- a. de veroordeelde op grond van een psychische stoornis, psychogeriatrische aandoening of verstandelijke handicap is geplaatst in een instelling voor verpleging van ter beschikking gestelden en zijn verpleging voortzetting behoeft;
 - b. is gebleken dat de veroordeelde zich na de aanvang van de tenuitvoerlegging van zijn straf ernstig heeft misdragen, welke misdraging kan blijken uit:
-
-1°. ernstige bezwaren of een veroordeling ter zake van een misdrijf;
-
-2°. gedrag dat tijdens de tenuitvoerlegging van de straf meermalen heeft geleid tot het opleggen van een disciplinaire straf;
-
+  - 1°. ernstige bezwaren of een veroordeling ter zake van een misdrijf;
+  - 2°. gedrag dat tijdens de tenuitvoerlegging van de straf meermalen heeft geleid tot het opleggen van een disciplinaire straf;
 - c. de veroordeelde na de aanvang van de tenuitvoerlegging van zijn straf zich hieraan onttrekt of hiertoe een poging doet;
 - d. door het stellen van voorwaarden het recidiverisico voor misdrijven onvoldoende kan worden ingeperkt dan wel indien de veroordeelde zich niet bereid verklaart de voorwaarden na te leven;
 - e. de vrijheidsstraf die ten uitvoer wordt gelegd, voortvloeit uit een onherroepelijke veroordeling door een buitenlandse rechter en de tenuitvoerlegging overeenkomstig het toepasselijke verdrag is overgenomen, voor zover de mogelijkheid van uitstel of achterwege blijven van voorwaardelijke invrijheidstelling de instemming van de buitenlandse autoriteit met de overbrenging heeft bevorderd.

@@ -10,3 +10,4 @@
 
 - a. de inhoud van de taakstraf, de tenuitvoerlegging van de taakstraf en de rechten en plichten van de tot een taakstraf veroordeelde. Daarbij kan van het aantal uren dat een leerproject kan duren, genoemd in artikel 77m, vierde lid, van het Wetboek van Strafrecht worden afgeweken indien de aard van het leerproject daartoe aanleiding geeft.
 - b. de eisen waaraan bij de tenuitvoerlegging van de maatregel betreffende het gedrag van de jeugdige het plan, de programma’s en de instellingen of organisaties belast met de voorbereiding en de ondersteuning van de maatregel moeten voldoen, alsmede op de werkwijze van deze instellingen of organisaties.
+- c. de tenuitvoerlegging van een straf of maatregel waarvan de rechter heeft gelast dat deze geheel of gedeeltelijk niet ten uitvoer wordt gelegd.

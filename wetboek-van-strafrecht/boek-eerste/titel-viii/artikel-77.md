@@ -1,5 +1,5 @@
 # Artikel 77
 
-**1.** Het recht tot strafvordering vervalt door de overdracht van de strafvervolging aan een vreemde staat overeenkomstig de bepalingen van de derde afdeling van titel X van het vierde boek van het Wetboek van Strafvordering.
+**1.** Het recht tot strafvordering vervalt door de overdracht van de strafvervolging aan een vreemde staat overeenkomstig de bepalingen van Titel 3 van het Vijfde Boek van het Wetboek van Strafvordering.
 
 **2.** In het geval, bedoeld in het eerste lid, herleeft het recht tot strafvordering, indien de autoriteiten van de staat die de strafvervolging hadden overgenomen op die beslissing terugkomen of mededelen dat geen strafvervolging wordt ingesteld dan wel een ingestelde vervolging is gestaakt.

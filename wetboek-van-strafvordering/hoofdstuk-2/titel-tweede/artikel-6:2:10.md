@@ -8,7 +8,7 @@
 
 - a. de rechter heeft bepaald dat een gedeelte van de vrijheidsstraf niet ten uitvoer zal worden gelegd;
 - b. de rechter heeft gelast dat de niet ten uitvoer gelegde straf of een gedeelte daarvan alsnog ten uitvoer wordt gelegd omdat enige gestelde voorwaarde niet is nageleefd;
-- c. de veroordeelde een vreemdeling is die geen rechtmatig verblijf heeft in Nederland in de zin van artikel 8 van de Vreemdelingenwet 2000.
+- c. de veroordeelde een vreemdeling is die geen rechtmatig verblijf heeft in Nederland in de zin van artikel 8, onder a tot en met e en l, van de Vreemdelingenwet 2000.
 
 **4.** In afwijking van het eerste en het tweede lid kan Onze Minister bepalen dat de voorwaardelijke invrijheidstelling op een eerder tijdstip plaatsvindt in het geval van de tenuitvoerlegging van een in het buitenland opgelegde vrijheidsstraf in Nederland, indien de veroordeelde op dat eerdere tijdstip voorwaardelijk in vrijheid zou zijn gesteld, als de tenuitvoerlegging niet aan Nederland zou zijn overgedragen.
 

@@ -1,15 +1,11 @@
 # Artikel 6:2:11
 
-**1.** De voorwaardelijke invrijheidstelling geschiedt onder de algemene voorwaarden dat:
+**1.** De voorwaardelijke invrijheidstelling geschiedt onder de algemene voorwaarde dat de veroordeelde zich voor het einde van de proeftijd niet schuldig maakt aan een strafbaar feit.
 
-- a. de veroordeelde zich voor het einde van de proeftijd niet schuldig maakt aan een strafbaar feit, en
-- b. de veroordeelde, voor zover aan de voorwaardelijke invrijheidstelling bijzondere voorwaarden als bedoeld in het tweede lid worden gesteld:
+**2.** Aan de voorwaardelijke invrijheidstelling kunnen daarnaast bijzondere voorwaarden betreffende het gedrag van de veroordeelde worden gesteld. Indien aan de voorwaardelijke invrijheidstelling een bijzondere voorwaarde is gesteld, zijn daaraan van rechtswege de voorwaarden verbonden dat de veroordeelde:
 
-1°. ten behoeve van het vaststellen van zijn identiteit medewerking verleent aan het nemen van een of meer vingerafdrukken of een identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht ter inzage aanbiedt; en
-
-2°. medewerking verleent aan het reclasseringstoezicht, daaronder begrepen de medewerking aan huisbezoeken en het zich melden bij de reclassering zo vaak en zolang als de reclassering dit noodzakelijk acht.
-
-**2.** Aan de voorwaardelijke invrijheidstelling kunnen daarnaast bijzondere voorwaarden betreffende het gedrag van de veroordeelde worden gesteld.
+- a. ten behoeve van het vaststellen van zijn identiteit medewerking verleent aan het nemen van een of meer vingerafdrukken of een identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht ter inzage aanbiedt; en
+- b. medewerking verleent aan het reclasseringstoezicht, daaronder begrepen de medewerking aan huisbezoeken en het zich melden bij de reclasseringsinstelling zo vaak en zolang als de reclasseringsinstelling dit noodzakelijk acht.
 
 **3.** De bijzondere voorwaarden kunnen inhouden:
 
@@ -28,6 +24,6 @@
 
 **5.** Het openbaar ministerie neemt de beslissing omtrent het stellen van bijzondere voorwaarden.
 
-**6.** De directeur van de penitentiaire inrichting en de reclassering adviseren omtrent de te stellen bijzondere voorwaarden. Het advies dat het openbaar ministerie op grond van artikel 6:1:10 heeft gegeven over tijdens de tenuitvoerlegging te nemen besluiten dient als advies omtrent de te stellen bijzondere voorwaarden.
+**6.** De directeur van de penitentiaire inrichting en de reclasseringsinstelling adviseren omtrent de te stellen bijzondere voorwaarden. Het advies dat het openbaar ministerie op grond van artikel 6:1:10 heeft gegeven over tijdens de tenuitvoerlegging te nemen besluiten dient als advies omtrent de te stellen bijzondere voorwaarden.
 
 **7.** Het openbaar ministerie kan de gestelde bijzondere voorwaarden aanvullen, wijzigen of opheffen. Zodanige wijziging wordt de veroordeelde terstond schriftelijk medegedeeld.

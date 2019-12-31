@@ -4,7 +4,7 @@
 
 **2.** Het openbaar ministerie doet de veroordeelde en, indien daarvan sprake is, degene die met reclasseringstoezicht is belast, tot bijwoning van de zitting oproepen, onder betekening van de vordering of de conclusie aan de veroordeelde.
 
-**3.** Voor het onderzoek wordt aan de veroordeelde, zo hij geen raadsman heeft, door het bestuur van de raad voor rechtsbijstand een raadsman toegevoegd.
+**3.** Indien niet blijkt dat de veroordeelde een raadsman heeft, en het openbaar ministerie vordert dat de beslissing zal worden genomen, geeft het openbaar ministerie kennis van deze vordering aan het bestuur van de raad voor rechtsbijstand dat voor de veroordeelde een raadsman aanwijst. In geval van een beslissing die niet op vordering van het openbaar ministerie zal worden genomen, geeft de rechter, indien niet blijkt dat de veroordeelde een raadsman heeft, voorafgaand aan het onderzoek aan het bestuur van de raad voor rechtsbijstand last tot aanwijzing van een raadsman. De artikelen 38, 43 tot en met 46 zijn van overeenkomstige toepassing.
 
 **4.** De veroordeelde en degene die met reclasseringstoezicht is belast, kunnen vóór de aanvang van het onderzoek kennisnemen van de stukken. Indien de zaak bij de kantonrechter wordt behandeld, geldt hetzelfde ten aanzien van een bijzonder daartoe door de veroordeelde gemachtigde. Het bepaalde bij en krachtens artikel 32 is van overeenkomstige toepassing.
 

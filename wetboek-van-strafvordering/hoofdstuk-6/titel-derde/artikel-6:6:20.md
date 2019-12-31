@@ -9,7 +9,7 @@
 
 **2.** Een vordering als bedoeld in het eerste lid wordt onverwijld ingediend indien op grond van artikel 6:3:15 de aanhouding van de veroordeelde is bevolen. In dat geval wordt tegelijkertijd een vordering als bedoeld in artikel 6:6:21, eerste lid, ingediend.
 
-**3.** De rechter-commissaris beslist binnen driemaal vierentwintig uur na de indiening van de vordering. De veroordeelde wordt zo mogelijk door de rechter-commissaris gehoord. De artikelen 40 en 191 zijn van overeenkomstige toepassing.
+**3.** De rechter-commissaris beslist binnen driemaal vierentwintig uur na de indiening van de vordering. De veroordeelde wordt zo mogelijk door de rechter-commissaris gehoord. De artikelen 39 en 191 zijn van overeenkomstige toepassing.
 
 **4.** Hangende de beslissing van de rechter-commissaris wordt de veroordeelde niet in vrijheid gesteld.
 

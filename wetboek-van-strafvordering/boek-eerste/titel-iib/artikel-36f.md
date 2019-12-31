@@ -1,6 +1,6 @@
 # Artikel 36f
 
-**1.** Voor de elektronische overdracht, bedoeld in artikel 36b, tweede lid, wordt een bericht gezonden aan het elektronisch adres dat is opgegeven door degene voor wie de gerechtelijke mededeling bestemd is.
+**1.** Voor de elektronische overdracht, bedoeld in artikel 36b, tweede lid, wordt een bericht gezonden aan degene voor wie de gerechtelijke mededeling is bestemd.
 
 **2.** Betekening door elektronische overdracht geldt als betekening in persoon als degene voor wie de gerechtelijke mededeling bestemd is, zich toegang verschaft tot de elektronische voorziening, bedoeld in artikel 36d, tweede lid.
 

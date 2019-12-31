@@ -2,7 +2,7 @@
 
 **1.** Bij of krachtens algemene maatregel van bestuur worden nadere regels gesteld over het bepaalde in deze titel.
 
-**2.** Bij algemene maatregel van bestuur worden regels gesteld over het op last van Onze Minister plaatsen van een veroordeelde tot gevangenisstraf in een instelling voor verpleging van ter beschikking gestelden, indien deze wegens de gebrekkige ontwikkeling of psychische stoornis van zijn geestvermogens daarvoor in aanmerking komt, en de beëindiging daarvan.
+**2.** Bij algemene maatregel van bestuur worden regels gesteld over het op last van Onze Minister plaatsen van een veroordeelde tot gevangenisstraf in een instelling voor verpleging van ter beschikking gestelden, indien deze wegens een psychische stoornis, psychogeriatrische aandoening of verstandelijke handicap daarvoor in aanmerking komt, en de beëindiging daarvan.
 
 **3.** De in het eerste lid bedoelde nadere regels die worden gesteld met betrekking tot het onderbreken van de tenuitvoerlegging betreffen in elk geval de voorwaarden waaraan een betrokkene moet voldoen om hiervoor in aanmerking te komen, de bevoegdheid tot en de wijze van verlening alsmede de voorwaarden die hieraan kunnen worden verbonden.
 

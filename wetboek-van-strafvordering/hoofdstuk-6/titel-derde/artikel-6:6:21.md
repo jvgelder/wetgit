@@ -11,6 +11,6 @@
 
 **4.** Het onderzoek vindt zo spoedig mogelijk plaats. Indien de rechter-commissaris op grond van artikel 6:6:20, eerste lid, een beslissing heeft genomen, vindt het onderzoek in elk geval plaats binnen een maand na ontvangst van de in het eerste lid bedoelde vordering.
 
-**5.** Indien het onderzoek volgt op een aanhouding, hoort de rechter de veroordeelde alvorens te beslissen. De artikelen 40 en 191 zijn van overeenkomstige toepassing.
+**5.** Indien het onderzoek volgt op een aanhouding, hoort de rechter de veroordeelde alvorens te beslissen. De artikelen 39 en 191 zijn van overeenkomstige toepassing.
 
 **6.** De rechter kan het bevel tot voorlopige tenuitvoerlegging en het bevel tot schorsing van de voorwaardelijke invrijheidstelling, verleend door de rechter-commissaris, opheffen.

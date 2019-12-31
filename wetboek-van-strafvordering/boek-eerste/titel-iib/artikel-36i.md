@@ -5,7 +5,6 @@
 - a. de autoriteit van welke de gerechtelijke mededeling uitgaat;
 - b. het nummer van de gerechtelijke mededeling;
 - c. de persoon voor wie de gerechtelijke mededeling bestemd is;
-- d. het elektronische adres waaraan het bericht is gestuurd dat de gerechtelijke mededeling beschikbaar is gesteld voor elektronische overdracht;
-- e. de wijze, de dag en het uur waarop de persoon voor wie de gerechtelijke mededeling is bestemd, zich toegang tot de elektronische voorziening heeft verschaft.
+- d. de wijze, de dag en het uur waarop de persoon voor wie de gerechtelijke mededeling is bestemd, zich toegang tot de elektronische voorziening heeft verschaft.
 
 **2.** De eisen waaraan de vastlegging van de elektronische overdracht moet voldoen, worden bij ministeriële regeling vastgesteld. Hierbij kunnen in het belang van een goede uitvoering van dit artikel nadere voorschriften worden gegeven.
