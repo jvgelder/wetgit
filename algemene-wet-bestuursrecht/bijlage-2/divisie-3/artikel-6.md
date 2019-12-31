@@ -10,7 +10,7 @@ Garantiewet militairen K.N.I.L.
 
 Garantiewet Surinaamse pensioenen
 
-Militaire ambtenarenwet 1931
+Wet ambtenaren defensie
 
 *de reglementen van de Stichting Maror-gelden Overheid, de Stichting Joods Humanitair Fonds, de Stichting Rechtsherstel Sinti en Roma en de Stichting Het Gebaar*
 
