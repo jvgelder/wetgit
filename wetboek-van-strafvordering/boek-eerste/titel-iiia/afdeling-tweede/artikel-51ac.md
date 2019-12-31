@@ -9,9 +9,10 @@
 - e. de aard van het aan de verdachte ten laste gelegde;
 - f. de plaats, de datum en het tijdstip van de terechtzitting;
 - g. de einduitspraak in de strafzaak tegen de verdachte;
-- h. het instellen of uitblijven van hoger beroep.
+- h. het instellen of uitblijven van hoger beroep;
+- i. de afzonderlijke beslissing waarbij met toepassing van artikel 2.3 van de Wet forensische zorg een zorgmachtiging krachtens de Wet verplichte geestelijke gezondheidszorg of een rechterlijke machtiging voor onvrijwillige opname krachtens de Wet zorg en dwang psychogeriatrische en verstandelijk gehandicapte cliënten wordt afgegeven.
 
-**2.** Aan het slachtoffer dat daarom verzoekt wordt mededeling gedaan van de aanvang en voortgang in de zaak als bedoeld in het eerste lid. In het bijzonder wordt door de ambtenaar van politie, of de andere opsporingsambtenaar als bedoeld in artikel 141 onder c en d, ten minste mededeling gedaan van de informatie als bedoeld onder a en wordt door de officier van justitie ten minste mededeling gedaan van de informatie als bedoeld onder b tot en met h van het eerste lid.
+**2.** Aan het slachtoffer dat daarom verzoekt wordt mededeling gedaan van de aanvang en voortgang in de zaak als bedoeld in het eerste lid. In het bijzonder wordt door de ambtenaar van politie, of de andere opsporingsambtenaar als bedoeld in artikel 141 onder c en d, ten minste mededeling gedaan van de informatie als bedoeld onder a en wordt door de officier van justitie ten minste mededeling gedaan van de informatie als bedoeld onder b tot en met i van het eerste lid.
 
 **3.** Het slachtoffer ontvangt op zijn verzoek als bedoeld in het tweede lid voldoende informatie om te beslissen of hij beklag zal doen bij het gerechtshof als bedoeld in artikel 12. De mededelingen betreffende de informatie als bedoeld in het eerste lid, onder a en b omvatten naast de beslissing ten minste de motivering of een samenvatting van de motivering van de betrokken beslissing.
 
