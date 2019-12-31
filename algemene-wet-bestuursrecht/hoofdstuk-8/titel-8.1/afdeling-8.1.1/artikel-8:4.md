@@ -15,7 +15,11 @@
 - b. genomen op grond van een wettelijk voorschrift ter beveiliging van de militaire belangen van het Koninkrijk of zijn bondgenoten,
 - c. genomen op grond van een wettelijk voorschrift inzake de verplichte krijgsdienst, voor zover het keuring, herkeuring, werkelijke dienst, groot verlof of diensteindiging betreft, tenzij het besluit betrekking heeft op verlenging van werkelijke dienst of kostwinnersvergoeding.
 
-**3.** a. tot benoeming of aanstelling, tenzij beroep wordt ingesteld door een persoon met betrekking tot diens in artikel 3 van de Ambtenarenwet 2017 bedoelde hoedanigheid, zijn nagelaten betrekkingen of zijn rechtverkrijgenden,.
+**3.** Geen beroep kan worden ingesteld tegen een besluit:
+
+- a. tot benoeming of aanstelling, tenzij beroep wordt ingesteld door een persoon met betrekking tot diens in artikel 3 van de Ambtenarenwet 2017 bedoelde hoedanigheid, zijn nagelaten betrekkingen of zijn rechtverkrijgenden,
+- b. inhoudende een beoordeling van het kennen of kunnen van een kandidaat of leerling die ter zake is geëxamineerd of op enigerlei andere wijze is getoetst, dan wel inhoudende de vaststelling van opgaven, beoordelingsnormen of nadere regels voor die examinering of toetsing,
+- c. inhoudende een technische beoordeling van een voertuig of een luchtvaartuig, dan wel een meetmiddel, een onderdeel daarvan of een hulpinrichting daarvoor.
 
 **4.** Geen beroep kan worden ingesteld tegen een besluit:
 
