@@ -1,0 +1,3 @@
+# Artikel 6:6:2
+
+Elke bevoegdheid die in dit hoofdstuk wordt toegekend aan de veroordeelde, komt mede toe aan diens raadsman.

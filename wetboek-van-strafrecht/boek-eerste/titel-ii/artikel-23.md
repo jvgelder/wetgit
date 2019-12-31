@@ -1,6 +1,6 @@
 # Artikel 23
 
-**1.** Hij die tot een geldboete is veroordeeld is verplicht tot betaling van het vastgestelde bedrag aan de staat binnen de termijn door het openbaar ministerie dat met de tenuitvoerlegging van de strafbeschikking of het vonnis of arrest is belast, te stellen.
+**1.** Hij die tot een geldboete is veroordeeld, betaalt het vastgestelde bedrag binnen de door Onze Minister van Veiligheid en Justitie te stellen termijn aan de staat.
 
 **2.** Het bedrag van de geldboete is ten minste € 3.
 
@@ -8,17 +8,17 @@
 
 **4.** Er zijn zes categorieën:
 
-de eerste categorie, € 335 Per 1 januari 2018: € 415.;
+de eerste categorie, € 335 Per 1 januari 2020: € 435.;
 
-de tweede categorie, € 3 350 Per 1 januari 2018: € 4.150.;
+de tweede categorie, € 3 350 Per 1 januari 2020: € 4.350.;
 
-de derde categorie, € 6 700 Per 1 januari 2018: € 8.300.;
+de derde categorie, € 6 700 Per 1 januari 2020: € 8.700.;
 
-de vierde categorie, € 16 750 Per 1 januari 2018: € 20.750.;
+de vierde categorie, € 16 750 Per 1 januari 2020: € 21.750.;
 
-de vijfde categorie, € 67 000 Per 1 januari 2018: € 83.000.;
+de vijfde categorie, € 67 000 Per 1 januari 2020: € 87.000.;
 
-de zesde categorie, € 670 000 Per 1 januari 2018: € 830.000..
+de zesde categorie, € 670 000 Per 1 januari 2020: € 870.000..
 
 **5.** Voor een overtreding, onderscheidenlijk een misdrijf, waarop geen geldboete is gesteld, kan een geldboete worden opgelegd tot ten hoogste het bedrag van de eerste, onderscheidenlijk de derde categorie.
 

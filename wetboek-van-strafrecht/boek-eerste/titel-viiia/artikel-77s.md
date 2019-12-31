@@ -16,12 +16,4 @@
 
 **6.** Indien de maatregel is opgelegd draagt Onze Minister de tenuitvoerlegging op aan een inrichting als bedoeld in artikel 1, onder b, van de Beginselenwet justitiële jeugdinrichtingen, of doet hij de veroordeelde elders opnemen.
 
-**7.** De maatregel geldt voor de tijd van drie jaar. Na twee jaar eindigt de maatregel voorwaardelijk, tenzij de maatregel wordt verlengd op de wijze als bedoeld in artikel 77t. De termijn gaat in nadat de rechterlijke uitspraak onherroepelijk is geworden. De maatregel vervalt bij het onherroepelijk worden van een rechterlijke uitspraak waarbij aan de betrokkene wederom de maatregel of de maatregel, bedoeld in artikel 37a wordt opgelegd.
-
-**8.** De termijn van de maatregel loopt niet:
-
-- a. gedurende de tijd dat aan de veroordeelde uit anderen hoofde rechtens zijn vrijheid is ontnomen en gedurende de tijd dat hij uit zodanige vrijheidsontneming ongeoorloofd afwezig is;
-- b. wanneer de veroordeelde langer dan een week ongeoorloofd afwezig is uit de plaats die voor de tenuitvoerlegging van de maatregel is aangewezen;
-- c. wanneer de maatregel voorwaardelijk is geëindigd als bedoeld in het zevende lid en artikel 77t, tweede lid.
-
-**9.** Onverminderd het bepaalde in het zevende lid, kan Onze Minister de maatregel te allen tijde, na advies te hebben ingewonnen van de raad voor de kinderbescherming, voorwaardelijk of onvoorwaardelijk beëindigen.
+**7.** De maatregel geldt voor de tijd van drie jaar.

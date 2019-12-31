@@ -1,3 +1,0 @@
-# Artikel 532
-
-Op de kennisgeving van gerechtelijke mededelingen aan een rechtspersoon, maatschap of vennootschap zonder rechtspersoonlijkheid, een doelvermogen of rederij zijn de artikelen 585-587, 588, tweede en vierde lid, 588a, 589, eerste, derde en vierde lid, en 590, eerste en derde lid, van overeenkomstige toepassing.

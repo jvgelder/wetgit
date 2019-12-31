@@ -1,0 +1,3 @@
+# Artikel 6:5:3
+
+Bij of krachtens algemene maatregel van bestuur kunnen nadere regels worden gesteld over het bepaalde in dit hoofdstuk.

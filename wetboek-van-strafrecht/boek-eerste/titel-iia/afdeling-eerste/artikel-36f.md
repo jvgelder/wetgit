@@ -6,12 +6,6 @@
 
 **3.** De maatregel kan te zamen met straffen en andere maatregelen worden opgelegd.
 
-**4.** Betalingen door de veroordeelde aan de staat verricht, strekken in de eerste plaats tot voldoening van de maatregel en vervolgens tot voldoening van een opgelegde boete.
+**4.** Artikel 24a is van overeenkomstige toepassing.
 
-**5.** De artikelen 24a en 24b, eerste tot en met vierde lid, zijn van overeenkomstige toepassing, met dien verstande dat de verhoging van het ingevolge de maatregel verschuldigde bedrag vervalt aan de staat.
-
-**6.** Betalingen door de veroordeelde aan de staat verricht, strekken in de eerste plaats tot voldoening van de maatregel en vervolgens tot voldoening van de krachtens het vijfde lid ingetreden verhogingen.
-
-**7.** Indien de veroordeelde voor een misdrijf niet of niet volledig binnen acht maanden na de dag waarop het vonnis of arrest, waarbij de maatregel bedoeld in het eerste lid is opgelegd, onherroepelijk is geworden, aan zijn verplichting heeft voldaan, keert de staat het resterende bedrag uit aan de in de slotzin van het eerste lid genoemde personen, die geen rechtspersoon zijn. Bij algemene maatregel van bestuur kan worden bepaald dat deze uitkering gedurende een in deze algemene maatregel van bestuur te bepalen tijd wordt beperkt tot slachtoffers van gewelds- en zedenmisdrijven. Bij algemene maatregel van bestuur kan tevens worden bepaald dat aan de uit te keren bedragen een bovengrens van € 5 000 of hoger wordt gesteld met dien verstande dat deze bovengrens niet geldt voor de uitkering aan slachtoffers van een gewelds- of zedenmisdrijf. De staat verhaalt het uitgekeerde bedrag, alsmede de krachtens het vierde lid ingetreden verhogingen, op de veroordeelde.
-
-**8.** De artikelen 24c en 77l, tweede tot en met zesde lid, zijn van overeenkomstige toepassing, met dien verstande dat de toepassing van de vervangende hechtenis of vervangende jeugddetentie de verplichting ingevolge de maatregel tot schadevergoeding ten behoeve van het slachtoffer niet opheft.
+**5.** De rechter bepaalt bij de oplegging van de maatregel de duur volgens welke met toepassing van artikel 6:4:19 van het Wetboek van Strafvordering gijzeling kan worden toegepast. Bij het bepalen van de duur wordt voor elke volle € 25 van het opgelegde bedrag niet meer dan één dag gerekend. De duur beloopt ten hoogste één jaar.
