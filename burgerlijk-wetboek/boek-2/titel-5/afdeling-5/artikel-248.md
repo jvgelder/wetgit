@@ -10,9 +10,9 @@
 
 **5.** Is de omvang van het tekort nog niet bekend, dan kan de rechter, al dan niet met toepassing van het vierde lid, bepalen dat van het tekort tot betaling waarvan hij de bestuurders veroordeelt, een staat wordt opgemaakt overeenkomstig de bepalingen van de zesde titel van het tweede boek van het Wetboek van Burgerlijke Rechtsvordering.
 
-**6.** De vordering kan slechts worden ingesteld op grond van onbehoorlijke taakvervulling in de periode van drie jaren voorafgaande aan het faillissement. Een aan de bestuurder verleende kwijting staat aan het instellen van de vordering niet in de weg.
+**6.** De vordering kan slechts worden ingesteld op grond van onbehoorlijke taakvervulling in de periode van drie jaren voorafgaande aan het faillissement. Een aan de bestuurder verleende kwijting staat aan het instellen van de vordering niet in de weg. De bestuurder is niet bevoegd tot verrekening met een vordering op de vennootschap.
 
-**7.** Met een bestuurder wordt voor de toepassing van dit artikel gelijkgesteld degene die het beleid van de vennootschap heeft bepaald of mede heeft bepaald, als ware hij bestuurder. De vordering kan niet worden ingesteld tegen de door de rechter benoemde bewindvoerder.
+**7.** Met een bestuurder wordt voor de toepassing van dit artikel gelijkgesteld degene die het beleid van de vennootschap heeft bepaald of mede heeft bepaald, als ware hij bestuurder. De vordering kan niet worden ingesteld tegen een door de rechter benoemde bewindvoerder of een door de ondernemingskamer van het gerechtshof Amsterdam aangestelde bestuurder als bedoeld in artikel 356, onder c.
 
 **8.** Dit artikel laat onverlet de bevoegdheid van de curator tot het instellen van een vordering op grond van de overeenkomst met de bestuurder of op grond van artikel 9.
 
