@@ -1,3 +1,3 @@
 # Artikel 233
 
-Onder woonruimte wordt verstaan een gebouwde onroerende zaak voor zover deze als zelfstandige dan wel niet zelfstandige woning is verhuurd, dan wel een woonwagen of een standplaats, alsmede de onroerende aanhorigheden.
+Onder woonruimte wordt verstaan een gebouwde onroerende zaak voor zover deze als zelfstandige dan wel niet zelfstandige woning is verhuurd, dan wel een woonwagen, een standplaats of een ligplaats, alsmede de onroerende aanhorigheden.

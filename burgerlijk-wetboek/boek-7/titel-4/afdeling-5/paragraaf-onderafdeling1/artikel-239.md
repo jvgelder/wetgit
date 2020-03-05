@@ -1,3 +1,3 @@
 # Artikel 239
 
-Onder Onze Minister wordt verstaan Onze Minister voor Wonen en Rijksdienst.
+Onder Onze Minister wordt verstaan Onze Minister van Binnenlandse Zaken en Koninkrijksrelaties.
