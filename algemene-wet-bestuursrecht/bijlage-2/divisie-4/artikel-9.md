@@ -20,6 +20,8 @@ Besluit Werkloosheid onderwijs- en onderzoekpersoneel, voor zover het betreft ee
 
 Besluit ziekte en arbeidsongeschiktheid voor onderwijspersoneel primair onderwijs, voor zover het betreft een besluit van Onze Minister van Onderwijs, Cultuur en Wetenschap
 
+Burgerlijk Wetboek: Boek 7, artikel 673e
+
 Kaderwet SZW-subsidies, voor zover het betreft een ministeriële regeling op grond van artikel 9
 
 Liquidatiewet Ongevallenwetten,met uitzondering van artikel 24, eerste lid
