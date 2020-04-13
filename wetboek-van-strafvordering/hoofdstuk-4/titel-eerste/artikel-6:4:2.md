@@ -6,7 +6,7 @@
 
 **3.** Zodra een verhoging krachtens het eerste lid is ingetreden, wordt het bedrag dat in termijnen of gedeelten mocht worden betaald onmiddellijk in zijn geheel opeisbaar.
 
-**4.** In gevallen waarin Onze Minister, nadat de veroordeelde reeds in verzuim was, alsnog uitstel van betaling heeft verleend, dan wel betaling in termijnen heeft toegestaan, vinden het eerste tot en met derde lid geen toepassing, zolang de veroordeelde zijn verplichtingen volgens de getroffen nadere regeling nakomt.
+**4.** In gevallen waarin Onze Minister, nadat de veroordeelde niet verwijtbaar in verzuim was, alsnog uitstel van betaling heeft verleend, dan wel betaling in termijnen heeft toegestaan, vinden het eerste tot en met derde lid geen toepassing, zolang de veroordeelde zijn verplichtingen volgens de getroffen nadere regeling nakomt.
 
 **5.** Betalingen door de veroordeelde aan de staat gedaan ter zake van een maatregel als bedoeld in artikel 36f van het Wetboek van Strafrecht, worden geacht in de eerste plaats te strekken tot voldoening van de hoofdsom, vervolgens tot de in rekening gebrachte administratiekosten en ten slotte tot de krachtens het eerste en tweede lid ingetreden verhogingen.
 

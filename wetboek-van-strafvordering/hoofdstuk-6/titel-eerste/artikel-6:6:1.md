@@ -14,7 +14,7 @@
 
 **7.** - a. De zaak wordt behandeld en beslist door een enkelvoudige kamer.
 - b. In afwijking van het bepaalde onder a, wordt de zaak behandeld en beslist door een meervoudige kamer indien:
-  - 1°. de vordering van het openbaar ministerie strekt tot vrijheidsbeneming van een jaar of meer;
+  - 1°. de vordering van het openbaar ministerie strekt tot vrijheidsbeneming van een jaar of meer, dan wel een half jaar of meer in geval van een jeugdige;
   - 2°. de rechter die kennisneemt van de zaak aanstonds oordeelt dat deze door een meervoudige kamer moet worden behandeld;
   - 3°. de zaak op grond van het tweede lid wordt behandeld door een meervoudige kamer.
 - c. De rechter-commissaris neemt spoedeisende, tijdelijke en voorlopige beslissingen in het kader van de tenuitvoerlegging.
