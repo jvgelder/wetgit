@@ -2,7 +2,7 @@
 
 Dit artikel is gewijzigd in verband met de invoering van digitaal procederen. Zie voor de procedures en gerechten waarvoor digitaal procederen geldt het Overzicht gefaseerde inwerkingtreding op www.rijksoverheid.nl/KEI.
 
-Vervallen per 12 juni 2017.
+Vervallen.
 
 Voor overige gevallen luidt het artikel als volgt:
 
