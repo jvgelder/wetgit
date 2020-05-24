@@ -1,0 +1,3 @@
+# Artikel 501
+
+In geval van hoger beroep bij het gerechtshof of bij de rechtbank zijn de artikelen 495a tot en met 498 van overeenkomstige toepassing.
