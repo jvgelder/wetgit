@@ -1,6 +1,6 @@
 # Artikel 440
 
-**1.** Het beslag wordt gelegd bij een exploot van een deurwaarder dat, behalve de gewone formaliteiten, op straffe van nietigheid inhoudt:
+**1.** Het beslag geschiedt bij een proces-verbaal van een deurwaarder dat, behalve de gewone formaliteiten, op straffe van nietigheid inhoudt:
 
 - a. de vermelding van de voornaam, naam en woonplaats van de executant en de naam en woonplaats van de geëxecuteerde;
 - b. de vermelding van de executoriale titel uit hoofde waarvan het beslag wordt gelegd;
