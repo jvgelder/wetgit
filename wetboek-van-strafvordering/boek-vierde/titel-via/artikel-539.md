@@ -1,6 +1,6 @@
 # Artikel 539
 
-**1.** Indien na de vernietiging in cassatie van de onherroepelijke uitspraak geen straf of maatregel dan wel de maatregel, bedoeld in artikel 37 van het Wetboek van Strafrecht, wordt opgelegd, wordt, op verzoek van de gewezen verdachte of van zijn erfgenamen, wat betreft de ondergane straf of vrijheidsbenemende maatregel een schadevergoeding toegekend. De toekenning heeft plaats, voor zover daartoe, naar het oordeel van de rechter, gronden van billijkheid aanwezig zijn op de voet van de artikelen 533 tot en met 536.
+**1.** Indien na herziening ingevolge het Derde Boek, Titel VIII, Eerste Afdeling, de onherroepelijke uitspraak is vernietigd en geen straf of maatregel is opgelegd, wordt, op verzoek van de gewezen verdachte of van zijn erfgenamen, wat betreft de ondergane straf of vrijheidsbenemende maatregel een schadevergoeding toegekend. De toekenning heeft plaats, voor zover daartoe, naar het oordeel van de rechter, gronden van billijkheid aanwezig zijn op de voet van de artikelen 533 tot en met 536.
 
 **2.** Ten aanzien van de ondergane verzekering en van de ondergane voorlopige hechtenis vinden die artikelen overeenkomstige toepassing.
 

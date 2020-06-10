@@ -13,3 +13,5 @@
 **6.** Indien, nadat de tenuitvoerlegging door een vreemde staat is overgenomen, die staat afstand doet van zijn recht tot tenuitvoerlegging ten behoeve van Nederland, begint een nieuwe tenuitvoerleggingstermijn op de dag waarop Onze Minister de mededeling van de autoriteiten van die staat omtrent de afstand heeft ontvangen.
 
 **7.** De tenuitvoerleggingstermijn loopt ten aanzien van veroordelingen tot betaling als bedoeld in artikel 358, vierde lid, onder a tot en met c, van de Faillissementswet niet gedurende de tijd dat de schuldsaneringsregeling natuurlijke personen op de veroordeelde van toepassing is.
+
+**8.** De tenuitvoerleggingstermijn loopt ten aanzien van geldsommen, tot betaling waarvan de veroordeelde op grond van een vonnis, arrest of strafbeschikking verplicht is, niet gedurende de tijd dat op grond van artikel 5 van de Wet gemeentelijke schuldhulpverlening een afkoelingsperiode is afgekondigd voor de veroordeelde.

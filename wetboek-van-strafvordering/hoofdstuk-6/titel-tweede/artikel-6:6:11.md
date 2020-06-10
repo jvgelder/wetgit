@@ -10,9 +10,9 @@
 
 **5.** In het geval, bedoeld in het derde lid, dient het openbaar ministerie, wanneer van het verzuim is gebleken na het tijdstip waarop de terbeschikkingstelling door tijdsverloop is geëindigd, naast de vordering tot verlenging van de terbeschikkingstelling, onverwijld een vordering tot voorlopige voortzetting van de terbeschikkingstelling in bij de rechter-commissaris.
 
-**6.** Indien op grond van artikel 6:3:15 de aanhouding van de ter beschikking gestelde is bevolen, dient het openbaar ministerie, naast een vordering strekkende tot het alsnog van overheidswege verplegen van de ter beschikking gestelde dan wel een vordering tot hervatting van de verpleging van overheidswege, onverwijld een vordering tot het voorlopig alsnog van overheidswege verplegen dan wel een vordering tot voorlopige hervatting van de verpleging van overheidswege in bij de rechter-commissaris.
+**6.** Indien de veroordeelde is aangehouden op grond van artikel 6:3:15, dient het openbaar ministerie, naast een vordering strekkende tot het alsnog van overheidswege verplegen van de ter beschikking gestelde dan wel een vordering tot hervatting van de verpleging van overheidswege, onverwijld een vordering tot het voorlopig alsnog van overheidswege verplegen dan wel een vordering tot voorlopige hervatting van de verpleging van overheidswege in bij de rechter-commissaris.
 
-**7.** De rechter-commissaris beslist binnen driemaal vierentwintig uur na de indiening van de vordering, bedoeld in het vijfde of zesde lid of artikel 6:6:10, vierde lid. In afwachting van de beslissing wordt de ter beschikking gestelde niet in vrijheid gesteld.
+**7.** De rechter-commissaris beslist binnen driemaal vierentwintig uur na de indiening van de vordering, bedoeld in het vijfde of zesde lid. In afwachting van de beslissing wordt de ter beschikking gestelde niet in vrijheid gesteld.
 
 **8.** De ter beschikking gestelde wordt zo mogelijk, maar in elk geval achteraf door de rechter-commissaris gehoord.
 
