@@ -4,4 +4,4 @@
 
 **2.** Indien partijen geen overeenstemming bereiken over de benoeming van een deskundige, benoemt de rechter deze op verzoek van de meest gerede partij. Indien een zodanig verzoek wordt gedaan, geldt de dag van dat verzoek voor de toepassing van artikel 303 leden 1, 2 en 4 als de dag waarop de vordering tot nadere vaststelling van de huurprijs is ingesteld.
 
-**3.** De kosten van het advies zijn proceskosten als bedoeld in artikel 237 van het Wetboek van Burgerlijke Rechtsvordering; de artikelen 195, 196, 199 en 244 van dat wetboek zijn van overeenkomstige toepassing.
+**3.** De kosten van het advies zijn proceskosten als bedoeld in artikel 237 van het Wetboek van Burgerlijke Rechtsvordering; de artikelen 187, 188, 191 en 244 van dat wetboek zijn van overeenkomstige toepassing.
