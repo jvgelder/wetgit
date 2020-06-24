@@ -6,7 +6,7 @@
 
 **3.** De rechter kan de bewindvoerder verplichten binnen drie maanden na de instelling van een bewind wegens een lichamelijke of geestelijke toestand afschrift van de bescheiden, bedoeld in het tweede lid, te zenden aan het college indien tevens sprake is van problematische schulden.
 
-**4.** Indien de rechter de bewindvoerder verplicht de bescheiden, bedoeld in het tweede lid, te zenden aan het college, kan het college aan de rechter een advies als bedoeld in het eerste lid uitbrengen. De bewindvoerder bericht het college binnen een week na de instelling van het bewind over de instelling.
+**4.** Indien de rechter de bewindvoerder verplicht de bescheiden, bedoeld in het tweede lid, te zenden aan het college, kan het college aan de rechter een advies als bedoeld in het eerste lid uitbrengen. De bewindvoerder bericht het college binnen twee weken na de instelling van het bewind over de instelling.
 
 **5.** Het college verstrekt het advies aan de griffier, de rechthebbende en de bewindvoerder binnen vier weken na ontvangst van de bescheiden, bedoeld in het tweede lid.
 
