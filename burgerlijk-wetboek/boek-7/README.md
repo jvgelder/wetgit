@@ -130,6 +130,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 2 Borgtocht, aangegaan buiten beroep of bedrijf](titel-14/afdeling-2/)
   - [Afdeling 3 De gevolgen van de borgtocht tussen de hoofdschuldenaar en de borg en tussen borgen en voor de verbintenis aansprakelijke niet-schuldenaren onderling](titel-14/afdeling-3/)
 - [Titel 15 Vaststellingsovereenkomst](titel-15/)
+- [Titel 16 Franchise](titel-16/)
 - [Titel 17 Verzekering](titel-17/)
   - [Afdeling 1 Algemene bepalingen](titel-17/afdeling-1/)
   - [Afdeling 2 Schadeverzekering](titel-17/afdeling-2/)
