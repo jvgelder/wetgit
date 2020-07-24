@@ -1,6 +1,6 @@
 # Artikel 6:6:13
 
-**1.** Voor de beslissingen bedoeld in de artikelen 6:6:11 en 6:6:12 vindt het onderzoek van de zaak door de rechter zo spoedig mogelijk plaats, doch in elk geval binnen twee maanden na ontvangst van de vordering dan wel de conclusie van het openbaar ministerie. Voor de beslissingen als bedoeld in artikel 6:6:10 of bij een bevel tot voorlopige verpleging dan wel een bevel tot voorlopige hervatting van de verpleging, vindt het onderzoek in elk geval plaats binnen een maand na ontvangst van de vordering.
+**1.** Voor de beslissingen bedoeld in de artikelen 6:6:11 en 6:6:12 vindt het onderzoek van de zaak door de rechter zo spoedig mogelijk plaats, doch in elk geval binnen twee maanden na ontvangst van de vordering dan wel de conclusie van het openbaar ministerie. Voor de beslissingen als bedoeld in artikel 6:6:10, eerste lid, onder d, e en f, en derde lid, of bij een bevel tot voorlopige verpleging dan wel een bevel tot voorlopige hervatting van de verpleging, vindt het onderzoek in elk geval plaats binnen een maand na ontvangst van de vordering.
 
 **2.** De rechter kan indien hij ernstig gevaar voor de geestelijke gezondheid van de ter beschikking gestelde vreest, bepalen dat het inzien van geneeskundige en psychologische rapporten de ter beschikking gestelde persoonlijk niet is toegestaan. De ter beschikking gestelde kan een reclasseringsmedewerker, arts of advocaat, dan wel iemand die van de rechter bijzondere toestemming heeft verkregen, machtigen om die rapporten in te zien.
 

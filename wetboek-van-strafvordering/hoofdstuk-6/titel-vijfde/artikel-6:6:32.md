@@ -18,4 +18,4 @@
 
 **7.** Indien ten aanzien van de veroordeelde een rechterlijke machtiging op grond van de Wet zorg en dwang psychogeriatrische en verstandelijk gehandicapte cliënten of een machtiging tot voortzetting van de crisismaatregel of een zorgmachtiging op grond van de Wet verplichte geestelijke gezondheidszorg is gegeven, eindigt de maatregel onvoorwaardelijk.
 
-**8.** De artikelen 6:3:15, 6:6:21 en 6:6:22 zijn van overeenkomstige toepassing. Indien het openbaar ministerie de aanhouding noodzakelijk blijft vinden, dient het onverwijld een vordering tot voorlopige tenuitvoerlegging in bij de rechter-commissaris en een vordering als bedoeld in het derde lid, bij de rechter.
+**8.** De artikelen 6:6:15, 6:6:20, 6:6:21 en 6:6:22 zijn van overeenkomstige toepassing. Indien het openbaar ministerie de aanhouding noodzakelijk blijft vinden, dient het onverwijld een vordering tot voorlopige tenuitvoerlegging in bij de rechter-commissaris en een vordering als bedoeld in het derde lid, bij de rechter.

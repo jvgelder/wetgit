@@ -6,7 +6,7 @@
 - b. indien de verdachte bij het begin van het onderzoek op de terechtzitting in eerste aanleg een adres in Nederland heeft opgegeven waaraan mededelingen over de strafzaak kunnen worden toegezonden;
 - c. indien door of namens de verdachte bij het instellen van een gewoon rechtsmiddel in de betrokken zaak een adres in Nederland is opgegeven waaraan mededelingen over de strafzaak kunnen worden toegezonden.
 
-**2.** De verdachte kan het adres, bedoeld in het eerste lid, of het elektronisch adres, bedoeld in artikel 27a, derde lid, wijzigen.
+**2.** De verdachte kan het adres, bedoeld in het eerste lid, wijzigen.
 
 **3.** Verzending van een afschrift als bedoeld in het eerste lid kan achterwege blijven indien:
 

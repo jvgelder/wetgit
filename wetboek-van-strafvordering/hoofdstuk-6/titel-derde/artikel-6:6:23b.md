@@ -31,4 +31,4 @@
 
 **5.** De rechter kan de tenuitvoerlegging gelasten voor een periode van twee, drie, vier of vijf jaren. De termijn vangt aan op de dag waarop de rechter de tenuitvoerlegging heeft gelast.
 
-**6.** Bij de tenuitvoerlegging zijn artikel 38w van het Wetboek van Strafrecht en de artikelen 537, 6:3:15, 6:6:3, 6:6:4, 6:6:20, 6:6:21 en 6:6:22 van overeenkomstige toepassing.
+**6.** Bij de tenuitvoerlegging zijn artikel 38w van het Wetboek van Strafrecht en de artikelen 537, 6:3:15, 6:6:20 en 6:6:22 van overeenkomstige toepassing.

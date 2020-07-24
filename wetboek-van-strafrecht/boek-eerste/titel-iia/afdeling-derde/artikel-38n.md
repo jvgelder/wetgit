@@ -4,4 +4,4 @@
 
 **2.** Bij het bepalen van de duur van de maatregel kan de rechter rekening houden met de tijd die door de veroordeelde vóór de tenuitvoerlegging van de uitspraak in verzekering, in voorlopige hechtenis, in een psychiatrisch ziekenhuis of een instelling voor klinische observatie bestemd ingevolge een bevel tot observatie, is doorgebracht.
 
-**3.** De rechter kan ambtshalve, op vordering van het openbaar ministerie, dan wel op verzoek van de verdachte of diens raadsman, bij het opleggen van de maatregel beslissen tot een tussentijdse beoordeling van de noodzaak van de voortzetting van de tenuitvoerlegging van de maatregel.
+**3.** De rechter kan ambtshalve, op vordering van het openbaar ministerie, dan wel op verzoek van de verdachte of diens raadsman, bij of na het opleggen van de maatregel beslissen tot een tussentijdse beoordeling van de noodzaak van de voortzetting van de tenuitvoerlegging van de maatregel.

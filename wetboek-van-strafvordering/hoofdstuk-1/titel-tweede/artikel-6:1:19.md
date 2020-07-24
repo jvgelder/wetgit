@@ -6,7 +6,8 @@
 - b. de ter beschikking gestelde met voorwaarden rechtens zijn vrijheid is ontnomen en gedurende de tijd dat hij uit zodanige vrijheidsontneming ongeoorloofd afwezig is;
 - c. de ter beschikking gestelde die van overheidswege wordt verpleegd, langer dan een week achtereen ongeoorloofd afwezig is uit de instelling voor verpleging van ter beschikking gestelden;
 - d. de ter beschikking gestelde met voorwaarden langer dan een week achtereen ongeoorloofd afwezig is uit de instelling waarin hij krachtens de voorwaarde is opgenomen;
-- e. de ter beschikking gestelde waarvan de verpleging van overheidswege voorwaardelijk is beëindigd, rechtens zijn vrijheid is ontnomen en gedurende de tijd dat hij uit zodanige vrijheidsontneming ongeoorloofd afwezig is.
+- e. de ter beschikking gestelde waarvan de verpleging van overheidswege voorwaardelijk is beëindigd, rechtens zijn vrijheid is ontnomen en gedurende de tijd dat hij uit zodanige vrijheidsontneming ongeoorloofd afwezig is;
+- f. de ter beschikking gestelde waarvan de verpleging van overheidswege voorwaardelijk is beëindigd langer dan een week achtereen ongeoorloofd afwezig is uit de instelling waarin hij krachtens de voorwaarde is opgenomen.
 
 **2.** In afwijking van het eerste lid, onder a, loopt de termijn van de terbeschikkingstelling wel indien de ter beschikking gestelde:
 

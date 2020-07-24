@@ -17,8 +17,6 @@
 
 **7.** Het bevel, bedoeld in het zesde lid, kan door de rechter die kennisneemt van het hoger beroep, ambtshalve, op verzoek van de veroordeelde of op vordering van het openbaar ministerie, worden opgeheven.
 
-**8.** De instellingen of organisaties, bedoeld in het derde lid, stellen voor de uitvoering van het programma een plan vast dat is afgestemd op de problematiek van de veroordeelde. Bij of krachtens algemene maatregel van bestuur kunnen regels worden gesteld omtrent de eisen waaraan het plan, alsmede waaraan de programma’s en de instellingen of organisaties, bedoeld in het derde lid, moeten voldoen. Bij of krachtens algemene maatregel van bestuur kunnen voorts regels worden gesteld omtrent de werkwijze van de instellingen of organisaties, bedoeld in het derde lid.
+**8.** De maatregel wordt opgelegd voor de tijd van ten minste zes maanden en ten hoogste een jaar.
 
-**9.** De maatregel wordt opgelegd voor de tijd van ten minste zes maanden en ten hoogste een jaar.
-
-**10.** De maatregel eindigt van rechtswege bij het onherroepelijk worden van een rechterlijke uitspraak waarbij de verdachte opnieuw de maatregel of de maatregel plaatsing in een inrichting voor jeugdigen wordt opgelegd.
+**9.** De maatregel eindigt van rechtswege bij het onherroepelijk worden van een rechterlijke uitspraak waarbij de verdachte opnieuw de maatregel of de maatregel plaatsing in een inrichting voor jeugdigen wordt opgelegd.

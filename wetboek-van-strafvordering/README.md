@@ -186,6 +186,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel 5 Europees bevriezingsbevel](boek-vijfde/titel-5/)
   - [Eerste afdeling Bevelen uitgevaardigd door een andere lidstaat van de Europese Unie](boek-vijfde/titel-5/afdeling-eerste/)
   - [Tweede afdeling Bevelen uitgevaardigd door Nederland](boek-vijfde/titel-5/afdeling-tweede/)
+  - [Derde afdeling Bevriezingsbevelen op grond van Verordening 2018/1805](boek-vijfde/titel-5/afdeling-derde/)
 - [Titel 6](boek-vijfde/titel-6/)
 - [Titel 7 Wederzijdse erkenning en tenuitvoerlegging van bevelen betreffende de voorlopige hechtenis tussen de lidstaten van de Europese Unie](boek-vijfde/titel-7/)
   - [Eerste afdeling Algemene bepalingen](boek-vijfde/titel-7/afdeling-eerste/)
