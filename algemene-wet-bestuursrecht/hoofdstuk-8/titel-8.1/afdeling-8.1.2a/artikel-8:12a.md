@@ -1,6 +1,6 @@
 # Artikel 8:12a
 
-**1.** De voorzitter van de Afdeling bestuursrechtspraak van de Raad van State, de president van de Centrale Raad van Beroep en de president van het College van Beroep voor het bedrijfsleven kunnen in zaken die in hun college in behandeling zijn bij een meervoudige of grote kamer, een lid van het desbetreffende college verzoeken een conclusie te nemen.
+**1.** De voorzitter van de Afdeling bestuursrechtspraak van de Raad van State, de president van de Centrale Raad van Beroep en de president van het College van Beroep voor het bedrijfsleven kunnen in zaken die bij hun college in behandeling zijn bij een meervoudige of grote kamer, een lid van het desbetreffende college verzoeken een conclusie te nemen.
 
 **2.** Een dergelijk verzoek kan ook worden gericht aan een lid van een van de andere colleges in overeenstemming met de voorzitter onderscheidenlijk de president van dat college.
 
