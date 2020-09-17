@@ -6,8 +6,15 @@
 
 **3.** De rechter-commissaris beslist binnen drie maal vierentwintig uur na de indiening van de vordering van de officier van justitie, bedoeld in het tweede lid. De personen, bedoeld in het eerste lid, worden zo mogelijk door de rechter-commissaris gehoord. Bij dringende noodzaak beslist de rechter-commissaris zonder de personen te hebben gehoord.
 
-**4.** De beschikking van de rechter-commissaris is met redenen omkleed, gedagtekend en ondertekend en wordt onverwijld schriftelijk ter kennis gebracht van de officier van justitie en de personen, bedoeld in het eerste lid.
+**4.** Van een dringende noodzaak als bedoeld in het derde lid is in elk geval sprake in de situatie dat een verdachte van het misdrijf als omschreven in artikel 138a van het Wetboek van Strafrecht:
 
-**5.** Het bevel van de officier van justitie, bedoeld in het eerste lid, is dadelijk uitvoerbaar. Het instellen van een rechtsmiddel tegen het bevel heeft geen schorsende werking.
+- a. tevens wordt verdacht van het misdrijf als omschreven in artikel 138 van het Wetboek van Strafrecht;
+- b. tevens wordt verdacht van een strafbaar feit waardoor de rechthebbende, bedoeld in de artikelen 138 en 138a van het Wetboek van Strafrecht, wordt getroffen;
+- c. een ernstige verstoring van de openbare orde en veiligheid veroorzaakt in de omgeving van de woning of het gebouw, bedoeld in de artikelen 138 en 138a van het Wetboek van Strafrecht;
+- d. een gevaarlijke situatie veroorzaakt door het wederrechtelijk vertoeven, bedoeld in de artikelen 138 en 138a van het Wetboek van Strafrecht.
 
-**6.** Tegen de beschikking van de rechter-commissaris staat voor de personen, bedoeld in het eerste lid, binnen veertien dagen na dagtekening van de beslissing hoger beroep open bij de rechtbank.
+**5.** De beschikking van de rechter-commissaris is met redenen omkleed, gedagtekend en ondertekend en wordt onverwijld schriftelijk ter kennis gebracht van de officier van justitie en de personen, bedoeld in het eerste lid.
+
+**6.** Het bevel van de officier van justitie, bedoeld in het eerste lid, is dadelijk uitvoerbaar.
+
+Tegen de beschikking van de rechter-commissaris staat voor de personen, bedoeld in het eerste lid, binnen veertien dagen na dagtekening van de beslissing hoger beroep open bij de rechtbank. Het hoger beroep heeft geen schorsende werking.
