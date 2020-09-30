@@ -1,3 +1,3 @@
 # Artikel 467
 
-De deurwaarder zal aan de voet van zijn proces-verbaal van beslag aantekening moeten doen van het aanslaan der biljetten en van de bekendmaking van de verkoop.
+De deurwaarder zal aan de voet van zijn proces-verbaal van beslag aantekening moeten doen van de wijze van aankondiging van de verkoop.

@@ -1,6 +1,6 @@
 # Artikel 476a
 
-**1.** Zodra vier weken zijn verstreken na het leggen van het beslag, is de derde verplicht verklaring te doen van de vorderingen en zaken die door het beslag zijn getroffen. Is de executie geschorst op grond van een tegen de executoriale titel gericht rechtsmiddel of een tegen de executie gericht verzet, dan loopt de termijn vanaf de betekening van de uitspraak, waarbij het rechtsmiddel is verworpen of het verzet is afgewezen, dan wel de schorsing is opgeheven of geweigerd.
+**1.** Zodra twee weken zijn verstreken na het leggen van het beslag, is de derde verplicht verklaring te doen van de vorderingen en zaken die door het beslag zijn getroffen. Indien de geëxecuteerde de derde dit binnen twee weken na het leggen van het beslag schriftelijk verzoekt, wordt de verklaring gedaan zodra vier weken zijn verstreken na het leggen van het beslag. Is de executie geschorst op grond van een tegen de executoriale titel gericht rechtsmiddel of een tegen de executie gericht verzet, dan loopt de termijn vanaf de betekening van de uitspraak, waarbij het rechtsmiddel is verworpen of het verzet is afgewezen, dan wel de schorsing is opgeheven of geweigerd.
 
 **2.** De verklaring wordt door de derde-beslagene gedagtekend en ondertekend en bevat:
 

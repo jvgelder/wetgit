@@ -1,6 +1,6 @@
 # Artikel 435
 
-**1.** Het staat aan de executant vrij te gelijker tijd beslag te leggen op alle voor beslag vatbare goederen, waartoe hij bevoegd is zijn vordering te verhalen.
+**1.** Het staat aan de executant vrij beslag te leggen op alle voor beslag vatbare goederen, waartoe hij bevoegd is zijn vordering te verhalen.
 
 **2.** Hij is verplicht een beslag dat strekt tot verhaal op een goed dat aan een ander dan de schuldenaar toebehoort, en dat ten laste van die ander wordt gelegd, binnen acht dagen aan de schuldenaar te betekenen.
 

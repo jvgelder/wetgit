@@ -1,6 +1,6 @@
 # Artikel 444
 
-**1.** De deurwaarder heeft ter inbeslagneming toegang tot elke plaats, voor zover dat redelijkerwijs voor de vervulling van zijn taak nodig is.
+**1.** De deurwaarder heeft ter inbeslagneming en al hetgeen hieruit voortvloeit toegang tot elke plaats, voor zover dat redelijkerwijs voor de vervulling van zijn taak nodig is.
 
 **2.** Indien de deuren gesloten zijn, of de opening daarvan geweigerd wordt, gelijk mede indien geweigerd wordt enige kamer of stuk huisraad te openen, alsmede wanneer bij niet-tegenwoordigheid van de geëxecuteerde er niemand gevonden wordt om hem te vertegenwoordigen, zal de deurwaarder zich vervoegen bij de burgemeester der gemeente in wiens tegenwoordigheid de opening van de deuren en van het huisraad zal worden gedaan voor zover dat redelijkerwijs nodig is. De burgemeester kan zich doen vertegenwoordigen door een ambtenaar van politie die tevens hulpofficier van justitie is. Van de tegenwoordigheid van deze ambtenaar en van hetgeen in zijn bijzijn, uit kracht van dit en de volgende drie artikelen, is verricht, zal melding gemaakt worden in het proces-verbaal van beslag.
 

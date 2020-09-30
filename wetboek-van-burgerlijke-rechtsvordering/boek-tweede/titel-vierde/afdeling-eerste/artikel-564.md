@@ -1,6 +1,6 @@
 # Artikel 564
 
-**1.** Het beslag op schepen wordt aan boord daarvan gedaan.
+**1.** Het beslag op schepen wordt aan boord daarvan gedaan. Artikel 444 is van overeenkomstige toepassing.
 
 **2.** De deurwaarder kan zich doen bijstaan door één of twee getuigen, wier naam en woonplaats hij in dat geval in het in artikel 565 bedoelde proces-verbaal zal vermelden en die dat stuk mede zullen ondertekenen.
 
