@@ -6,7 +6,7 @@
 
 **3.** Heeft de Nederlandse rechter rechtsmacht met betrekking tot echtscheiding, scheiding van tafel en bed en ontbinding van het huwelijk na scheiding van tafel en bed, nietigheid, nietigverklaring of geldigheid van huwelijken, dan heeft hij, voorzover de in het eerste lid genoemde verordening daarop niet van toepassing is en onverminderd artikel 1, tevens rechtsmacht ter zake van daarmee verband houdende nevenvoorzieningen, met dien verstande
 
-- a. dat met betrekking tot de voorzieningen als bedoeld in artikel 827, eerste lid, onder d en e, de Nederlandse rechter uitsluitend rechtsmacht heeft als de woning in Nederland is gelegen, en
+- a. dat met betrekking tot de voorzieningen als bedoeld in artikel 827, eerste lid, onder d en f, de Nederlandse rechter uitsluitend rechtsmacht heeft als de woning in Nederland is gelegen, en
 - b. dat met betrekking tot verzoeken tot regeling van het gezag en het omgangsrecht de Nederlandse rechter zich onbevoegd verklaart indien hij zich, wegens de geringe verbondenheid van de zaak met de rechtssfeer van Nederland, niet in staat acht het belang van het kind naar behoren te beoordelen.
 
 **4.** Met betrekking tot het geregistreerd partnerschap zijn het eerste tot en met het derde lid van overeenkomstige toepassing, met dien verstande dat de Nederlandse rechter steeds rechtsmacht heeft indien het geregistreerd partnerschap in Nederland is aangegaan.

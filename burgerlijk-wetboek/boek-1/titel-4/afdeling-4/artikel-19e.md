@@ -6,7 +6,7 @@
 
 **3.** Tot de aangifte in persoon is verplicht de vader of de moeder uit wie het kind niet is geboren.
 
-**4.** Wanneer de persoon genoemd in het tweede lid ontbreekt of verhinderd is de aangifte te doen, is tot aangifte verplicht:
+**4.** Wanneer de persoon genoemd in het derde lid ontbreekt of verhinderd is de aangifte te doen, is tot aangifte verplicht:
 
 - a. ieder die bij het ter wereld komen van het kind tegenwoordig is geweest;
 - b. de bewoner van het huis waar de geboorte heeft plaats gehad, of indien zulks is geschied in een inrichting tot verpleging of verzorging bestemd, in een gevangenis of in een soortgelijke inrichting, het hoofd van die inrichting of een door hem bij onderhandse akte bijzonderlijk tot het doen van de aangifte aangewezen ondergeschikte.
@@ -33,6 +33,4 @@
 
 **12.** Wordt geen gevolg gegeven aan het verzoek van de ambtenaar van de burgerlijke stand om overlegging van een verklaring als bedoeld in het elfde lid of is in de verklaring vermeld dat de identiteit van de moeder uit wie het kind is geboren onbekend is, dan is artikel 19b van toepassing.
 
-**13.** In het derde en vierde lid wordt met «de vader» gelijkgesteld de moeder die niet de vrouw is uit wie het kind is geboren.
-
-**14.** Voor de elektronische aangifte, geregeld in het eerste en tiende lid, wordt met «de vader» gelijkgesteld de moeder die niet de vrouw is uit wie het kind is geboren.
+**13.** Voor de elektronische aangifte, geregeld in het eerste en tiende lid, wordt met «de vader» gelijkgesteld de moeder die niet de vrouw is uit wie het kind is geboren.
