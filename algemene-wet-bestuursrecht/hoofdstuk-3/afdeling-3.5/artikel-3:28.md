@@ -1,0 +1,3 @@
+# Artikel 3:28
+
+Voor de mogelijkheid van beroep bij de bestuursrechter worden besluiten die zijn voorbereid met toepassing van deze afdeling aangemerkt als één besluit.
