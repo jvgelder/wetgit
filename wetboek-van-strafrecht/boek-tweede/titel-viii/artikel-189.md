@@ -10,4 +10,4 @@
 
 **3.** Deze bepalingen zijn niet van toepassing op hem die de daarin vermelde handelingen verricht ten einde gevaar van vervolging te ontgaan of af te wenden van een van zijn bloedverwanten of aangehuwden in de rechte linie of in de tweede of derde graad van de zijlinie of van zijn echtgenoot of gewezen echtgenoot.
 
-**4.** Met ambtenaren van de justitie of politie worden gelijkgesteld: personen in de openbare dienst van een internationaal gerecht dat zijn rechtsmacht ontleent aan een verdrag waarbij het Koninkrijk partij is, die belast zijn met de opsporing of vervolging van enig misdrijf.
+**4.** Met ambtenaren van de justitie of politie worden gelijkgesteld: personen in de openbare dienst van een internationaal gerecht dat zijn rechtsmacht ontleent aan een verdrag waarbij het Koninkrijk partij is, die belast zijn met de opsporing of vervolging van enig misdrijf, alsmede personen in de openbare dienst van een vreemde staat die in Nederland op door het volkenrecht toegelaten wijze hun bediening uitoefenen.
