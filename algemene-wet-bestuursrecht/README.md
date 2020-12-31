@@ -69,6 +69,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 8.1.1 Bevoegdheid](hoofdstuk-8/titel-8.1/afdeling-8.1.1/)
   - [Afdeling 8.1.2 Behandeling door een enkelvoudige, meervoudige of grote kamer](hoofdstuk-8/titel-8.1/afdeling-8.1.2/)
   - [Afdeling 8.1.2a Conclusie](hoofdstuk-8/titel-8.1/afdeling-8.1.2a/)
+  - [Afdeling 8.1.2b Opmerkingen door anderen dan partijen](hoofdstuk-8/titel-8.1/afdeling-8.1.2b/)
   - [Afdeling 8.1.3 Verwijzing, voeging en splitsing](hoofdstuk-8/titel-8.1/afdeling-8.1.3/)
   - [Afdeling 8.1.4 Wraking en verschoning van rechters](hoofdstuk-8/titel-8.1/afdeling-8.1.4/)
   - [Afdeling 8.1.5 Partijen](hoofdstuk-8/titel-8.1/afdeling-8.1.5/)
