@@ -109,7 +109,7 @@ Wet inkomstenbelasting 2001:
 
 Wet langdurige zorg: artikel 11.4.1 en artikel 11.4.2
 
-Wet luchtvaart: de artikelen 8.25ea, vierde lid, 8.25f, tweede, vierde en vijfde lid, en 8.25g, eerste lid
+Wet luchtvaart: de artikelen 8.25ea, vierde lid, 8.25f, tweede, vierde en vijfde lid, 8.25g, eerste lid, 8.40f, vierde lid, en 8.40g, tweede, vierde en vijfde lid
 
 Wet marktordening gezondheidszorg, met uitzondering van beschikkingen van de Nederlandse Zorgautoriteit als bedoeld in paragraaf 4 van hoofdstuk 6
 
