@@ -12,7 +12,7 @@
 
 **4.** Degene onder wie verhaal wordt genomen kan zich niet ten nadele van de staat beroepen op het tenietgaan of de vermindering van zijn schuld door betaling of door verrekening met een tegenvordering dan in de gevallen waarin hij daartoe ook bevoegd zou zijn geweest bij een op het tijdstip van de betekening overeenkomstig het Wetboek van Burgerlijke Rechtsvordering gelegd beslag onder derden. Indien een andere schuldeiser op de vordering waarop verhaal wordt genomen, beslag heeft gelegd, is artikel 478 van dat Wetboek van overeenkomstige toepassing. Het verhaal wordt voor de toepassing van de artikelen 33 en 301 van de Faillissementswet met een beslag onder derden gelijkgesteld.
 
-**5.** Indien verhaal is genomen op vordering van de veroordeelde tot periodieke betalingen als bedoeld in het eerste lid, onder a en b, zijn de artikelen 475a tot en met 475g van het Wetboek van Burgerlijke Rechtsvordering van overeenkomstige toepassing.
+**5.** Indien verhaal is genomen op vordering van de veroordeelde tot periodieke betalingen als bedoeld in het eerste lid, onder a en b, zijn de artikelen 475a tot en met 475g en 475i, tweede tot en met vijfde lid, van het Wetboek van Burgerlijke Rechtsvordering van overeenkomstige toepassing.
 
 **6.** Iedere belanghebbende kan zich binnen zes weken na de toezending aan de veroordeelde van de in het tweede lid van dit artikel bedoelde kennisgeving bij met redenen omkleed bezwaarschrift verzetten tegen het verhaal. Artikel 6:4:5, derde lid, is op dit verzet van overeenkomstige toepassing.
 
