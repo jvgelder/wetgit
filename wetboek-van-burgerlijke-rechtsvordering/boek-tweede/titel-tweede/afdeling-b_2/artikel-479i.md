@@ -7,4 +7,4 @@
 - c. een vermelding van de titel waarvan de tenuitvoerlegging plaatsvindt, en een opgave van hetgeen de geëxecuteerde krachtens deze titel aan de executant verschuldigd is;
 - d. een keuze van woonplaats ten kantore van de deurwaarder.
 
-**2.** De artikelen 475a, eerste en tweede lid, en 475b-475h zijn van overeenkomstige toepassing.
+**2.** De artikelen 475a, eerste tot en met derde lid, en 475ab tot en met 475h en 475i, tweede tot en met vijfde lid zijn van overeenkomstige toepassing.
