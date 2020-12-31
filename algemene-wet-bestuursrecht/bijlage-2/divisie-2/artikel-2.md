@@ -66,13 +66,16 @@ Provinciewet:
 
 Reconstructiewet concentratiegebieden, voor zover het betreft een besluit tot vaststelling, wijziging of uitwerking van het reconstructieplan, alsmede een besluit dat is genomen met toepassing van de artikelen 40 tot en met 43
 
-Spoedwet wegverbreding
+Spoedwet wegverbreding:
+
+- a. een plan als bedoeld in artikel 6, vijfde lid
+- b. de artikelen 7, eerste lid, 9, eerste lid, en 15, tweede lid, onder c
 
 Tijdelijke experimentenwet stembiljetten en centrale stemopneming: artikelen 4
 
 Tijdelijke wet aanwijzing bèta-opleidingen: artikel 2, eerste lid
 
-Tracéwet
+Tracéwet: de artikelen 9, eerste lid, 20, tweede lid, en 21, tweede lid, onder c
 
 Verordening (EG) nr. 1013/2006 van het Europees Parlement en de Raad van 14 juni 2006 betreffende de overbrenging van afvalstoffen (PbEU 2006, L 190)
 
