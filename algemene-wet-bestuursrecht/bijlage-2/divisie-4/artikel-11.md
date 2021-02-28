@@ -34,6 +34,8 @@ Overgangswet elektriciteitsproductiesector
 
 Pensioenwet
 
+Plantgezondheidswet: artikel 26
+
 Postwet 2009, met uitzondering van hoofdstuk 3A en artikel 58
 
 Sanctiewet 1977: de artikelen 10ba tot en met 10d
