@@ -4,4 +4,4 @@
 
 **2.** De artikelen 419-424 zijn van overeenkomstige toepassing.
 
-**3.** De Hoge Raad geeft bij de beschikking zodanige uitspraak omtrent de kosten als hij vermeent te behoren. De griffier doet onverwijld mededeling van de gevallen beslissing aan de advocaten, die de schrifturen hebben ingediend.
+**3.** De griffier verstrekt onverwijld een afschrift van de beschikking aan de advocaten.
