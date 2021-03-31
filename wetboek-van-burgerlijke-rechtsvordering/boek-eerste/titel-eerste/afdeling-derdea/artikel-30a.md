@@ -2,7 +2,7 @@
 
 **1.** De eiser of verzoeker stelt zijn vordering in of dient zijn verzoek in door middel van een procesinleiding.
 
-**2.** De procedures waarin een vordering wordt ingesteld, worden in dit wetboek aangeduid als vorderingsprocedures.
+**2.** De procedures waarin een vordering wordt ingesteld, worden in dit wetboek aangeduid als vorderingsprocedures. De procedures waarin een verzoek wordt ingediend, worden in dit wetboek aangeduid als verzoekprocedures.
 
 **3.** De procesinleiding vermeldt ten minste:
 

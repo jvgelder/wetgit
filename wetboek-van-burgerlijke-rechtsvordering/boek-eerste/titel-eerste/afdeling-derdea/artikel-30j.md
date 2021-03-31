@@ -6,7 +6,7 @@
 
 **3.** De griffier roept de eiser of verzoeker en de verweerder of belanghebbenden, bedoeld in het tweede lid, op voor de plaats en de dag en het uur waarop de mondelinge behandeling plaatsvindt.
 
-**4.** Dit lid is nog niet in werking getreden.
+**4.** De oproepingen van belanghebbenden gaan vergezeld van een afschrift van de procesinleiding, tenzij een oproeping op andere wijze dan bij brief of exploot geschiedt, of de rechter anders bepaalt; in deze gevallen bevat de oproeping een korte omschrijving van het verzoek.
 
 **5.** Het eerste en tweede lid zijn niet van toepassing indien de rechter zich in een verzoekprocedure aanstonds onbevoegd verklaart, de eiser of verzoeker aanstonds niet-ontvankelijk in zijn vordering of verzoek verklaart, of het verzoek toewijst.
 
