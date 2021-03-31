@@ -10,4 +10,4 @@
 
 **5.** Tot de kosten van bestuursdwang behoren tevens de kosten van vergoeding van schade ingevolge artikel 5:27, zesde lid.
 
-**6.** Het bestuursorgaan stelt de hoogte van de verschuldigde kosten vast.
+**6.** Het bestuursorgaan stelt de hoogte van de verschuldigde kosten vast binnen vijf jaar nadat de bestuursdwang is toegepast.
