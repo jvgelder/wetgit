@@ -8,7 +8,7 @@
 
 **4.** De algemene vergadering, de ondernemingsraad en het bestuur kunnen aan de raad van commissarissen personen aanbevelen om als commissaris voor te dragen. De raad van commissarissen deelt hun daartoe tijdig mede, wanneer en ten gevolge waarvan in zijn midden een plaats moet worden vervuld.
 
-**5.** De raad van commissarissen geeft aan de algemene vergadering en de ondernemingsraad kennis van de naam van degene die hij voordraagt, met inachtneming van artikel 57*a* lid 2.
+**5.** De raad van commissarissen geeft aan de algemene vergadering en de ondernemingsraad kennis van de naam van degene die hij voordraagt, met inachtneming van artikel 47a lid 2.
 
 **6.** De algemene vergadering benoemt de voorgedragen persoon, tenzij de ondernemingsraad binnen twee maanden na de kennisgeving of de algemene vergadering zelf uiterlijk in de eerste vergadering na die twee maanden tegen de voordracht bezwaar maakt:
 

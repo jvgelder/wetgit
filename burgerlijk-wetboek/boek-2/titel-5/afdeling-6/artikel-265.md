@@ -1,6 +1,6 @@
 # Artikel 265
 
-**1.** In afwijking van artikel 264 geldt artikel 272 niet voor een vennootschap waarin een deelneming voor ten minste de helft van het geplaatste kapitaal wordt gehouden:
+**1.** In afwijking van artikel 264 gelden de artikelen 272 en 274a lid 2 niet voor een vennootschap waarin een deelneming voor ten minste de helft van het geplaatste kapitaal wordt gehouden:
 
 - a. door een rechtspersoon waarvan de werknemers in meerderheid buiten Nederland werkzaam zijn, of door afhankelijke maatschappijen daarvan
 - b. volgens een onderlinge regeling tot samenwerking door een aantal van zulke rechtspersonen of maatschappijen, of

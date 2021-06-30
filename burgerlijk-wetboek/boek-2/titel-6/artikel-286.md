@@ -10,7 +10,7 @@
 
 - a. de naam der stichting, met het woord stichting als deel van de naam;
 - b. het doel der stichting;
-- c. de wijze van benoeming en ontslag der bestuurders;
+- c. de wijze van benoeming en ontslag van bestuurders en, indien er een raad van commissarissen wordt ingesteld, de wijze van benoeming en ontslag van commissarissen;
 - d. de gemeente in Nederland waar zij haar zetel heeft;
 - e. de bestemming van het overschot na vereffening van de stichting in geval van ontbinding, of de wijze waarop de bestemming zal worden vastgesteld.
 

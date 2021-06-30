@@ -6,4 +6,4 @@
 
 **3.** Een veroordeling tot herstel van de arbeidsovereenkomst tussen vennootschap en bestuurder kan door de rechter niet worden uitgesproken.
 
-**4.** De statuten moeten voorschriften bevatten omtrent de wijze waarop in het bestuur van de vennootschap voorlopig wordt voorzien in geval van ontstentenis of belet van een of meer bestuurders. De statuten kunnen nader bepalen wanneer er sprake is van belet.
+**4.** De statuten bevatten voorschriften omtrent de wijze waarop in de uitoefening van de taken en bevoegdheden voorlopig wordt voorzien in geval van ontstentenis of belet van alle bestuurders. De statuten kunnen deze voorschriften bevatten voor het geval van ontstentenis of belet van een of meer bestuurders. In de statuten kan nader worden bepaald wanneer sprake is van belet. Degene die bij ontstentenis of belet van bestuurders ingevolge een statutaire regeling is aangewezen tot het verrichten van bestuursdaden, wordt voor wat deze bestuursdaden betreft met een bestuurder gelijkgesteld.
