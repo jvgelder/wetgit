@@ -2,8 +2,8 @@
 
 **1.** Het openbaar ministerie en de veroordeelde kunnen beroep instellen tegen:
 
-- a. de beslissingen, bedoeld in artikel 6:6:20, eerste lid, onder c en d;
-- b. de beslissingen, bedoeld in artikel 6:6:21, eerste lid, voor zover deze deel uitmaken van een uitspraak ter zake van een ander strafbaar feit.
+- a. de beslissingen, bedoeld in artikel 6:6:20, eerste lid, onder b en c;
+- b. de beslissing, bedoeld in artikel 6:6:21, eerste lid, voor zover deze deel uitmaakt van een uitspraak ter zake van een ander strafbaar feit.
 
 **2.** De voorzitter kan hangende de beslissing het bevel tot tenuitvoerlegging ambtshalve, op verzoek van de veroordeelde of op vordering van het openbaar ministerie, opheffen.
 

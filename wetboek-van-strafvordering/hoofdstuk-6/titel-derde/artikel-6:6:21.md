@@ -1,11 +1,8 @@
 # Artikel 6:6:21
 
-**1.** De rechter is bevoegd tot het op vordering van het openbaar ministerie bevelen van:
+**1.** De rechter is bevoegd tot het op vordering van het openbaar ministerie bevelen van de tenuitvoerlegging van de voorwaardelijk niet ten uitvoer gelegde straf of maatregel, of een gedeelte daarvan, al of niet onder instandhouding of wijziging van de voorwaarden.
 
-- a. de tenuitvoerlegging van de voorwaardelijk niet ten uitvoer gelegde straf of maatregel, of een gedeelte daarvan, al of niet onder instandhouding of wijziging van de voorwaarden;
-- b. het alsnog geheel of gedeeltelijk moeten ondergaan van het gedeelte van de vrijheidsstraf dat als gevolg van de toepassing van de regeling van voorwaardelijke invrijheidstelling niet ten uitvoer is gelegd.
-
-**2.** In plaats van het op grond van het eerste lid, onder a, bevelen van de tenuitvoerlegging van een vrijheidsstraf, kan de rechter de tenuitvoerlegging van een taakstraf gelasten. Artikel 22b van het Wetboek van Strafrecht en de artikelen 6:1:15, 6:3:1 tot en met 6:3:6, 6:3:14 en 6:6:23 van dit wetboek zijn van overeenkomstige toepassing.
+**2.** In plaats van het op grond van het eerste lid bevelen van de tenuitvoerlegging van een vrijheidsstraf, kan de rechter de tenuitvoerlegging van een taakstraf gelasten. Artikel 22b van het Wetboek van Strafrecht en de artikelen 6:1:15, 6:3:1 tot en met 6:3:6, 6:3:14 en 6:6:23 van dit wetboek zijn van overeenkomstige toepassing.
 
 **3.** Een vordering als bedoeld in het eerste lid, kan worden ingediend indien het openbaar ministerie oordeelt dat de veroordeelde een gestelde voorwaarde of opgelegde maatregel niet naleeft of niet heeft nageleefd, en er niet met een waarschuwing kan worden volstaan.
 
@@ -13,7 +10,7 @@
 
 **5.** Indien het onderzoek volgt op een aanhouding, hoort de rechter de veroordeelde alvorens te beslissen. De artikelen 39 en 191 zijn van overeenkomstige toepassing.
 
-**6.** De rechter kan het bevel tot voorlopige tenuitvoerlegging en het bevel tot schorsing van de voorwaardelijke invrijheidstelling, verleend door de rechter-commissaris, opheffen.
+**6.** De rechter kan het bevel tot voorlopige tenuitvoerlegging, verleend door de rechter-commissaris, opheffen.
 
 **7.** Bij toepassing van het eerste lid, onder a, of het tweede lid beveelt de rechter dat de vrijheidsbeneming ondergaan uit hoofde van artikel 6:6:20, eerste lid, onder a, geheel in mindering zal worden gebracht bij de tenuitvoerlegging van de straf. Indien hij dit bevel geeft ter zake van een taakstraf, bepaalt hij in zijn uitspraak volgens welke maatstaf de aftrek zal geschieden.
 
