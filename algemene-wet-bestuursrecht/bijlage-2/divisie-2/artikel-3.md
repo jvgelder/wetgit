@@ -7,7 +7,7 @@ Tegen een besluit, genomen op grond van een in dit artikel genoemd voorschrift o
 - c. een senior-gerechtsauditeur of gerechtsauditeur van de Centrale Raad van Beroep of het College van Beroep voor het bedrijfsleven als zodanig
 - d. een gewezen ambtenaar als bedoeld in onderdeel a, b of c als zodanig
 
-Algemene pensioenwet politieke ambtsdragers
+Algemene pensioen- en uitkeringswet politieke ambtsdragers
 
 Garantiewet Burgerlijk Overheidspersoneel Indonesië, voor zover het betreft een besluit op grond van de Algemene oorlogsongevallenregeling
 
