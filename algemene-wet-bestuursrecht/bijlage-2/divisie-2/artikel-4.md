@@ -100,7 +100,7 @@ Wet geneesmiddelenprijzen, met uitzondering van artikel 11 en met inbegrip van e
 
 Wet gewasbeschermingsmiddelen en biociden, met uitzondering van de artikelen 90 en 108
 
-Wet implementatie EU-richtlijnen energie-efficiëntie, met uitzondering van de artikelen 21 en 22
+Wet uitvoering EU-handelingen energie-efficiëntie, met uitzondering van de artikelen 21 en 22
 
 Wet inkomstenbelasting 2001:
 
