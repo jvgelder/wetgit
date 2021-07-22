@@ -82,7 +82,7 @@ Wet gewasbeschermingsmiddelen en biociden: artikel 90
 
 Wet handhaving consumentenbescherming
 
-Wet implementatie EU-richtlijnen energie-efficiëntie: de artikelen 21 en 22
+Wet uitvoering EU-handelingen energie-efficiëntie: de artikelen 21 en 22
 
 Wet informatie-uitwisseling bovengrondse en ondergrondse netten en netwerken
 
