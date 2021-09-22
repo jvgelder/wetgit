@@ -8,4 +8,4 @@
 
 **4.** Indien het bevel van de officier van justitie of de hulpofficier van justitie niet kan worden afgewacht, is de opsporingsambtenaar bevoegd de verdachte aan te houden teneinde hem ten spoedigste voor te geleiden aan de hulpofficier van justitie of de officier van justitie.
 
-**5.** Een bevoegdheid tot aanhouding buiten het geval van ontdekking op heterdaad komt toe aan een persoon in de openbare dienst van een vreemde staat die op door het volkenrecht toegelaten wijze grensoverschrijdend het achtervolgingsrecht in Nederland uitoefent, onder de verplichting ten aanzien van de aangehoudene te handelen overeenkomstig artikel 53, tweede lid.
+**5.** Een bevoegdheid tot aanhouding in Nederland buiten het geval van ontdekking op heterdaad komt toe aan een persoon in de openbare dienst van een vreemde staat voor zover een verdrag daarin voorziet onder de verplichting ten aanzien van de aangehoudene te handelen overeenkomstig artikel 53, tweede lid.
