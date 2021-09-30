@@ -194,7 +194,7 @@ Wet op het primair onderwijs:
 Wet op het voortgezet onderwijs:
 
 - a. titel III: de afdelingen I, met uitzondering van artikel 75a, en III
-- b. de artikelen 85a, 89 en 104
+- b. de artikelen 82, 83 en 104
 
 Wet ruimtelijke ordening:
 
