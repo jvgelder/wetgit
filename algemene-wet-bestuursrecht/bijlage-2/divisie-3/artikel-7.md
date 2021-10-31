@@ -89,6 +89,8 @@ Wet luchtvaart: artikel 11.24
 
 Wet marktordening gezondheidszorg, voor zover het betreft beschikkingen van de Nederlandse Zorgautoriteit als bedoeld in paragraaf 4 van hoofdstuk 6
 
+Wet oneerlijke handelspraktijken landbouw- en voedselvoorzieningsketen: artikel 9
+
 Wet op de inlichtingen- en veiligheidsdiensten 2017: artikel 53, zevende lid
 
 Wet op het financieel toezicht, met uitzondering van:
