@@ -216,6 +216,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Tweede titel Ontneming van wederrechtelijk verkregen voordeel](hoofdstuk-4/titel-tweede/)
   - [Derde titel Bevel gijzeling](hoofdstuk-4/titel-derde/)
   - [Vierde titel Storting waarborgsom](hoofdstuk-4/titel-vierde/)
+  - [Vijfde titel Onderzoek naar het vermogen van de veroordeelde](hoofdstuk-4/titel-vijfde/)
 - [Hoofdstuk 5 Bijkomende straffen](hoofdstuk-5/)
 - [Hoofdstuk 6 **Rechterlijke beslissingen inzake de tenuitvoerlegging**](hoofdstuk-6/)
   - [Eerste titel Algemeen](hoofdstuk-6/titel-eerste/)
