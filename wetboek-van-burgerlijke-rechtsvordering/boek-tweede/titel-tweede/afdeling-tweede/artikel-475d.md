@@ -14,3 +14,5 @@
 **5.** Indien toepassing van het derde of vierde lid leidt tot een verhoging van de beslagvrije voet, past de deurwaarder of, in geval van samenloop van beslagen als bedoeld in artikel 478 de coördinerende deurwaarder, deze verhoging onverwijld toe vanaf het moment dat de verplichting tot het opnieuw vaststellen van de beslagvrije voet is ontstaan, onderscheidenlijk vanaf het moment dat hij bekend is geraakt met de feiten of omstandigheden die van invloed zijn op de hoogte van de beslagvrije voet.
 
 **6.** De beslagvrije voet wordt vastgesteld op basis van maandbedragen.
+
+**7.** Het tweede en derde lid zijn niet van toepassing bij opgave van de beslagvrije voet op de wijze, bedoeld in artikel 475dc, tweede lid.
