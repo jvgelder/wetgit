@@ -9,3 +9,5 @@
 - c. hem die handelt in het kader van zorgvuldige hulpverlening aan de minderjarige.
 
 **3.** Van zorgvuldige hulpverlening vormen de onverwijlde melding dat hulp wordt verleend alsmede de onverwijlde bekendmaking van de identiteit van de hulpverlener en zijn plaats van verblijf of vestiging aan degene die het gezag over de minderjarige uitoefent, bestanddelen.
+
+**4.** Met ambtenaren van justitie en politie worden gelijkgesteld personen in de openbare dienst van een vreemde staat die in Nederland op door het volkenrecht toegelaten wijze hun bediening uitoefenen.
