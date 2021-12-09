@@ -11,7 +11,7 @@
 
 **4.** Het gezamenlijk gezag, bedoeld in het eerste lid, kan niet worden toegekend in de gevallen, bedoeld in artikel 253q, eerste lid, en artikel 253r. Het staat niet open voor rechtspersonen.
 
-**5.** Een verzoek als bedoeld in het eerste lid kan vergezeld gaan van een verzoek tot wijziging van de geslachtsnaam van het kind in de geslachtsnaam van de met het gezag belaste ouder of de ander. Een zodanig verzoek wordt afgewezen, indien
+**5.** Een verzoek als bedoeld in het eerste lid kan vergezeld gaan van een verzoek tot wijziging van de geslachtsnaam van het kind in de geslachtsnaam van de met het gezag belaste ouder of de ander, of van een ouder en de ander in een vrij te bepalen volgorde. Artikel 5, veertiende lid, is van overeenkomstige toepassing. Een zodanig verzoek wordt afgewezen, indien
 
 - a. het kind van twaalf jaar of ouder ter gelegenheid van zijn verhoor niet heeft ingestemd met het verzoek;
 - b. het verzoek, bedoeld in het eerste lid, wordt afgewezen; of
