@@ -123,7 +123,7 @@ Wet op het accountantsberoep
 
 Wet op het financieel toezicht:
 
-- a. artikel 1:26, eerste en tweede lid, de artikelen 3A:17 tot en met 3A:19, 3A:85 en 3A:86 en de artikelen 5:77, eerste lid, en 5:81, derde lid
+- a. artikel 1:26, eerste en tweede lid, de afdelingen 3A.1.3, 3A.1.4 en 3A.1.5 de artikelen 3A:85 en 3A:86 en de artikelen 5:77, eerste lid, en 5:81, derde lid
 - b. een besluit terzake van het ingevolge artikel 5:76, tweede lid, of 5:80b, vijfde lid, bepaalde, met uitzondering van een besluit tot het opleggen van een bestuurlijke boete als bedoeld in artikel 1:80
 
 Wet personenvervoer 2000, met uitzondering van de artikelen 56, eerste lid, 59, eerste lid, 94, eerste lid, en 96, eerste lid
