@@ -4,6 +4,6 @@
 
 **2.** De rechtbank kan zo nodig, openbare oproepingen bevelen en behoedmiddelen ten behoeve van de belanghebbenden voorschrijven.
 
-**3.** Indien na het verlenen van de machtiging mocht blijken, dat de vermiste op de dag van het openvallen der nalatenschap heeft bestaan, kan de teruggave van de in bezit gekomen goederen en van de vruchten worden gevorderd, op de voet en onder de beperkingen als hierna bij de verklaring van vermoedelijk overlijden is aangegeven.
+**3.** Indien na het verlenen van de machtiging mocht blijken, dat de vermiste op de dag van het openvallen der nalatenschap heeft bestaan, kan de teruggave van de in bezit gekomen goederen en van de vruchten worden gevorderd, op de voet en onder de beperkingen als hierna bij de vaststelling van vermissing is aangegeven.
 
 **4.** Het eerste tot en met derde lid is van overeenkomstige toepassing op een uitkering uit levensverzekering, waartoe de persoon wiens bestaan onzeker is de eerstgeroepen begunstigde is.
