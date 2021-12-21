@@ -1,6 +1,6 @@
 # Artikel 122
 
-**1.** Het openbaar ministerie kan de rechtbank te Utrecht verzoeken voor recht te verklaren dat het doel of de werkzaamheid van een corporatie die niet is een Nederlandse rechtspersoon in strijd is met de openbare orde als bedoeld in artikel 20 van Boek 2.
+**1.** Het openbaar ministerie kan de rechtbank Midden-Nederland verzoeken voor recht te verklaren dat het doel of de werkzaamheid van een corporatie die niet is een Nederlandse rechtspersoon in strijd is met de openbare orde als bedoeld in artikel 20 van Boek 2.
 
 **2.** De verklaring werkt voor en tegen een ieder met ingang van de eerste dag na de dag van de uitspraak. De verklaring wordt door de zorg van de griffier geplaatst in de Staatscourant. Is de corporatie in het handelsregister ingeschreven, dan wordt de verklaring aldaar eveneens ingeschreven.
 
