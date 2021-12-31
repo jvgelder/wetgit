@@ -2,7 +2,7 @@
 
 **1.** Deelneming aan een organisatie die tot oogmerk heeft het plegen van misdrijven, wordt gestraft met gevangenisstraf van ten hoogste zes jaren of geldboete van de vijfde categorie.
 
-**2.** Deelneming aan de voortzetting van de werkzaamheid van een organisatie die bij onherroepelijke rechterlijke beslissing verboden is verklaard of van rechtswege is verboden of ten aanzien waarvan een onherroepelijke verklaring als bedoeld in artikel 122, eerste lid, van Boek 10 Burgerlijk Wetboek is afgegeven, wordt gestraft met gevangenisstraf van ten hoogste een jaar of geldboete van de derde categorie.
+**2.** De voortzetting van de werkzaamheid van een organisatie die bij onherroepelijke rechterlijke beslissing verboden is verklaard of van rechtswege is verboden of ten aanzien waarvan een onherroepelijke verklaring als bedoeld in artikel 122, eerste lid, van Boek 10 Burgerlijk Wetboek is afgegeven, wordt gestraft met een gevangenisstraf van ten hoogste twee jaar of geldboete van de vierde categorie.
 
 **3.** Indien een organisatie tot oogmerk heeft het plegen van misdrijven waarop naar de wettelijke omschrijving een gevangenisstraf van twaalf jaar of meer is gesteld, wordt het in het eerste lid bedoelde feit gestraft met gevangenisstraf van ten hoogste tien jaren of geldboete van de vijfde categorie.
 
