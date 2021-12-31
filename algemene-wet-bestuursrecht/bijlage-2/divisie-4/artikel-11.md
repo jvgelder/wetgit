@@ -22,7 +22,7 @@ Instellingswet Autoriteit Consument en Markt
 
 Invoerings- en aanpassingswet Pensioenwet
 
-Loodsenwet, met uitzondering van de artikelen 21, derde lid, 27b, vierde lid, 27d, 27e, 27f, 27h en 27l
+Loodsenwet, met uitzondering van de artikelen 21, derde lid, 27b, vierde lid, 27d, 27f, 27h en 27l
 
 Mededingingswet
 
