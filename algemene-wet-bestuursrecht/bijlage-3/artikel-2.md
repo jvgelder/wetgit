@@ -91,7 +91,7 @@ Wet gemeentelijke schuldhulpverlening
 
 Wet gevolgen brutering uitkeringsregelingen
 
-Wet inburgering
+Wet inburgering 2021
 
 Wet inkomensvoorziening oudere en gedeeltelijk arbeidsongeschikte gewezen zelfstandigen
 
