@@ -18,6 +18,8 @@ Gaswet: de artikelen 16, 60ac en 60ad
 
 Gezondheids- en welzijnswet voor dieren: artikel 120b, eerste lid
 
+Handelsregisterwet 2007: de artikelen 47a en 47b
+
 Instellingswet Autoriteit Consument en Markt
 
 Invoerings- en aanpassingswet Pensioenwet
