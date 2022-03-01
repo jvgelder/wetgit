@@ -6,6 +6,7 @@ Een besluit van de Sociaal-Economische Raad of van de Kamer van Koophandel, geno
 
 - a. een besluit op grond van de Wet openbaarheid van bestuur
 - b. een besluit ten aanzien van een persoon met betrekking tot diens in artikel 3 van de Ambtenarenwet 2017 bedoelde hoedanigheid
+- c. een besluit op grond van de Algemene verordening gegevensbescherming
 
 Algemene douanewet: een beschikking ter zake van landbouwrestituties
 
@@ -34,7 +35,7 @@ Gezondheids- en welzijnswet voor dieren, met uitzondering van artikel 120b, eers
 
 Hamsterwet
 
-Kaderwet EZ-subsidies
+Kaderwet EZK- en LNV-subsidies
 
 Landbouwkwaliteitswet
 
@@ -65,7 +66,7 @@ Spoorwegwet: hoofdstuk 5, paragraaf 2, en artikel 71, tweede lid
 Telecommunicatiewet, voor zover het betreft een besluit van de Autoriteit Consument en Markt, genomen op grond van:
 
 - a. hoofdstuk 6, tenzij beroep kon worden ingesteld voor de inwerkingtreding van de Wet implementatie Europees regelgevingskader voor de elektronische communicatiesector 2002
-- b. de hoofdstukken 5a, 6a, 6b en 12
+- b. de hoofdstukken 5a, 5c, 6a, 6b en 12
 - c. hoofdstuk 15, met uitzondering van de artikelen 15.2, 15.2a en 15.4
 
 Uitvoeringswet EU-zeehavenverordening: artikel 7, voor zover het betreft een besluit van de Autoriteit Consument en Markt
