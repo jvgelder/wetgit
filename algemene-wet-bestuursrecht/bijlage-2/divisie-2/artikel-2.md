@@ -180,8 +180,8 @@ Wet Naleving Europese regelgeving publieke entiteiten: de artikelen 2, eerste li
 
 Wet op de expertisecentra:
 
-- a. titel IV: de afdelingen 2 en 8, een goedkeuring van rechtswege daaronder begrepen
-- b. de artikelen 120, tweede lid, 129 en 170
+- a. titel IV: de afdelingen 2 en 7, een goedkeuring van rechtswege daaronder begrepen
+- b. de artikelen 118 en 168
 
 Wet op het financieel toezicht: de artikelen 6:1 en 6:2
 
@@ -190,9 +190,9 @@ Wet op het hoger onderwijs en wetenschappelijk onderzoek: de artikelen 2.9, derd
 Wet op het primair onderwijs:
 
 - a. artikel 22, vijfde lid
-- b. titel IV: de afdelingen 2 en 9, een goedkeuring van rechtswege daaronder begrepen
-- c. de artikelen 123, tweede lid, 135 en 184
-- d. artikel 185, tweede lid, tweede volzin, voor zover het betreft een besluit op grond van bepalingen die bij de algemene maatregel van bestuur ingevolge artikel 185, tweede lid, tweede volzin, van overeenkomstige toepassing zijn verklaard, alsmede een besluit op grond van bepalingen van de algemene maatregel van bestuur die daarmee overeenkomen
+- b. titel IV: de afdelingen 2 en 8, een goedkeuring van rechtswege daaronder begrepen
+- c. de artikelen 120 en 189
+- d. artikel 193, tweede lid, tweede volzin, voor zover het betreft een besluit op grond van bepalingen die bij de algemene maatregel van bestuur ingevolge artikel 193, tweede lid, tweede volzin, van overeenkomstige toepassing zijn verklaard, alsmede een besluit op grond van bepalingen van de algemene maatregel van bestuur die daarmee overeenkomen
 
 Wet op het voortgezet onderwijs:
 
