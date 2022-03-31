@@ -155,7 +155,7 @@ Wet Naleving Europese regelgeving publieke entiteiten:
 - b. artikel 3, voor zover het betreft de weigering om een aanwijzing te geven
 - c. artikel 5, voor zover het betreft de weigering om een besluit te nemen
 
-Wet op de expertisecentra: artikel 134, vierde lid, zolang de gemeenteraad de aanvulling nog niet heeft bekrachtigd
+Wet op de expertisecentra: artikel 123, vierde lid, zolang de gemeenteraad de aanvulling nog niet heeft bekrachtigd
 
 Wet op de rechterlijke organisatie: de artikelen 46a, eerste lid, 62a, eerste lid, en 100
 
@@ -171,7 +171,7 @@ Wet op het financieel toezicht:
 
 Wet op het hoger onderwijs en wetenschappelijk onderzoek: artikel 7.61
 
-Wet op het primair onderwijs: artikel 140, vierde lid, zolang de gemeenteraad de aanvulling nog niet heeft bekrachtigd
+Wet op het primair onderwijs: artikel 128, vierde lid, zolang de gemeenteraad de aanvulling nog niet heeft bekrachtigd
 
 Wet op het voortgezet onderwijs: artikel 96g, vierde lid, zolang de gemeenteraad de aanvulling nog niet heeft bekrachtigd
 
