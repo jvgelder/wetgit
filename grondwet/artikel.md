@@ -1,0 +1,3 @@
+# Artikel  Algemene bepaling
+
+De Grondwet waarborgt de grondrechten en de democratische rechtsstaat.
