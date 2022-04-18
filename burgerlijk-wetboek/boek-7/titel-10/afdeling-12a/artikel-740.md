@@ -5,3 +5,5 @@
 **2.** Van de artikelen 741, 742 en 746 tot en met 749 van deze afdeling kan niet worden afgeweken.
 
 **3.** Van artikel 745 van deze afdeling kan niet ten nadele van de zeevarende in de zeevisserij worden afgeweken.
+
+**4.** Op de arbeidsovereenkomst in de zeevisserij zijn de bepalingen van artikelen 628b, 653a en 655, lid 1, aanhef en onderdelen i, aanhef en onder 2°, k en s, niet van toepassing.
