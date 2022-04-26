@@ -19,3 +19,6 @@
 **6.** De aan de koper door de verkoper of de producent in een commerciële garantie toegekende rechten of vorderingen komen hem ook toe indien de zaak niet de eigenschappen bezit die in een reclame door de verkoper of producent zijn toegezegd, tenzij die reclame voor het sluiten van de overeenkomst is gecorrigeerd en bekendgemaakt op soortgelijke wijze als die waarop de reclame eerder was gemaakt.
 
 **7.** In dit artikel wordt verstaan onder:
+
+- a. *commerciële garantie:* iedere verbintenis van de verkoper of een producent om aan de koper de betaalde prijs terug te betalen of de zaak te vervangen, te herstellen of te onderhouden, wanneer die niet voldoet aan de specificaties of andere vereisten, die vermeld zijn in het garantiebewijs of in de desbetreffende reclameboodschappen op het moment van of vóór het sluiten van de overeenkomst, naast de wettelijke verplichting om een zaak te leveren die voldoet aan de overeenkomst;
+- b. *duurzame gegevensdrager:* ieder hulpmiddel dat de koper of de verkoper in staat stelt om persoonlijk aan hem gerichte informatie op te slaan op een wijze die deze informatie toegankelijk maakt voor toekomstig gebruik gedurende een periode die past bij het doel waarvoor de informatie is bestemd en die een ongewijzigde weergave van de opgeslagen informatie mogelijk maakt.

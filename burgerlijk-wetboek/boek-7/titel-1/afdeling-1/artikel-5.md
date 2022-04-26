@@ -2,6 +2,18 @@
 
 **1.** In deze titel wordt verstaan onder:
 
+- a. *consumentenkoop:* de koop met betrekking tot een roerende zaak die wordt gesloten door een verkoper die handelt in het kader van zijn handels-, bedrijfs-, ambachts- of beroepsactiviteit en een koper, natuurlijk persoon, die handelt voor doeleinden buiten zijn bedrijfs- of beroepsactiviteit;
+- b. *zaak met digitale elementen:* een roerende zaak waarin digitale inhoud of een digitale dienst is verwerkt of die daarmee onderling verbonden is, op zodanige wijze dat het ontbreken daarvan ertoe zou leiden dat de zaak zijn functies niet kan vervullen;
+- c. *digitale inhoud:* gegevens die in digitale vorm worden geproduceerd en geleverd;
+- d. *digitale dienst:*
+  - i) een dienst die de koper in staat stelt gegevens in digitale vorm te creëren, te verwerken of op te slaan, of toegang tot die gegevens te krijgen, of
+  - ii) een dienst die voorziet in de mogelijkheid tot het delen van gegevens of andere interactie met gegevens in digitale vorm die door de koper of door andere gebruikers van die dienst worden geüpload of gecreëerd;
+- e. *compatibiliteit:* het vermogen van zaken om te functioneren met hardware of software die doorgaans voor zaken van hetzelfde type worden gebruikt, zonder dat die zaken, hardware of software moeten worden omgezet;
+- f. *functionaliteit:* het vermogen van zaken om hun functies te vervullen met betrekking tot het doel ervan;
+- g. *interoperabiliteit:* het vermogen van zaken om te functioneren met hardware of software die verschilt van die waarmee zaken van hetzelfde type gewoonlijk worden gebruikt;
+- h. *duurzaamheid:* de geschiktheid van zaken om hun vereiste functies en prestaties bij normaal gebruik te behouden;
+- i. *producent:* een fabrikant van zaken, een importeur van zaken naar de Unie, of elke andere persoon die zich als producent voordoet door zijn naam, handelsmerk of een ander onderscheidend teken op zaken aan te brengen.
+
 **2.** Wordt de zaak verkocht door een gevolmachtigde die handelt in de uitoefening van beroep of bedrijf, dan wordt de koop aangemerkt als een consumentenkoop, tenzij de koper ten tijde van het sluiten van de overeenkomst weet dat de volmachtgever niet handelt in de uitoefening van een beroep of bedrijf.
 
 **3.** De vorige leden zijn niet van toepassing indien de overeenkomst door leidingen naar de verbruiker aangevoerd water betreft.
