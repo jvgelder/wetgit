@@ -2,6 +2,6 @@
 
 **1.** Het bestuursorgaan legt het ontwerp van het te nemen besluit, met de daarop betrekking hebbende stukken die redelijkerwijs nodig zijn voor een beoordeling van het ontwerp, ter inzage, met uitzondering van stukken waarvoor bij wettelijk voorschrift mededeling op de in artikel 12 van de Bekendmakingswet bepaalde wijze is voorgeschreven.
 
-**2.** Artikel 5.1, eerste, tweede en vijfde lid, van de Wet open overheid is van overeenkomstige toepassing. Indien op grond daarvan bepaalde stukken niet ter inzage worden gelegd, wordt daarvan mededeling gedaan.
+**2.** Artikel 5.1 van de Wet open overheid is van overeenkomstige toepassing. Indien op grond daarvan bepaalde stukken niet ter inzage worden gelegd, wordt daarvan mededeling gedaan.
 
 **3.** De stukken liggen ter inzage gedurende de in artikel 3:16, eerste lid, bedoelde termijn.

@@ -2,4 +2,4 @@
 
 **1.** Het bestuursorgaan waaraan advies wordt uitgebracht, stelt aan de adviseur, al dan niet op verzoek, de gegevens ter beschikking die nodig zijn voor een goede vervulling van diens taak.
 
-**2.** Artikel 5.1, eerste en tweede lid, van de Wet open overheid is van overeenkomstige toepassing.
+**2.** Artikel 5.1 van de Wet open overheid is van overeenkomstige toepassing.
