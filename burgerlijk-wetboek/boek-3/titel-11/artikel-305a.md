@@ -14,10 +14,11 @@
   - 4°. het laatst vastgestelde bestuursverslag;
   - 5°. de bezoldiging van bestuurders en de leden van het toezichthoudend orgaan;
   - 6°. de doelstellingen en werkwijzen van de rechtspersoon;
-  - 7°. een overzicht van de stand van zaken in lopende procedures;
+  - 7°. een overzicht van de stand van zaken in lopende procedures en de resultaten daarvan;
   - 8°. indien een bijdrage wordt gevraagd van de personen tot bescherming van wier belangen de rechtsvordering strekt: inzicht in de berekening van deze bijdrage;
   - 9°. een overzicht van de wijze waarop personen tot bescherming van wier belangen de rechtsvordering strekt zich kunnen aansluiten bij de rechtspersoon en de wijze waarop zij deze aansluiting kunnen beëindigen;
-- e. voldoende ervaring en deskundigheid ten aanzien van het instellen en voeren van de rechtsvordering.
+- e. voldoende ervaring en deskundigheid ten aanzien van het instellen en voeren van de rechtsvordering;
+- f. een financiering van de rechtsvordering die niet afkomstig is van een financier die een concurrent is van degene tegen wie de rechtsvordering zich richt of van een financier die afhankelijk is van degene tegen wie de rechtsvordering zich richt, indien het gaat om een rechtsvordering ter bescherming van een belang als bedoeld in artikel 2, eerste lid, van Richtlijn (EU) 2020/1828 van het Europees Parlement en de Raad van 25 november 2020 betreffende representatieve vorderingen ter bescherming van de collectieve belangen van consumenten en tot intrekking van Richtlijn 2009/22/EG (PbEU 2020, L 409).
 
 **3.** Een rechtspersoon als bedoeld in lid 1 is slechts ontvankelijk indien:
 
@@ -32,6 +33,6 @@
 
 **5.** Een rechtspersoon als bedoeld in lid 1 stelt een bestuursverslag en een jaarrekening op overeenkomstig het bepaalde voor verenigingen en stichtingen in respectievelijk de artikelen 49 en 300 en in Titel 9 van Boek 2. Onverminderd het in titel 9 bepaalde, wordt het bestuursverslag binnen acht dagen na vaststelling op de algemene toegankelijke internetpagina van de rechtspersoon gepubliceerd.
 
-**6.** De rechter kan een rechtspersoon als bedoeld in lid 1, ontvankelijk verklaren, zonder dat aan de vereisten van lid 2, subonderdelen a tot en met e, en lid 5 behoeft te zijn voldaan, wanneer de rechtsvordering wordt ingesteld met een ideëel doel en een zeer beperkt financieel belang of wanneer de aard van de vordering van de rechtspersoon als bedoeld in lid 1 of van de personen tot bescherming van wier belangen de rechtsvordering strekt, daartoe aanleiding geeft. Bij toepassing van dit lid kan de rechtsvordering niet strekken tot schadevergoeding in geld.
+**6.** De rechter kan een rechtspersoon als bedoeld in lid 1, ontvankelijk verklaren, zonder dat aan de vereisten van lid 2, onderdelen a tot en met e, en lid 5 behoeft te zijn voldaan, wanneer de rechtsvordering wordt ingesteld met een ideëel doel en een zeer beperkt financieel belang of wanneer de aard van de vordering van de rechtspersoon als bedoeld in lid 1 of van de personen tot bescherming van wier belangen de rechtsvordering strekt, daartoe aanleiding geeft. Bij toepassing van dit lid kan de rechtsvordering niet strekken tot schadevergoeding in geld. Voor de toepassing van dit lid op een rechtsvordering ter bescherming van een belang als bedoeld in artikel 2, eerste lid, van Richtlijn (EU) 2020/1828 van het Europees Parlement en de Raad van 25 november 2020 betreffende representatieve vorderingen ter bescherming van de collectieve belangen van consumenten en tot intrekking van Richtlijn 2009/22/EG (PbEU 2020, L 409), moet wel zijn voldaan aan de vereisten van lid 2, onderdelen c en d, aanhef en onder 7° en 8°.
 
 **7.** Er is een centraal register voor collectieve vorderingen als bedoeld in dit artikel. Dit register wordt gehouden door een bij algemene maatregel van bestuur aan te wijzen instantie.
