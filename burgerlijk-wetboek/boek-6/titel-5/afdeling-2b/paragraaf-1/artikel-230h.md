@@ -1,6 +1,9 @@
 # Artikel 230h
 
-**1.** Deze afdeling is van toepassing op overeenkomsten gesloten tussen een handelaar en een consument.
+**1.** Deze afdeling is van toepassing op overeenkomsten gesloten tussen een handelaar en een consument:
+
+- a. waarbij de consument de prijs ervan betaalt of zich ertoe verbindt deze te betalen; of
+- b. waarbij een handelaar digitale inhoud levert die niet wordt geleverd op een materiële drager of een digitale dienst verricht of zich ertoe verbindt deze te verrichten en de consument persoonsgegevens aan de handelaar verstrekt of zich ertoe verbindt deze te verstrekken, tenzij de door de consument verstrekte persoonsgegevens uitsluitend worden verwerkt door de handelaar voor het leveren van de digitale inhoud die niet op een materiële drager wordt geleverd of voor het verrichten van de digitale dienst of om de handelaar in staat te stellen te voldoen aan de op hem van toepassing zijnde wettelijke vereisten, en de handelaar die gegevens voor geen enkel ander doel verwerkt.
 
 **2.** Deze afdeling is niet van toepassing op een overeenkomst:
 
@@ -22,4 +25,4 @@
 
 **4.** Deze afdeling is niet van toepassing op zaken die executoriaal worden verkocht.
 
-**5.** Op de overeenkomst van personenvervoer zijn slechts de artikelen 230i lid 1, 230j, 230k lid 1 en 230v leden 2 en 3 van toepassing.
+**5.** Op de overeenkomst van personenvervoer zijn slechts de artikelen 230i lid 1, 230j, 230k en 230v leden 2 en 3 van toepassing.

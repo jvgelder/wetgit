@@ -4,7 +4,7 @@
 
 **2.** De handelaar verstrekt aan de consument op papier, of, indien de consument hiermee instemt, op een andere duurzame gegevensdrager, een afschrift van de ondertekende overeenkomst of de bevestiging van de overeenkomst, met inbegrip van de bevestiging van de uitdrukkelijke voorafgaande toestemming en de verklaring van de consument waarmee hij afstand doet van zijn recht van ontbinding overeenkomstig artikel 230p onderdeel g, voor zover van toepassing.
 
-**3.** Nakoming van een overeenkomst tot het verrichten van diensten of voor de levering van water, gas of elektriciteit, die niet voor verkoop gereed zijn gemaakt in een beperkt volume of in een bepaalde hoeveelheid, of van stadsverwarming, geschiedt tijdens de ontbindingstermijn slechts op uitdrukkelijk verzoek van de consument, door middel van een daartoe strekkende schriftelijke verklaring op een duurzame gegevensdrager.
+**3.** Nakoming van een overeenkomst tot het verrichten van diensten of voor de levering van water, gas of elektriciteit, die niet voor verkoop gereed zijn gemaakt in een beperkt volume of in een bepaalde hoeveelheid, of van stadsverwarming, en die overeenkomst een betalingsverplichting inhoudt, geschiedt tijdens de ontbindingstermijn slechts op uitdrukkelijk verzoek van de consument, door middel van een daartoe strekkende schriftelijke verklaring op een duurzame gegevensdrager, en de consument heeft verklaard dat hij afstand doet van zijn recht op ontbinding zodra de handelaar de overeenkomst volledig is nagekomen.
 
 **4.** Bij ontbinding overeenkomstig artikel 230o haalt de handelaar op zijn kosten de aan de consument geleverde zaak af wanneer deze:
 
