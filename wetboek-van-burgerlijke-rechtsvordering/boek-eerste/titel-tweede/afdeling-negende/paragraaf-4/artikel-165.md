@@ -5,6 +5,6 @@
 **2.** Van deze verplichting kunnen zich verschonen:
 
 - a. de echtgenoot en de vroegere echtgenoot dan wel de geregistreerde partner en de vroegere geregistreerde partner dan wel de levensgezel en vroegere levensgezel van een partij, de bloed- of aanverwanten van een partij of van de echtgenoot of van de geregistreerde partner of de levensgezel van een partij, tot de tweede graad ingesloten, een en ander tenzij de partij in hoedanigheid optreedt;
-- b. zij die tot geheimhouding verplicht zijn uit hoofde van ambt, beroep op betrekking omtrent hetgeen hun in die hoedanigheid is toevertrouwd.
+- b. zij die tot geheimhouding verplicht zijn uit hoofde van ambt, beroep of betrekking omtrent hetgeen hun in die hoedanigheid is toevertrouwd.
 
 **3.** De getuige kan zich verschonen van het beantwoorden van een aan hem gestelde vraag, indien hij daardoor of zichzelf, of een van zijn bloed- of aanverwanten in de rechte lijn of in de zijlijn in de tweede of derde graad, dan wel zijn echtgenoot of vroegere echtgenoot of zijn geregistreerde partner of vroegere partner of zijn levensgezel of vroegere levensgezel aan het gevaar van een strafrechtelijke veroordeling ter zake van een misdrijf zou blootstellen.
