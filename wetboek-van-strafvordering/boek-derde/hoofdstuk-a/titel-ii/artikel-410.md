@@ -1,6 +1,6 @@
 # Artikel 410
 
-**1.** De officier van justitie dient binnen veertien dagen na het instellen van hoger beroep een schriftuur, houdende grieven, in op de griffie van het gerecht dat het vonnis heeft gewezen. De verdachte kan aldaar binnen veertien dagen na de instelling van het hoger beroep een schriftuur, houdende grieven, indienen. De schriftuur van de verdachte kan langs elektronische weg worden ingediend met behulp van een bij algemene maatregel van bestuur aangewezen elektronische voorziening. Bij of krachtens algemene maatregel van bestuur worden nadere regels gesteld over het gebruik van de elektronische voorziening.
+**1.** De officier van justitie dient binnen veertien dagen na het instellen van hoger beroep een schriftuur, houdende grieven, in op de griffie van het gerecht dat het vonnis heeft gewezen. De verdachte kan aldaar binnen veertien dagen na de instelling van het hoger beroep een schriftuur, houdende grieven, indienen. De schriftuur van de verdachte kan langs elektronische weg worden ingediend met behulp van een bij of krachtens algemene maatregel van bestuur aangewezen elektronische voorziening. Bij of krachtens algemene maatregel van bestuur worden nadere regels gesteld over het gebruik van de elektronische voorziening.
 
 **2.** De schriftuur wordt onverwijld bij de processtukken gevoegd.
 

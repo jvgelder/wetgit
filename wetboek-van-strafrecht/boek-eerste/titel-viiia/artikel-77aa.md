@@ -6,4 +6,4 @@
 
 **3.** Indien de jeugdige de leeftijd van zestien jaren heeft bereikt, kan de rechter een in artikel 14c, zesde lid, bedoelde reclasseringsinstelling opdracht geven toezicht te houden op de naleving van de voorwaarden en de veroordeelde ten behoeve daarvan te begeleiden.
 
-**4.** Bij algemene maatregel van bestuur, op de voordracht van Onze Minister van Veiligheid en Justitie en Onze Minister van Volksgezondheid, Welzijn en Sport, kunnen regels worden gesteld omtrent de aard en de omvang van het toezicht en de begeleiding, bedoeld in het eerste en tweede lid.
+**4.** Bij algemene maatregel van bestuur, op de voordracht van Onze Minister van Justitie en Veiligheid en Onze Minister van Volksgezondheid, Welzijn en Sport, kunnen regels worden gesteld omtrent de aard en de omvang van het toezicht en de begeleiding, bedoeld in het eerste en tweede lid.

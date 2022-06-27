@@ -10,7 +10,7 @@
 
 **5.** De griffier van het gerecht dat tot afdoening bevoegd is, zendt aan degene bij wie het voorwerp is in beslag genomen, indien hij noch de klager is, noch afstand van het voorwerp heeft gedaan, en zijn adres bekend is, onverwijld een afschrift van het klaagschrift en deelt hem mee dat hij zijnerzijds een klaagschrift kan indienen. Op last van de voorzitter van het gerecht stelt de griffier tevens andere belanghebbenden van het klaagschrift in kennis, hun de gelegenheid biedende hetzij zelf binnen een in de kennisgeving te vermelden termijn een klaagschrift in te dienen, betrekking hebbend op hetzelfde voorwerp of dezelfde gegevens, hetzij tijdens de behandeling van het klaagschrift te worden gehoord. In het laatste geval geldt de kennisgeving als oproeping.
 
-**6.** Het klaagschrift van de belanghebbenden, anderen dan de verdachte, gewezen verdachte of veroordeelde, kan langs elektronische weg worden overgedragen met behulp van een bij algemene maatregel van bestuur aangewezen elektronische voorziening.
+**6.** Het klaagschrift van de belanghebbenden, anderen dan de verdachte, gewezen verdachte of veroordeelde, kan langs elektronische weg worden overgedragen met behulp van een bij of krachtens algemene maatregel van bestuur aangewezen elektronische voorziening.
 
 **7.** De behandeling van het klaagschrift of het verzoek door de raadkamer vindt plaats in het openbaar.
 
@@ -20,4 +20,4 @@
 
 **10.** Acht het gerecht het beklag of het verzoek gegrond, dan geeft het de daarmede overeenkomende last.
 
-**10.** Acht het gerecht het beklag, bedoeld in het eerste lid, tweede volzin, gegrond, dan kan het het bevel geheel of gedeeltelijk opheffen.
+**11.** Acht het gerecht het beklag, bedoeld in het eerste lid, tweede volzin, gegrond, dan kan het het bevel geheel of gedeeltelijk opheffen.

@@ -1,6 +1,6 @@
 # Artikel 51e
 
-**1.** Het spreekrecht kan worden uitgeoefend indien het tenlastegelegde feit een misdrijf betreft waarop naar de wettelijke omschrijving een gevangenisstraf van acht jaar of meer is gesteld, dan wel een van de misdrijven genoemd in de artikelen 240b, 247, 248a, 248b, 249, 250, 285, 285b, 300, tweede en derde lid, 301, tweede en derde lid, 306 tot en met 308 en 318 van het Wetboek van Strafrecht en artikel 6 van de Wegenverkeerswet 1994. Van het voornemen tot het uitoefenen van het spreekrecht geven degenen die daartoe gerechtigd zijn, voor de aanvang van de terechtzitting schriftelijk kennis aan de officier van justitie opdat deze hen tijdig kan oproepen.
+**1.** Het spreekrecht kan worden uitgeoefend indien het tenlastegelegde feit een misdrijf betreft waarop naar de wettelijke omschrijving een gevangenisstraf van acht jaar of meer is gesteld, dan wel een van de misdrijven genoemd in de artikelen 240b, 247, 248a, 248b, 249, 250, 285, 285b, 300, tweede en derde lid, 301, tweede en derde lid, 306 tot en met 308, 318 en 372 van het Wetboek van Strafrecht en artikel 6 van de Wegenverkeerswet 1994. Van het voornemen tot het uitoefenen van het spreekrecht geven degenen die daartoe gerechtigd zijn, voor de aanvang van de terechtzitting schriftelijk kennis aan de officier van justitie opdat deze hen tijdig kan oproepen.
 
 **2.** Het slachtoffer kan op de terechtzitting een verklaring afleggen.
 

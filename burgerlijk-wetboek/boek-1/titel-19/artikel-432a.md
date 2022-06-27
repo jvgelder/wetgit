@@ -12,4 +12,4 @@
 
 **6.** Indien het college adviseert dat een voldoende behartiging van de belangen van de rechthebbende kan worden bewerkstelligd met een meer passende en minder verstrekkende voorziening, beslist de rechter of het bewind wordt voortgezet dan wel beëindigd. De griffier zendt afschrift van de beschikking aan het college. In afwijking van artikel 806, eerste lid, onderdeel a, van het Wetboek van Burgerlijke Rechtsvordering staat voor het college geen hoger beroep open tegen de beschikking.
 
-**7.** Gelet op artikel 9, tweede lid, onderdeel b, van de Algemene Verordening Gegevensverwerking is het verbod om gegevens over de gezondheid van de rechthebbende te verwerken niet van toepassing indien de verwerking noodzakelijk is in het kader van het verstrekken van een advies als bedoeld in het eerste lid.
+**7.** Gelet op artikel 9, tweede lid, onderdeel b, van de Algemene verordening gegevensverwerking is het verbod om gegevens over de gezondheid van de rechthebbende te verwerken niet van toepassing indien de verwerking noodzakelijk is in het kader van het verstrekken van een advies als bedoeld in het eerste lid.

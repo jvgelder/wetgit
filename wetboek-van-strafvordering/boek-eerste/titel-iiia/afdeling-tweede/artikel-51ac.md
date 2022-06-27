@@ -25,4 +25,4 @@
 
 **7.** Bij ministeriële regeling kunnen regels worden gesteld inzake het recht van het slachtoffer om informatie te ontvangen in verband met de zaak en inzake het doen van mededeling aan het slachtoffer in verband met de zaak.
 
-**8.** Waar deze wet voorziet in een verzoek van een slachtoffer, kan een schriftelijk verzoek langs elektronische weg worden overgedragen met behulp van een bij algemene maatregel van bestuur aangewezen elektronische voorziening.
+**8.** Waar deze wet voorziet in een verzoek van een slachtoffer, kan een schriftelijk verzoek langs elektronische weg worden overgedragen met behulp van een bij of krachtens algemene maatregel van bestuur aangewezen elektronische voorziening.
