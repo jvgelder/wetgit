@@ -1,6 +1,6 @@
 # Artikel 6:6:35
 
-**1.** Indien op grond van artikel 77wc van het Wetboek van Strafrecht vervangende jeugddetentie wordt toegepast en reeds een gedeelte van de maatregel ten uitvoer is gelegd, vermindert de duur van de vervangende jeugddetentie naar evenredigheid.
+**1.** Indien op grond van artikel 77wb van het Wetboek van Strafrecht vervangende jeugddetentie wordt toegepast en reeds een gedeelte van de maatregel ten uitvoer is gelegd, vermindert de duur van de vervangende jeugddetentie naar evenredigheid.
 
 **2.** De artikelen 6:3:10 en 6:6:23 zijn van overeenkomstige toepassing.
 
