@@ -135,6 +135,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Eerste afdeling Inleidende bepalingen](boek-vierde/titel-iib/afdeling-eerste/)
 - [Titel IID Gedragsaanwijzing ter beëindiging van ernstige overlast](boek-vierde/titel-iid/)
 - [Titel III Vervolging en berechting van rechterlijke ambtenaren](boek-vierde/titel-iii/)
+- [Titel IIIa Onderzoek naar gebruik van geweld door ambtenaren](boek-vierde/titel-iiia/)
 - [Titel IIIb Strafvordering ter zake van ontneming van wederrechtelijk verkregen voordeel](boek-vierde/titel-iiib/)
 - [Titel IV Wraking en verschoning van rechters](boek-vierde/titel-iv/)
 - [Titel V Geschillen over rechtsmacht](boek-vierde/titel-v/)

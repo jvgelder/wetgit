@@ -1,6 +1,6 @@
-# Artikel 6:4:14
+# Artikel 6:4:26
 
-**1.** De officier van justitie kan in het belang van het onderzoek, bedoeld in artikel 6:4:12, eerste lid, van degene van wie redelijkerwijs kan worden vermoed dat hij toegang heeft tot bepaalde opgeslagen of vastgelegde gegevens, vorderen deze gegevens te verstrekken.
+**1.** De officier van justitie kan in het belang van het onderzoek, bedoeld in artikel 6:4:24, eerste lid, van degene van wie redelijkerwijs kan worden vermoed dat hij toegang heeft tot bepaalde opgeslagen of vastgelegde gegevens, vorderen deze gegevens te verstrekken.
 
 **2.** Artikel 126nd, tweede tot en met vierde lid en zevende lid, is van overeenkomstige toepassing.
 

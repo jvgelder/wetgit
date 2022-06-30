@@ -1,4 +1,4 @@
-# Artikel 6:4:15
+# Artikel 6:4:27
 
 **1.** De officier van justitie kan in het belang van het onderzoek een vordering doen gegevens te verstrekken over een gebruiker van een communicatiedienst en het communicatieverkeer met betrekking tot die gebruiker in de zin van artikel 138h.
 
