@@ -10,9 +10,10 @@
 - f. de plaats, de datum en het tijdstip van de terechtzitting;
 - g. de einduitspraak in de strafzaak tegen de verdachte;
 - h. het instellen of uitblijven van hoger beroep;
-- i. de afzonderlijke beslissing waarbij met toepassing van artikel 2.3 van de Wet forensische zorg een zorgmachtiging krachtens de Wet verplichte geestelijke gezondheidszorg of een rechterlijke machtiging voor onvrijwillige opname krachtens de Wet zorg en dwang psychogeriatrische en verstandelijk gehandicapte cliënten wordt afgegeven.
+- i. de afzonderlijke beslissing waarbij met toepassing van artikel 2.3 van de Wet forensische zorg een zorgmachtiging krachtens de Wet verplichte geestelijke gezondheidszorg of een rechterlijke machtiging voor onvrijwillige opname krachtens de Wet zorg en dwang psychogeriatrische en verstandelijk gehandicapte cliënten wordt afgegeven;
+- j. de in het vierde en vijfde lid genoemde mededelingen en over de maatregel bedoeld in artikel 36f van het Wetboek van Strafrecht, voor zover de maatregel betrekking heeft op door het slachtoffer zelf geleden schade.
 
-**2.** Aan het slachtoffer dat daarom verzoekt wordt mededeling gedaan van de aanvang en voortgang in de zaak als bedoeld in het eerste lid. In het bijzonder wordt door de ambtenaar van politie, of de andere opsporingsambtenaar als bedoeld in artikel 141 onder c en d, ten minste mededeling gedaan van de informatie als bedoeld onder a en wordt door de officier van justitie ten minste mededeling gedaan van de informatie als bedoeld onder b tot en met i van het eerste lid.
+**2.** Aan het slachtoffer dat daarom verzoekt wordt mededeling gedaan van de aanvang en voortgang in de zaak als bedoeld in het eerste lid. In het bijzonder wordt door de ambtenaar van politie, of de andere opsporingsambtenaar als bedoeld in artikel 141 onder c en d, ten minste mededeling gedaan van de informatie als bedoeld onder a en wordt door de officier van justitie ten minste mededeling gedaan van de informatie als bedoeld onder b tot en met j van het eerste lid.
 
 **3.** Het slachtoffer ontvangt op zijn verzoek als bedoeld in het tweede lid voldoende informatie om te beslissen of hij beklag zal doen bij het gerechtshof als bedoeld in artikel 12. De mededelingen betreffende de informatie als bedoeld in het eerste lid, onder a en b omvatten naast de beslissing ten minste de motivering of een samenvatting van de motivering van de betrokken beslissing.
 
@@ -22,6 +23,6 @@
 
 **6.** Indien een aanwijsbaar risico bestaat dat de verdachte of de veroordeelde als gevolg van de mededeling als bedoeld in het vierde en vijfde lid schade wordt berokkend, dan blijft elke mededeling achterwege.
 
-**7.** Bij ministeriële regeling kunnen regels worden gesteld inzake het recht van het slachtoffer om informatie te ontvangen over de zaak en inzake het doen van mededeling aan het slachtoffer over de zaak.
+**7.** Bij ministeriële regeling kunnen regels worden gesteld inzake het recht van het slachtoffer om informatie te ontvangen in verband met de zaak en inzake het doen van mededeling aan het slachtoffer in verband met de zaak.
 
 **8.** Waar deze wet voorziet in een verzoek van een slachtoffer, kan een schriftelijk verzoek langs elektronische weg worden overgedragen met behulp van een bij algemene maatregel van bestuur aangewezen elektronische voorziening.

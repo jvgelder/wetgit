@@ -10,7 +10,7 @@
 
 **5.** De aangever ontvangt een kopie van de aangifte dan wel een kopie van het proces-verbaal van aangifte.
 
-**6.** Indien het belang van het onderzoek dit vergt ontvangt de aangever een schriftelijke bevestiging van zijn aangifte, in afwijking van het bepaalde in het vijfde lid.
+**6.** Indien het belang van het onderzoek dit vergt ontvangt de aangever een schriftelijke bevestiging van zijn aangifte, in afwijking van het bepaalde in het vijfde lid. De schriftelijke bevestiging vermeldt de bijzondere redenen voor het afwijken van het vijfde lid.
 
 **7.** De aangever ontvangt, indien hij de Nederlandse taal niet of onvoldoende begrijpt of spreekt, op zijn verzoek een vertaling van een schriftelijke bevestiging van de aangifte, in een taal die hij begrijpt.
 
