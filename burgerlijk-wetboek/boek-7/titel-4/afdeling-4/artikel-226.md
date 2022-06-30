@@ -6,4 +6,4 @@
 
 **3.** De verkrijger wordt slechts gebonden door die bedingen van de huurovereenkomst, die onmiddellijk verband houden met het doen hebben van het gebruik van de zaak tegen een door de huurder te betalen tegenprestatie.
 
-**4.** Bij huur van een gebouwde onroerende zaak of een gedeelte daarvan alsmede van een woonwagen in de zin van artikel 235 en van een standplaats in de zin van artikel 236, kan niet van de voorgaande leden worden afgeweken.
+**4.** Bij huur van een gebouwde onroerende zaak of een gedeelte daarvan alsmede van een woonwagen in de zin van artikel 235, van een standplaats in de zin van artikel 236 en van een ligplaats in de zin van artikel 236a, kan niet van de voorgaande leden worden afgeweken.

@@ -4,6 +4,6 @@
 
 **2.** Leidt toepassing van een beding als bedoeld in lid 1 tot een verhoging van de huurprijs die hoger is dan toegelaten bij of krachtens artikel 10 lid 2 of artikel 10a van de Uitvoeringswet huurprijzen woonruimte, dan is het beding nietig voor zover dat beding leidt tot een hogere dan toegelaten verhoging en geldt de huurprijs als verhoogd met de toegelaten verhoging.
 
-**3.** Leidt toepassing van een beding in een huurovereenkomst als bedoeld in artikel 247 tot een verhoging van de huurprijs die hoger is dan toegelaten bij of krachtens artikel 10 lid 3 of artikel 10a lid 2 van de Uitvoeringswet huurprijzen woonruimte bepaalde maximale huurverhogingspercentage, dan is het beding nietig voor zover dat beding leidt tot een hogere dan toegelaten verhoging en geldt de huurprijs als verhoogd met de toegelaten verhoging.
+**3.** Leidt toepassing van een beding in een huurovereenkomst als bedoeld in artikel 247 tot een verhoging van de huurprijs die hoger is dan toegelaten bij of krachtens artikel 10 lid 3 of artikel 10a lid 2 van de Uitvoeringswet huurprijzen woonruimte, dan is het beding nietig voor zover dat beding leidt tot een hogere dan toegelaten verhoging en geldt de huurprijs als verhoogd met de toegelaten verhoging.
 
 **4.** De huurder kan binnen vier maanden na de ingangsdatum van de verhoging van de huurprijs overeenkomstig een beding als bedoeld in het derde lid, de huurcommissie verzoeken uitspraak te doen over die verhoging. De huurcommissie stelt de verhuurder in kennis van het verzoek van de huurder.

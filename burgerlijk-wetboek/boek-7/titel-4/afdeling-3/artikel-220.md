@@ -10,6 +10,6 @@
 
 **5.** Indien verhuizing noodzakelijk is in verband met de voorgenomen renovatie, bedoeld in lid 2, derde zin, van woonruimte als bedoeld in artikel 233 draagt de verhuurder bij in de kosten die de verhuizing voor de huurder meebrengt.
 
-**6.** De minimumbijdrage in de verhuis- en inrichtingskosten voor de huurders van zelfstandige woningen als bedoeld in artikel 234, en woonwagens en standplaatsen als bedoeld in de artikelen 235 en 236, wordt bij ministeriële regeling van de Minister voor Wonen, Wijken en Integratie vastgesteld en zal jaarlijks voor 1 maart worden gewijzigd voor zover de consumentenprijsindex daartoe aanleiding geeft. Het in de eerste zin genoemde bedrag wordt afgerond op hele euro’s.
+**6.** De minimumbijdrage in de verhuis- en inrichtingskosten voor de huurders van zelfstandige woningen als bedoeld in artikel 234, en woonwagens en standplaatsen als bedoeld in de artikelen 235 en 236, wordt bij ministeriële regeling van de Minister van Binnenlandse Zaken en Koninkrijksrelaties vastgesteld en zal jaarlijks voor 1 maart worden gewijzigd voor zover de consumentenprijsindex daartoe aanleiding geeft. Het in de eerste zin genoemde bedrag wordt afgerond op hele euro’s.
 
 **7.** De verhuurder kan eventuele door de gemeente aan de huurder te verstrekken bijdragen of vergoedingen voor verhuis- of inrichtingskosten in mindering brengen op de hoogte van de bijdrage, bedoeld in het zesde lid.
