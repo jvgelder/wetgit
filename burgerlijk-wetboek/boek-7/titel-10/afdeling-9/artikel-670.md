@@ -30,7 +30,7 @@ Indien de werkgever aan de ondernemingsraad of de personeelsvertegenwoordiging e
 
 **8.** De werkgever kan de arbeidsovereenkomst met de in zijn onderneming werkzame werknemer niet opzeggen wegens de in artikel 662, lid 2, onderdeel a, bedoelde overgang van die onderneming.
 
-**9.** De werkgever kan de arbeidsovereenkomst niet opzeggen wegens de omstandigheid dat de werknemer geen instemming verleent aan het werken op zondag als bedoeld in artikel 5:6, tweede lid, tweede zin of vierde lid, tweede zin, van de Arbeidstijdenwet.
+**9.** De werkgever kan de arbeidsovereenkomst niet opzeggen wegens de omstandigheid dat de werknemer geen instemming verleent aan het werken op zondag als bedoeld in artikel 5:6, tweede lid, tweede zin of vierde lid, tweede zin, van de Arbeidstijdenwet. De werkgever kan de arbeidsovereenkomst niet opzeggen wegens de omstandigheid dat de werknemer de in de artikelen 611a, leden 2 of 4, 628b, 653a, lid 1, 655, 2b van de Wet flexibel werken, of 3, leden 2 en 3, van de Wet arbeidsvoorwaarden gedetacheerde werknemers in de Europese Unie genoemde rechten geldend maakt.
 
 **10.** De werkgever kan de arbeidsovereenkomst niet opzeggen met een werknemer die:
 
