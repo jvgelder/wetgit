@@ -194,11 +194,6 @@ Wet op het primair onderwijs:
 - c. de artikelen 120 en 189
 - d. artikel 193, tweede lid, tweede volzin, voor zover het betreft een besluit op grond van bepalingen die bij de algemene maatregel van bestuur ingevolge artikel 193, tweede lid, tweede volzin, van overeenkomstige toepassing zijn verklaard, alsmede een besluit op grond van bepalingen van de algemene maatregel van bestuur die daarmee overeenkomen
 
-Wet op het voortgezet onderwijs:
-
-- a. titel III: de afdelingen I, met uitzondering van artikel 75a, en III
-- b. de artikelen 82, 83 en 104
-
 Wet ruimtelijke ordening:
 
 - a. een besluit omtrent vaststelling van een bestemmingsplan, een inpassingsplan of een rijksbestemmingsplan als bedoeld in artikel 10.3, eerste lid
@@ -216,6 +211,11 @@ Wet structuur uitvoeringsorganisatie werk en inkomen: artikel 9, vijfde lid
 Wet tijdelijke tolheffing Blankenburgverbinding en ViA15: artikel 2, eerste lid
 
 Wet toelating zorginstellingen
+
+Wet voortgezet onderwijs 2020:
+
+- a. de hoofdstukken 4 en 10
+- b. de artikelen 2.95, 5.9 en 5.10
 
 Wet windenergie op zee: artikelen 3, eerste lid en 11, eerste lid
 
