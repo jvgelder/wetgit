@@ -173,8 +173,6 @@ Wet op het hoger onderwijs en wetenschappelijk onderzoek: artikel 7.61
 
 Wet op het primair onderwijs: artikel 128, vierde lid, zolang de gemeenteraad de aanvulling nog niet heeft bekrachtigd
 
-Wet op het voortgezet onderwijs: artikel 96g, vierde lid, zolang de gemeenteraad de aanvulling nog niet heeft bekrachtigd
-
 Wet publieke gezondheid: de artikelen 31 en 35
 
 Wet rechtspositie rechterlijke ambtenaren:
@@ -205,6 +203,8 @@ Wet vermindering afdracht loonbelasting en premie voor de volksverzekeringen: ar
 Wet verplichte geestelijke gezondheidszorg, met uitzondering van de artikelen 5:2 en 13:4
 
 Wet vervoer gevaarlijke stoffen: de artikelen 13, eerste lid, en 14, eerste, tweede en vierde lid
+
+Wet voortgezet onderwijs 2020: artikel 5.23, vierde lid, zolang de gemeenteraad de aanvulling nog niet heeft bekrachtigd
 
 Wet windenergie op zee: artikel 9, eerste lid
 
