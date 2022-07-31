@@ -2,7 +2,7 @@
 
 **1.** Onder eigen gebruik in de zin van artikel 274 lid 1 onder c wordt mede begrepen het verstrekken van woonruimte aan een student indien aan de in de volgende leden vermelde voorwaarden is voldaan.
 
-**2.** Onder student wordt in dit artikel verstaan de student die is ingeschreven aan een instelling als bedoeld in artikel 1.1.1, onderdeel b, van de Wet educatie en beroepsonderwijs of aan een universiteit of hogeschool als bedoeld in artikel 1.2, onderdelen a en b, van de Wet op het hoger onderwijs en wetenschappelijk onderzoek.
+**2.** Onder student wordt in dit artikel verstaan de student die is ingeschreven aan een instelling als bedoeld in artikel 1.1.1 van de Wet educatie en beroepsonderwijs of aan een universiteit of hogeschool als bedoeld in artikel 1.2, onderdelen a en b, van de Wet op het hoger onderwijs en wetenschappelijk onderzoek.
 
 **3.** De woonruimte moet krachtens de huurovereenkomst bestemd zijn voor studenten.
 
