@@ -23,5 +23,5 @@
 
 **4.** Geen beroep kan worden ingesteld tegen een besluit:
 
-- a. inzake de nummering van kandidatenlijsten, het verloop van de stemming, de stemopneming, de vaststelling van de stemwaarden en de vaststelling van de uitslag bij verkiezingen van de leden van vertegenwoordigende organen, de benoemdverklaring in opengevallen plaatsen, alsmede de toelating van nieuwe leden van provinciale staten, van de gemeenteraad en van het algemeen bestuur van een waterschap, alsmede de verlening van tijdelijk ontslag wegens zwangerschap en bevalling of ziekte,
+- a. inzake de nummering van kandidatenlijsten, het verloop van de stemming, de stemopneming, de vaststelling van de stemwaarden en de vaststelling van de uitslag bij verkiezingen van de leden van vertegenwoordigende organen, de benoemdverklaring in opengevallen plaatsen, alsmede de toelating van nieuwe leden van provinciale staten, van het kiescollege voor de Eerste Kamer voor Nederlanders die geen ingezetenen zijn, van de gemeenteraad en van het algemeen bestuur van een waterschap, alsmede de verlening van tijdelijk ontslag wegens zwangerschap en bevalling of ziekte,
 - b. houdende een ambtshandeling van een gerechtsdeurwaarder of notaris.
