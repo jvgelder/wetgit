@@ -86,6 +86,8 @@ Rijkswet Onderzoeksraad voor veiligheid, met uitzondering van beslissingen ten a
 
 Telecommunicatiewet: de artikelen 3.5, 3.5a, 3.5b, 3.22 en 18.9, eerste en tweede lid
 
+Tijdelijke experimentenwet nieuwe stembiljetten: de artikelen 2 en 4
+
 Tijdelijke experimentenwet stembiljetten en centrale stemopneming: artikel 2
 
 Tracéwet: de artikelen 2, eerste lid, 4, eerste lid, onderdeel c, en 23, eerste lid
