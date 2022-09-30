@@ -1,6 +1,6 @@
 # Artikel 126ua
 
-**1.** In een geval als bedoeld in artikel 126o, eerste lid, kan de opsporingsambtenaar in het belang van het onderzoek een vordering doen gegevens te verstrekken terzake van naam, adres, postcode, woonplaats, nummer en soort dienst van een gebruiker van een communicatiedienst in de zin van artikel 126la. Artikel 126u, tweede lid, is van toepassing.
+**1.** In een geval als bedoeld in artikel 126o, eerste lid, kan de opsporingsambtenaar in het belang van het onderzoek een vordering doen gegevens te verstrekken terzake van naam, adres, postcode, woonplaats, nummer en soort dienst van een gebruiker van een communicatiedienst in de zin van artikel 138h. Artikel 126u, tweede lid, is van toepassing.
 
 **2.** Indien de gegevens, bedoeld in het eerste lid, bij de aanbieder niet bekend zijn en zij nodig zijn voor de toepassing van artikel 126t of artikel 126u, kan de officier van justitie in het belang van het onderzoek vorderen dat de aanbieder de gevorderde gegevens op bij algemene maatregel van bestuur te bepalen wijze achterhaalt en verstrekt.
 

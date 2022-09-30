@@ -4,4 +4,4 @@
 
 **2.** Indien het belang van het onderzoek dit dringend vordert, kan de officier van justitie van de aanbieder van wie redelijkerwijs kan worden vermoed dat hij toegang heeft tot gegevens als bedoeld in het eerste lid, laatste volzin, deze gegevens vorderen.
 
-**3.** Artikel 126nd, derde tot en met vijfde en zevende lid, en 126nf, tweede en derde lid, zijn van overeenkomstige toepassing.
+**3.** De artikelen 126nd, derde tot en met vijfde en zevende lid, en 126ng, derde en vierde lid, zijn van overeenkomstige toepassing.

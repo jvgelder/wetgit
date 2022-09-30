@@ -6,7 +6,7 @@
 
 **3.** Indien de aangever of diens gemachtigde de Nederlandse taal niet of onvoldoende begrijpt of spreekt, wordt hij in staat gesteld aangifte te doen in een taal die hij begrijpt of spreekt of ontvangt hij de nodige taalkundige bijstand.
 
-**4.** De schriftelijke aangifte wordt door de aangever of diens gemachtigde ondertekend. De aangifte kan langs elektronische weg worden overgedragen met behulp van een bij algemene maatregel van bestuur aangewezen elektronische voorziening, voor de in die voorziening toegestane feiten.
+**4.** De schriftelijke aangifte wordt door de aangever of diens gemachtigde ondertekend. De aangifte kan langs elektronische weg worden overgedragen met behulp van een bij of krachtens algemene maatregel van bestuur aangewezen elektronische voorziening, voor de in die voorziening toegestane feiten.
 
 **5.** De aangever ontvangt een kopie van de aangifte dan wel een kopie van het proces-verbaal van aangifte.
 

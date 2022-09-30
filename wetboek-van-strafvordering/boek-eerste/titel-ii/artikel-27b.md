@@ -8,6 +8,6 @@
 
 **4.** Het strafrechtsketennummer en de andere gegevens die noodzakelijk zijn voor de vaststelling van de identiteit van verdachten en veroordeelden en die bij algemene maatregel van bestuur zijn aangewezen, worden in de strafrechtsketendatabank verwerkt.
 
-**5.** De artikelen 1, onderdelen i, j, l tot en met z, 3, 7 tot en met 7b, 7d tot en met 7f, 15, 16, 16a, 17a, 17b, 18, 20 en 22 tot en met 26h en 27, van de Wet justitiële en strafvorderlijke gegevens zijn van overeenkomstige toepassing op de verwerking van de gegevens, bedoeld in het derde lid. Onze Minister van Justitie en Veiligheid is verwerkingsverantwoordelijke in de zin van die wet voor de databank, bedoeld in het derde lid.
+**5.** De artikelen 1, onderdelen i, j, l tot en met z, 3, 7 tot en met 7b, 7d tot en met 7f, 15, 16, 16a, 17a, 17b, 18, 20 en 22 tot en met 26h en 27, van de Wet justitiële en strafvorderlijke gegevens zijn van overeenkomstige toepassing op de verwerking van de gegevens, bedoeld in het vierde lid. Onze Minister van Justitie en Veiligheid is verwerkingsverantwoordelijke in de zin van die wet voor de databank, bedoeld in het vierde lid.
 
 **6.** Bij of krachtens algemene maatregel van bestuur worden regels gesteld voor het verwerken van de gegevens, bedoeld in het vierde lid.

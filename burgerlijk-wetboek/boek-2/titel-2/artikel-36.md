@@ -6,4 +6,4 @@
 
 **3.** Een lid kan voorts zijn lidmaatschap met onmiddellijke ingang opzeggen binnen een maand nadat een besluit waarbij zijn rechten zijn beperkt of zijn verplichtingen zijn verzwaard, hem is bekend geworden of medegedeeld; het besluit is alsdan niet op hem van toepassing. Deze bevoegdheid tot opzegging kan de leden bij de statuten worden ontzegd voor het geval van wijziging van de daar nauwkeurig omschreven rechten en verplichtingen en voorts in het algemeen voor het geval van wijziging van geldelijke rechten en verplichtingen.
 
-**4.** Een lid kan zijn lidmaatschap ook met onmiddellijke ingang opzeggen binnen een maand nadat hem een besluit is meegedeeld tot omzetting van de vereniging is een andere rechtsvorm, tot fusie of tot splitsing.
+**4.** Een lid kan zijn lidmaatschap ook met onmiddellijke ingang opzeggen binnen een maand nadat hem een besluit is meegedeeld tot omzetting van de vereniging in een andere rechtsvorm, tot fusie of tot splitsing.
