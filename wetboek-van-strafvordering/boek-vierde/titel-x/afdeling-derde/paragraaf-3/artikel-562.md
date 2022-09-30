@@ -1,0 +1,3 @@
+# Artikel 562
+
+De rechtbank kan bepalen dat van het onderzoek op de terechtzitting een opname van geluid of beeld en geluid wordt gemaakt. De voorzitter doet daarvan mededeling.
