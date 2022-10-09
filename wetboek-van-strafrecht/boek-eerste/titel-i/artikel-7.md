@@ -6,7 +6,7 @@
 
 - a. aan een van de misdrijven omschreven in de Titels I en II van het Tweede Boek en in de artikelen 192a tot en met 192c, 197a tot en met 197c, 206, 237, 272 en 273;
 - b. aan een van de misdrijven omschreven in de artikelen 177, 178, 179, 180, 189, 200, 207a, 285a en 361, voor zover het feit gericht is tegen de rechtspleging van het Internationaal Strafhof;
-- c. aan een van de misdrijven omschreven in de artikelen 240b en 242 tot en met 250;
+- c. aan een van de misdrijven omschreven in de artikelen 240 tot en met 243 en 245 tot en met 253;
 - d. aan een van de misdrijven omschreven in de artikelen 300 tot en met 303, voor zover het feit oplevert genitale verminking van een persoon van het vrouwelijke geslacht die de leeftijd van achttien jaren nog niet heeft bereikt;
 - e. aan het misdrijf omschreven in artikel 284.
 
