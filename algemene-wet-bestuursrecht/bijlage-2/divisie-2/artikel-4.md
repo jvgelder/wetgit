@@ -35,6 +35,8 @@ Gezondheids- en welzijnswet voor dieren, met uitzondering van artikel 120b, eers
 
 Hamsterwet
 
+Implementatiewet registratie uiteindelijk belanghebbenden van trusts en soortgelijke juridische constructies, met uitzondering van de artikelen 22 en 23
+
 Kaderwet EZK- en LNV-subsidies
 
 Landbouwkwaliteitswet
