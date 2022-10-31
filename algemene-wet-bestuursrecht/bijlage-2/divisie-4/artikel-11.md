@@ -20,6 +20,8 @@ Gezondheids- en welzijnswet voor dieren: artikel 120b, eerste lid
 
 Handelsregisterwet 2007: de artikelen 47a en 47b
 
+Implementatiewet registratie uiteindelijk belanghebbenden van trusts en soortgelijke juridische constructies: de artikelen 22 en 23
+
 Instellingswet Autoriteit Consument en Markt
 
 Invoerings- en aanpassingswet Pensioenwet
