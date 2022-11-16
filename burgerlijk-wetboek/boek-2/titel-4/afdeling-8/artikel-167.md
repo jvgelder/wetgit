@@ -1,6 +1,6 @@
 # Artikel 167
 
-**1.** Deze afdeling is van toepassing op vennootschappen waarvan aandelen of met medewerking van de vennootschap uitgegeven certificaten zijn toegelaten tot de handel op een gereglementeerde markt als bedoeld in artikel 1:1 van de Wet op het financieel toezicht.
+**1.** Deze afdeling is van toepassing op vennootschappen waarvan aandelen of met medewerking van de vennootschap uitgegeven certificaten zijn toegelaten tot de handel op een gereglementeerde markt als bedoeld in artikel 1:1 van de Wet op het financieel toezicht, met uitzondering van beleggingsmaatschappijen met veranderlijk kapitaal.
 
 **2.** Voor de toepassing van deze afdeling wordt onder een verbonden partij verstaan een verbonden partij als bedoeld in de door de International Accounting Standards Board vastgestelde en door de Europese Commissie goedgekeurde standaarden.
 

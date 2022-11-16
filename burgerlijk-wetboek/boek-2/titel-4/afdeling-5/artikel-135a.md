@@ -1,6 +1,6 @@
 # Artikel 135a
 
-**1.** Dit artikel is van toepassing op het bezoldigingsbeleid van de vennootschap waarvan aandelen of met medewerking van de vennootschap uitgegeven certificaten zijn toegelaten tot de handel op een gereglementeerde markt als bedoeld in artikel 1:1 van de Wet op het financieel toezicht.
+**1.** Dit artikel is van toepassing op het bezoldigingsbeleid van de vennootschap waarvan aandelen of met medewerking van de vennootschap uitgegeven certificaten zijn toegelaten tot de handel op een gereglementeerde markt als bedoeld in artikel 1:1 van de Wet op het financieel toezicht, met uitzondering van beleggingsmaatschappijen met veranderlijk kapitaal.
 
 **2.** Het bezoldigingsbeleid wordt ten minste iedere vier jaar na vaststelling, opnieuw aan de algemene vergadering voorgelegd ter vaststelling. Voor een besluit tot vaststelling van het bezoldigingsbeleid is een meerderheid van ten minste drie vierden van de uitgebrachte stemmen vereist, tenzij in de statuten een lagere meerderheid is voorgeschreven.
 

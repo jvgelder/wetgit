@@ -1,6 +1,6 @@
 # Artikel 135b
 
-**1.** De vennootschap waarvan de aandelen of met medewerking van de vennootschap uitgegeven certificaten zijn toegelaten tot de handel op een gereglementeerde markt als bedoeld in artikel 1:1 van de Wet op het financieel toezicht, stelt jaarlijks een duidelijk en begrijpelijk bezoldigingsverslag op met een overzicht van alle bezoldigingen die in het voorgaande boekjaar aan individuele bestuurders zijn toegekend of verschuldigd zijn.
+**1.** De vennootschap waarvan de aandelen of met medewerking van de vennootschap uitgegeven certificaten zijn toegelaten tot de handel op een gereglementeerde markt als bedoeld in artikel 1:1 van de Wet op het financieel toezicht, met uitzondering van beleggingsmaatschappijen met veranderlijk kapitaal, stelt jaarlijks een duidelijk en begrijpelijk bezoldigingsverslag op met een overzicht van alle bezoldigingen die in het voorgaande boekjaar aan individuele bestuurders zijn toegekend of verschuldigd zijn.
 
 **2.** Het bezoldigingsverslag wordt aan de jaarlijkse algemene vergadering voorgelegd ter adviserende stemming. In het bezoldigingsverslag licht de vennootschap toe hoe met de vorige stemming van de algemene vergadering rekening is gehouden.
 
