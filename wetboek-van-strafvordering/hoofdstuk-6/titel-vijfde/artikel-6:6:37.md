@@ -13,4 +13,4 @@
 - b. de beslissing ter zake van terugplaatsing in een inrichting;
 - c. de beslissing ter zake van omzetting van de maatregel tot plaatsing in een inrichting voor jeugdigen in de maatregel tot terbeschikkingstelling.
 
-**3.** De artikelen 6:6:11, zevende lid, tweede volzin, en 6:6:15 tot en met 6:6:17 zijn van overeenkomstige toepassing.
+**3.** De artikelen artikel 6:6:11, vierde lid, en 6:6:15 tot en met 6:6:17 zijn van overeenkomstige toepassing.

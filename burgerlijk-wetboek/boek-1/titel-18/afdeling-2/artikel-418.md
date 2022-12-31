@@ -1,6 +1,6 @@
 # Artikel 418
 
-**1.** Erfgenamen en legatarissen van hem, die vermoedelijk overleden is verklaard, zijn verplicht alvorens zij de goederen der nalatenschap in bezit nemen, ten genoegen van de kantonrechter zekerheid te stellen voor hetgeen zij aan de vermoedelijk overleden verklaarde, mocht deze terugkeren, of aan erfgenamen of legatarissen die een beter recht mochten hebben, moeten afdragen.
+**1.** Erfgenamen en legatarissen van degene ten aanzien van wie de vermissing is vastgesteld, zijn verplicht alvorens zij de goederen van de nalatenschap in bezit nemen, ten genoegen van de kantonrechter zekerheid te stellen voor hetgeen zij aan degene wiens vermissing is vastgesteld, mocht deze terugkeren, of aan erfgenamen of legatarissen die een beter recht mochten hebben, moeten afdragen.
 
 **2.** De erfgenamen zijn verplicht na de inbezitneming een behoorlijke boedelbeschrijving op te maken.
 
@@ -12,4 +12,4 @@
 
 **6.** Erfgenamen en legatarissen zijn verplicht desgevraagd aan de kantonrechter de nodige inlichtingen te geven.
 
-**7.** De in dit artikel genoemde verplichtingen vervallen op het door de kantonrechter bepaalde tijdstip, en uiterlijk na verloop van vijf jaren na de dag waarop de akte van overlijden overeenkomstig artikel 417 is opgemaakt. De rechtbank die de beschikking, houdende verklaring dat er rechtsvermoeden van overlijden bestaat, geeft kan, gelet op de omstandigheden van het geval, daarbij tevens bepalen dat een of meer der in dit artikel genoemde verplichtingen niet zullen bestaan.
+**7.** De in dit artikel genoemde verplichtingen vervallen op het door de kantonrechter bepaalde tijdstip, en uiterlijk na verloop van vijf jaren na de dag waarop de akte van overlijden overeenkomstig artikel 417 is opgemaakt. De rechtbank die de beschikking, houdende vaststelling van vermissing geeft kan, gelet op de omstandigheden van het geval, daarbij tevens bepalen dat een of meer der in dit artikel genoemde verplichtingen niet zullen bestaan.

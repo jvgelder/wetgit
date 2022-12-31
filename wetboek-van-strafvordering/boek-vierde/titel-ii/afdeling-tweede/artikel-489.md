@@ -4,4 +4,4 @@
 
 **2.** Artikel 28a is niet van toepassing.
 
-**3.** Indien de verdachte in de avonduren wordt heengezonden bij gebrek aan een beschikbare raadsman, onder de gelijktijdige aanzegging dat de verdachte de volgende dag alsnog zal worden verhoord, vindt het eerste lid overeenkomstige toepassing bij dat verhoor.
+**3.** Voor het ophouden voor onderzoek kan elke daartoe geschikte plaats worden aangewezen.

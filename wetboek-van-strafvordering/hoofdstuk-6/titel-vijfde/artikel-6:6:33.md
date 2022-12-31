@@ -15,3 +15,5 @@
 
 - a. een recent opgemaakt, met redenen omkleed en ondertekend advies afkomstig van het hoofd of de directeur van de inrichting, en
 - b. een afschrift van de aantekeningen omtrent de lichamelijke en geestelijke gesteldheid van de veroordeelde.
+
+**6.** Artikel 6:6:11, vierde lid, is van overeenkomstige toepassing.
