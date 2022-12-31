@@ -1,8 +1,8 @@
 # Artikel 475db
 
-**1.** De beslagvrije voet, bedoeld in artikel 475da, wordt in de onderstaande volgorde verminderd met:
+**1.** De beslagvrije voet, bedoeld in de artikelen 475da en 475e, tweede lid, wordt in de onderstaande volgorde verminderd met:
 
-- a. de in artikel 475c, eerste lid, onderdelen a tot en met i, genoemde niet onder beslag liggende vorderingen tot periodieke betaling inclusief vakantiebijslag van de echtgenoot van de geëxecuteerde, tot ten hoogste de helft van de beslagvrije voet, bedoeld in artikel 475da;
+- a. de in artikel 475c, eerste lid, onderdelen a tot en met i, genoemde niet onder beslag liggende vorderingen tot periodieke betaling inclusief vakantiebijslag van de echtgenoot van de geëxecuteerde, tot ten hoogste de helft van de beslagvrije voet, bedoeld in de artikelen 475da en 475e, tweede lid;
 - b. de in artikel 475c, eerste lid, onderdelen a tot en met i, genoemde niet onder beslag liggende vorderingen tot periodieke betaling inclusief vakantiebijslag van de geëxecuteerde;
 - c. de over het voordeel bedoeld in artikel 13bis van de Wet op de loonbelasting 1964 verschuldigde loonbelasting ten gevolge van het voor privédoeleinden aan de geëxecuteerde ter beschikking gestelde vervoermiddel, indien de geëxecuteerde heeft nagelaten om de inhouding bij aanvang van het eerste kalenderjaar volgend op het kalenderjaar waarin het beslag is gelegd te doen eindigen.
 
