@@ -75,8 +75,6 @@ Spoedwet wegverbreding:
 
 Tijdelijke experimentenwet nieuwe stembiljetten: de artikelen 5 tot en met 10
 
-Tijdelijke experimentenwet stembiljetten en centrale stemopneming: artikelen 4
-
 Tijdelijke wet aanwijzing bèta-opleidingen: artikel 2, eerste lid
 
 Tracéwet: de artikelen 9, eerste lid, 20, tweede lid, en 21, tweede lid, onder c
@@ -187,7 +185,7 @@ Wet op de expertisecentra:
 
 Wet op het financieel toezicht: de artikelen 6:1 en 6:2
 
-Wet op het hoger onderwijs en wetenschappelijk onderzoek: de artikelen 2.9, derde lid, 5.8, eerste lid, 5.9, eerste en tweede lid, 5.16, eerste en derde lid, 5.17, 5.18, 5.19, eerste, tweede en derde lid, 5.20, eerste lid, 5.26, eerste lid, 5.27, eerste en tweede lid, 5.29, eerste lid, 6.5 en 15.1, eerste lid
+Wet op het hoger onderwijs en wetenschappelijk onderzoek: de artikelen 2.9, derde lid, 5.8, eerste lid, 5.9, eerste en tweede lid, 5.16, eerste en derde lid, 5.17, 5.18, 5.19, eerste, tweede en derde lid, 5.20, eerste lid, 5.26, eerste lid, 5.27, eerste en tweede lid, 5.29, eerste lid, 6.5, 7.64, eerste lid, en 15.1, eerste lid
 
 Wet op het primair onderwijs:
 
