@@ -1,6 +1,6 @@
 # Artikel 118
 
-**1.** In deze titel wordt verstaan onder:
+**1.** In deze afdeling wordt verstaan onder:
 
 - a. *consument:* een natuurlijk persoon die handelt voor doeleinden die buiten zijn bedrijfs- of beroepsactiviteiten vallen;
 - b. *kredietgever:* een natuurlijk persoon of rechtspersoon die in het kader van de uitoefening van zijn bedrijfs- of beroepsactiviteiten op basis van een overeenkomst als bedoeld in artikel 119 lid 1 krediet verleent of toezegt;

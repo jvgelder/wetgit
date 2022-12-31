@@ -1,11 +1,11 @@
 # Artikel 119
 
-**1.** Deze titel is van toepassing op:
+**1.** Deze afdeling is van toepassing op:
 
 - a. kredietovereenkomsten die gewaarborgd worden door een hypotheek of door een andere vergelijkbare zekerheid op voor bewoning bestemde onroerende zaken, of gewaarborgd worden door een recht op voor bewoning bestemde onroerende zaken; en
 - b. kredietovereenkomsten voor het verkrijgen of het behouden van eigendomsrechten betreffende grond of een bestaand of gepland gebouw.
 
-**2.** Deze titel is niet van toepassing op:
+**2.** Deze afdeling is niet van toepassing op:
 
 - a. kredietovereenkomsten waarbij de kredietgever:
   - 1° een eenmalig bedrag, periodieke bedragen of op andere wijze een krediet uitbetaalt in ruil voor een bedrag ontleend aan de toekomstige verkoop van een voor bewoning bestemde onroerende zaak of een recht op een voor bewoning bestemde onroerende zaak, en
