@@ -1,3 +1,3 @@
 # Artikel 247
 
-Indien geen van partijen er, na in de gelegenheid te zijn gesteld zich daarover uit te laten, blijk van geeft het geding te willen voortzetten, kan de zaak ook ambtshalve ter griffie worden doorgehaald.
+Indien geen van partijen er, na in de gelegenheid te zijn gesteld zich daarover uit te laten, blijk van geeft het geding te willen voortzetten, kan de zaak ook ambtshalve op de rol worden doorgehaald.

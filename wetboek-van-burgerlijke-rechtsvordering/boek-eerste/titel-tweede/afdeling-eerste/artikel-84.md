@@ -6,4 +6,4 @@
 
 **3.** Indien mondeling is geconcludeerd zonder dat de wederpartij of haar gemachtigde daarbij aanwezig was, zendt de griffier een weergave van de zakelijke inhoud van de conclusie aan de wederpartij of aan haar gemachtigde.
 
-**4.** In zaken waarin partijen niet in persoon kunnen procederen, is artikel 30k, vijfde lid van overeenkomstige toepassing.
+**4.** In zaken waarin partijen niet in persoon kunnen procederen, doet de advocaat uiterlijk op de roldatum een afschrift van deze stukken aan de advocaat van de wederpartij toekomen.

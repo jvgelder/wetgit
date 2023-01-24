@@ -1,3 +1,0 @@
-# Artikel 34
-
-Wanneer een procedure na verwijzing of toepassing van een rechtsmiddel voor een andere rechter wordt voortgezet, stelt de griffier van het gerecht waar de procedure aanhangig was afschriften van het vonnis, het arrest of de beschikking en de op de procedure betrekking hebbende stukken ambtshalve ter beschikking van de griffier van het gerecht waar de procedure wordt voortgezet.

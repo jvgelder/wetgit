@@ -1,6 +1,6 @@
 # Artikel 475i
 
-**1.** De executant is verplicht om binnen acht dagen na het leggen van het beslag het beslagexploit aan de geëxecuteerde te doen betekenen bij gebreke waarvan de voorzieningenrechter van de rechtbank het beslag op vordering van de geëxecuteerde kan opheffen.
+**1.** De executant is verplicht om binnen acht dagen na het leggen van het beslag het beslagexploot aan de geëxecuteerde te doen betekenen bij gebreke waarvan de voorzieningenrechter van de rechtbank het beslag op vordering van de geëxecuteerde kan opheffen.
 
 **2.** Bij een beslag op een vordering tot periodieke betaling als bedoeld in artikel 475c, eerste lid, wordt de beslagvrije voet uiterlijk ten tijde van het betekenen van het beslagexploot schriftelijk medegedeeld aan de geëxecuteerde volgens een bij of krachtens algemene maatregel van bestuur vast te stellen model onder vermelding van de gegevens waarop de vaststelling van de beslagvrije voet is gebaseerd en de wijze waarop de beslagvrije voet is berekend. Bij de mededeling wordt de geëxecuteerde tevens gewezen op de verplichting van artikel 475g, eerste lid, en de mogelijkheden op grond van de artikelen 475da, vijfde lid en zevende, en 475e, eerste lid, om de beslagvrije voet op verzoek te verhogen.
 

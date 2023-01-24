@@ -1,4 +1,4 @@
-# Artikel 30l
+# Artikel 88
 
 **1.** Tijdens de mondelinge behandeling ondervraagt de rechter partijen. Partijen kunnen elkaar vragen stellen, behoudens de bevoegdheid van de rechter om te beletten dat aan een bepaalde vraag gevolg wordt gegeven.
 

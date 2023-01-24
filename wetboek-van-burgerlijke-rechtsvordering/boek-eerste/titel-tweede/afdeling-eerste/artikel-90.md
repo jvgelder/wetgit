@@ -1,4 +1,4 @@
-# Artikel 30n
+# Artikel 90
 
 **1.** De rechter maakt van de mondelinge behandeling proces-verbaal op:
 
@@ -13,8 +13,8 @@
 
 **5.** Het proces-verbaal wordt door de rechter ondertekend. Bij verhindering van de rechter wordt dit in het proces-verbaal vermeld.
 
-**6.** De griffier stelt het proces-verbaal ter beschikking van partijen.
+**6.** De griffier verstrekt zo spoedig mogelijk een afschrift van het proces-verbaal aan de eiser en de in het geding verschenen gedaagde.
 
-**7.** De rechter kan bepalen dat het proces-verbaal, bedoeld in het eerste en derde lid en in de artikelen 180, eerste lid, 198, vijfde lid, en 201, vierde lid, wordt vervangen door een door of namens hem gemaakte beeld- of geluidsopname. In dat geval kan de hogerberoepsrechter of de Hoge Raad alsnog verzoeken om een schriftelijke weergave van het proces-verbaal.
+**7.** De rechter kan bepalen dat het proces-verbaal, bedoeld in het eerste lid en derde lid, wordt vervangen door een door of namens hem gemaakte beeld- of geluidsopname. In dat geval kan de hogerberoepsrechter of de Hoge Raad alsnog verzoeken om een schriftelijke weergave van het proces-verbaal.
 
 **8.** Bij of krachtens algemene maatregel van bestuur kunnen nadere regels worden gesteld over de toepassing van beeld- en geluidsopnamen.

@@ -18,6 +18,6 @@ De executant geeft schriftelijk van de verkoop kennis aan de geëxecuteerde en d
 
 **6.** Tegen het vonnis van verkoop en toewijzing is geen hogere voorziening toegelaten.
 
-**7.** Artikel 538 is van overeenkomstige toepassing. De procesinleiding waarbij het verzet plaatsvindt, wordt mede aan de griffier betekend. Deze betekening schorst de executie.
+**7.** Artikel 538 is van overeenkomstige toepassing. De dagvaarding waarbij het verzet plaatsvindt, wordt mede aan de griffier betekend. Deze betekening schorst de executie.
 
 **8.** De rechtbank kan op verzoek van de executant nader dag en uur van de verkoop vaststellen. In dat geval vinden de in artikel 571, eerste lid, bedoelde aanplakkingen en aankondigingen opnieuw plaats.

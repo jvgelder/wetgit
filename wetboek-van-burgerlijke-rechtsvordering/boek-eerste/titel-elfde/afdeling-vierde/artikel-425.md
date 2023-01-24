@@ -1,3 +1,3 @@
 # Artikel 425
 
-Tegen arresten door de Hoge Raad bij verstek in cassatie gewezen wordt geen verzet toegelaten.
+Verzet is niet toegelaten tegen arresten die door de Hoge Raad bij verstek in cassatie zijn gewezen.
