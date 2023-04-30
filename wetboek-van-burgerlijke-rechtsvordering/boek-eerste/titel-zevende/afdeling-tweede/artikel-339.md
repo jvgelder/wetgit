@@ -1,6 +1,6 @@
 # Artikel 339
 
-**1.** De termijn voor het instellen van hoger beroep is drie maanden, te rekenen van de dag van de uitspraak van het vonnis dan wel de dag van de mondelinge uitspraak als bedoeld in artikel 30p.
+**1.** De termijn voor het instellen van hoger beroep is drie maanden, te rekenen van de dag van de uitspraak van het vonnis dan wel de dag van de mondelinge uitspraak als bedoeld in artikel 29a.
 
 **2.** In afwijking van het eerste lid is de termijn van beroep van een vonnis in kort geding vier weken.
 

@@ -1,0 +1,3 @@
+# Artikel 137
+
+De eis in reconventie moet dadelijk bij het antwoord worden ingesteld. Artikel 111, derde lid, is van overeenkomstige toepassing.

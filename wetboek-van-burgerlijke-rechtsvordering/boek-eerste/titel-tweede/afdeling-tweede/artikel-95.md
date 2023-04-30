@@ -1,3 +1,3 @@
 # Artikel 95
 
-Voor de toepassing van de artikelen 93 en 94 wordt mede gelet op een wijziging van de vordering.
+Voor de toepassing van de artikelen 93 en 94 wordt mede gelet op een wijziging van de eis.

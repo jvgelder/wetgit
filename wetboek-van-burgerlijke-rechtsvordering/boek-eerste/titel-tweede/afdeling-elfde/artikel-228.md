@@ -1,5 +1,5 @@
 # Artikel 228
 
-**1.** In geval van schorsing wegens overlijden of verlies van de hoedanigheid van de gestelde advocaat, wordt het geding hervat in de stand waarin dit zich bij de schorsing bevond doordat een der partijen, met instemming van de andere partij, een daartoe strekkende akte neemt.
+**1.** In geval van schorsing wegens overlijden of verlies van de hoedanigheid van de gestelde advocaat, wordt het geding hervat in de stand waarin dit zich bij de schorsing bevond doordat een der partijen, met instemming van de andere partij, een daartoe strekkende akte ter rolle neemt, dan wel bij exploot verklaart dat het geding wordt hervat.
 
-**2.** Artikel 227, tweede lid, is van overeenkomstige toepassing. Partijen stellen opnieuw advocaat. De akte genoemd in het eerste lid bevat de mededeling van de schorsing van het geding en de schorsingsoorzaak en de aanzegging dat een andere advocaat moet worden gesteld.
+**2.** Artikel 227, tweede lid, is van overeenkomstige toepassing. Partijen stellen opnieuw advocaat.

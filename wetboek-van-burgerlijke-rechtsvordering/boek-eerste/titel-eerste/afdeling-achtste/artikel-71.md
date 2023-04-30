@@ -6,13 +6,6 @@
 
 **3.** De vraag of verwijzing nodig is beoordeelt de rechter, voor zover daarvoor het onderwerp van het geschil bepalend is, aan de hand van zijn voorlopig oordeel over het onderwerp van het geschil.
 
-**4.** In de beslissing tot verwijzing vermeldt de rechter:
+**4.** In de beslissing tot verwijzing vermeldt de rechter op welke wijze partijen in de procedure moeten verschijnen en, voor zover van toepassing, het griffierecht of het verhoogde griffierecht dat ingevolge artikel 8 van de Wet griffierechten burgerlijke zaken van partijen wordt geheven en binnen welke termijn dit griffierecht of dit verhoogde griffierecht betaald dient te worden. Artikel 111, tweede lid, aanhef en onderdeel k en onderdeel l, is van overeenkomstige toepassing. In het geval van een dagvaardingsprocedure vermeldt de rechter tevens een nieuwe roldatum en beveelt hij, indien tegen de gedaagde verstek is verleend, dat deze door de eiser bij exploot aan de gedaagde wordt aangezegd onder betekening van de beslissing tot verwijzing.
 
-- a. op welke wijze partijen in de procedure moeten verschijnen,
-- b. voor zover van toepassing, het griffierecht of het verhoogde griffierecht dat ingevolge artikel 8 van de Wet griffierechten burgerlijke zaken van partijen wordt geheven en binnen welke termijn dit griffierecht of dit verhoogde griffierecht betaald dient te worden,
-- c. de informatie als bedoeld in artikel 111, tweede lid, onderdelen f en g, en
-- d. de stand van het geding waarin het wordt verwezen.
-
-In het geval van een vorderingsprocedure vermeldt de rechter tevens de datum voor de volgende proceshandeling en beveelt de rechter, indien tegen de verweerder verstek is verleend, dat deze datum door de eiser bij exploot aan de verweerder wordt aangezegd onder betekening van de beslissing tot verwijzing.
-
-**5.** Tegen een verwijzing en tegen het achterwege laten van verwijzing staat geen voorziening open.
+**5.** Tegen een verwijzing en tegen het achterwege laten van verwijzing staat geen voorziening open. De rechter naar wie de zaak is verwezen, is aan de verwijzing gebonden.

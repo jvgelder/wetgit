@@ -6,6 +6,8 @@
 
 **3.** De opgeroepene verschijnt ter terechtzitting in persoon of bij een gemachtigde. In zaken waarin het verzoekschrift door een advocaat moet worden ingediend, verschijnt de opgeroepene in persoon of bij advocaat. De rechter kan verschijning in persoon bevelen. De opgeroepene die in persoon verschijnt, mag zich laten bijstaan door zijn raadsman. In zaken waarin het verzoekschrift door een advocaat moet worden ingediend, is de raadsman een advocaat.
 
-**4.** Van het verhandelde en van de zakelijke inhoud van de afgelegde verklaringen wordt een proces-verbaal opgemaakt, dat door de rechter voor wie de mondelinge behandeling heeft plaatsgevonden, en de griffier wordt ondertekend.
+**4.** Van het verhandelde en van de zakelijke inhoud van de afgelegde verklaringen wordt een proces-verbaal opgemaakt, dat door de rechter voor wie de mondelinge behandeling heeft plaatsgevonden, wordt ondertekend.
 
 **5.** Indien de behandeling van een zaak wordt aangehouden, blijft een hernieuwde oproeping van diegenen, aan wie de dag en het uur reeds mondeling ter terechtzitting waren medegedeeld, achterwege.
+
+**6.** De artikelen 87 tot en met 90 zijn van overeenkomstige toepassing, tenzij de aard van de zaak of de procedure zich hiertegen verzet.
