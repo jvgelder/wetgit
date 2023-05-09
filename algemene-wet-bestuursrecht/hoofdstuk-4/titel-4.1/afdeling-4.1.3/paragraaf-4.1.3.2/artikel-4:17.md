@@ -6,14 +6,12 @@
 
 **3.** De eerste dag waarover de dwangsom verschuldigd is, is de dag waarop twee weken zijn verstreken na de dag waarop de termijn voor het geven van de beschikking is verstreken en het bestuursorgaan van de aanvrager een schriftelijke ingebrekestelling heeft ontvangen.
 
-**4.** Indien de aanvraag elektronisch kon worden gedaan, is artikel 4:3a van overeenkomstige toepassing op de ingebrekestelling.
+**4.** Beroep tegen het niet tijdig geven van de beschikking schort de dwangsom niet op.
 
-**5.** Beroep tegen het niet tijdig geven van de beschikking schort de dwangsom niet op.
-
-**6.** Geen dwangsom is verschuldigd indien:
+**5.** Geen dwangsom is verschuldigd indien:
 
 - a. het bestuursorgaan onredelijk laat in gebreke is gesteld,
 - b. de aanvrager geen belanghebbende is, of
 - c. de aanvraag kennelijk niet-ontvankelijk of kennelijk ongegrond is.
 
-**7.** Indien er meer dan één aanvrager is, is de dwangsom aan ieder van de aanvragers voor een gelijk deel verschuldigd.
+**6.** Indien er meer dan één aanvrager is, is de dwangsom aan ieder van de aanvragers voor een gelijk deel verschuldigd.
