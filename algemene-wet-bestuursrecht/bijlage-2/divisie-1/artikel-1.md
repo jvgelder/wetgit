@@ -193,7 +193,7 @@ Wet ruimtelijke ordening:
 - g. artikel 4.4, derde lid
 - h. artikel 6.15, eerste lid, voor zover de herziening uitsluitend betrekking heeft op onderdelen als bedoeld in het derde lid
 
-Wet tijdelijke tolheffing Blankenburgverbinding en ViA15: artikel 4, eerste lid, en artikel 16, eerste lid
+Wet tijdelijke tolheffing Blankenburgverbinding en ViA15: de artikelen 4, eerste lid, 8b, eerste lid, 9, eerste lid, en 16, eerste lid
 
 Wet toezicht financiële verslaggeving: de artikelen 2, eerste lid, 3, eerste en tweede lid, 4, 9, 12 en 30
 
