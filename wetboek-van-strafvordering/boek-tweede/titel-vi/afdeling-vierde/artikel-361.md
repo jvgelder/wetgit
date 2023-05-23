@@ -4,7 +4,7 @@
 
 **2.** De benadeelde partij zal alleen ontvankelijk zijn in haar vordering indien:
 
-- a. de verdachte enige straf of maatregel wordt opgelegd, dan wel in geval van toepassing van artikel 9a van het Wetboek van Strafrecht en
+- a. de verdachte enige straf of maatregel wordt opgelegd, of een zorgmachtiging met toepassing van artikel 2.3, onderdeel 1°, 2° of 4°, van de Wet forensische zorg is afgegeven, dan wel in geval van toepassing van artikel 9a van het Wetboek van Strafrecht; en
 - b. aan haar rechtstreeks schade is toegebracht door het bewezen verklaarde feit of door een strafbaar feit, waarvan in de dagvaarding is meegedeeld dat het door de verdachte is erkend en ter kennis van de rechtbank wordt gebracht, en waarmee door de rechtbank bij de strafoplegging rekening is gehouden.
 
 **3.** Indien behandeling van de vordering van de benadeelde partij naar het oordeel van de rechtbank een onevenredige belasting van het strafgeding oplevert, kan de rechtbank op verzoek van de verdachte of op vordering van de officier van justitie dan wel ambtshalve, bepalen dat de vordering in het geheel of ten dele niet ontvankelijk is en dat de benadeelde partij haar vordering, of het deel van de vordering dat niet ontvankelijk is, slechts bij de burgerlijke rechter kan aanbrengen.

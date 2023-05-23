@@ -8,4 +8,4 @@
 
 **4.** In afwijking van het bepaalde in artikel 67a kan een bevel tot voorlopige hechtenis alleen worden verleend op de in artikel 482f, eerste lid, genoemde gronden.
 
-**5.** Indien na de vernietiging van de onherroepelijke uitspraak geen straf of maatregel dan wel de maatregel, bedoeld in artikel 37 van het Wetboek van Strafrecht, wordt opgelegd, kan de rechter op verzoek van de gewezen verdachte hem een vergoeding ten laste van de Staat toekennen voor de schade welke hij ten gevolge van de krachtens deze afdeling ondergane voorlopige hechtenis heeft geleden. De artikelen 533 tot en met 536 zijn van overeenkomstige toepassing.
+**5.** Indien na de vernietiging van de onherroepelijke uitspraak geen straf of maatregel wordt opgelegd, kan de rechter op verzoek van de gewezen verdachte hem een vergoeding ten laste van de Staat toekennen voor de schade welke hij ten gevolge van de krachtens deze afdeling ondergane voorlopige hechtenis heeft geleden. De artikelen 533 tot en met 536 zijn van overeenkomstige toepassing.
