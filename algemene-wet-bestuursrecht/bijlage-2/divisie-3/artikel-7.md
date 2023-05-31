@@ -124,6 +124,8 @@ Wet van 12 juli 2012 tot wijziging van de Elektriciteitswet 1998 en van de Gaswe
 
 Wet van 23 november 2006 tot wijziging van de Elektriciteitswet 1998 en van de Gaswet in verband met nadere regels omtrent een onafhankelijk netbeheer ( Stb. 2006, 614 )
 
+Wet veiligheidstoets investeringen, fusies en overnames
+
 Wet vermindering afdracht loonbelasting en premie voor de volksverzekeringen: een besluit genomen door een van de in artikel 30, eerste lid, genoemde bestuursorganen, waarin toepassing of mede toepassing is gegeven aan artikel 26
 
 Wet verplichte beroepspensioenregeling
