@@ -1,4 +1,4 @@
-# Artikel 335
+# Artikel 335q
 
 **1.** De bepalingen van deze afdeling zijn van toepassing op de besloten vennootschap met beperkte aansprakelijkheid.
 

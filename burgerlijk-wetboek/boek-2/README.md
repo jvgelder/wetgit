@@ -36,6 +36,8 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 3A Bijzondere bepalingen voor grensoverschrijdende fusies](titel-7/afdeling-3a/)
   - [Afdeling 4 Algemene bepalingen omtrent splitsingen](titel-7/afdeling-4/)
   - [Afdeling 5 Bijzondere bepalingen voor splitsingen waarbij een naamloze of besloten vennootschap wordt gesplitst of wordt opgericht](titel-7/afdeling-5/)
+  - [Afdeling 6 Bijzondere bepalingen voor grensoverschrijdende splitsingen](titel-7/afdeling-6/)
+- [Titel 7a Bijzondere bepalingen voor grensoverschrijdende omzettingen](titel-7a/)
 - [Titel 8 Geschillenregeling en het recht van enquête](titel-8/)
   - [Afdeling 1 Geschillenregeling](titel-8/afdeling-1/)
   - [Afdeling 2 Het recht van enquête](titel-8/afdeling-2/)

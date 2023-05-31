@@ -5,3 +5,5 @@
 **2.** Zij zijn niet van toepassing op verenigingen zonder volledige rechtsbevoegdheid en op verenigingen van appartementseigenaars.
 
 **3.** Deze titel is voorts van toepassing op een naamloze vennootschap, een besloten vennootschap met beperkte aansprakelijkheid of een Europese coöperatieve vennootschap die fuseert met een kapitaalvennootschap of coöperatieve vennootschap naar het recht van een andere lidstaat van de Europese Unie of de Europese Economische Ruimte.
+
+**4.** Deze titel is voorts van toepassing op een splitsende naamloze vennootschap of besloten vennootschap met beperkte aansprakelijkheid indien bij de splitsing een of meer kapitaalvennootschappen worden opgericht naar het recht van een andere lidstaat van de Europese Unie of de Europese Economische Ruimte. Deze titel is eveneens van toepassing op een naamloze vennootschap of besloten vennootschap met beperkte aansprakelijkheid die als verkrijgende vennootschap wordt opgericht bij splitsing van een kapitaalvennootschap naar het recht van een andere lidstaat van de Europese Unie of de Europese Economische Ruimte.
