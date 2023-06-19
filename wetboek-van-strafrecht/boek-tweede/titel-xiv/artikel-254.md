@@ -11,7 +11,7 @@
 
 3°. indien de schuldige werkzaam is in de gezondheidszorg of de maatschappelijke zorg en het feit wordt begaan jegens een persoon die zich voor hulp of zorg tot de schuldige heeft gewend; of
 
-- c. indien van het begaan van één in de artikelen 245 tot en met 253a omschreven feiten een beroep of gewoonte wordt gemaakt; of
+- c. indien van het begaan van één in de artikelen 245 tot en met 253 omschreven feiten een beroep of gewoonte wordt gemaakt; of
 - d. indien een in de artikelen 247 tot en met 253 omschreven feit wordt begaan onder de in artikel 245, eerste lid, onder a of b, omschreven omstandigheden; of
 - e. indien een in de artikelen 247 tot en met 250 omschreven feit wordt begaan met een kind dat zich beschikbaar stelt tot het verrichten van seksuele handelingen met een derde tegen betaling.
 
