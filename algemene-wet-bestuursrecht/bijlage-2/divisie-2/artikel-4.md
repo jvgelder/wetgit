@@ -61,7 +61,7 @@ Prijzenwet
 
 Scheepvaartverkeerswet: de artikelen 14a, tweede lid, eerste volzin, en 15ba, eerste lid
 
-Spoorwegwet: hoofdstuk 5, paragraaf 2, en artikel 71, tweede lid
+Spoorwegwet: artikel 63, tweede lid, hoofdstuk 5, paragraaf 2, en artikel 71, tweede lid
 
 Telecommunicatiewet, voor zover het betreft een besluit van de Autoriteit Consument en Markt, genomen op grond van:
 
