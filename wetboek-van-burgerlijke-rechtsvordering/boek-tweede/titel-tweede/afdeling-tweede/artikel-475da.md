@@ -2,10 +2,10 @@
 
 **1.** De beslagvrije voet bedraagt ten hoogste:
 
-- a. voor een alleenstaande: € 1.872,81;
-- b. voor een alleenstaande ouder: € 2.015,84;
-- c. voor gehuwden zonder kinderen: € 2.470,03;
-- d. voor gehuwden met een of meer kinderen: € 2.509,97.
+- a. voor een alleenstaande: € 1.892,73;
+- b. voor een alleenstaande ouder: € 2.031,34;
+- c. voor gehuwden zonder kinderen: € 2.498,47;
+- d. voor gehuwden met een of meer kinderen: € 2.533,99.
 
 **2.** Met inachtneming van het eerste lid bedraagt de beslagvrije voet:
 
