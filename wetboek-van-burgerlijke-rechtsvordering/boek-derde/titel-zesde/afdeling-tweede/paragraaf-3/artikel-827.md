@@ -9,8 +9,9 @@
 alsmede, ingeval de echtscheiding of de scheiding van tafel en bed wordt uitgesproken:
 
 - d. toepassing van artikel 165, eerste lid, of van artikel 175, eerste lid, van Boek 1 van het Burgerlijk Wetboek;
-- e. toepassing van artikel 266 lid 5 van Boek 7 van het Burgerlijk Wetboek;
-- f. een andere voorziening dan bedoeld in de onderdelen a tot en met e,mits deze voldoende samenhang vertoont met het verzoek tot echtscheiding, scheiding van tafel en bed of ontbinding van het huwelijk na scheiding van tafel en bed, en niet te verwachten is dat de behandeling daarvan tot onnodige vertraging van het geding zal leiden.
+- e. een bevel tot medewerking aan het teniet doen gaan van een naast het huwelijk bestaande religieuze of levensbeschouwelijke verbintenis op grond van artikel 162 van Boek 6 van het Burgerlijk Wetboek in samenhang met artikel 68, tweede lid, van Boek 1 van het Burgerlijk Wetboek of een andere daartoe strekkende voorziening;
+- f. toepassing van artikel 266 lid 5 van Boek 7 van het Burgerlijk Wetboek;
+- g. een andere voorziening dan bedoeld in de onderdelen a tot en met f, mits deze voldoende samenhang vertoont met het verzoek tot echtscheiding, scheiding van tafel en bed of ontbinding van het huwelijk na scheiding van tafel en bed, en niet te verwachten is dat de behandeling daarvan tot onnodige vertraging van het geding zal leiden.
 
 **2.** Ten aanzien van nevenvoorzieningen als bedoeld in het eerste lid, onderdeel c, zijn de artikelen 808, 809, eerste lid, 810, 810a, 811 en 812 van toepassing, en komt, in afwijking van het bepaalde in artikel 358, het recht van hoger beroep slechts toe aan de ouders, voorzover dezen tot het gezag bevoegd zijn, alsmede aan de raad voor de kinderbescherming.
 
