@@ -9,4 +9,4 @@
 
 **2.** Op een beëindiging van het geregistreerd partnerschap met wederzijds goedvinden zijn de artikelen 155, 157, eerste tot en met zesde lid, 158, 159, eerste en derde lid, 159a, 160 en 164 van overeenkomstige toepassing.
 
-**3.** De verklaring, bedoeld in artikel 80c, onder c, wordt slechts ingeschreven in de registers van de burgerlijke stand, indien zij de ambtenaar van de burgerlijke stand uiterlijk drie maanden na het sluiten van de overeenkomst heeft bereikt.
+**3.** De verklaring, bedoeld in artikel 80c, eerste lid, onder c, wordt slechts ingeschreven in de registers van de burgerlijke stand, indien zij de ambtenaar van de burgerlijke stand uiterlijk drie maanden na het sluiten van de overeenkomst heeft bereikt.
