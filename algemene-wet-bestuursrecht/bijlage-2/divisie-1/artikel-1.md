@@ -67,6 +67,8 @@ Ontgrondingenwet: mededeling als bedoeld in artikel 10, tweede en derde lid
 
 Participatiewet: de artikelen 52 en 81 en paragraaf 6.5
 
+Pensioenwet: de artikelen 150m, tweede lid, 150oa, eerste lid, en 150q, tweede lid, voor zover het beroep niet wordt ingesteld door het pensioenfonds
+
 Politiewet 2012: de artikelen 18, 20, 34, 35, 36, eerste lid, 37, eerste lid, 39, derde en vijfde lid, en 52
 
 Provinciewet:
@@ -86,6 +88,11 @@ Rijkswet Onderzoeksraad voor veiligheid, met uitzondering van beslissingen ten a
 Telecommunicatiewet: de artikelen 3.5, 3.5a, 3.5b, 3.22 en 18.9, eerste en tweede lid
 
 Tijdelijke experimentenwet nieuwe stembiljetten: de artikelen 2 en 4
+
+Tijdelijke wet Groningen:
+
+- a. artikel 13e, eerste lid
+- b. artikel 13g, eerste lid
 
 Tracéwet: de artikelen 2, eerste lid, 4, eerste lid, onderdeel c, en 23, eerste lid
 
@@ -200,6 +207,8 @@ Wet toezicht financiële verslaggeving: de artikelen 2, eerste lid, 3, eerste en
 Wet van 18 december 2008 tot wijziging van de Wet luchtvaart inzake vernieuwing van de regelgeving voor burgerluchthavens en militaire luchthavens en de decentralisatie van bevoegdheden voor burgerluchthavens naar het provinciaal bestuur (Regelgeving burgerluchthavens en militaire luchthavens) (Stb. 2008, 561): artikel X
 
 Wet vermindering afdracht loonbelasting en premie voor de volksverzekeringen: artikel 30, tweede lid
+
+Wet verplichte beroepspensioenregeling: de artikelen 145l, tweede lid, 145na, eerste lid, en 145p, tweede lid, voor zover het beroep niet wordt ingesteld door het beroepspensioenfonds
 
 Wet verplichte geestelijke gezondheidszorg, met uitzondering van de artikelen 5:2 en 13:4
 
