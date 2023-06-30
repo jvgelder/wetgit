@@ -7,7 +7,7 @@
 
 **2.** In dit artikel wordt onder exploitant van een mijnbouwwerk verstaan:
 
-- a. de houder van een vergunning als bedoeld in artikel 6 of 25 van de Mijnbouwwet, die een mijnbouwwerk aanlegt of doet aanleggen dan wel in gebruik heeft;
+- a. de houder van een vergunning als bedoeld in artikel 6, 24b of 25 van de Mijnbouwwet, die een mijnbouwwerk aanlegt of doet aanleggen dan wel in gebruik heeft;
 - b. een ieder die, anders dan als ondergeschikte, een mijnbouwwerk aanlegt of doet aanleggen dan wel in gebruik heeft zonder dat hij houder is van een vergunning als bedoeld in onderdeel a, tenzij hij in opdracht van een ander handelt die houder is van een vergunning als vorenbedoeld dan wel, indien die ander dat niet is, hij daarmee niet bekend was of behoorde te zijn.
 
 **3.** Voor schade door uitstroming van delfstoffen is aansprakelijk degene die ten tijde van de gebeurtenis waardoor de uitstroming plaatsvindt, exploitant van een mijnbouwwerk is. Indien na deze gebeurtenis een ander exploitant wordt van het mijnbouwwerk, blijft de aansprakelijkheid voor deze schade rusten op degene die ten tijde van die gebeurtenis exploitant was. Indien de gebeurtenis plaatsvindt nadat het mijnbouwwerk is verlaten, rust de aansprakelijkheid op degene die de laatste exploitant van het werk was, tenzij op het tijdstip van die gebeurtenis meer dan vijf jaren waren verstreken nadat het werk was verlaten met inachtneming van de geldende overheidsvoorschriften.
