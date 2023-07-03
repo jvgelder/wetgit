@@ -4,4 +4,5 @@
 
 **2.** Het eerste lid is niet van toepassing op misdrijven omschreven in de artikelen 240b, eerste lid, 247 tot en met 250 en 273f, gepleegd door een persoon die ten tijde van het begaan van het strafbaar feit de leeftijd van zestien jaren heeft bereikt, ten aanzien van een persoon die de leeftijd van achttien jaren nog niet heeft bereikt.
 
-**3.** Het recht tot strafvordering voor misdrijven waarop gevangenisstraf van twaalf jaren of meer is gesteld, en de misdrijven omschreven in de artikelen 240b, tweede lid, 243, 245 en 246 voor zover het feit is gepleegd ten aanzien van een persoon die de leeftijd van achttien jaren nog niet heeft bereikt, verjaart in twintig jaren.
+**2.** Het eerste lid is niet van toepassing op het misdrijf omschreven in artikel 251 begaan door een persoon die ten tijde van het begaan van het strafbaar feit de leeftijd van zestien jaren heeft bereikt ten aanzien van een persoon die de leeftijd van achttien jaren nog niet heeft bereikt.
+
