@@ -4,7 +4,7 @@
 
 **2.** De officier van justitie bij het landelijk parket is belast met de vervolging van de strafbare feiten ten aanzien waarvan dat bij algemene maatregel van bestuur is bepaald.
 
-**3.** De officier van justitie bij het functioneel parket is belast met de vervolging van strafbare feiten waarvan de opsporing ingevolge artikel 3 van de Wet op de bijzondere opsporingsdiensten tot de taken van een bijzondere opsporingsdienst behoort.
+**3.** De officier van justitie bij het functioneel parket is belast met de vervolging van de strafbare feiten ten aanzien waarvan dat bij algemene maatregel van bestuur is bepaald.
 
 **4.** De officier van justitie van het Parket Centrale Verwerking Openbaar Ministerie is belast met de vervolging van strafbare feiten ten aanzien waarvan dat bij algemene maatregel van bestuur is bepaald.
 

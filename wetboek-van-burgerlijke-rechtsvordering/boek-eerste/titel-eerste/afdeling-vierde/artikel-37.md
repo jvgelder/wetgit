@@ -8,4 +8,4 @@
 
 **4.** Een volgend verzoek tot wraking van dezelfde rechter wordt niet in behandeling genomen, tenzij feiten of omstandigheden worden voorgedragen die pas na het eerdere verzoek aan de verzoeker bekend zijn geworden.
 
-**5.** Aanstonds na een verzoek tot wraking wordt de behandeling geschorst.
+**5.** Aanstonds na een verzoek tot wraking wordt de behandeling geschorst. De rechter wiens wraking is verzocht, onthoudt zich van het verder behandelen van de zaak, waaronder begrepen het nemen van beslissingen, tenzij dit geen uitstel duldt.

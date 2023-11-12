@@ -1,6 +1,6 @@
 # Artikel 311
 
-**1.** Met gevangenisstraf van ten hoogste zes jaren of geldboete van de vierde categorie wordt gestraft:
+**1.** Met gevangenisstraf van ten hoogste zes jaren of geldboete van de vijfde categorie wordt gestraft:
 
 - 1°. diefstal van vee uit de weide;
 - 2°. diefstal bij gelegenheid van brand, ontploffing, watersnood, schipbreuk, stranding, spoorwegongeval, oproer, muiterij of oorlogsnood;
