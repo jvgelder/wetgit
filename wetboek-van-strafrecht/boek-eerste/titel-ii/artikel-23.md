@@ -8,17 +8,17 @@
 
 **4.** Er zijn zes categorieën:
 
-de eerste categorie, € 335 Per 1 januari 2022: € 450.;
+de eerste categorie, € 335 Per 1 januari 2024: € 515.;
 
-de tweede categorie, € 3 350 Per 1 januari 2022: € 4.500.;
+de tweede categorie, € 3 350 Per 1 januari 2024: € 5.150.;
 
-de derde categorie, € 6 700 Per 1 januari 2022: € 9.000.;
+de derde categorie, € 6 700 Per 1 januari 2024: € 10.300.;
 
-de vierde categorie, € 16 750 Per 1 januari 2022: € 22.500.;
+de vierde categorie, € 16 750 Per 1 januari 2024: € 25.750.;
 
-de vijfde categorie, € 67 000 Per 1 januari 2022: € 90.000.;
+de vijfde categorie, € 67 000 Per 1 januari 2024: € 103.000.;
 
-de zesde categorie, € 670 000 Per 1 januari 2022: € 900.000..
+de zesde categorie, € 670 000 Per 1 januari 2024: € 1.030.000..
 
 **5.** Voor een overtreding, onderscheidenlijk een misdrijf, waarop geen geldboete is gesteld, kan een geldboete worden opgelegd tot ten hoogste het bedrag van de eerste, onderscheidenlijk de derde categorie.
 
