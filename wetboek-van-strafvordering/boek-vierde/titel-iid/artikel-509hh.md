@@ -4,14 +4,16 @@
 
 - a. waardoor de openbare orde, gelet op de aard van het strafbare feit of de samenhang met andere strafbare feiten, dan wel de wijze waarop het strafbare feit is gepleegd, ernstig is verstoord, en waarbij grote vrees voor herhaling bestaat, dan wel
 - b. in verband waarmee vrees bestaat voor ernstig belastend gedrag van de verdachte jegens een persoon of personen, dan wel
-- c. in verband waarmee vrees bestaat voor gedrag van de verdachte dat herhaald gevaar voor goederen oplevert.
+- c. in verband waarmee vrees bestaat voor gedrag van de verdachte dat herhaald gevaar voor goederen oplevert, dan wel
+- d. in verband waarmee vrees bestaat voor gedrag van de verdachte dat herhaald gevaar voor de gezondheid of het welzijn van een of meer dieren oplevert.
 
 **2.** De gedragsaanwijzing kan inhouden dat de verdachte wordt bevolen:
 
 - a. zich niet op te houden in een bepaald gebied,
 - b. zich te onthouden van contact met een bepaalde persoon of bepaalde personen,
 - c. zich op bepaalde tijdstippen te melden bij de daartoe aangewezen opsporingsambtenaar,
-- d. zich te doen begeleiden bij hulpverlening die van invloed kan zijn op het plegen van strafbare feiten door de verdachte.
+- d. zich te doen begeleiden bij hulpverlening die van invloed kan zijn op het plegen van strafbare feiten door de verdachte,
+- e. geen of minder dieren te houden, dan wel bepaalde diersoorten niet te houden.
 
 **3.** De gedragsaanwijzing wordt schriftelijk aan de verdachte bekend gemaakt, onder vermelding van de datum van ingang en de periode gedurende welke de gedragsaanwijzing van kracht blijft, alsmede de redenen die tot de gedragsaanwijzing hebben geleid.
 
