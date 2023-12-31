@@ -10,7 +10,7 @@
 
 **5.** Binnen een week mag aan de werknemer geen hoger bedrag aan gezamenlijke boetes worden opgelegd dan zijn in geld vastgesteld loon voor een halve dag. Geen afzonderlijke boete mag hoger dan dit bedrag worden gesteld.
 
-**6.** Elk beding in strijd met enige bepaling van dit artikel is nietig. Echter mag, doch alleen ten aanzien van werknemers wier in geld vastgesteld loon meer bedraagt dan het voor hen geldende minimumloon bij schriftelijk aangegane overeenkomst van de bepalingen van de leden 3, 4 en 5 worden afgeweken. Is zulks geschied, dan zal de rechter steeds bevoegd zijn de boete op een kleinere som te bepalen, indien de opgelegde boete hem bovenmatig voorkomt.
+**6.** Elk beding in strijd met enige bepaling van dit artikel is nietig. Echter mag, doch alleen ten aanzien van werknemers wier in geld vastgesteld loon per uur meer bedraagt dan het voor hen geldende minimumloon bij schriftelijk aangegane overeenkomst van de bepalingen van de leden 3, 4 en 5 worden afgeweken. Is zulks geschied, dan zal de rechter steeds bevoegd zijn de boete op een kleinere som te bepalen, indien de opgelegde boete hem bovenmatig voorkomt.
 
 **7.** Ondergaat het bedrag van het loon, genoemd in lid 6, wijziging, dan wordt de werking van bedingen waarbij van de leden 3, 4 en 5 is afgeweken, geschorst jegens de werknemer wiens in geld vastgesteld loon niet meer bedraagt dan het gewijzigde bedrag van het minimumloon.
 
