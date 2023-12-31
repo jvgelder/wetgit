@@ -4,7 +4,7 @@
 
 **2.** In dit artikel wordt onder exploitant van een stortplaats verstaan:
 
-- a. degene voor wie een omgevingsvergunning geldt als bedoeld in artikel 2.1, eerste lid, onder e, van de Wet algemene bepalingen omgevingsrecht om op het in lid 6 bedoelde terrein een stortplaats op te richten, te veranderen of de werking daarvan te veranderen of in werking te hebben;
+- a. degene voor wie een omgevingsvergunning geldt als bedoeld in artikel 5.1 lid 2 aanhef en onder b van de Omgevingswet om op het in lid 6 bedoelde terrein een stortplaats op te richten, te veranderen of de werking daarvan te veranderen of in werking te hebben;
 - b. een ieder die de stortplaats exploiteert zonder dat voor hem een zodanige vergunning geldt.
 
 **3.** Indien na het bekend worden van de schade een ander exploitant van de stortplaats wordt, blijft de aansprakelijkheid voor die schade rusten op degene die tijdens dit bekend worden exploitant was.
