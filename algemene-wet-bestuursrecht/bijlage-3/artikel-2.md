@@ -41,7 +41,7 @@ Garantiewet Militairen K.N.I.L.
 
 Garantiewet Surinaamse pensioenen
 
-Kaderwet SZW-subsidies, voor zover het betreft een ministeriële regeling op grond van artikel 9
+Kaderwet SZW-subsidies, voor zover het betreft een algemene maatregel van bestuur of een ministeriële regeling op grond van artikel 9
 
 Liquidatiewet Ongevallenwetten
 
