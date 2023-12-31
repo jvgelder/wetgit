@@ -2,10 +2,10 @@
 
 **1.** De beslagvrije voet bedraagt ten hoogste:
 
-- a. voor een alleenstaande: € 1.892,73;
-- b. voor een alleenstaande ouder: € 2.031,34;
-- c. voor gehuwden zonder kinderen: € 2.498,47;
-- d. voor gehuwden met een of meer kinderen: € 2.533,99.
+- a. voor een alleenstaande: € 1.996,21;
+- b. voor een alleenstaande ouder: € 2.162,60;
+- c. voor gehuwden zonder kinderen: € 2.631,49;
+- d. voor gehuwden met een of meer kinderen: € 2.747,09.
 
 **2.** Met inachtneming van het eerste lid bedraagt de beslagvrije voet:
 
@@ -37,7 +37,7 @@ Hierbij staat:
 
 **6.** Op verzoek van de geëxecuteerde kan de op grond van het vijfde lid verhoogde beslagvrije voet voor ten hoogste zes maanden worden verlengd, indien binnen die termijn de vordering waarvoor het beslag is gelegd volledig kan worden voldaan.
 
-**7.** Indien de geëxecuteerde eigenaar is van een door hemzelf bewoonde woning of huurder van een door hemzelf bewoonde woning die niet voldoet aan artikel 11 van de Wet op de huurtoeslag en hij een belastbaar inkomen heeft dat lager is dan € 30.273, indien de geëxecuteerde alleenstaand is, of € 39.531, indien de geëxecuteerde een meerpersoonshuishouden heeft, wordt de beslagvrije voet op verzoek van de geëxecuteerde verhoogd met een bedrag waarvan de wijze van vaststelling bij of krachtens algemene maatregel van bestuur wordt vastgesteld. Indien de geëxecuteerde gehuwd is, wordt onder belastbaar inkomen als bedoeld in de vorige zin tevens verstaan het belastbaar inkomen van de echtgenoot. In geval een huurder verzoekt om verhoging van de beslagvrije voet kan de beslaglegger van de geëxecuteerde verlangen dat een bij of krachtens algemene maatregel van bestuur te bepalen bewijsstuk overgelegd wordt.
+**7.** Indien de geëxecuteerde eigenaar is van een door hemzelf bewoonde woning of huurder van een door hemzelf bewoonde woning die niet voldoet aan artikel 11 van de Wet op de huurtoeslag en hij een belastbaar inkomen heeft dat lager is dan € 37.574, indien de geëxecuteerde alleenstaand is, of € 48.920, indien de geëxecuteerde een meerpersoonshuishouden heeft, wordt de beslagvrije voet op verzoek van de geëxecuteerde verhoogd met een bedrag waarvan de wijze van vaststelling bij of krachtens algemene maatregel van bestuur wordt vastgesteld. Indien de geëxecuteerde gehuwd is, wordt onder belastbaar inkomen als bedoeld in de vorige zin tevens verstaan het belastbaar inkomen van de echtgenoot. In geval een huurder verzoekt om verhoging van de beslagvrije voet kan de beslaglegger van de geëxecuteerde verlangen dat een bij of krachtens algemene maatregel van bestuur te bepalen bewijsstuk overgelegd wordt.
 
 **8.** De bedragen, genoemd in het eerste lid, zijn gelijk aan de beslagvrije voet die bij de desbetreffende leefsituatie hoort, indien de uitkomst van (F x C2 + G x C) respectievelijk (H x C2 + I x C) gelijk is aan het bedrag, genoemd in artikel 13, eerste lid, onderdeel a, van de Wet op de huurtoeslag. De bedragen worden met ingang van 1 januari en 1 juli van ieder jaar gewijzigd en door of namens Onze Minister van Sociale Zaken en Werkgelegenheid medegedeeld in de Staatscourant.
 
