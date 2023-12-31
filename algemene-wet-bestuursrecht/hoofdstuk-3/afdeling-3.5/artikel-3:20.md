@@ -1,0 +1,6 @@
+# Artikel 3:20
+
+Deze afdeling is van toepassing op besluiten ten aanzien waarvan dat is bepaald:
+
+- a. bij wettelijk voorschrift; of
+- b. bij besluit van de tot het nemen van die besluiten bevoegde bestuursorganen (coördinatiebesluit).

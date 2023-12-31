@@ -1,5 +1,0 @@
-# Artikel 3:27
-
-**1.** De bevoegde bestuursorganen zenden de door hen genomen besluiten toe aan het coördinerend bestuursorgaan.
-
-**2.** Het coördinerend bestuursorgaan maakt de besluiten gelijktijdig bekend en legt deze gelijktijdig ter inzage.

@@ -1,0 +1,3 @@
+# Artikel 3:24
+
+Onverminderd artikel 3:23, vierde lid, vangt de termijn voor het nemen van de besluiten, bedoeld in artikel 3:23, eerste lid, aan met ingang van de dag waarop de laatste aanvraag is ontvangen.
