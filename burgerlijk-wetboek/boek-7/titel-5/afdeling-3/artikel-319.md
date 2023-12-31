@@ -20,7 +20,7 @@
 
 **4.** Bij de toetsing van de overeenkomst aan het bepaalde in lid 1, onder e, mag de grondkamer niet letten op de persoon van de pachter.
 
-**5.** Het bepaalde in lid 1, onder c en d en onder e met betrekking tot het gestelde onder 1°, 2° en 3°, blijft buiten toepassing, indien uit een verklaring van burgemeester en wethouders van de gemeente, waarin het land is gelegen, blijkt dat dit is opgenomen in een goedgekeurd bestemmingsplan en daarbij een niet tot de landbouw betrekkelijke bestemming heeft gekregen.
+**5.** Het bepaalde in lid 1, onder c en d en onder e met betrekking tot het gestelde onder 1°, 2° en 3°, blijft buiten toepassing, indien uit een verklaring van burgemeester en wethouders van de gemeente, waarin het land is gelegen, blijkt dat dit is opgenomen in een goedgekeurd omgevingsplan en daaraan een niet tot de landbouw betrekkelijke functie is toegedeeld heeft gekregen.
 
 **6.** Voor de geldigheid van bepalingen, welke in strijd met de wet zijn, kan op de goedkeuring van de overeenkomst door de grondkamer geen beroep worden gedaan.
 

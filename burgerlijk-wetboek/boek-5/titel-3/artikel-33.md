@@ -1,6 +1,6 @@
 # Artikel 33
 
-**1.** Verplaatst zich, nadat de grens is vastgelegd, de oeverlijn van een openbaar water landinwaarts, dan moet de eigenaar van het overspoelde erf het gebruik van het water overeenkomstig de bestemming dulden.
+**1.** Verplaatst zich, nadat de grens is vastgelegd, de oeverlijn van een openbaar water landinwaarts, dan moet de eigenaar van het overspoelde erf het gebruik van het water overeenkomstig de aan dat water op grond van de Omgevingswet toegekende functies dulden.
 
 **2.** Verplaatst zich, nadat de grens is vastgelegd, de oeverlijn van een water dat de eigenaar van het aanliggende erf voor enig doel mag gebruiken, in de richting van het water, dan kan de eigenaar van dat erf vorderen dat hem op de drooggekomen grond een of meer erfdienstbaarheden worden verleend, waardoor hij zijn bevoegdheden ten aanzien van het water kan blijven uitoefenen.
 
