@@ -22,7 +22,7 @@ Besluit ziekte en arbeidsongeschiktheid voor onderwijspersoneel primair onderwij
 
 Burgerlijk Wetboek: Boek 7, artikel 673e
 
-Kaderwet SZW-subsidies, voor zover het betreft een ministeriële regeling op grond van artikel 9
+Kaderwet SZW-subsidies, voor zover het betreft een algemene maatregel van bestuur of een ministeriële regeling op grond van artikel 9
 
 Liquidatiewet Ongevallenwetten,met uitzondering van artikel 24, eerste lid
 
