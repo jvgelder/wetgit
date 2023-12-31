@@ -4,9 +4,9 @@
 
 **2.** Het griffierecht bedraagt:
 
-- a. € 50 indien door een natuurlijke persoon beroep is ingesteld tegen een besluit als omschreven in de bij deze wet behorende Regeling verlaagd griffierecht,
-- b. € 184 indien door een natuurlijke persoon beroep is ingesteld tegen een ander besluit,
-- c. € 365 indien anders dan door een natuurlijke persoon beroep is ingesteld.
+- a. € 51 indien door een natuurlijke persoon beroep is ingesteld tegen een besluit als omschreven in de bij deze wet behorende Regeling verlaagd griffierecht,
+- b. € 187 indien door een natuurlijke persoon beroep is ingesteld tegen een ander besluit,
+- c. € 371 indien anders dan door een natuurlijke persoon beroep is ingesteld.
 
 **3.** Indien het een beroepschrift tegen twee of meer samenhangende besluiten dan wel van twee of meer indieners tegen hetzelfde besluit betreft, is eenmaal griffierecht verschuldigd. Dit griffierecht is gelijk aan het hoogste van de bedragen die bij toepassing van het tweede lid verschuldigd zouden zijn geweest.
 
