@@ -1,0 +1,7 @@
+# Artikel 195
+
+**1.** Op verzoek van de partij die daar ingevolge artikel 194, eerste lid, eerste volzin, recht op heeft, kan de rechter de wederpartij bevelen tot het verstrekken van inzage, afschrift of uittreksel van bepaalde gegevens waarover de wederpartij beschikt. Artikel 194, eerste lid, tweede volzin, tweede, derde en vierde lid, is van overeenkomstige toepassing.
+
+**2.** Als de rechter het verzoek toewijst, bepaalt hij in de beslissing de voorwaarden waaronder, de wijze waarop en de termijn waarbinnen inzage, afschrift of uittreksel van de gegevens wordt verstrekt. De rechter kan bepalen dat binnen een door hem te bepalen termijn een voorschot voor de kosten van het verstrekken van inzage, afschrift of uittreksel van de gegevens moet worden voldaan. Deze termijn kan een of meerdere keren worden verlengd.
+
+**3.** Wordt de beslissing, bedoeld in het tweede lid, door een hogere rechter vernietigd, dan worden de gegevens waarvan inzage, afschrift of uittreksel is verstrekt onverwijld na het in kracht van gewijsde gaan van die beslissing aan de wederpartij teruggegeven onder gelijktijdige vernietiging van alle kopieën.

@@ -9,7 +9,7 @@
 
 **3.** Het proces-verbaal houdt een zakelijke samenvatting in van het verhandelde ter zitting.
 
-**4.** De rechter kan bepalen dat de verklaring van een partij, getuige of deskundige geheel in het proces-verbaal zal worden opgenomen. In dat geval wordt de verklaring onverwijld op schrift gesteld en aan de partij, getuige of deskundige voorgehouden. Deze mag daarin wijzigingen aanbrengen, die op schrift worden gesteld en aan de partij, getuige of deskundige worden voorgelezen. De verklaring wordt door de partij, getuige of deskundige ondertekend. Heeft ondertekening niet plaats, dan wordt de reden daarvan in het proces-verbaal vermeld.
+**4.** Bij het verhoor van een partij, getuige of deskundige kan de rechter volstaan met aantekening van de summiere inhoud van de afgelegde verklaring. Bepaalt de rechter dat de verklaring van een partij, getuige of deskundige geheel in het proces-verbaal zal worden opgenomen, dan wordt de verklaring onverwijld op schrift gesteld en aan de partij, getuige of deskundige voorgehouden. Deze mag daarin wijzigingen aanbrengen, die op schrift worden gesteld en aan de partij, getuige of deskundige worden voorgelezen. De verklaring wordt door de partij, getuige of deskundige ondertekend. Heeft ondertekening niet plaats, dan wordt de reden daarvan in het proces-verbaal vermeld.
 
 **5.** Het proces-verbaal wordt door de rechter ondertekend. Bij verhindering van de rechter wordt dit in het proces-verbaal vermeld.
 

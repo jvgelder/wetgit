@@ -1,6 +1,6 @@
 # Artikel 278
 
-**1.** Het verzoekschrift vermeldt de voornamen, naam en woonplaats of, bij gebreke van een woonplaats in Nederland, het werkelijk verblijf van de verzoeker, alsmede een duidelijke omschrijving van het verzoek en de gronden waarop het berust. In zaken betreffende een nalatenschap vermeldt het verzoekschrift tevens de laatste woonplaats van de overledene of de reden waarom deze vermelding niet mogelijk is.
+**1.** Het verzoekschrift vermeldt de voornamen, naam en woonplaats of, bij gebreke van een woonplaats in Nederland, het werkelijk verblijf van de verzoeker, alsmede een duidelijke omschrijving van het verzoek en de gronden waarop het berust. In zaken betreffende een nalatenschap vermeldt het verzoekschrift tevens de laatste woonplaats van de overledene of de reden waarom deze vermelding niet mogelijk is. De artikelen 111, derde lid, en 120, vierde lid, zijn van overeenkomstige toepassing, tenzij de aard van de zaak of de procedure zich hiertegen verzet.
 
 **2.** Het verzoekschrift wordt ondertekend en ter griffie ingediend. Indien de voorzieningenrechter daarop moet beschikken, kan het aan deze ter hand worden gesteld.
 

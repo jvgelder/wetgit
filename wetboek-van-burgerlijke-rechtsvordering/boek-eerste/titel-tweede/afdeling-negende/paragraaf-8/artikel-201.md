@@ -1,0 +1,9 @@
+# Artikel 201
+
+**1.** Als de rechter het verzoek tot het horen van getuigen toestaat, bepaalt hij de plaats, de dag en het uur waarop het voorlopig getuigenverhoor zal plaatshebben. De bepalingen over het getuigenverhoor zijn op het voorlopig getuigenverhoor van overeenkomstige toepassing.
+
+**2.** Als de rechter het verzoek toestaat zonder dat een mondelinge behandeling heeft plaatsgevonden, gaat de rechter, voordat hij overgaat tot het houden van het voorlopig getuigenverhoor, eerst na of de verzoeker heeft voldaan aan de verplichting bedoeld in artikel 198, tweede lid.
+
+**3.** Verschijnt de wederpartij bij het verhoor van getuigen ter zitting, dan bepaalt de rechter na afloop daarvan op haar verzoek de plaats waar en het tijdstip waarop het voorlopig getuigenverhoor voor tegenbewijs kan plaatsvinden.
+
+**4.** Als een getuige aannemelijk maakt dat de verzoeker met het voorlopig getuigenverhoor inlichtingen van hem wenst te verkrijgen voor een tegen hem in te stellen vordering, houdt de rechter het verhoor met inachtneming van de bepalingen die van toepassing zijn op het verhoor van de partij als getuige. Hiervan wordt melding gemaakt in het proces-verbaal.

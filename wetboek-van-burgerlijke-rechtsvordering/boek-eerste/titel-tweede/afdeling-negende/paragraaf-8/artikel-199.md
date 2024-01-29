@@ -1,0 +1,7 @@
+# Artikel 199
+
+**1.** Tijdens de mondelinge behandeling stelt de rechter de verzoeker in de gelegenheid zijn verzoek toe te lichten en de wederpartij om daarop te reageren. De rechter kan partijen daarbij verzoeken hem inlichtingen te geven, aanwijzingen geven die hij geraden acht of een schikking beproeven.
+
+**2.** Na afloop van een of meer voorlopige bewijsverrichtingen kan de rechter op verzoek van partijen of van een van hen of ambtshalve een nieuwe mondelinge behandeling bevelen om een schikking te beproeven of tot het geven van inlichtingen aan de rechter. Daarbij kan de rechter ook met partijen de verdere wijze van behandeling van geschillen over de vordering bespreken.
+
+**3.** Als een partij dat verlangt, worden de afspraken die op de mondelinge behandeling tussen partijen worden gemaakt in een proces-verbaal vastgelegd. Het proces-verbaal wordt door de rechter en partijen of hun tot dat doel bijzonderlijk gevolmachtigden ondertekend. Een beroep in rechte op deze afspraken kan niet worden gedaan, voor zover zij in strijd komen met een dwingende wetsbepaling, met fundamentele beginselen van behoorlijke rechtspleging of als een beroep daarop in verband met onvoorziene omstandigheden redelijkerwijs niet kan worden gedaan.

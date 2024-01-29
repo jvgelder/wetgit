@@ -1,0 +1,11 @@
+# Artikel 196
+
+**1.** Voordat een zaak aanhangig is, of als het geding aanhangig is gemaakt, voordat de zaak op de rol is ingeschreven, kan de rechter op verzoek van een belanghebbende een of meer voorlopige bewijsverrichtingen bevelen. De wederpartij en andere belanghebbenden kunnen volgend op dat verzoek ook een of meer voorlopige bewijsverrichtingen verzoeken, waarna de rechter deze gezamenlijk kan behandelen.
+
+**2.** De rechter wijst het verzoek toe, tenzij hij van oordeel is dat:
+
+- a. de informatie die verlangd wordt, niet voldoende bepaald is;
+- b. onvoldoende belang bij de voorlopige bewijsverrichting bestaat;
+- c. het verzoek om voorlopige bewijsverrichtingen in strijd is met de goede procesorde;
+- d. sprake is van misbruik van bevoegdheid; of
+- e. andere gewichtige redenen bestaan die zich verzetten tegen de voorlopige bewijsverrichting.
