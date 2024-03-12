@@ -2,8 +2,8 @@
 
 **1.** Onverminderd artikel 395a gelden de leden 3 tot en met 9 voor een rechtspersoon die op twee opeenvolgende balansdata, zonder onderbreking nadien op twee opeenvolgende balansdata, heeft voldaan aan twee of drie van de volgende vereisten:
 
-- a. de waarde van de activa volgens de balans met toelichting bedraagt, op de grondslag van verkrijgings- en vervaardigingsprijs, niet meer dan € 6.000.000;
-- b. de netto-omzet over het boekjaar bedraagt niet meer dan € 12.000.000;
+- a. de waarde van de activa volgens de balans met toelichting bedraagt, op de grondslag van verkrijgings- en vervaardigingsprijs, niet meer dan € 7.500.000;
+- b. de netto-omzet over het boekjaar bedraagt niet meer dan € 15.000.000;
 - c. het gemiddeld aantal werknemers over het boekjaar bedraagt minder dan 50.
 
 **2.** Voor de toepassing van lid 1 worden meegeteld de waarde van de activa, de netto-omzet en het getal der werknemers van groepsmaatschappijen, die in de consolidatie zouden moeten worden betrokken als de rechtspersoon een geconsolideerde jaarrekening zou moeten opmaken. Dit geldt niet, indien de rechtspersoon artikel 408 toepast.
