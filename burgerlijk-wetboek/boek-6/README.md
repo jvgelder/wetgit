@@ -45,6 +45,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 1 Algemene bepalingen](titel-5/afdeling-1/)
   - [Afdeling 2 Het tot stand komen van overeenkomsten](titel-5/afdeling-2/)
   - [Afdeling 2a Informatie over dienstverrichters en hun diensten naar aanleiding van de dienstenrichtlijn](titel-5/afdeling-2a/)
+  - [Afdeling 2ab Toegankelijkheidsvoorschriften voor dienstverleners en hun e-handelsdiensten naar aanleiding van de toegankelijkheidsrichtlijn](titel-5/afdeling-2ab/)
   - [Afdeling 2b Bepalingen voor overeenkomsten tussen handelaren en consumenten](titel-5/afdeling-2b/)
     - [Paragraaf 1 – Algemene bepalingen](titel-5/afdeling-2b/paragraaf-1/)
     - [Paragraaf 2 – Bepalingen voor overeenkomsten anders dan op afstand of buiten de verkoopruimte](titel-5/afdeling-2b/paragraaf-2/)
