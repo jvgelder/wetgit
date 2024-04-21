@@ -1,6 +1,6 @@
 # Artikel 98c
 
-**1.** Met gevangenisstraf van ten hoogste zes jaren of geldboete van de vijfde categorie wordt gestraft:
+**1.** Met gevangenisstraf van ten hoogste acht jaren of geldboete van de vijfde categorie wordt gestraft:
 
 - 1°. hij die opzettelijk een inlichting, een voorwerp of gegevens als bedoeld in artikel 98, zonder daartoe gerechtigd te zijn, onder zich neemt of houdt;
 - 2°. hij die enige handeling verricht, ondernomen met het oogmerk om, zonder daartoe gerechtigd te zijn, de beschikking te krijgen over een inlichting, een voorwerp of gegevens als bedoeld in artikel 98;
