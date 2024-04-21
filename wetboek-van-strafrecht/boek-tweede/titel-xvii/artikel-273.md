@@ -8,3 +8,5 @@
 **2.** Niet strafbaar is hij die te goeder trouw heeft kunnen aannemen dat het algemeen belang de bekendmaking vereiste.
 
 **3.** Geen vervolging heeft plaats dan op klacht van het bestuur van de onderneming.
+
+**4.** Indien het feit is gepleegd ten behoeve van een buitenlandse mogendheid wordt de op het feit gestelde gevangenisstraf met een derde verhoogd.

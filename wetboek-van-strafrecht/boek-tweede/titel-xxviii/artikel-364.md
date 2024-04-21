@@ -7,3 +7,5 @@
 **3.** Indien de gift, belofte of dienst wordt aangenomen, wetende of redelijkerwijs vermoedende dat deze gedaan, verleend of aangeboden wordt om een veroordeling in een strafzaak te verkrijgen, wordt de rechter gestraft met gevangenisstraf van ten hoogste twaalf jaren of geldboete van de vijfde categorie.
 
 **4.** Indien de gift, belofte of dienst wordt gevraagd teneinde hem te bewegen om een veroordeling in een strafzaak te verkrijgen, wordt de rechter gestraft met een gevangenisstraf van ten hoogste twaalf jaren of geldboete van de vijfde categorie.
+
+**5.** Indien het feit is gepleegd ten behoeve van een buitenlandse mogendheid wordt de op het feit gestelde gevangenisstraf met een derde verhoogd.
