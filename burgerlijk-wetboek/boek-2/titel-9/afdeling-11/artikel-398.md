@@ -6,7 +6,7 @@
 
 **3.** De artikelen 395a tot en met 397 zijn niet van toepassing op een beleggingsmaatschappij of maatschappij voor collectieve belegging in effecten waarvoor artikel 401 lid 1 geldt.
 
-**4.** Bij algemene maatregel van bestuur worden de in artikel 396 lid 1 en artikel 397 lid 1 genoemde bedragen verlaagd, indien het recht van de Europese Gemeenschappen daartoe verplicht, en kunnen zij worden verhoogd, voor zover geoorloofd.
+**4.** Bij algemene maatregel van bestuur worden de in artikel 395a lid 1, artikel 396 lid 1 en artikel 397 lid 1 genoemde bedragen verlaagd, indien het recht van de Europese Gemeenschappen daartoe verplicht, en kunnen zij worden verhoogd, voor zover geoorloofd.
 
 **5.** Voor de toepassing van de artikelen 396 lid 1 en 397 lid 1 op een stichting of een vereniging als bedoeld in artikel 360 lid 3 wordt uitgegaan van het totaal van de activa van de stichting of vereniging en, met inachtneming van artikel 396 lid 2, van de netto-omzet en het gemiddeld aantal werknemers van de onderneming of ondernemingen die deze stichting of vereniging in stand houdt.
 
