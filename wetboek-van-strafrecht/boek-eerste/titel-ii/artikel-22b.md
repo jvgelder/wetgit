@@ -3,7 +3,7 @@
 **1.** Een taakstraf wordt niet opgelegd in geval van veroordeling voor:
 
 - a. een misdrijf waarop naar de wettelijke omschrijving een gevangenisstraf van zes jaren of meer is gesteld en dat een ernstige inbreuk op de lichamelijke integriteit van het slachtoffer ten gevolge heeft gehad;
-- b. een van de misdrijven omschreven in de artikelen 181, 240b, 248a, 248b, 248c en 250.
+- b. een van de misdrijven omschreven in de artikelen 181, 252 en 253.
 
 **2.** Een taakstraf wordt voorts niet opgelegd in geval van veroordeling voor een misdrijf indien:
 

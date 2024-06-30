@@ -26,4 +26,4 @@
 
 **6.** Onder kwetsbare positie wordt mede begrepen een situatie waarin een persoon geen andere werkelijke of aanvaardbare keuze heeft dan het misbruik te ondergaan.
 
-**7.** Artikel 251 is van overeenkomstige toepassing.
+**7.** Artikel 254a is van overeenkomstige toepassing.
