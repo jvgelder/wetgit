@@ -3,7 +3,7 @@
 **1.** In het geval dat de verdachte niet op de terechtzitting verschijnt en de rechtbank geen aanleiding ziet voor
 
 - a. het nietig verklaren van de dagvaarding op grond van artikel 278, eerste lid of
-- b. het verlenen van een bevel tot medebrenging van de verdachte, bedoeld in artikel 278, tweede lid,
+- b. het verlenen van een bevel tot medebrenging van de verdachte, bedoeld in artikel 278, tweede en derde lid,
 - *beveelt* zij dat tegen de verdachte verstek wordt verleend en dat de behandeling van de zaak buiten zijn aanwezigheid wordt voortgezet, tenzij zij heeft ingestemd met verdediging op de voet van artikel 279.
 
 **2.** De rechtbank verklaart het verstek vervallen, indien de verdachte alsnog op de terechtzitting of na de hervatting daarvan in persoon verschijnt of zich alsnog laat verdedigen met inachtneming van artikel 279, eerste lid.
