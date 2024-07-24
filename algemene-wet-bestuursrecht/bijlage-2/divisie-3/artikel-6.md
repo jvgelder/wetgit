@@ -16,6 +16,8 @@ Wet ambtenaren defensie
 
 Samenloopregeling Indonesische pensioenen 1960
 
+Tijdelijke wet inframarginale elektriciteitsheffing: paragraaf 4.2
+
 Toeslagregeling pensioenen Suriname en Nederlandse Antillen
 
 Toeslagwet Indonesische pensioenen 1956
