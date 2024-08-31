@@ -174,8 +174,6 @@ Wet op het financieel toezicht:
 - d. artikel 3A:127
 - e. de artikelen 6:1 en 6:2, voor zover het betreft een weigering om een besluit te nemen of het niet tijdig nemen van een besluit
 
-Wet op het hoger onderwijs en wetenschappelijk onderzoek: artikel 7.61
-
 Wet op het primair onderwijs: artikel 128, vierde lid, zolang de gemeenteraad de aanvulling nog niet heeft bekrachtigd
 
 Wet publieke gezondheid: de artikelen 31 en 35
