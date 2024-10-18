@@ -1,6 +1,6 @@
 # Artikel 150
 
-**1.** Een executeur die zijn taak, met het oog waarop hem het beheer was opgedragen, heeft volgebracht, is bevoegd zijn beheer te beëindigen door de goederen ter beschikking van de erfgenamen te stellen.
+**1.** Een executeur die zijn taak, met het oog waarop hem het beheer was opgedragen, heeft volbracht, is bevoegd zijn beheer te beëindigen door de goederen ter beschikking van de erfgenamen te stellen.
 
 **2.** De erfgenamen kunnen de bevoegdheid van een executeur tot beheer beëindigen:
 

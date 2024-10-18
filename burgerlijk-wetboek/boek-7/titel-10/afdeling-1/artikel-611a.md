@@ -2,7 +2,7 @@
 
 **1.** De werkgever stelt de werknemer in staat scholing te volgen die noodzakelijk is voor de uitoefening van zijn functie en, voor zover dat redelijkerwijs van hem kan worden verlangd, voor het voortzetten van de arbeidsovereenkomst indien de functie van de werknemer komt te vervallen of hij niet langer in staat is deze te vervullen.
 
-**2.** Wanneer de werkgever op grond van toepasselijk Unierecht, toepasselijk nationale recht, een collectieve arbeidsovereenkomst, of een regeling door of namens een daartoe bevoegd bestuursorgaan verplicht is zijn werknemers scholing te verstrekken om het werk waarvoor zij zijn aangenomen uit te voeren, wordt de in lid 1 bedoelde scholing kosteloos aangeboden aan de werknemers, beschouwd als arbeidstijd en, indien mogelijk, vindt deze plaats tijdens de tijdstippen waarop arbeid verricht moet worden.
+**2.** Wanneer de werkgever op grond van toepasselijk Unierecht, toepasselijk nationaal recht, een collectieve arbeidsovereenkomst, of een regeling door of namens een daartoe bevoegd bestuursorgaan verplicht is zijn werknemers scholing te verstrekken om het werk waarvoor zij zijn aangenomen uit te voeren, wordt de in lid 1 bedoelde scholing kosteloos aangeboden aan de werknemers, beschouwd als arbeidstijd en, indien mogelijk, vindt deze plaats tijdens de tijdstippen waarop arbeid verricht moet worden.
 
 **3.** Lid 2 is niet van toepassing op de werknemer die doorgaans op minder dan vier dagen per week uitsluitend of nagenoeg uitsluitend diensten verricht ten behoeve van het huishouden van een natuurlijk persoon tot wie hij in dienstbetrekking staat. Onder het verrichten van diensten ten behoeve van een huishouden wordt mede verstaan het verlenen van zorg aan de leden van dat huishouden.
 
