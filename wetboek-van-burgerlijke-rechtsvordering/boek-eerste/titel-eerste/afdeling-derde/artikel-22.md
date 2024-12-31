@@ -12,4 +12,4 @@
 
 **6.** De rechter kan de zaak voor de beslissing, bedoeld in het derde lid, ook meteen verwijzen naar een andere kamer. Na de beslissing van die andere kamer wordt de zaak voor de verdere behandeling terugverwezen naar de rechter, die uit een weigering van partijen als bedoeld in het vierde of vijfde lid de gevolgtrekking kan maken die hij geraden acht.
 
-**7.** De tweede tot en met zesde lid zijn van overeenkomstige toepassing als een partij de rechter meedeelt dat zij zelf bepaalde stellingen wil toelichten of bepaalde, op de zaak betrekking hebbende gegevens in de procedure wil overleggen waarvan uitsluitend de rechter of ook een gemachtigde als bedoeld in artikel 22a kennis mag nemen.
+**7.** Het tweede tot en met zesde lid zijn van overeenkomstige toepassing als een partij de rechter meedeelt dat zij zelf bepaalde stellingen wil toelichten of bepaalde, op de zaak betrekking hebbende gegevens in de procedure wil overleggen waarvan uitsluitend de rechter of ook een gemachtigde als bedoeld in artikel 22a kennis mag nemen.
