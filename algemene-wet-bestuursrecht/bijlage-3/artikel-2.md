@@ -135,4 +135,4 @@ Wet werk en inkomen naar arbeidsvermogen
 
 Ziektewet
 
-Zorgverzekeringswet: de artikelen 9b, 9c, 18f, 18g, 69, 70 en 118a
+Zorgverzekeringswet: de artikelen 9b, 9c, 18f, 18g, 68b, 69, 70 en 118a
