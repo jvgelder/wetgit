@@ -6,4 +6,4 @@
 
 **3.** Bij het uitbrengen van dat exploot moet de voor dagvaarding voorgeschreven termijn in acht worden genomen. Indien inachtneming van de termijn van dagvaarding meebrengt dat de roldatum niet kan worden gehandhaafd, moet een andere roldatum worden aangezegd, met vermelding van het uur indien alsdan een terechtzitting plaatsvindt.
 
-**4.** Het eerste lid is niet van toepassing op hetgeen is voorgeschreven in artikel 111, derde lid. De rechter kan eiser bevelen alsnog de ontbrekende gegevens te verstrekken.
+**4.** Het eerste lid is niet van toepassing op hetgeen is voorgeschreven in artikel 111, derde lid. Wordt niet voldaan aan hetgeen is voorgeschreven in artikel 111, derde lid, dan kan de rechter daaraan de gevolgtrekking verbinden die hij geraden acht.

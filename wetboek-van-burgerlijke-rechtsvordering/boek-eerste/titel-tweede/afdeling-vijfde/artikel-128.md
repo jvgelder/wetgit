@@ -8,7 +8,7 @@
 
 **4.** In afwijking van het derde lid kunnen zij die beroep willen doen op de termijn van artikel 104 van Boek 1 of van artikel 185 van Boek 4 van het Burgerlijk Wetboek, hun verweer tot dit beroep beperken.
 
-**5.** De conclusie van antwoord vermeldt de bewijsmiddelen waarover gedaagde kan beschikken tot staving van de gronden van zijn verweer, alsmede de getuigen die hij daartoe kan doen horen. De rechter kan gedaagde bevelen alsnog de ontbrekende gegevens te verstrekken.
+**5.** De conclusie van antwoord vermeldt de bewijsmiddelen waarover gedaagde kan beschikken tot staving van de gronden van zijn verweer, alsmede de getuigen die hij daartoe kan doen horen. Wordt hieraan niet voldaan, dan kan de rechter daaraan de gevolgtrekking verbinden die hij geraden acht.
 
 **6.** Indien de verschenen gedaagde het griffierecht niet tijdig heeft voldaan, zijn de artikelen 139 tot en met 142 van toepassing behalve in het geval dat artikel 127a, tweede lid, van toepassing is.
 

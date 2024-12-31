@@ -1,0 +1,5 @@
+# Artikel 200
+
+**1.** Tegen de beslissing op het verzoek om inzage, afschrift of uittreksel van bepaalde gegevens kan hoger beroep worden ingesteld binnen vier weken te rekenen van de dag van de uitspraak.
+
+**2.** Tegen de beslissing op het verzoek om een of meer andere voorlopige bewijsverrichtingen staat geen hogere voorziening open, tenzij de rechter anders bepaalt. De termijn voor het instellen van de hogere voorziening bedraagt in dat geval vier weken.

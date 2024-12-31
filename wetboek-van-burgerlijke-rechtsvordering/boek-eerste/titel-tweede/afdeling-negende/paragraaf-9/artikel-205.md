@@ -1,0 +1,20 @@
+# Artikel 205
+
+**1.** Voor het leggen van conservatoir beslag tot bescherming van bewijs is verlof vereist van de voorzieningenrechter van de rechtbank binnen wiens rechtsgebied zich een of meer van de in beslag te nemen gegevens of zaken bevinden of binnen wiens rechtsgebied de wederpartij of degene onder wie het beslag wordt gelegd, woonplaats heeft. De voorzieningenrechter beoordeelt summierlijk of is voldaan aan de voorwaarden als bedoeld in artikel 194, eerste lid, en of zich geen van de gronden bedoeld in artikel 196, tweede lid, voordoet. De voorschriften over middelen tot bewaring van zijn recht zijn van overeenkomstige toepassing, met uitzondering van artikel 709, derde lid.
+
+**2.** Het verlof wordt verzocht bij een verzoekschrift waarin wordt vermeld:
+
+- a. een nauwkeurige omschrijving van de gegevens of zaken waarvan inbeslagneming wordt verzocht en de plaats waar deze zich bevinden;
+- b. de rechtsbetrekking van de verzoeker die aan de beslaglegging ten grondslag ligt;
+- c. de naam en woonplaats van de wederpartij en van de derde als onder een ander dan de wederpartij beslag wordt gelegd;
+- d. het belang bij de beslaglegging en de feiten en omstandigheden op grond waarvan gegronde vrees voor verduistering of verlies van de in beslag te nemen gegevens of zaken bestaat;
+- e. de aard en het beloop van de ingestelde of nog in te stellen vordering of het ingediende of nog in te dienen verzoek;
+- f. de naam en hoedanigheid van de deskundige die de deurwaarder kan doen bijstaan bij de beslaglegging als onder de in beslag te nemen gegevens elektronisch opgeslagen gegevens vallen.
+
+**3.** Op het verzoek worden de wederpartij, de derde als onder een ander dan de wederpartij beslag wordt gelegd, en andere belanghebbenden niet gehoord, tenzij de voorzieningenrechter anders beslist. De eerste volzin is niet van toepassing wanneer verlof tot het leggen van beslag wordt verzocht onder een instelling als bedoeld in artikel 212a, onder a, van de Faillissementswet en het beslag niet uitsluitend op zaken betrekking heeft.
+
+**4.** Als op het tijdstip van het verlof een procedure nog niet aanhangig is gemaakt, wordt het verlof verleend onder de voorwaarde dat binnen een door de voorzieningenrechter te bepalen termijn een eis in de hoofdzaak wordt ingesteld. Bij overschrijding van deze termijn vervalt het beslag. De voorzieningenrechter kan onverminderd artikel 64, derde lid, de deurwaarder toestaan het beslag te leggen op alle dagen en uren. Bij het verlof kan de voorzieningenrechter ook nadere voorwaarden stellen, aanwijzingen geven die hij geraden acht en bepalen dat binnen een door hem te bepalen termijn een voorschot voor de kosten van de beslaglegging moet worden voldaan.
+
+**5.** Verlof tot het leggen van beslag wordt niet verleend als de bescherming van vertrouwelijke gegevens of zaken niet is gewaarborgd.
+
+**6.** Tegen een op grond van dit artikel gegeven verlof is geen hogere voorziening toegelaten.
