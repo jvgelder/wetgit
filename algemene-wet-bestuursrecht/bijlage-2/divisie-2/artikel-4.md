@@ -87,6 +87,8 @@ Verordening (EU) nr. 2017/1129 van het Europees Parlement en de Raad van 14 juni
 
 Verordening (EU) 2021/23 van het Europees Parlement en de Raad van 16 december 2020 betreffende een kader voor het herstel en de afwikkeling van centrale tegenpartijen en tot wijziging van de Verordeningen (EU) nr. 1095/2010, (EU) nr. 648/2012, (EU) nr. 600/2014, (EU) nr. 806/2014 en (EU) 2015/2365, en de Richtlijnen 2002/47/EG, 2004/25/EG, 2007/36/EG, 2014/59/EU en (EU) 2017/1132 (PbEU 2021, L 22): de artikelen 21 tot en met 58
 
+Verordening (EU) 2022/2065 van het Europees Parlement en de Raad van 19 oktober 2022 betreffende een eengemaakte markt voor digitale diensten en tot wijziging van Richtlijn 2000/31/EG (digitaledienstenverordening) (PbEU 2022, L 277): de artikelen 21, derde en zevende lid, 22, tweede, zesde en zevende lid, 40, achtste en tiende lid
+
 Waarborgwet 2019, met uitzondering van artikel 38
 
 Warmtewet, met inbegrip van een op grond van artikel 5, eerste lid, genomen besluit tot vaststelling van een maximumprijs, en met uitzondering van artikel 18
