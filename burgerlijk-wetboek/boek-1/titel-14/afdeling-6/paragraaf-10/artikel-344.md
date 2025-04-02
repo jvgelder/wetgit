@@ -1,6 +1,6 @@
 # Artikel 344
 
-**1.** Voorzover de kantonrechter niet anders bepaalt, geeft de voogd de effecten aan toonder van de minderjarige in bewaring bij:
+**1.** Voor zover de kantonrechter niet anders bepaalt, geeft de voogd de effecten aan toonder van de minderjarige in bewaring bij:
 
 - a. de Nederlandsche Bank N.V.;
 - b. een financiële onderneming die ingevolge de Wet op het financieel toezicht in Nederland het bedrijf van bank mag uitoefenen;

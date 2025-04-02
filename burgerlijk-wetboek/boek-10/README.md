@@ -24,7 +24,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 8 Overgangsrecht](titel-4/afdeling-8/)
 - [Titel 5 Afstamming](titel-5/)
   - [Afdeling 1 Familierechtelijke betrekkingen door geboorte](titel-5/afdeling-1/)
-  - [Afdeling 2 Familierechtelijke betrekkingen door erkenning of gerechtelijke vaststelling van het vaderschap](titel-5/afdeling-2/)
+  - [Afdeling 2 Familierechtelijke betrekkingen door erkenning of gerechtelijke vaststelling van het ouderschap](titel-5/afdeling-2/)
   - [Afdeling 3 Familierechtelijke betrekkingen door wettiging](titel-5/afdeling-3/)
   - [Afdeling 4 De inhoud van familierechtelijke betrekkingen uit hoofde van afstamming](titel-5/afdeling-4/)
   - [Afdeling 5 Erkenning van buitenslands tot stand gekomen rechterlijke beslissingen en rechtsfeiten](titel-5/afdeling-5/)

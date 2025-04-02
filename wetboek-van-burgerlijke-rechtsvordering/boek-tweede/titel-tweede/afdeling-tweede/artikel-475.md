@@ -7,7 +7,8 @@
 - c. een vermelding van de titel uit hoofde waarvan het beslag wordt gelegd, en een opgave van hetgeen de geëxecuteerde krachtens deze titel aan de executant verschuldigd is;
 - d. een keuze van woonplaats ten kantore van de deurwaarder;
 - e. indien het beslag wordt gelegd op de vordering tot betaling van de koopsom van een onroerende zaak, nadat de koop van de zaak is ingeschreven in de openbare registers, bedoeld in afdeling 2 van titel 1 van Boek 3 van het Burgerlijk Wetboek, op de wijze die is voorgeschreven in artikel 3 van Boek 7 van het Burgerlijk Wetboek: een vermelding dat in weerwil van het beslag de koopsom aan de notaris kan worden betaald;
-- f. indien het beslag wordt gelegd op een vordering als bedoeld in artikel 475, eerste lid, die een natuurlijk persoon op een bank als bedoeld in artikel 1:1 Wet op het financieel toezicht heeft: een vermelding van het bedrag waarop op grond van artikel 475a, vijfde lid, het beslag niet geldig is.
+- f. indien het beslag wordt gelegd op een vordering als bedoeld in artikel 475, eerste lid, die een natuurlijk persoon op een bank als bedoeld in artikel 1:1 Wet op het financieel toezicht heeft: een vermelding van het bedrag waarop op grond van artikel 475a, vijfde lid, het beslag niet geldig is;
+- g. Indien betekening aan het elektronisch adres van de derde-beslagene als bedoeld in het derde lid niet mogelijk is: de reden van deze onmogelijkheid.
 
 **2.** De deurwaarder laat aan de derde-beslagene afschrift van het beslagexploot en van de executoriale titel uit hoofde waarvan het beslag wordt gelegd, alsmede een formulier volgens een bij algemene maatregel van bestuur vast te stellen model, waarop de verklaring bedoeld in artikel 476b kan worden gedaan. De deurwaarder en de derde-beslagene kunnen overeenkomen af te zien van het laten van dit formulier.
 

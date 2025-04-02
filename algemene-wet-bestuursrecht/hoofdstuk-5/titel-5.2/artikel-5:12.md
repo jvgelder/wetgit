@@ -4,4 +4,4 @@
 
 **2.** Een toezichthouder toont zijn legitimatiebewijs desgevraagd aanstonds.
 
-**3.** Het legitimatiebewijs bevat een foto van de toezichthouder en vermeldt in ieder geval diens naam en hoedanigheid. Het model van het legitimatiebewijs wordt vastgesteld bij regeling van Onze Minister van Veiligheid en Justitie.
+**3.** Het legitimatiebewijs bevat een foto van de toezichthouder en vermeldt in ieder geval diens naam en hoedanigheid. Het model van het legitimatiebewijs wordt vastgesteld bij regeling van Onze Minister van Justitie en Veiligheid.

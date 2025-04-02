@@ -4,4 +4,4 @@
 
 **2.** Aan de schuldenaar die de in het eerste lid bedoelde baten heeft uitgekeerd aan hem die zich door middel van het toonder- of orderpapier als gerechtigd tot die baten heeft gelegitimeerd, kan evenwel dit beslag niet worden tegengeworpen.
 
-**3.** De artikelen 475i , 476 en 478 zijn van overeenkomstige toepassing.
+**3.** De artikelen 475i, eerste lid , 476 en 478 zijn van overeenkomstige toepassing.

@@ -4,7 +4,7 @@
 
 - a. in geval van benoeming van een ouder tot curator een bereidverklaring als bedoeld in artikel 280 onder b niet is vereist;
 - b. voor rechtbank of rechter wordt gelezen kantonrechter;
-- c. aan de raad voor de kinderbescherming terzake geen bevoegdheden toekomen;
+- c. aan de raad voor de kinderbescherming ter zake geen bevoegdheden toekomen;
 - d. de curator te allen tijde hetzij op eigen verzoek, hetzij wegens gewichtige redenen of omdat hij niet meer voldoet aan de eisen om curator te kunnen worden, door de kantonrechter kan worden ontslagen, zulks op verzoek van de medecurator of degene die gerechtigd is de curatele te verzoeken als bedoeld in artikel 379, dan wel ambtshalve. Artikel 448, tweede lid, derde lid en vijfde lid, is van overeenkomstige toepassing;
 - e. de curator de rekening en verantwoording, bedoeld in artikel 374, aflegt ten overstaan van de bij het einde van zijn bewind ter zake bevoegde kantonrechter.
 
