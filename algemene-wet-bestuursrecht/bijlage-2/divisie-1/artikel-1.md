@@ -141,10 +141,8 @@ Wet gewasbeschermingsmiddelen en biociden: artikel 108
 
 Wet luchtvaart:
 
-- a. de artikelen 8.15, eerste lid, en 8.25fa
-- b. artikel 8.43, eerste lid, voor zover het betreft een besluit tot wijziging van een luchthavenbesluit die alleen strekt tot aanpassing van dat besluit aan het bepaalde bij of krachtens de Omgevingswet
-- c. de artikelen 8.70, eerste lid, en 10.15, eerste lid, voor zover het betreft de luchthavens Lelystad, Rotterdam en Eindhoven of een besluit tot wijziging van een luchthavenbesluit die alleen strekt tot aanpassing van dat besluit aan het bepaalde bij of krachtens de Omgevingswet
-- d. artikel 10.27, eerste lid, voor zover het betreft een vergunning voor burgermedegebruik door tussenkomst van een burgerexploitant voor de luchthaven Eindhoven
+- a. artikel 8.25fa
+- b. de artikelen 8.43, eerste lid, 8.70, eerste lid, en 10.15, eerste lid, voor zover het betreft een besluit tot wijziging van een luchthavenbesluit die alleen strekt tot aanpassing van dat besluit aan het bepaalde bij of krachtens de Omgevingswet
 
 Wet melding collectief ontslag
 
