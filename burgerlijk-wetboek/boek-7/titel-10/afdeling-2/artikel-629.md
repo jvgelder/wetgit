@@ -4,7 +4,7 @@
 
 **2.** In afwijking van lid 1 geldt het in dat lid bedoelde recht voor een tijdvak van zes weken voor de werknemer die:
 
-- a. doorgaans op minder dan vier dagen per week uitsluitend of nagenoeg uitsluitend diensten verricht ten behoeve van het huishouden van de natuurlijke persoon tot wie hij in dienstbetrekking staat; of
+- a. doorgaans op minder dan vier dagen per week uitsluitend of nagenoeg uitsluitend diensten verricht ten behoeve van het huishouden van de natuurlijke persoon tot wie hij in dienstbetrekking staat, tenzij het verrichten van deze diensten geheel of gedeeltelijk betaald wordt vanuit een, bij regeling van Onze Minister van Sociale Zaken en Werkgelegenheid, in overeenstemming met Onze Minister van Financiën, aan te wijzen regeling voor publieke financiering van deze diensten; of
 - b. de in artikel 7, onderdeel a, van de Algemene Ouderdomswet bedoelde leeftijd heeft bereikt.
 
 Indien de ongeschiktheid wegens ziekte een aanvang heeft genomen voor de datum waarop de werknemer de in onderdeel b bedoelde leeftijd heeft bereikt, geldt vanaf die datum de in dit lid genoemde termijn, voor zover het totale tijdvak niet meer bedraagt dan 104 weken.
