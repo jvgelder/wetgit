@@ -8,7 +8,7 @@
 
 **4.** Vorderingen die recht geven op iets anders dan betaling van een geldsom of dan levering van roerende zaken die geen registergoederen zijn, of van rechten aan toonder of order, vallen slechts onder het beslag, voor zover zij in het beslagexploot uitdrukkelijk zijn omschreven.
 
-**5.** Een beslag als bedoeld in artikel 475, eerste lid, op geldmiddelen die een natuurlijk persoon aanhoudt bij een bank is slechts geldig voor zover het de bedragen genoemd in het eerste lid van artikel 475da gedurende een kalendermaand overtreft. Bij of krachtens algemene maatregel van bestuur kunnen nadere regels worden gesteld inzake de uitvoering van dit beslag.
+**5.** Een beslag als bedoeld in artikel 475, eerste lid, op geldmiddelen die een natuurlijk persoon aanhoudt bij een bank is slechts geldig voor zover het de bedragen genoemd in het eerste lid van artikel 475da gedurende een maand overtreft. Bij of krachtens algemene maatregel van bestuur kunnen nadere regels worden gesteld inzake de uitvoering van dit beslag.
 
 **6.** Indien de geëxecuteerde op grond van de basisregistratie personen geen woonadres in Nederland heeft en geen vaste woon- of verblijfplaats buiten Nederland, is een beslag als bedoeld in het vijfde lid slechts geldig voor zover het de helft van de bedragen genoemd in het eerste lid van artikel 475da gedurende een maand overtreft. Indien de geëxecuteerde buiten Nederland een vaste woon- of verblijfplaats heeft, kan de geëxecuteerde de kantonrechter verzoeken het vijfde lid van toepassing te verklaren.
 
