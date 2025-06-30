@@ -1,6 +1,6 @@
 # Artikel 734
 
-**1.** Op een beslag als bedoeld in deze afdeling zijn de voorschriften betreffende conservatoir beslag tot verhaal van geldvorderingen van overeenkomstige toepassing, behoudens voor zover dit zou leiden tot toepasselijkheid van de artikelen 447, 448 en 505, derde lid, en 541.
+**1.** Op een beslag als bedoeld in deze afdeling zijn de voorschriften betreffende conservatoir beslag tot verhaal van geldvorderingen van overeenkomstige toepassing, behoudens voor zover dit zou leiden tot toepasselijkheid van de artikelen 447, 448 en 505, derde lid.
 
 **2.** In geval van overeenkomstige toepassing van artikel 444b treedt de waarde van het in beslag te nemen goed in de plaats van het bedrag van de vordering waarvoor beslag is gelegd.
 

@@ -14,7 +14,7 @@
 
 **5.** Het griffierecht dient binnen vier weken na verzending van de mededeling van de griffier te zijn bijgeschreven op de rekening van het gerecht dan wel ter griffie te zijn gestort.
 
-**6.** Indien het bedrag niet tijdig is bijgeschreven of gestort, is het beroep niet-ontvankelijk, tenzij redelijkerwijs niet kan worden geoordeeld dat de indiener in verzuim is geweest.
+**6.** Indien het bedrag niet tijdig is bijgeschreven of gestort, is het beroep niet-ontvankelijk, tenzij redelijkerwijs niet kan worden geoordeeld dat de indiener in verzuim is geweest. In afwijking van de eerste zin blijft niet-ontvankelijkverklaring achterwege, indien aannemelijk is dat de indiener van het beroepschrift op de datum waarop het bedrag uiterlijk moet zijn bijgeschreven of gestort, in betalingsonmacht verkeert.
 
 **7.** Indien het beroep wordt ingetrokken omdat het bestuursorgaan geheel of gedeeltelijk aan de indiener van het beroepschrift is tegemoetgekomen, vergoedt het bestuursorgaan aan de indiener het door deze betaalde griffierecht.
 

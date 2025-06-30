@@ -10,6 +10,6 @@
 
 **2.** Het openbaar ministerie kan beroep instellen binnen veertien dagen na de beslissing van de rechter en de veroordeelde binnen veertien dagen na de betekening van de beslissing van de rechter.
 
-**3.** Indien de vordering tot verlenging van de terbeschikkingstelling is toegewezen, doch artikel 6:6:13, vijfde lid, is toegepast, kan tegen de beslissing ter zake van verlenging slechts gelijktijdig met de beslissing omtrent de voorwaardelijke beëindiging van de verpleging van overheidswege beroep worden ingesteld.
+**3.** Indien de vordering tot verlenging van de terbeschikkingstelling is toegewezen, doch artikel 6:6:13, zesde lid, is toegepast, kan tegen de beslissing ter zake van verlenging slechts gelijktijdig met de beslissing omtrent de voorwaardelijke beëindiging van de verpleging van overheidswege beroep worden ingesteld.
 
 **4.** De artikelen 409, eerste lid, 410, 449, eerste lid, 450 tot en met 454 en 455, eerste lid, zijn van overeenkomstige toepassing.

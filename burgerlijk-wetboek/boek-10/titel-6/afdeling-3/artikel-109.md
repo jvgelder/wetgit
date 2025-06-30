@@ -8,4 +8,4 @@
 
 **2.** Een adoptie als bedoeld in lid 1 wordt slechts erkend indien de rechter heeft vastgesteld dat aan de in dat lid genoemde voorwaarden voor erkenning is voldaan. Toepasselijk is de procedure van artikel 26 van Boek 1 .
 
-**3.** De rechter die vaststelt dat aan de voorwaarden voor erkenning van de adoptie is voldaan, geeft ambtshalve een last tot toevoeging van een latere vermelding van de adoptie aan de daarvoor in aanmerking komende akte van de burgerlijke stand. De artikelen 25 lid 6, 25c lid 3 en 25g lid 2 van Boek 1 zijn van overeenkomstige toepassing.
+**3.** De rechter die vaststelt dat aan de voorwaarden voor erkenning van de adoptie is voldaan, geeft ambtshalve een last tot toevoeging van een latere vermelding van de adoptie aan de daarvoor in aanmerking komende akte van de burgerlijke stand. De artikelen 25 lid 5, 25c lid 3 en 25g lid 2 van Boek 1 zijn van overeenkomstige toepassing.

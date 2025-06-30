@@ -1,6 +1,6 @@
 # Artikel 4:19
 
-**1.** Het bezwaar, beroep of hoger beroep tegen de beschikking op de aanvraag heeft mede betrekking op een beschikking tot vaststelling van de hoogte van de dwangsom, voorzover de belanghebbende deze beschikking betwist.
+**1.** Het bezwaar, beroep of hoger beroep tegen de beschikking op de aanvraag heeft mede betrekking op een beschikking tot vaststelling van de hoogte van de dwangsom, voor zover de belanghebbende deze beschikking betwist.
 
 **2.** De bestuursrechter kan de beslissing op het beroep of hoger beroep inzake de beschikking tot vaststelling van de hoogte van de dwangsom echter verwijzen naar een ander orgaan, indien behandeling door dit orgaan gewenst is.
 

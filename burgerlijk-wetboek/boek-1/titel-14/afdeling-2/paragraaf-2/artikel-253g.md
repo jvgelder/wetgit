@@ -6,4 +6,4 @@
 
 **3.** Het verzoek om de overlevende ouder met het gezag te belasten wordt slechts afgewezen, indien de rechter oordeelt dat het belang van de minderjarige zich tegen inwilliging verzet.
 
-**4.** De bepaling van het voorgaande lid is mede van toepassing indien de overleden ouder een voogd had aangewezen overeenkomstig artikel 292 van dit boek.
+**4.** Het derde lid is mede van toepassing indien de overleden ouder een voogd had aangewezen overeenkomstig artikel 292 van dit boek.

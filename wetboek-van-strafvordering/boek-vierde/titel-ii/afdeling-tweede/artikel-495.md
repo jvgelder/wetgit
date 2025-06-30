@@ -14,4 +14,4 @@
 
 **5.** Bij toepassing van het vierde lid kan de rechter recht doen volgens de artikelen 77g tot en met 77gg van het Wetboek van Strafrecht indien hij daartoe grond vindt in de persoonlijkheid van de dader of de omstandigheden waaronder het feit is begaan.
 
-**6.** Het bepaalde in het vijfde lid is van overeenkomstige toepassing wanneer het afzonderlijke strafbare feiten betreft die op grond van artikel 263 of artikel 287 gevoegd zijn behandeld.
+**6.** Het bepaalde in het vijfde lid is van overeenkomstige toepassing wanneer het afzonderlijke strafbare feiten betreft die op grond van artikel 259 of artikel 285 gevoegd zijn behandeld.

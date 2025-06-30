@@ -2,7 +2,7 @@
 
 **1.** Indien een rechter overeenkomstig de bepalingen van dit boek een beslissing kan nemen inzake de tenuitvoerlegging, is – tenzij in dit hoofdstuk anders is bepaald – tot het nemen van deze beslissing bevoegd het gerecht dat in eerste aanleg kennis heeft genomen van het strafbare feit waarvoor de sanctie is opgelegd waarop de beslissing ziet. Tenzij anders is bepaald kan de rechter deze beslissing ambtshalve, op vordering van het openbaar ministerie, dan wel op verzoek van de veroordeelde nemen.
 
-**2.** In de gevallen waarin de veroordeelde wordt vervolgd wegens een strafbaar feit en de behandeling van een beslissing als bedoeld in het eerste lid op vordering van het openbaar ministerie gelijktijdig geschiedt met de behandeling van het feit waarvoor de veroordeelde wordt vervolgd, is het gerecht bevoegd dat kennis neemt van dat feit.
+**2.** In de gevallen waarin de veroordeelde wordt vervolgd wegens een strafbaar feit en de behandeling van een beslissing als bedoeld in het eerste lid op vordering van het openbaar ministerie gelijktijdig geschiedt met de behandeling van het feit waarvoor de veroordeelde wordt vervolgd, is het gerecht bevoegd dat kennis neemt van dat feit. De kantonrechter is slechts bevoegd tot kennisneming van de vordering indien hij bevoegd is tot kennisneming van de feiten ter zake waarvan de veroordeling is uitgesproken waarop de vordering betrekking heeft.
 
 **3.** In het geval van de tenuitvoerlegging van een buitenlandse rechterlijke beslissing is tot het nemen van een beslissing als bedoeld in het eerste lid tevens het gerecht bevoegd dat het verlof tot tenuitvoerlegging, bedoeld in artikel 31, eerste lid, van de Wet overdracht tenuitvoerlegging strafvonnissen, heeft verleend, danwel het gerecht in het arrondissement waar toezicht wordt gehouden op de naleving van de aan de veroordeelde opgelegde verplichtingen.
 
@@ -14,7 +14,7 @@
 
 **7.** - a. De zaak wordt behandeld en beslist door een enkelvoudige kamer.
 - b. In afwijking van het bepaalde onder a, wordt de zaak behandeld en beslist door een meervoudige kamer indien:
-  - 1°. de vordering van het openbaar ministerie strekt tot vrijheidsbeneming van een jaar of meer, dan wel een half jaar of meer in geval van een jeugdige;
+  - 1°. de vordering van het openbaar ministerie strekt tot vrijheidsbeneming van meer dan een jaar, dan wel meer dan een half jaar in geval van een jeugdige;
   - 2°. de rechter die kennisneemt van de zaak aanstonds oordeelt dat deze door een meervoudige kamer moet worden behandeld;
   - 3°. de zaak op grond van het tweede lid wordt behandeld door een meervoudige kamer.
 - c. De rechter-commissaris neemt spoedeisende, tijdelijke en voorlopige beslissingen in het kader van de tenuitvoerlegging.

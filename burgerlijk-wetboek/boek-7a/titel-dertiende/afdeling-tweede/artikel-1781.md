@@ -1,5 +1,5 @@
 # Artikel 1781
 
-**1.** Die iets ter leen ontvangt is gehouden, als een goed huisvader, voor de bewaring en het behoud van de geleende zaak te zorgen.
+**1.** Die iets ter leen ontvangt is gehouden, als een zorgvuldig en redelijk handelend persoon, voor de bewaring en het behoud van de geleende zaak te zorgen.
 
 **2.** Hij mag daarvan geen ander gebruik maken dan hetwelk de aard der zaak medebrengt, of bij de overeenkomst bepaald is.

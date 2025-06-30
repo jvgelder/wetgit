@@ -15,6 +15,6 @@
 **4.** Lid 3, onderdeel b, is niet van toepassing indien de handelaar:
 
 - a. aantoont dat de digitale omgeving van de consument niet compatibel is met de technische vereisten van de digitale inhoud of digitale dienst;
-- b. de consument vóór het sluiten van de overeenkomst op duidelijke en begrijpelijke wijze op de hoogte is gesteld van deze vereisten.
+- b. de consument vóór het sluiten van de overeenkomst op duidelijke en begrijpelijke wijze op de hoogte heeft gesteld van deze vereisten.
 
 **5.** Voor zover het redelijkerwijs mogelijk en noodzakelijk is, geeft de consument de handelaar gelegenheid om met de technisch beschikbare middelen die voor de consument het minst ingrijpend zijn na te gaan of de oorzaak van het gebrek van de digitale inhoud of digitale dienst toe te schrijven is aan diens digitale omgeving. Indien de consument dit verzuimt en de handelaar heeft de consument voor het sluiten van de overeenkomst op duidelijke en begrijpelijke wijze van de medewerkingsplicht op de hoogte gesteld, bewijst de consument dat het gebrek bestond op het tijdstip bedoeld in artikel 50ag lid 2.

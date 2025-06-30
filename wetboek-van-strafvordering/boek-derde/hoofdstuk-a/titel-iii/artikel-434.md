@@ -1,6 +1,6 @@
 # Artikel 434
 
-**1.** De griffier van het gerecht, dat het vonnis of arrest heeft gewezen waartegen beroep in cassatie is ingesteld, zendt de stukken van het geding zo spoedig mogelijk aan de griffier van de Hoge Raad.
+**1.** De griffier van het gerecht, dat het vonnis of arrest heeft gewezen waartegen beroep in cassatie is ingesteld, zendt de stukken van het geding zo spoedig mogelijk aan de griffier van de Hoge Raad. De Hoge Raad bepaalt op welke wijze de stukken van het geding aan de Hoge Raad worden verstrekt.
 
 **2.** Indien door het openbaar ministerie beroep in cassatie is ingesteld tegen een vonnis waartegen voor de verdachte nog hoger beroep openstaat, geschiedt de in het eerste lid bedoelde inzending niet of wordt zij, heeft zij ten onrechte plaatsgehad, geacht niet eerder te hebben plaatsgevonden, dan nadat de termijn voor het hoger beroep is verstreken.
 
