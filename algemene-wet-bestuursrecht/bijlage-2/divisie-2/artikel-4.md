@@ -59,6 +59,8 @@ Prijzennoodwet
 
 Prijzenwet
 
+Rijkswet nationaliteit zeeschepen
+
 Scheepvaartverkeerswet: de artikelen 14a, tweede lid, eerste volzin, en 15ba, eerste lid
 
 Spoorwegwet: artikel 63, tweede lid, hoofdstuk 5, paragraaf 2, en artikel 71, tweede lid
@@ -122,8 +124,6 @@ Wet marktordening gezondheidszorg, met uitzondering van beschikkingen van de Ned
 
 Wet medewerking verdedigingsvoorbereiding
 
-Wet nationaliteit zeeschepen in rompbevrachting
-
 Wet op de architectentitel, met inbegrip van een besluit inzake een aanwijzing als bedoeld in de artikelen 9, eerste lid, onderdeel j, 10, eerste lid, onderdeel f, 11, eerste lid, onderdeel f, en 12, eerste lid, onderdeel f, dat kan worden aangemerkt als algemeen verbindend voorschrift als bedoeld in artikel 8:3, eerste lid, van de Algemene wet bestuursrecht, tenzij het betreft een besluit als bedoeld in artikel 8:4, derde lid, onderdeel b, van de Algemene wet bestuursrecht
 
 Wet op het accountantsberoep
@@ -131,7 +131,7 @@ Wet op het accountantsberoep
 Wet op het financieel toezicht:
 
 - a. artikel 1:26, eerste en tweede lid, de afdelingen 3A.1.3, 3A.1.4, 3A.1.5, 3A.2.3 en 3A.2.4 en de artikelen 5:77, eerste lid, en 5:81, derde lid
-- b. een besluit terzake van het ingevolge artikel 5:76, tweede lid, of 5:80b, vijfde lid, bepaalde, met uitzondering van een besluit tot het opleggen van een bestuurlijke boete als bedoeld in artikel 1:80
+- b. een besluit ter zake van het ingevolge artikel 5:76, tweede lid, of 5:80b, vijfde lid, bepaalde, met uitzondering van een besluit tot het opleggen van een bestuurlijke boete als bedoeld in artikel 1:80
 
 Wet personenvervoer 2000, met uitzondering van de artikelen 56, eerste lid, 59, eerste lid, 94, eerste lid, en 96, eerste lid
 
@@ -140,8 +140,6 @@ Wet terugvordering staatssteun: artikel 3
 Wet uitvoering Internationaal Energieprogramma
 
 Wet verbod pelsdierhouderij
-
-Wet van 22 juni 1994 tot wijziging van het Burgerlijk Wetboek, het Wetboek van Burgerlijke Rechtsvordering, het Wetboek van Koophandel en de Wet nationaliteit zeeschepen in rompbevrachting (wijziging voorwaarden nationaliteitsverlening en registratie zeeschepen) (Stb. 1994, 507) : een verklaring als bedoeld in artikel V, eerste lid
 
 Wet vermindering afdracht loonbelasting en premie voor de volksverzekeringen: een besluit genomen door een van de in artikel 30, eerste lid, genoemde bestuursorganen, tenzij toepassing of mede toepassing is gegeven aan artikel 26
 
@@ -152,8 +150,6 @@ Wet voorraadvorming aardolieproducten 2012, met uitzondering van artikel 26 en m
 Wet wegvervoer goederen
 
 Wet windenergie op zee: artikelen 15, vierde lid, 16, 17, 21, tweede lid, en 25
-
-Wetboek van Koophandel: artikel 311a
 
 Winkeltijdenwet
 
