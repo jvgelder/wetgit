@@ -35,6 +35,8 @@ Hamsterwet
 
 Implementatiewet registratie uiteindelijk belanghebbenden van trusts en soortgelijke juridische constructies, met uitzondering van de artikelen 22 en 23
 
+Instellingswet Autoriteit Consument en Markt: artikel 12w, voor zover het betreft de openbaarmaking van een besluit waartegen beroep kan worden ingesteld bij het College van Beroep voor het bedrijfsleven
+
 Kaderwet EZK- en LNV-subsidies
 
 Landbouwkwaliteitswet
