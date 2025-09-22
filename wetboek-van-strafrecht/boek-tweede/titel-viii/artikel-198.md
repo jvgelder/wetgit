@@ -1,6 +1,6 @@
 # Artikel 198
 
-**1.** Hij die opzettelijk enig goed aan het krachtens de wet daarop gelegd beslag of aan een gerechtelijke bewaring onttrekt of, wetende dat het daaraan onttrokken is, verbergt, wordt gestraft met gevangenisstraf van ten hoogste vier jaren of geldboete van de vierde categorie.
+**1.** Hij die opzettelijk enig goed aan het krachtens de wet daarop gelegd beslag of aan een gerechtelijke bewaring onttrekt of, wetende dat het daaraan onttrokken is, verbergt, wordt gestraft met gevangenisstraf van ten hoogste vier jaren of geldboete van de vijfde categorie.
 
 **2.** Met dezelfde straf wordt gestraft hij die opzettelijk enig krachtens de wet in beslag genomen goed vernielt, beschadigt of onbruikbaar maakt.
 
