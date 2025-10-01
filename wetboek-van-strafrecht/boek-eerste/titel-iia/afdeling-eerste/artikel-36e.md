@@ -15,7 +15,7 @@
 
 **6.** Onder voorwerpen worden verstaan alle zaken en alle vermogensrechten.
 
-**7.** Bij het vaststellen van het bedrag van het wederrechtelijk verkregen voordeel op grond van het eerste en tweede lid ter zake van strafbare feiten die door twee of meer personen zijn gepleegd, kan de rechter bepalen dat deze hoofdelijk dan wel voor een door hem te bepalen deel aansprakelijk zijn voor de gezamenlijke betalingsverplichting.
+**7.** Bij het vaststellen van het bedrag van het wederrechtelijk verkregen voordeel op grond van het eerste, tweede en derde lid ter zake van strafbare feiten die door twee of meer personen zijn gepleegd, kan de rechter bepalen dat deze hoofdelijk dan wel voor een door hem te bepalen deel aansprakelijk zijn voor de gezamenlijke betalingsverplichting. Bij het vaststellen van het bedrag van het wederrechtelijk verkregen voordeel op grond van het derde lid moet voor de toepassing van de vorige zin tevens aannemelijk zijn dat de veroordeelden een economische eenheid vormden die het wederrechtelijk verkregen voordeel heeft genoten.
 
 **8.** De rechter kan bij de bepaling van de hoogte van het voordeel kosten in mindering brengen die rechtstreeks in verband staan met het begaan van strafbare feiten, bedoeld in het eerste tot en met derde lid, en die redelijkerwijs voor aftrek in aanmerking komen.
 
