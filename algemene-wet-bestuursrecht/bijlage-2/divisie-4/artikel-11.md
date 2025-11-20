@@ -60,6 +60,8 @@ Uitvoeringswet cyberbeveiligingsverordening
 
 Uitvoeringswet datagovernanceverordening: artikel 8
 
+Uitvoeringswet dataverordening: artikelen 2, 5, eerste lid, en 8, eerste lid
+
 Uitvoeringswet digitaledienstenverordening: paragraaf 2.2
 
 Uitvoeringswet digitalemarktenverordening
