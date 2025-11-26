@@ -105,6 +105,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
   - [Afdeling 9.2.1 Algemene bepalingen](hoofdstuk-9/titel-9.2/afdeling-9.2.1/)
   - [Afdeling 9.2.2 Bevoegdheid](hoofdstuk-9/titel-9.2/afdeling-9.2.2/)
   - [Afdeling 9.2.3 Procedure](hoofdstuk-9/titel-9.2/afdeling-9.2.3/)
+  - [Afdeling 9.2.4 Openbaarheid](hoofdstuk-9/titel-9.2/afdeling-9.2.4/)
 - [Titel 10.1 Mandaat, delegatie en attributie](hoofdstuk-10/titel-10.1/)
   - [Afdeling 10.1.1 Mandaat](hoofdstuk-10/titel-10.1/afdeling-10.1.1/)
   - [Afdeling 10.1.2 Delegatie](hoofdstuk-10/titel-10.1/afdeling-10.1.2/)
