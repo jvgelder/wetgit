@@ -1,0 +1,3 @@
+# Artikel 2:14
+
+Een ander bericht dan een bericht als bedoeld in artikel 2:13, eerste lid, kan elektronisch aan een bestuursorgaan worden verzonden voor zover het bestuursorgaan kenbaar heeft gemaakt dat deze weg is geopend. Het bestuursorgaan kan nadere eisen stellen.

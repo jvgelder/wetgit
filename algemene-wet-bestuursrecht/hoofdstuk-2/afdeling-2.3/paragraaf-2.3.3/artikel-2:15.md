@@ -1,0 +1,7 @@
+# Artikel 2:15
+
+**1.** Een bestuursorgaan kan elektronisch verschafte gegevens en bescheiden weigeren voor zover de aanvaarding daarvan tot een onevenredige belasting voor het bestuursorgaan zou leiden.
+
+**2.** Een bestuursorgaan kan een elektronisch verzonden bericht weigeren voor zover de betrouwbaarheid of vertrouwelijkheid van het bericht onvoldoende is gewaarborgd, gelet op de aard en de inhoud van het bericht en het doel waarvoor het wordt gebruikt.
+
+**3.** Het bestuursorgaan deelt een weigering op grond van dit artikel zo spoedig mogelijk aan de afzender mee.
