@@ -8,4 +8,4 @@
 
 **4.** Een volgend verzoek om wraking van dezelfde rechter wordt niet in behandeling genomen, tenzij feiten of omstandigheden worden voorgedragen die pas na het eerdere verzoek aan de verzoeker bekend zijn geworden.
 
-**5.** Geschiedt het verzoek ter zitting, dan wordt het onderzoek ter zitting geschorst.
+**5.** Geschiedt het verzoek ter zitting, dan wordt het onderzoek ter zitting geschorst. De rechter wiens wraking is verzocht, onthoudt zich van het verder behandelen van de zaak, waaronder begrepen het nemen van beslissingen, tenzij dit geen uitstel duldt.

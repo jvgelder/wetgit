@@ -1,6 +1,6 @@
 # Artikel 207
 
-**1.** Hij die in de gevallen waarin een wettelijk voorschrift een verklaring onder ede vordert of daaraan rechtsgevolgen verbindt, mondeling of schriftelijk, persoonlijk of door een bijzonder daartoe gemachtigde, opzettelijk een valse verklaring onder ede aflegt, wordt gestraft met gevangenisstraf van ten hoogste zes jaren of geldboete van de vierde categorie.
+**1.** Hij die in de gevallen waarin een wettelijk voorschrift een verklaring onder ede vordert of daaraan rechtsgevolgen verbindt, mondeling of schriftelijk, persoonlijk of door een bijzonder daartoe gemachtigde, opzettelijk een valse verklaring onder ede aflegt, wordt gestraft met gevangenisstraf van ten hoogste zes jaren of geldboete van de vijfde categorie.
 
 **2.** Indien de valse verklaring is afgelegd in een strafzaak ten nadele van de beklaagde of verdachte, wordt de schuldige gestraft met gevangenisstraf van ten hoogste negen jaren of geldboete van de vijfde categorie.
 

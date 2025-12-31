@@ -16,7 +16,7 @@ die welker rechtsgebied grenst aan de territoriale zee alsmede de rechtbank Amst
 
 de rechtbank Amsterdam, de rechtbank Oost-Brabant, de rechtbank Overijssel en de rechtbank Rotterdam, indien de officier van justitie bij het landelijk parket met de vervolging van het strafbare feit is belast;
 
-de rechtbank Amsterdam, de rechtbank Oost-Brabant, de rechtbank Overijssel en de rechtbank Rotterdam ten aanzien van bij algemene maatregel van bestuur aan te wijzen strafbare feiten met de vervolging waarvan de officier van justitie bij het functioneel parket is belast.
+de rechtbank Amsterdam, de rechtbank Oost-Brabant, de rechtbank Overijssel en de rechtbank Rotterdam, indien de officier van justitie bij het functioneel parket met de vervolging van het strafbare feit is belast.
 
 **2.** In geval van gelijktijdige vervolging bij meer dan ééne rechtbank blijft uitsluitend bevoegd de rechtbank die in deze rangschikking eerder is geplaatst, of, indien het rechtbanken betreft, welke in deze rangschikking dezelfde plaats innemen, de rechtbank waarbij de vervolging het eerst is ingesteld.
 
