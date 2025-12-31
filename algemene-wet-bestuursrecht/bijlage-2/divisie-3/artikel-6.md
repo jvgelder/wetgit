@@ -38,7 +38,7 @@ Wet Centraal Orgaan opvang asielzoekers: de in artikel 5, eerste en tweede lid, 
 
 Wet financiële voorzieningen privatisering ABP
 
-Wet milieubeheer: de artikelen 18.16a, eerste, tweede of vijfde lid, 18.16b, eerste lid, 18.16c, eerste lid, en 18.16s, eerste lid
+Wet milieubeheer: de artikelen 18.16a, eerste, tweede of vijfde lid, 18.16b, eerste lid, 18.16c en 18.16s, eerste lid
 
 Wet op de inlichtingen- en veiligheidsdiensten 2017: hoofdstuk 5
 
