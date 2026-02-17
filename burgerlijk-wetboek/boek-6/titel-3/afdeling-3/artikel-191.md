@@ -1,5 +1,7 @@
 # Artikel 191
 
-**1.** De rechtsvordering tot schadevergoeding van de benadeelde tegen de producent ingevolge artikel 185, eerste lid, verjaart door verloop van drie jaren na de aanvang van de dag, volgende op die waarop de benadeelde met de schade, het gebrek en de identiteit van de producent bekend is geworden of had moeten worden.
+De rechtsvordering tot schadevergoeding van de benadeelde tegen de marktdeelnemer ingevolge artikel 185 lid 1 verjaart door verloop van drie jaren na de aanvang van de dag waarop de benadeelde bekend is geworden of redelijkerwijs had moeten worden met:
 
-**2.** Het recht op schadevergoeding van de benadeelde jegens de producent ingevolge artikel 185, eerste lid, vervalt door verloop van tien jaren na de aanvang van de dag, volgende op die waarop de producent de zaak die de schade heeft veroorzaakt, in het verkeer heeft gebracht. Hetzelfde geldt voor het recht van een derde die mede voor de schade aansprakelijk is, terzake van regres jegens de producent.
+- a. de schade;
+- b. het gebrek; en
+- c. de identiteit van de betrokken marktdeelnemer die op grond van artikel 187 voor die schade aansprakelijk kan worden gesteld.
