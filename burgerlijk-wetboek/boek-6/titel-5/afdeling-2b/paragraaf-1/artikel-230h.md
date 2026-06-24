@@ -8,7 +8,7 @@
 **2.** Deze afdeling is niet van toepassing op een overeenkomst:
 
 - a. buiten de verkoopruimte waarbij de verbintenis van de consument tot betaling ten hoogste 50 euro bedraagt;
-- b. betreffende financiële producten, financiële diensten en fondsvorming als bedoeld in artikel 230w lid 1, onderdeel c, met uitzondering van de paragrafen 1 en 6 van deze afdeling;
+- b. betreffende financiële producten, financiële diensten en fondsvorming als bedoeld in artikel 230w lid 1, onderdeel c, met uitzondering van paragraaf 6 van deze afdeling;
 - c. betreffende sociale dienstverlening, met inbegrip van sociale huisvesting, kinderzorg en ondersteuning van gezinnen of personen in permanente of tijdelijke nood, waaronder langdurige zorg;
 - d. betreffende gezondheidszorg zoals omschreven in artikel 3 onderdeel a van Richtlijn 2011/24/EU van het Europees Parlement en de Raad van 9 maart 2011 betreffende de toepassing van de rechten van patiënten bij grensoverschrijdende gezondheidszorg (Pb L 88/45), ongeacht of deze diensten al dan niet via gezondheidszorgfaciliteiten worden verleend;
 - e. betreffende gokactiviteiten waarbij bij kansspelen een inzet met een waarde in geld wordt gedaan, met inbegrip van loterijen, casinospelen en weddenschappen;
