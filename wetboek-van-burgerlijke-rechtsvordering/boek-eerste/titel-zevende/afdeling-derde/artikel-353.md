@@ -4,3 +4,10 @@
 
 **2.** De artikelen 224 en 224a zijn van toepassing in hoger beroep.
 
+**3.** Niettemin is de oorspronkelijke verweerder, eiser zijnde in hoger beroep, niet gehouden tot zekerheidstelling.
+
+**4.** De verweerder in hoger beroep is daartoe evenmin gehouden, zelfs niet bij het instellen van incidenteel hoger beroep.
+
+**5.** De in eerste aanleg gestelde zekerheid blijft ook verbonden voor de kosten van hoger beroep.
+
+**6.** De zekerheidstelling wordt gevorderd vóór alle weren van rechten.
