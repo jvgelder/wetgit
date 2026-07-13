@@ -1,6 +1,6 @@
 # Artikel 414
 
-**1.** Artikel 224 is van toepassing in cassatie.
+**1.** De artikelen 224 en 224a zijn van toepassing in cassatie.
 
 **2.** Niettemin is de oorspronkelijke verweerder, eiser zijnde in cassatie, niet gehouden tot zekerheidstelling.
 
