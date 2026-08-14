@@ -12,6 +12,8 @@ Bankwet 1998: artikel 9c, eerste en tweede lid
 
 Burgerlijk Wetboek: de artikelen 63d, tweede lid, 156 en 266 van Boek 2
 
+Cyberbeveiligingswet, voor zover het een besluit betreft dat betrekking heeft op een essentiële entiteit of belangrijke entiteit in de sector energie, bankwezen, infrastructuur voor de financiële markt, digitale infrastructuur, beheer van ICT-diensten (business-to-business), post- en koeriersdiensten of productie, verwerking en distributie van levensmiddelen, of de subsector spoor
+
 Drinkwaterwet: artikel 50, derde lid, in samenhang met artikel 70a van de Mededingingswet
 
 Energiewet: de artikelen 3.33, tweede lid, onderdeel e, 5.19, en 5.21
@@ -88,8 +90,6 @@ Wet bestrijding maritieme ongevallen
 
 Wet bestuurlijke boete meldingsplichten door ministers verstrekte subsidies, voor zover de boete is opgelegd ter zake van het niet voldoen aan een bijzondere meldingsplicht die is verbonden aan een krachtens de Kaderwet EZK- en LNV-subsidies verstrekte subsidie
 
-Wet beveiliging netwerk- en informatiesystemen, voor zover het een besluit betreft dat betrekking heeft op een aanbieder van een essentiële dienst in de sectoren energie, digitale infrastructuur, bankwezen, infrastructuur voor de financiële markt en spoor of op een digitaledienstverlener
-
 Wet dieren: artikel 8.7
 
 Wet financiële betrekkingen buitenland 1994
@@ -152,3 +152,5 @@ Wet vermindering afdracht loonbelasting en premie voor de volksverzekeringen: ee
 Wet verplichte beroepspensioenregeling
 
 Wet verplichte deelneming in een bedrijfstakpensioenfonds 2000
+
+Wet weerbaarheid kritieke entiteiten, voor zover het een besluit betreft dat betrekking heeft op een kritieke entiteit in de sector energie, bankwezen, infrastructuur voor de financiële markt, digitale infrastructuur of productie, verwerking en distributie van levensmiddelen, of de subsector spoor
