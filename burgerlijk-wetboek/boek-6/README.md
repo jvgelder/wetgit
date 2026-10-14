@@ -31,7 +31,7 @@ Niet-officiële weergave. De authentieke tekst staat in het Staatsblad.
 - [Titel 3 Onrechtmatige daad](titel-3/)
   - [Afdeling 1 Algemene bepalingen](titel-3/afdeling-1/)
   - [Afdeling 2 Aansprakelijkheid voor personen en zaken](titel-3/afdeling-2/)
-  - [Afdeling 3 Produktenaansprakelijkheid](titel-3/afdeling-3/)
+  - [Afdeling 3 Productaansprakelijkheid](titel-3/afdeling-3/)
   - [Afdeling 3A Oneerlijke handelspraktijken](titel-3/afdeling-3a/)
   - [Afdeling 3B Schending van mededingingsrecht](titel-3/afdeling-3b/)
   - [Afdeling 4 Misleidende en vergelijkende reclame](titel-3/afdeling-4/)
