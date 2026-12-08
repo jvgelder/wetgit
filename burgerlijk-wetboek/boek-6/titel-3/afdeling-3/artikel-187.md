@@ -1,9 +1,18 @@
 # Artikel 187
 
-**1.** Onder product wordt voor de toepassing van deze afdeling verstaan een roerende zaak, ook nadat deze een bestanddeel is gaan vormen van een andere roerende of onroerende zaak, alsmede elektriciteit.
+**1.** De volgende marktdeelnemers zijn aansprakelijk op grond van artikel 185 lid 1:
 
-**2.** Onder "producent" wordt voor de toepassing van artikel 185 tot en met 193 verstaan de fabrikant van een eindprodukt, de producent van een grondstof of de fabrikant van een onderdeel, alsmede een ieder die zich als producent presenteert door zijn naam, zijn merk of een ander onderscheidingsteken op het produkt aan te brengen.
+- a. de fabrikant van een gebrekkig product;
+- b. de fabrikant van een gebrekkige component, indien die component is geïntegreerd in of onderling verbonden is met een product waarover de fabrikant zeggenschap heeft en ertoe heeft geleid dat dat product gebrekkig werd, en onverminderd de in onderdeel a bedoelde aansprakelijkheid van de fabrikant; en
+- c. in het geval van een buiten de Unie gevestigde fabrikant van een product of component, en onverminderd de aansprakelijkheid van die fabrikant:
+  - 1°. de importeur van het gebrekkige product of de gebrekkige component;
+  - 2°. de gemachtigde van de fabrikant; en
+  - 3°. indien er geen in de Unie gevestigde importeur of gemachtigde is, de fulfilmentdienstverlener.
 
-**3.** Onverminderd de aansprakelijkheid van de producent, wordt een ieder die een produkt in de Europese Economische Ruimte invoert om dit te verkopen, te verhuren, te leasen of anderszins te verstrekken in het kader van zijn commerciële activiteiten, beschouwd als producent; zijn aansprakelijkheid is dezelfde als die van de producent.
+De in onderdeel a bedoelde aansprakelijkheid van de fabrikant omvat ook alle schade die is veroorzaakt door een gebrekkige component die is geïntegreerd in of onderling verbonden is met een product waarover die fabrikant zeggenschap heeft.
 
-**4.** Indien niet kan worden vastgesteld wie de producent van het produkt is, wordt elke leverancier als producent ervan beschouwd, tenzij hij de benadeelde binnen een redelijke termijn de identiteit meedeelt van de producent of van degene die hem het produkt heeft geleverd. Indien ten aanzien van een in de Europese Economische Ruimte geïmporteerd produkt niet kan worden vastgesteld wie de importeur van dat produkt is, wordt eveneens elke leverancier als producent ervan beschouwd, tenzij hij de benadeelde binnen een redelijke termijn de identiteit meedeelt van de importeur in de Europese Economische Ruimte of van een leverancier binnen de Europese Economische Ruimte die hem het produkt heeft geleverd.
+**2.** Voor de toepassing van lid 1 wordt als fabrikant beschouwd: een natuurlijke persoon of rechtspersoon die een product ingrijpend wijzigt zonder dat de fabrikant daarover zeggenschap heeft en het product vervolgens in de handel brengt of in gebruik stelt.
+
+**3.** Indien de identiteit van een in lid 1 bedoelde en in de Unie gevestigde marktdeelnemer niet kan worden vastgesteld, is elke distributeur van het gebrekkige product aansprakelijk, tenzij hij, binnen een maand na de ontvangst van een daartoe strekkend verzoek van de benadeelde, de identiteit meedeelt van een in lid 1 bedoelde en in de Unie gevestigde marktdeelnemer of van zijn eigen distributeur die het product aan hem heeft geleverd.
+
+**4.** Lid 3 is van overeenkomstige toepassing op aanbieders van een onlineplatform dat consumenten in staat stelt overeenkomsten op afstand met handelaren te sluiten en die geen marktdeelnemer zijn, voor zover is voldaan aan de voorwaarden van artikel 6 lid 3 van Verordening (EU) 2022/2065.

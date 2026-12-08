@@ -1,14 +1,22 @@
 # Artikel 185
 
-**1.** De producent is aansprakelijk voor de schade veroorzaakt door een gebrek in zijn produkt, tenzij:
+**1.** De marktdeelnemer is aansprakelijk voor de schade van natuurlijke personen veroorzaakt door een gebrekkig product, tenzij:
 
-- a. hij het produkt niet in het verkeer heeft gebracht;
-- b. het, gelet op de omstandigheden, aannemelijk is dat het gebrek dat de schade heeft veroorzaakt, niet bestond op het tijdstip waarop hij het produkt in het verkeer heeft gebracht, dan wel dat dit gebrek later is ontstaan;
-- c. het produkt noch voor de verkoop of voor enige andere vorm van verspreiding met een economisch doel van de producent is vervaardigd, noch is vervaardigd of verspreid in het kader van de uitoefening van zijn beroep of bedrijf;
-- d. het gebrek een gevolg is van het feit dat het produkt in overeenstemming is met dwingende overheidsvoorschriften;
-- e. het op grond van de stand van de wetenschappelijke en technische kennis op het tijdstip waarop hij het produkt in het verkeer bracht, onmogelijk was het bestaan van het gebrek te ontdekken;
-- f. wat de producent van een grondstof of fabrikant van een onderdeel betreft, het gebrek is te wijten aan het ontwerp van het produkt waarvan de grondstof of het onderdeel een bestanddeel vormt, dan wel aan de instructies die door de fabrikant van het produkt zijn verstrekt.
+- a. hij een fabrikant of importeur is en hij het product niet in de handel heeft gebracht of in gebruik heeft gesteld;
+- b. hij een distributeur is en hij het product niet op de markt heeft aangeboden;
+- c. aannemelijk is dat het gebrek dat de schade heeft veroorzaakt, niet bestond op het tijdstip waarop het product in de handel werd gebracht, in gebruik werd gesteld of, in het geval van een distributeur, op de markt werd aangeboden, of dat dit gebrek na dat tijdstip is ontstaan;
+- d. het gebrek dat de schade heeft veroorzaakt een gevolg is van het feit dat het product in overeenstemming is met wettelijke voorschriften;
+- e. het op grond van de objectieve stand van de wetenschappelijke en technische kennis op het tijdstip waarop het product in de handel werd gebracht of in gebruik werd gesteld dan wel gedurende de periode waarin de fabrikant de zeggenschap over het product had, niet mogelijk was het gebrek te ontdekken;
+- f. hij een fabrikant van een gebrekkige component is als bedoeld in artikel 187 lid 1, aanhef en onderdeel b, en het gebrek van het product waarin de component is geïntegreerd is toe te schrijven aan het ontwerp van dat product of aan instructies die de fabrikant van dat product heeft verstrekt aan de fabrikant van die component; of
+- g. hij een persoon is die een product ingrijpend wijzigt als bedoeld in artikel 187 lid 2 en het gebrek dat de schade heeft veroorzaakt, verband houdt met een onderdeel van het product waarop de wijziging geen betrekking heeft.
 
-**2.** De aansprakelijkheid van de producent wordt verminderd of opgeheven rekening houdende met alle omstandigheden, indien de schade is veroorzaakt zowel door een gebrek in het produkt als door schuld van de benadeelde of een persoon voor wie de benadeelde aansprakelijk is.
+**1.** In afwijking van lid 1, aanhef en onderdeel c, is de marktdeelnemer aansprakelijk voor de door een gebrekkig product veroorzaakte schade wanneer het gebrek te wijten is aan een van de volgende factoren, voor zover de fabrikant daarover zeggenschap heeft:
 
-**3.** De aansprakelijkheid van de producent wordt niet verminderd, indien de schade is veroorzaakt zowel door een gebrek in het produkt als door de gedraging van een derde.
+- a. een bijbehorende dienst;
+- b. software, met inbegrip van software-updates of -upgrades;
+- c. het ontbreken van software-updates of -upgrades die nodig zijn om de veiligheid te handhaven; of
+- d. een ingrijpende wijziging van het product.
+
+**3.** De aansprakelijkheid van de marktdeelnemer wordt verminderd of opgeheven rekening houdende met alle omstandigheden, indien de schade is veroorzaakt zowel door een gebrek in het product als door schuld van de benadeelde of een persoon voor wie de benadeelde aansprakelijk is.
+
+**4.** De aansprakelijkheid van de marktdeelnemer wordt niet verminderd of opgeheven, indien de schade is veroorzaakt zowel door een gebrek in het product als door de gedraging van een derde.

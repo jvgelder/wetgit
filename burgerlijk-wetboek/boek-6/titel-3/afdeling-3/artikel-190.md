@@ -1,8 +1,10 @@
 # Artikel 190
 
-**1.** De aansprakelijkheid, bedoeld in artikel 185, eerste lid, bestaat voor
+De aansprakelijkheid, bedoeld in artikel 185 lid 1, bestaat voor de volgende soorten schade:
 
-- a. schade door dood of lichamelijk letsel;
-- b. schade door het produkt toegebracht aan een andere zaak die gewoonlijk voor gebruik of verbruik in de privésfeer is bestemd en door de benadeelde ook hoofdzakelijk in de privésfeer is gebruikt of verbruikt, met toepassing van een franchise ten belope van € 500.
-
-**2.** Het bedrag genoemd in het eerste lid wordt bij algemene maatregel van bestuur aangepast, indien op grond van artikel 18, tweede lid, van de EEG-richtlijn van 25 juli 1985 (*PbEG* nr. L 210) de in die richtlijn genoemde bedragen worden herzien.
+- a. overlijden, lichamelijk of geestelijk letsel;
+- b. beschadiging of vernietiging van zaken, met uitzondering van:
+  - 1°. het gebrekkige product zelf;
+  - 2°. een product dat is beschadigd door een gebrekkige component die door de fabrikant van dat product of onder de zeggenschap van die fabrikant in dat product is geïntegreerd of daarmee onderling is verbonden; en
+  - 3°. uitsluitend voor beroepsdoeleinden gebruikte zaken;
+- c. vernietiging of corruptie van niet voor beroepsdoeleinden gebruikte gegevens.

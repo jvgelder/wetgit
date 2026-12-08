@@ -4,7 +4,7 @@
 
 **2.** Indien de zaak niet aan de in het vorige lid bedoelde eisen voldoet wegens een gebrek als bedoeld in afdeling 3 van titel 3, bestaat geen aansprakelijkheid op grond van het vorige lid voor schade als in die afdeling bedoeld, tenzij
 
-- a. alle omstandigheden in aanmerking genomen, aannemelijk is dat het gebrek niet bestond op het tijdstip waarop het produkt in het verkeer is gebracht of dat het gebrek op een later tijdstip is ontstaan; of
-- b. het betreft zaakschade ter zake waarvan krachtens afdeling 3 van titel 3 geen recht op vergoeding bestaat op grond van de in die afdeling geregelde franchise.
+- a. aannemelijk is dat het gebrek niet bestond op het tijdstip waarop het product in de handel werd gebracht, in gebruik werd gesteld of, in het geval van een distributeur als bedoeld in afdeling 3 van titel 3, op de markt werd aangeboden, of dat dit gebrek na dat tijdstip is ontstaan; en
+- b. artikel 185 lid 2 niet van toepassing is.
 
 **3.** De vorige leden zijn niet van toepassing op dieren, schepen en luchtvaartuigen.
